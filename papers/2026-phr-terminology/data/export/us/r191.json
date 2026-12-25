@@ -1,0 +1,706 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:f5b2235d-ef98-5b51-9813-9181f03056fc"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:f40cfd9a-39d5-512b-b52b-47f29cd97f58",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "f40cfd9a-39d5-512b-b52b-47f29cd97f58",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:b66fa953-bba2-5497-bd42-6bdad2ebdd51"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>nummular eczema (onset date: 2012-11)</li><li>Recent Diagnoses: no sign of epilepsy</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:dda583d3-2ea5-532f-9990-31a8f416cb18"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had moderna covid-19 bivalent, original + ba.1 (non-us tradename spikevax bivalent) vaccine [inactive, not yet reviewed by the person]</li><li>opted out of Tdap (date: 1960-04-25)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6801057c-824a-54aa-b261-c04d1860d953"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vascular surgery (date: 1978-06)</li><li>Low-dose chest CT (result: normal)</li><li>Mammogram (date: 1965-07-02)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7a26d68d-65a5-5143-b99a-cb9d715f4702"
+       },
+       {
+        "reference": "urn:uuid:0f97098f-69b8-5269-a969-180a9809f853"
+       },
+       {
+        "reference": "urn:uuid:02b29271-eda2-5444-a9ba-45d9e1ad8fd6"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Immunoglobulin G (date: 1968-06-11; unit: mg/dL; value: 3344)</li><li>Albumin, Ascites (date: 2005-08; unit: g/dL; value: 1.6)</li><li>Bicarbonate (value: 25)</li><li>Amylase, Ascites (value: 29.5)</li><li>Monos, Body Fluid (unit: %; value: 1)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:110b714f-c604-531c-b435-6eb56feff6d9"
+       },
+       {
+        "reference": "urn:uuid:3dcbbf22-1848-5079-ba5c-992d1a0e0d25"
+       },
+       {
+        "reference": "urn:uuid:d07f176a-3763-5524-90f2-98bd6407ec31"
+       },
+       {
+        "reference": "urn:uuid:68885d38-69c7-55ea-a425-c82d998ce63c"
+       },
+       {
+        "reference": "urn:uuid:adf85e01-f738-5cb9-8980-1164515e6fc5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "8e69061b-808a-515a-8b7b-0e499debb45e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person191 Synthetic, born 2010-06-22. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person191"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "2010-06-22",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dda583d3-2ea5-532f-9990-31a8f416cb18",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "dda583d3-2ea5-532f-9990-31a8f416cb18",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>nummular eczema (onset date: 2012-11)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "81418003"
+      }
+     ],
+     "text": "nummular eczema"
+    },
+    "subject": {
+     "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+    },
+    "onsetDateTime": "2012-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6801057c-824a-54aa-b261-c04d1860d953",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "6801057c-824a-54aa-b261-c04d1860d953",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had moderna covid-19 bivalent, original + ba.1 (non-us tradename spikevax bivalent) vaccine [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "519"
+      }
+     ],
+     "text": "had moderna covid-19 bivalent, original + ba.1 (non-us tradename spikevax bivalent) vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7a26d68d-65a5-5143-b99a-cb9d715f4702",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "7a26d68d-65a5-5143-b99a-cb9d715f4702",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vascular surgery (date: 1978-06)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "30904006"
+      }
+     ],
+     "text": "Vascular surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+    },
+    "performedDateTime": "1978-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0f97098f-69b8-5269-a969-180a9809f853",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "0f97098f-69b8-5269-a969-180a9809f853",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT (result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:02b29271-eda2-5444-a9ba-45d9e1ad8fd6",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "02b29271-eda2-5444-a9ba-45d9e1ad8fd6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram (date: 1965-07-02)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+    },
+    "performedDateTime": "1965-07-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:110b714f-c604-531c-b435-6eb56feff6d9",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "110b714f-c604-531c-b435-6eb56feff6d9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Immunoglobulin G (date: 1968-06-11; unit: mg/dL; value: 3344)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2465-3"
+      }
+     ],
+     "text": "Immunoglobulin G"
+    },
+    "subject": {
+     "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+    },
+    "effectiveDateTime": "1968-06-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3344,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3dcbbf22-1848-5079-ba5c-992d1a0e0d25",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3dcbbf22-1848-5079-ba5c-992d1a0e0d25",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Albumin, Ascites (date: 2005-08; unit: g/dL; value: 1.6)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Albumin, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+    },
+    "effectiveDateTime": "2005-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.6,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d07f176a-3763-5524-90f2-98bd6407ec31",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d07f176a-3763-5524-90f2-98bd6407ec31",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bicarbonate (value: 25)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1963-8"
+      }
+     ],
+     "text": "Bicarbonate"
+    },
+    "subject": {
+     "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 25
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:68885d38-69c7-55ea-a425-c82d998ce63c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "68885d38-69c7-55ea-a425-c82d998ce63c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Amylase, Ascites (value: 29.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Amylase, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 29.5
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:adf85e01-f738-5cb9-8980-1164515e6fc5",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "adf85e01-f738-5cb9-8980-1164515e6fc5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Monos, Body Fluid (unit: %; value: 1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26487-9"
+      }
+     ],
+     "text": "Monos, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:8e69061b-808a-515a-8b7b-0e499debb45e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b66fa953-bba2-5497-bd42-6bdad2ebdd51",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "b66fa953-bba2-5497-bd42-6bdad2ebdd51",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

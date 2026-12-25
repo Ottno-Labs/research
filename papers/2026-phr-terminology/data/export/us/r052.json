@@ -1,0 +1,966 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:4019a7a9-e8c3-5366-b598-455134c8e199"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:97043938-d6c6-5bdd-933f-6aaeb581ecbb",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "97043938-d6c6-5bdd-933f-6aaeb581ecbb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:29e093b6-5869-5063-b849-8a84cb6678b6"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>triamcimolone (route: oral)</li><li>crinecerfont (route: oral; start date: 1985-03-28)</li><li>taking ambien every day (end date: 2004-06-13) [inactive]</li><li>cephalexin 150 mg every morning (reason: for thyroid replacement; start date: 2005-03)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2bebd612-70eb-5173-a17b-00c0ceae7351"
+       },
+       {
+        "reference": "urn:uuid:f534ef5c-1ae3-5eff-ab62-fa0ae4338a02"
+       },
+       {
+        "reference": "urn:uuid:ff59ffff-6871-564c-8911-09e47b4e9bf0"
+       },
+       {
+        "reference": "urn:uuid:6a09ddb2-8604-5aac-93ee-9c938bc4e9e7"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tested negative for shellfish allergy</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a08a251a-1a92-5408-8bdf-7d27eee76fe3"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>as well as any atrial fibrillation [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:267cec27-be9f-5041-9583-97eac532f8e5"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>flu shot - sore arm, nothing serious (date: 2014; lot: LOT9880)</li><li>yellow fever shot (date: 1963)</li><li>BEYFORTUS (date: 1998)</li><li>had imovax id vaccine (date: 2022-11)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d5d4d18e-05b2-56b6-baac-3bd019e5e3fc"
+       },
+       {
+        "reference": "urn:uuid:bd19f343-982b-5b5f-8ef3-16dfaa0029e4"
+       },
+       {
+        "reference": "urn:uuid:0c3db4b9-2c04-5bea-aa14-64e2655e5cc3"
+       },
+       {
+        "reference": "urn:uuid:7b09882f-bcbe-5aaa-8150-4153ca31bf13"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>C3 (date: 1984-11-03; reference range: see report; value: 37) [inactive]</li><li>Total Protein, CSF (value: 55)</li><li>Acetaminophen (date: 1977-01-11; unit: ug/mL; value: NEG)</li><li>Albumin, Urine (date: 1961-08; value: 1.2) [not yet reviewed by the person]</li><li>Anion Gap (date: 1987-10-10; reference range: see report; value: 13)</li><li>pH, Urine (date: 2010-11-12; unit: units; value: 5.5)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7e69fefd-48c3-5b92-ab9f-155e455e10f4"
+       },
+       {
+        "reference": "urn:uuid:ba143b65-1de8-5b9b-8d13-e965dfc73be8"
+       },
+       {
+        "reference": "urn:uuid:e07bb4f1-f634-536c-b03a-b681ffe36ca8"
+       },
+       {
+        "reference": "urn:uuid:928233ad-09dc-5bef-b856-d9859235e729"
+       },
+       {
+        "reference": "urn:uuid:0d535f6d-ac0d-5788-919d-d391745919b7"
+       },
+       {
+        "reference": "urn:uuid:42a80400-0c28-5183-b5e2-fde1f91a0147"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1976-01-05) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:34cb0e32-e8bb-59a0-b3e9-2e846c8dc0f7"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "f4a67fa1-802c-56ca-810d-96afe3370ddd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person52 Synthetic, born 1980-02-23. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person52 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1980-02-23",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2bebd612-70eb-5173-a17b-00c0ceae7351",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2bebd612-70eb-5173-a17b-00c0ceae7351",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>triamcimolone (route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10759"
+      }
+     ],
+     "text": "triamcimolone"
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f534ef5c-1ae3-5eff-ab62-fa0ae4338a02",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f534ef5c-1ae3-5eff-ab62-fa0ae4338a02",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>crinecerfont (route: oral; start date: 1985-03-28)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "crinecerfont"
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "effectivePeriod": {
+     "start": "1985-03-28"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ff59ffff-6871-564c-8911-09e47b4e9bf0",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ff59ffff-6871-564c-8911-09e47b4e9bf0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking ambien every day (end date: 2004-06-13) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "131725"
+      }
+     ],
+     "text": "taking ambien every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "effectivePeriod": {
+     "end": "2004-06-13"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6a09ddb2-8604-5aac-93ee-9c938bc4e9e7",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "6a09ddb2-8604-5aac-93ee-9c938bc4e9e7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cephalexin 150 mg every morning (reason: for thyroid replacement; start date: 2005-03)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2231"
+      }
+     ],
+     "text": "cephalexin 150 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "effectivePeriod": {
+     "start": "2005-03"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a08a251a-1a92-5408-8bdf-7d27eee76fe3",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "a08a251a-1a92-5408-8bdf-7d27eee76fe3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tested negative for shellfish allergy</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "tested negative for shellfish allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:267cec27-be9f-5041-9583-97eac532f8e5",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "267cec27-be9f-5041-9583-97eac532f8e5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>as well as any atrial fibrillation [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "as well as any atrial fibrillation"
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d5d4d18e-05b2-56b6-baac-3bd019e5e3fc",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "d5d4d18e-05b2-56b6-baac-3bd019e5e3fc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>flu shot - sore arm, nothing serious (date: 2014; lot: LOT9880)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "88"
+      }
+     ],
+     "text": "flu shot - sore arm, nothing serious"
+    },
+    "patient": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "occurrenceDateTime": "2014",
+    "lotNumber": "LOT9880",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bd19f343-982b-5b5f-8ef3-16dfaa0029e4",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "bd19f343-982b-5b5f-8ef3-16dfaa0029e4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>yellow fever shot (date: 1963)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "184"
+      }
+     ],
+     "text": "yellow fever shot"
+    },
+    "patient": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "occurrenceDateTime": "1963",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0c3db4b9-2c04-5bea-aa14-64e2655e5cc3",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "0c3db4b9-2c04-5bea-aa14-64e2655e5cc3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>BEYFORTUS (date: 1998)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "BEYFORTUS"
+    },
+    "patient": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "occurrenceDateTime": "1998",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7b09882f-bcbe-5aaa-8150-4153ca31bf13",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "7b09882f-bcbe-5aaa-8150-4153ca31bf13",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had imovax id vaccine (date: 2022-11)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "40"
+      }
+     ],
+     "text": "had imovax id vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "occurrenceDateTime": "2022-11",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7e69fefd-48c3-5b92-ab9f-155e455e10f4",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7e69fefd-48c3-5b92-ab9f-155e455e10f4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>C3 (date: 1984-11-03; reference range: see report; value: 37) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "4485-9"
+      }
+     ],
+     "text": "C3"
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "effectiveDateTime": "1984-11-03",
+    "performer": [
+     {
+      "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+     }
+    ],
+    "valueQuantity": {
+     "value": 37
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ba143b65-1de8-5b9b-8d13-e965dfc73be8",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ba143b65-1de8-5b9b-8d13-e965dfc73be8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Total Protein, CSF (value: 55)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2880-3"
+      }
+     ],
+     "text": "Total Protein, CSF"
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+     }
+    ],
+    "valueQuantity": {
+     "value": 55
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e07bb4f1-f634-536c-b03a-b681ffe36ca8",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e07bb4f1-f634-536c-b03a-b681ffe36ca8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Acetaminophen (date: 1977-01-11; unit: ug/mL; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Acetaminophen"
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "effectiveDateTime": "1977-01-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+     }
+    ],
+    "valueString": "NEG ug/mL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:928233ad-09dc-5bef-b856-d9859235e729",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "928233ad-09dc-5bef-b856-d9859235e729",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Albumin, Urine (date: 1961-08; value: 1.2) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1754-1"
+      }
+     ],
+     "text": "Albumin, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "effectiveDateTime": "1961-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.2
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0d535f6d-ac0d-5788-919d-d391745919b7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0d535f6d-ac0d-5788-919d-d391745919b7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anion Gap (date: 1987-10-10; reference range: see report; value: 13)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Anion Gap"
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "effectiveDateTime": "1987-10-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+     }
+    ],
+    "valueQuantity": {
+     "value": 13
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:42a80400-0c28-5183-b5e2-fde1f91a0147",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "42a80400-0c28-5183-b5e2-fde1f91a0147",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pH, Urine (date: 2010-11-12; unit: units; value: 5.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "pH, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "effectiveDateTime": "2010-11-12",
+    "performer": [
+     {
+      "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+     }
+    ],
+    "valueQuantity": {
+     "value": 5.5,
+     "unit": "units"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c3dbf4d4-ea67-54aa-bb0e-ad5c500ae8ec",
+   "resource": {
+    "resourceType": "Device",
+    "id": "c3dbf4d4-ea67-54aa-bb0e-ad5c500ae8ec",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:34cb0e32-e8bb-59a0-b3e9-2e846c8dc0f7",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "34cb0e32-e8bb-59a0-b3e9-2e846c8dc0f7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1976-01-05) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:f4a67fa1-802c-56ca-810d-96afe3370ddd"
+    },
+    "timingDateTime": "1976-01-05",
+    "device": {
+     "reference": "urn:uuid:c3dbf4d4-ea67-54aa-bb0e-ad5c500ae8ec"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:29e093b6-5869-5063-b849-8a84cb6678b6",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "29e093b6-5869-5063-b849-8a84cb6678b6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

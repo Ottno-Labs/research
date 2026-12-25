@@ -1,0 +1,40 @@
+{"category": "medicines", "english": "metformin", "gold": {"rxnorm": {"codes": ["6809"], "name": "metformin", "tty": "IN"}}, "id": "es-rx-01", "text": "metformina 850 mg dos veces al día"}
+{"category": "medicines", "english": "atorvastatin", "gold": {"rxnorm": {"codes": ["83367"], "name": "atorvastatin", "tty": "IN"}}, "id": "es-rx-02", "text": "atorvastatina 20 mg por la noche"}
+{"category": "medicines", "english": "omeprazole", "gold": {"rxnorm": {"codes": ["7646"], "name": "omeprazole", "tty": "IN"}}, "id": "es-rx-03", "text": "omeprazol 20 mg en ayunas"}
+{"category": "medicines", "english": "levothyroxine", "gold": {"rxnorm": {"codes": ["10582"], "name": "levothyroxine", "tty": "IN"}}, "id": "es-rx-04", "text": "levotiroxina 50 mcg cada mañana"}
+{"category": "medicines", "english": "amlodipine", "gold": {"rxnorm": {"codes": ["17767"], "name": "amlodipine", "tty": "IN"}}, "id": "es-rx-05", "text": "amlodipino 5 mg al día"}
+{"category": "medicines", "english": "losartan", "gold": {"rxnorm": {"codes": ["52175"], "name": "losartan", "tty": "IN"}}, "id": "es-rx-06", "text": "losartán 50 mg diario"}
+{"category": "medicines", "english": "ibuprofen", "gold": {"rxnorm": {"codes": ["5640"], "name": "ibuprofen", "tty": "IN"}}, "id": "es-rx-07", "text": "ibuprofeno 400 mg si hay dolor"}
+{"category": "medicines", "english": "acetaminophen", "gold": {"rxnorm": {"codes": ["161"], "name": "acetaminophen", "tty": "IN"}}, "id": "es-rx-08", "text": "paracetamol 500 mg"}
+{"category": "medicines", "english": "amoxicillin", "gold": {"rxnorm": {"codes": ["723"], "name": "amoxicillin", "tty": "IN"}}, "id": "es-rx-09", "text": "amoxicilina 500 mg cada 8 horas"}
+{"category": "medicines", "english": "enalapril", "gold": {"rxnorm": {"codes": ["3827"], "name": "enalapril", "tty": "IN"}}, "id": "es-rx-10", "text": "enalapril 10 mg"}
+{"category": "conditions", "english": "Hypertension", "gold": {"icd10cm": {"codes": ["I10"]}}, "id": "es-cond-01", "text": "presión alta"}
+{"category": "conditions", "english": "Diabetes mellitus - non insulin dependent", "gold": {"icd10cm": {"codes": ["E11.9"]}}, "id": "es-cond-02", "text": "diabetes tipo 2"}
+{"category": "conditions", "english": "Asthma", "gold": {"icd10cm": {"codes": ["J45.909"]}}, "id": "es-cond-03", "text": "asma"}
+{"category": "conditions", "english": "Hypothyroidism", "gold": {"icd10cm": {"codes": ["E03.9"]}}, "id": "es-cond-04", "text": "hipotiroidismo"}
+{"category": "conditions", "english": "Migraine", "gold": {"icd10cm": {"codes": ["G43.909"]}}, "id": "es-cond-05", "text": "migraña"}
+{"category": "conditions", "english": "Rheumatoid arthritis", "gold": {"icd10cm": {"codes": ["M06.9"]}}, "id": "es-cond-06", "text": "artritis reumatoide"}
+{"category": "conditions", "english": "Depression", "gold": {"icd10cm": {"codes": ["F32.A"]}}, "id": "es-cond-07", "text": "depresión"}
+{"category": "conditions", "english": "Congestive heart failure", "gold": {"icd10cm": {"codes": ["I50.9"]}}, "id": "es-cond-08", "text": "insuficiencia cardíaca congestiva"}
+{"category": "conditions", "english": "Gout", "gold": {"icd10cm": {"codes": ["M10.9"]}}, "id": "es-cond-09", "text": "gota"}
+{"category": "conditions", "english": "Sleep apnea", "gold": {"icd10cm": {"codes": ["G47.30"]}}, "id": "es-cond-10", "text": "apnea del sueño"}
+{"category": "vaccines", "english": "FLU", "gold": {"cvx": {"codes": ["88"], "groups": ["FLU"]}}, "id": "es-cvx-01", "text": "vacuna contra la gripe"}
+{"category": "vaccines", "english": "HepB", "gold": {"cvx": {"codes": ["45"], "groups": ["HepB"]}}, "id": "es-cvx-02", "text": "vacuna contra la hepatitis B"}
+{"category": "vaccines", "english": "HPV", "gold": {"cvx": {"codes": ["137"], "groups": ["HPV"]}}, "id": "es-cvx-03", "text": "vacuna contra el VPH"}
+{"category": "vaccines", "english": "MMR", "gold": {"cvx": {"codes": ["03"], "groups": ["MMR"]}}, "id": "es-cvx-04", "text": "vacuna triple viral (sarampión, paperas y rubéola)"}
+{"category": "vaccines", "english": "VARICELLA", "gold": {"cvx": {"codes": ["21"], "groups": ["VARICELLA"]}}, "id": "es-cvx-05", "text": "vacuna contra la varicela"}
+{"category": "vaccines", "english": "ZOSTER", "gold": {"cvx": {"codes": ["188"], "groups": ["ZOSTER"]}}, "id": "es-cvx-06", "text": "vacuna contra el herpes zóster"}
+{"category": "vaccines", "english": "COVID-19", "gold": {"cvx": {"codes": ["213"], "groups": ["COVID-19"]}}, "id": "es-cvx-07", "text": "vacuna contra el COVID"}
+{"category": "vaccines", "english": "HepA", "gold": {"cvx": {"codes": ["85"], "groups": ["HepA"]}}, "id": "es-cvx-08", "text": "vacuna contra la hepatitis A"}
+{"category": "vaccines", "english": "POLIO", "gold": {"cvx": {"codes": ["89"], "groups": ["POLIO"]}}, "id": "es-cvx-09", "text": "vacuna contra la polio"}
+{"category": "vaccines", "english": "YELLOWFEVER", "gold": {"cvx": {"codes": ["184"], "groups": ["YELLOWFEVER"]}}, "id": "es-cvx-10", "text": "vacuna contra la fiebre amarilla"}
+{"category": "test results", "english": "Glucose", "gold": {"loinc": {"codes": ["2345-7"], "names": ["Glucose [Mass/volume] in Serum or Plasma"]}}, "id": "es-loinc-01", "text": "glucosa", "values": {"unit": "mg/dL", "value": 95}}
+{"category": "test results", "english": "Hemoglobin", "gold": {"loinc": {"codes": ["718-7"], "names": ["Hemoglobin [Mass/volume] in Blood"]}}, "id": "es-loinc-02", "text": "hemoglobina", "values": {"unit": "g/dL", "value": 13.5}}
+{"category": "test results", "english": "Creatinine", "gold": {"loinc": {"codes": ["2160-0"], "names": ["Creatinine [Mass/volume] in Serum or Plasma"]}}, "id": "es-loinc-03", "text": "creatinina", "values": {"unit": "mg/dL", "value": 0.9}}
+{"category": "test results", "english": "Cholesterol, Total", "gold": {"loinc": {"codes": ["2093-3"], "names": ["Cholesterol [Mass/volume] in Serum or Plasma"]}}, "id": "es-loinc-04", "text": "colesterol total", "values": {"unit": "mg/dL", "value": 180}}
+{"category": "test results", "english": "Triglycerides", "gold": {"loinc": {"codes": ["1644-4"], "names": ["Triglyceride [Mass/volume] in Serum or Plasma --12 hours fasting"]}}, "id": "es-loinc-05", "text": "triglicéridos", "values": {"unit": "mg/dL", "value": 150}}
+{"category": "test results", "english": "% Hemoglobin A1c", "gold": {"loinc": {"codes": ["4548-4"], "names": ["Hemoglobin A1c/Hemoglobin.total in Blood"]}}, "id": "es-loinc-06", "text": "hemoglobina glicosilada", "values": {"unit": "%", "value": 6.1}}
+{"category": "test results", "english": "Potassium", "gold": {"loinc": {"codes": ["2823-3"], "names": ["Potassium [Moles/volume] in Serum or Plasma"]}}, "id": "es-loinc-07", "text": "potasio", "values": {"unit": "mEq/L", "value": 4.2}}
+{"category": "test results", "english": "Sodium", "gold": {"loinc": {"codes": ["2951-2"], "names": ["Sodium [Moles/volume] in Serum or Plasma"]}}, "id": "es-loinc-08", "text": "sodio", "values": {"unit": "mEq/L", "value": 140}}
+{"category": "test results", "english": "Platelet Count", "gold": {"loinc": {"codes": ["777-3"], "names": ["Platelets [#/volume] in Blood by Automated count"]}}, "id": "es-loinc-09", "text": "plaquetas", "values": {"unit": "K/uL", "value": 250}}
+{"category": "test results", "english": "Uric Acid", "gold": {"loinc": {"codes": ["3084-1"], "names": ["Urate [Mass/volume] in Serum or Plasma"]}}, "id": "es-loinc-10", "text": "ácido úrico", "values": {"unit": "mg/dL", "value": 5.5}}

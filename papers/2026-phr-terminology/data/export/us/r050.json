@@ -1,0 +1,205 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:677c6075-80a7-5ce9-a906-47bd18ac89e7"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:2d9c1bcc-a5f7-514b-8296-e46483ed22d1",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "2d9c1bcc-a5f7-514b-8296-e46483ed22d1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:fa817881-7966-55a1-ae38-3d74c4e6ef6b"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:fa817881-7966-55a1-ae38-3d74c4e6ef6b"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:591cab96-fea2-5820-bcdb-7316d9b12958"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fa817881-7966-55a1-ae38-3d74c4e6ef6b",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "fa817881-7966-55a1-ae38-3d74c4e6ef6b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person50 Synthetic, born 1953-08-03</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:fa817881-7966-55a1-ae38-3d74c4e6ef6b"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person50"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1953-08-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:591cab96-fea2-5820-bcdb-7316d9b12958",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "591cab96-fea2-5820-bcdb-7316d9b12958",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

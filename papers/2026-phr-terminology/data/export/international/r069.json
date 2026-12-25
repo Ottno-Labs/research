@@ -1,0 +1,993 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:077ac056-7dc2-5415-a250-ce698fe50e20"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:8a6c2f67-048d-50fc-94be-6ffa0ba349fa",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "8a6c2f67-048d-50fc-94be-6ffa0ba349fa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking synthroid every day (end date: 1963-12-24; start date: 1972) [inactive, not yet reviewed by the person]</li><li>gefurulimab (dose: 5 mg; end date: 2006-01; frequency: twice a day) [inactive]</li><li>acetaminophen/oxycodone as needed (dose: 10 mg; frequency: daily; reason: for thyroid replacement; start date: 1971)</li><li>taking diovan hct every day (dose: 2 puffs; end date: 1997; frequency: daily; start date: 2019-01) [inactive]</li><li>duloxetine 120 mg every morning (route: oral; start date: 1972)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8adcb18d-4f00-5a08-93a6-ebc0c1ffb6f3"
+       },
+       {
+        "reference": "urn:uuid:bd92fa59-d380-5004-b25a-085a47d10f5b"
+       },
+       {
+        "reference": "urn:uuid:1793e6cf-0f51-529b-97fa-4dc6a824cb1a"
+       },
+       {
+        "reference": "urn:uuid:759cc072-ff14-53dc-9d54-7865daf1b838"
+       },
+       {
+        "reference": "urn:uuid:79e1eddd-7007-5020-aa75-391f4687996b"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin (onset date: 2002-10-06; reaction: hives)</li><li>peanuts allergy (reaction: trouble breathing; severity: Severe) [resolved]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ebee0d9e-5395-55a1-9b39-2515b139cd8a"
+       },
+       {
+        "reference": "urn:uuid:99e1ea8b-951c-51d7-8997-238cf62b0e69"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible hypothyroidism</li><li>condyloma subcutaneum (onset date: 1978)</li><li>Dental cavities</li><li>levothyroxine 50 mcg every morning</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:eab76dbc-ec72-5cc3-a43c-801d9082b240"
+       },
+       {
+        "reference": "urn:uuid:54f6633b-902b-5ec6-aa5e-7f48eaa2910c"
+       },
+       {
+        "reference": "urn:uuid:4730f26f-7288-5772-a867-53a6fba2e183"
+       },
+       {
+        "reference": "urn:uuid:9c68a8bf-c764-5585-b595-159fef016e9e"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Valproic Acid (date: 1970-02; unit: ug/mL; value: 64) [inactive]</li><li>Chloride, Urine (date: 1965-05; reference range: see report; value: 65)</li><li>Fibrin Degradation Products (date: 1989-08-14; reference range: see report; unit: ug/mL; value: 0-10) [not yet reviewed by the person]</li><li>RBC, Joint Fluid (unit: #/uL; value: 7000)</li><li>WBC Casts, Urine (unit: #/lpf; value: 0-2) [inactive]</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d5ae1d46-6d72-50ed-8aa2-7dab4488b503"
+       },
+       {
+        "reference": "urn:uuid:c717aa24-3b1f-5a29-b63b-61e025e067d0"
+       },
+       {
+        "reference": "urn:uuid:ca2907f5-a429-58d5-8871-1df22f7cd7ef"
+       },
+       {
+        "reference": "urn:uuid:e03c82eb-e2ac-5820-883a-828a68e8db20"
+       },
+       {
+        "reference": "urn:uuid:6be65f82-875d-5660-b8b5-95fe15f40018"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>POLST form</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Temperature when sick</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chest pain observation [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Grandfather: stroke</li><li>Mother: breast cancer [inactive]</li><li>Sister: type 1 diabetes</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "c6376ec2-a83d-5484-b0d5-574b2967b62d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person69 Synthetic, born 1988-04-28. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person69"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1988-04-28",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8adcb18d-4f00-5a08-93a6-ebc0c1ffb6f3",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8adcb18d-4f00-5a08-93a6-ebc0c1ffb6f3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking synthroid every day (end date: 1963-12-24; start date: 1972) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "224920"
+      }
+     ],
+     "text": "taking synthroid every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "effectivePeriod": {
+     "start": "1972",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bd92fa59-d380-5004-b25a-085a47d10f5b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "bd92fa59-d380-5004-b25a-085a47d10f5b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gefurulimab (dose: 5 mg; end date: 2006-01; frequency: twice a day) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "gefurulimab"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "effectivePeriod": {
+     "end": "2006-01"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1793e6cf-0f51-529b-97fa-4dc6a824cb1a",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1793e6cf-0f51-529b-97fa-4dc6a824cb1a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>acetaminophen/oxycodone as needed (dose: 10 mg; frequency: daily; reason: for thyroid replacement; start date: 1971)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "214183"
+      }
+     ],
+     "text": "acetaminophen/oxycodone as needed"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "effectivePeriod": {
+     "start": "1971"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:759cc072-ff14-53dc-9d54-7865daf1b838",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "759cc072-ff14-53dc-9d54-7865daf1b838",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking diovan hct every day (dose: 2 puffs; end date: 1997; frequency: daily; start date: 2019-01) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216653"
+      }
+     ],
+     "text": "taking diovan hct every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "effectivePeriod": {
+     "start": "2019-01",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:79e1eddd-7007-5020-aa75-391f4687996b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "79e1eddd-7007-5020-aa75-391f4687996b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>duloxetine 120 mg every morning (route: oral; start date: 1972)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "72625"
+      }
+     ],
+     "text": "duloxetine 120 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "effectivePeriod": {
+     "start": "1972"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ebee0d9e-5395-55a1-9b39-2515b139cd8a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "ebee0d9e-5395-55a1-9b39-2515b139cd8a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin (onset date: 2002-10-06; reaction: hives)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin"
+    },
+    "patient": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "onsetDateTime": "2002-10-06",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:99e1ea8b-951c-51d7-8997-238cf62b0e69",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "99e1ea8b-951c-51d7-8997-238cf62b0e69",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts allergy (reaction: trouble breathing; severity: Severe) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ],
+      "severity": "severe"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eab76dbc-ec72-5cc3-a43c-801d9082b240",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "eab76dbc-ec72-5cc3-a43c-801d9082b240",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible hypothyroidism</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "possible hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:54f6633b-902b-5ec6-aa5e-7f48eaa2910c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "54f6633b-902b-5ec6-aa5e-7f48eaa2910c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>condyloma subcutaneum (onset date: 1978)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "condyloma subcutaneum"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "onsetDateTime": "1978"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4730f26f-7288-5772-a867-53a6fba2e183",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4730f26f-7288-5772-a867-53a6fba2e183",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dental cavities</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Dental cavities"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9c68a8bf-c764-5585-b595-159fef016e9e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9c68a8bf-c764-5585-b595-159fef016e9e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levothyroxine 50 mcg every morning</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "levothyroxine\t50 mcg\r\nevery morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d5ae1d46-6d72-50ed-8aa2-7dab4488b503",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d5ae1d46-6d72-50ed-8aa2-7dab4488b503",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Valproic Acid (date: 1970-02; unit: ug/mL; value: 64) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "4086-5"
+      }
+     ],
+     "text": "Valproic Acid"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "effectiveDateTime": "1970-02",
+    "performer": [
+     {
+      "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 64,
+     "unit": "ug/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ug/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c717aa24-3b1f-5a29-b63b-61e025e067d0",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c717aa24-3b1f-5a29-b63b-61e025e067d0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chloride, Urine (date: 1965-05; reference range: see report; value: 65)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2078-4"
+      }
+     ],
+     "text": "Chloride, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "effectiveDateTime": "1965-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 65
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ca2907f5-a429-58d5-8871-1df22f7cd7ef",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ca2907f5-a429-58d5-8871-1df22f7cd7ef",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fibrin Degradation Products (date: 1989-08-14; reference range: see report; unit: ug/mL; value: 0-10) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Fibrin Degradation Products"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "effectiveDateTime": "1989-08-14",
+    "performer": [
+     {
+      "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+     }
+    ],
+    "valueString": "0-10 ug/mL",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e03c82eb-e2ac-5820-883a-828a68e8db20",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e03c82eb-e2ac-5820-883a-828a68e8db20",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, Joint Fluid (unit: #/uL; value: 7000)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "RBC, Joint Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7000,
+     "unit": "#/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6be65f82-875d-5660-b8b5-95fe15f40018",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "6be65f82-875d-5660-b8b5-95fe15f40018",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC Casts, Urine (unit: #/lpf; value: 0-2) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "WBC Casts, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c6376ec2-a83d-5484-b0d5-574b2967b62d"
+     }
+    ],
+    "valueString": "0-2 #/lpf"
+   }
+  }
+ ]
+}

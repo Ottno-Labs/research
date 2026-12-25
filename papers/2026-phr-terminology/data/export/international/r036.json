@@ -1,0 +1,440 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:7e95cdae-6636-5f91-b7a7-57a79c527bc3"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:c0626a63-5010-595c-a629-7a84f7036f72",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "c0626a63-5010-595c-a629-7a84f7036f72",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>used to take levothyroxine (start date: 1970-01)</li><li>taking paxil every day (dose: 10 mg; frequency: twice a day) [not yet reviewed by the person]</li><li>Rezzayo (start date: 2010)</li><li>levofloxacin 250 mg every morning (start date: 2007) [not yet reviewed by the person]</li><li>Current Prescription Medications: not taking metformin (route: oral; start date: 1997-07) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c7047ba5-3299-575f-b062-c3b1fbbabf07"
+       },
+       {
+        "reference": "urn:uuid:d8f07911-1885-548a-a4a6-6d1920600fb9"
+       },
+       {
+        "reference": "urn:uuid:a4bd96fb-bf58-5db7-ad4e-4182f10d69d1"
+       },
+       {
+        "reference": "urn:uuid:eb7026f4-7102-5d9c-8c32-f2efebf9fefa"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had pfizer covid-19 bivalent, original + ba.1 (non-us tradename comirnaty bivalent) vaccine (date: 2025-03) [inactive, not yet reviewed by the person]</li><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7b09570c-3d3b-550e-82ac-465207a4ea19"
+       },
+       {
+        "reference": "urn:uuid:6235ddda-76fe-5082-af41-2628c8c7438c"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: O+</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chest pain observation</li><li>Broken hip</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "a0c0801d-b012-58fc-a692-28e4e064887a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person36 Synthetic, born 1936-01-16</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person36"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1936-01-16"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c7047ba5-3299-575f-b062-c3b1fbbabf07",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c7047ba5-3299-575f-b062-c3b1fbbabf07",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>used to take levothyroxine (start date: 1970-01)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10582"
+      }
+     ],
+     "text": "used to take levothyroxine"
+    },
+    "subject": {
+     "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+    },
+    "effectivePeriod": {
+     "start": "1970-01"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d8f07911-1885-548a-a4a6-6d1920600fb9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d8f07911-1885-548a-a4a6-6d1920600fb9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking paxil every day (dose: 10 mg; frequency: twice a day) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "114228"
+      }
+     ],
+     "text": "taking paxil every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a4bd96fb-bf58-5db7-ad4e-4182f10d69d1",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a4bd96fb-bf58-5db7-ad4e-4182f10d69d1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Rezzayo (start date: 2010)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Rezzayo"
+    },
+    "subject": {
+     "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+    },
+    "effectivePeriod": {
+     "start": "2010"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eb7026f4-7102-5d9c-8c32-f2efebf9fefa",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "eb7026f4-7102-5d9c-8c32-f2efebf9fefa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levofloxacin 250 mg every morning (start date: 2007) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "82122"
+      }
+     ],
+     "text": "levofloxacin 250 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+    },
+    "effectivePeriod": {
+     "start": "2007"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7b09570c-3d3b-550e-82ac-465207a4ea19",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "7b09570c-3d3b-550e-82ac-465207a4ea19",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had pfizer covid-19 bivalent, original + ba.1 (non-us tradename comirnaty bivalent) vaccine (date: 2025-03) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "520"
+      }
+     ],
+     "text": "had pfizer covid-19 bivalent, original + ba.1 (non-us tradename comirnaty bivalent) vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+    },
+    "occurrenceDateTime": "2025-03",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6235ddda-76fe-5082-af41-2628c8c7438c",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "6235ddda-76fe-5082-af41-2628c8c7438c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Childhood shots all done"
+    },
+    "patient": {
+     "reference": "urn:uuid:a0c0801d-b012-58fc-a692-28e4e064887a"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  }
+ ]
+}

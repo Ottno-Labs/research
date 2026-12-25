@@ -1,0 +1,1175 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:693b7413-cbcb-570a-ac04-f37ebff8cbfd"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:d07100fd-cae6-558d-86fa-132133695b2d",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "d07100fd-cae6-558d-86fa-132133695b2d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:339a299a-7ef7-5429-9919-0f5d3d8078b1"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfamethoxazole/trimethoprim every morning (route: oral)</li><li>oxybutynin (route: oral)</li><li>Valtrex (dose: 10 mg; frequency: twice a day; reason: for nerve pain relief; route: oral)</li><li>Baxfendy (dose: 1 tablet; end date: 2000-06; frequency: twice a day) [inactive]</li><li>Nereus (end date: 1967-04-22) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:17e0c398-513f-54dc-bc08-c50e4abe2259"
+       },
+       {
+        "reference": "urn:uuid:5acf0a7b-4c0d-5b30-ac1e-d51b60fc82ab"
+       },
+       {
+        "reference": "urn:uuid:be00e8b4-657a-5771-ab8c-8a95dcb1fa27"
+       },
+       {
+        "reference": "urn:uuid:22cb7b57-2863-5c07-815b-f5fe4789afdd"
+       },
+       {
+        "reference": "urn:uuid:2782b067-2190-5201-9caa-012ac809abeb"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tolerates bee stings fine (onset date: 2024; reaction: trouble breathing)</li><li>daughter: penicillin [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3873bc87-f79c-5bc8-aab1-d74c817b1a65"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Seborrhea [inactive]</li><li>type 2 diabetes (onset date: 1988)</li><li>platelets low</li><li>pain in flank</li><li>fitful sleep (onset date: 1979-01)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:fb628e51-e41f-5572-a12d-45ad171dd45a"
+       },
+       {
+        "reference": "urn:uuid:d01bfecd-8434-5045-99d7-96909b354444"
+       },
+       {
+        "reference": "urn:uuid:d8d57fcc-d06d-52cf-856f-253c87ce5b25"
+       },
+       {
+        "reference": "urn:uuid:009e4771-c89e-506d-92a6-07cef90b9161"
+       },
+       {
+        "reference": "urn:uuid:bcec8f0e-1d1e-5420-8d27-881357c39471"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had m-m-r ii vaccine (date: 1963)</li><li>received Shingrix in 2021 (date: 2020) [inactive]</li><li>Pfizer-BioNTech COVID-19 Vaccine (EUA labeled) COMIRNATY (BLA labeled) (date: 2012-04)</li><li>Childhood shots all done [not yet reviewed by the person]</li><li>Shingrix appointment on Friday</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:93dcec09-195e-500b-8b5e-cbe77cbf71a6"
+       },
+       {
+        "reference": "urn:uuid:03f43e60-c8fc-5937-a698-5df86054c9b4"
+       },
+       {
+        "reference": "urn:uuid:f946d203-0c70-5ceb-8041-7cacb6273b47"
+       },
+       {
+        "reference": "urn:uuid:5691f61c-4fd4-5a1f-96af-48312e09a729"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test (date: 2025-07)</li><li>Pap smear (date: 1973-12-13) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:95429c6a-e668-5d94-90dd-01d00991289f"
+       },
+       {
+        "reference": "urn:uuid:f69e0cc6-cd34-5da6-afbc-7aabe217e7bf"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD3, Body Fluid (date: 1965-10; value: D)</li><li>Vitamin B12 (date: 2026; reference range: see report; unit: pg/mL; value: 810)</li><li>CD15, Bone Marrow (value: DONE) [inactive]</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:34121666-07da-5362-b275-25af6c00d4ba"
+       },
+       {
+        "reference": "urn:uuid:fca4b86d-cf6c-598a-a2a0-13cb088bf62c"
+       },
+       {
+        "reference": "urn:uuid:d1961c3b-950e-5af9-ae2f-7c84d083bab0"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses [not yet reviewed by the person]</li><li>CPAP machine (implanted date: 2020)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:32a9d2ab-f805-5fa9-bb41-9f362e8e7432"
+       },
+       {
+        "reference": "urn:uuid:d6c080db-e3d4-539b-852b-a20fb14f0fb5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "7ab9ff8f-6b9b-5489-913b-6f7993a1030b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person193 Synthetic, born 1962-11-19. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person193 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1962-11-19",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:17e0c398-513f-54dc-bc08-c50e4abe2259",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "17e0c398-513f-54dc-bc08-c50e4abe2259",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfamethoxazole/trimethoprim every morning (route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10831"
+      }
+     ],
+     "text": "sulfamethoxazole/trimethoprim every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5acf0a7b-4c0d-5b30-ac1e-d51b60fc82ab",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "5acf0a7b-4c0d-5b30-ac1e-d51b60fc82ab",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>oxybutynin (route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "32675"
+      }
+     ],
+     "text": "oxybutynin"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:be00e8b4-657a-5771-ab8c-8a95dcb1fa27",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "be00e8b4-657a-5771-ab8c-8a95dcb1fa27",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Valtrex (dose: 10 mg; frequency: twice a day; reason: for nerve pain relief; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "152490"
+      }
+     ],
+     "text": "Valtrex"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:22cb7b57-2863-5c07-815b-f5fe4789afdd",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "22cb7b57-2863-5c07-815b-f5fe4789afdd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Baxfendy (dose: 1 tablet; end date: 2000-06; frequency: twice a day) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "Baxfendy"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "effectivePeriod": {
+     "end": "2000-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2782b067-2190-5201-9caa-012ac809abeb",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2782b067-2190-5201-9caa-012ac809abeb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nereus (end date: 1967-04-22) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "Nereus"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "effectivePeriod": {
+     "end": "1967-04-22"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3873bc87-f79c-5bc8-aab1-d74c817b1a65",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "3873bc87-f79c-5bc8-aab1-d74c817b1a65",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tolerates bee stings fine (onset date: 2024; reaction: trouble breathing)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "tolerates bee stings fine"
+    },
+    "patient": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "onsetDateTime": "2024",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fb628e51-e41f-5572-a12d-45ad171dd45a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "fb628e51-e41f-5572-a12d-45ad171dd45a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Seborrhea [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Seborrhea"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d01bfecd-8434-5045-99d7-96909b354444",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "d01bfecd-8434-5045-99d7-96909b354444",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>type 2 diabetes (onset date: 1988)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "44054006"
+      }
+     ],
+     "text": "type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "onsetDateTime": "1988"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d8d57fcc-d06d-52cf-856f-253c87ce5b25",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "d8d57fcc-d06d-52cf-856f-253c87ce5b25",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>platelets low</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "platelets low"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:009e4771-c89e-506d-92a6-07cef90b9161",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "009e4771-c89e-506d-92a6-07cef90b9161",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pain in flank</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "pain in flank"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bcec8f0e-1d1e-5420-8d27-881357c39471",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "bcec8f0e-1d1e-5420-8d27-881357c39471",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fitful sleep (onset date: 1979-01)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "fitful sleep"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "onsetDateTime": "1979-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:93dcec09-195e-500b-8b5e-cbe77cbf71a6",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "93dcec09-195e-500b-8b5e-cbe77cbf71a6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had m-m-r ii vaccine (date: 1963)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "03"
+      }
+     ],
+     "text": "had m-m-r ii vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "occurrenceDateTime": "1963",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:03f43e60-c8fc-5937-a698-5df86054c9b4",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "03f43e60-c8fc-5937-a698-5df86054c9b4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>received Shingrix in 2021 (date: 2020) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "187"
+      }
+     ],
+     "text": "received Shingrix in 2021"
+    },
+    "patient": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "occurrenceDateTime": "2020",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f946d203-0c70-5ceb-8041-7cacb6273b47",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "f946d203-0c70-5ceb-8041-7cacb6273b47",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pfizer-BioNTech COVID-19 Vaccine (EUA labeled) COMIRNATY (BLA labeled) (date: 2012-04)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Pfizer-BioNTech COVID-19 Vaccine (EUA labeled)  COMIRNATY (BLA labeled)"
+    },
+    "patient": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "occurrenceDateTime": "2012-04",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5691f61c-4fd4-5a1f-96af-48312e09a729",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "5691f61c-4fd4-5a1f-96af-48312e09a729",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Childhood shots all done"
+    },
+    "patient": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:95429c6a-e668-5d94-90dd-01d00991289f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "95429c6a-e668-5d94-90dd-01d00991289f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test (date: 2025-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "performedDateTime": "2025-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f69e0cc6-cd34-5da6-afbc-7aabe217e7bf",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f69e0cc6-cd34-5da6-afbc-7aabe217e7bf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 1973-12-13) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "performedDateTime": "1973-12-13"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:34121666-07da-5362-b275-25af6c00d4ba",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "34121666-07da-5362-b275-25af6c00d4ba",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD3, Body Fluid (date: 1965-10; value: D)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD3, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "effectiveDateTime": "1965-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+     }
+    ],
+    "valueString": "D"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fca4b86d-cf6c-598a-a2a0-13cb088bf62c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "fca4b86d-cf6c-598a-a2a0-13cb088bf62c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vitamin B12 (date: 2026; reference range: see report; unit: pg/mL; value: 810)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2132-9"
+      }
+     ],
+     "text": "Vitamin B12"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "effectiveDateTime": "2026",
+    "performer": [
+     {
+      "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+     }
+    ],
+    "valueQuantity": {
+     "value": 810,
+     "unit": "pg/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "pg/mL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d1961c3b-950e-5af9-ae2f-7c84d083bab0",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d1961c3b-950e-5af9-ae2f-7c84d083bab0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD15, Bone Marrow (value: DONE) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD15, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c975c3b8-1a99-51c9-a036-1ba0c3d1ede2",
+   "resource": {
+    "resourceType": "Device",
+    "id": "c975c3b8-1a99-51c9-a036-1ba0c3d1ede2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:32a9d2ab-f805-5fa9-bb41-9f362e8e7432",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "32a9d2ab-f805-5fa9-bb41-9f362e8e7432",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:c975c3b8-1a99-51c9-a036-1ba0c3d1ede2"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1d7307be-12ec-5026-81b5-4db23f356efb",
+   "resource": {
+    "resourceType": "Device",
+    "id": "1d7307be-12ec-5026-81b5-4db23f356efb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d6c080db-e3d4-539b-852b-a20fb14f0fb5",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "d6c080db-e3d4-539b-852b-a20fb14f0fb5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 2020)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:7ab9ff8f-6b9b-5489-913b-6f7993a1030b"
+    },
+    "timingDateTime": "2020",
+    "device": {
+     "reference": "urn:uuid:1d7307be-12ec-5026-81b5-4db23f356efb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:339a299a-7ef7-5429-9919-0f5d3d8078b1",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "339a299a-7ef7-5429-9919-0f5d3d8078b1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

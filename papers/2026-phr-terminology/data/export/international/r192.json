@@ -1,0 +1,1074 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:e55a54f2-4e79-5e10-946b-a17276b95a48"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:2e393e3a-6fec-50ec-bf8c-8423d28fdf99",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "2e393e3a-6fec-50ec-bf8c-8423d28fdf99",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cefdinir 300 mg at bedtime (dose: 2 puffs; frequency: twice a day; route: oral)</li><li>fluoxetine 10 mg every morning (dose: 1 tablet; end date: 2005-02-02; frequency: twice a day; start date: 2001) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f65abbc6-6b57-52ee-92d5-f5752830b4b5"
+       },
+       {
+        "reference": "urn:uuid:7eb12c18-79af-5cab-8456-9c17cb13b631"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>reaction to latex</li><li>bee stings, carry an EpiPen (onset date: 2019-09)</li><li>no latex allergy [inactive]</li><li>daughter: bee stings [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0247d03e-448a-5407-a350-53ea936c8dfa"
+       },
+       {
+        "reference": "urn:uuid:c73d2605-1d87-514a-b110-4812d38d6240"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>to exclude type 2 diabetes</li><li>osteoporosis (mild) (onset date: 2003)</li><li>COPD (onset date: 1990-01; resolved date: 1980-03) [not yet reviewed by the person]</li><li>Medical Conditions: migraine is to be ruled out</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4d0c249d-7a1d-5083-92ec-66debc1a7955"
+       },
+       {
+        "reference": "urn:uuid:8fbb17a4-3649-50d1-a47b-41b3b727bf30"
+       },
+       {
+        "reference": "urn:uuid:03625fe4-56cc-5f8f-8d45-705a854b1e1d"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had dt(generic) vaccine</li><li>Fluzone, Quadrivalent (date: 1982-08-13)</li><li>had flulaval quadrivalent vaccine (date: 1985) [not yet reviewed by the person]</li><li>had prehevbrio hepatitis b vaccine (recombinant) vaccine</li><li>Flulaval trivalent, preservative free (date: 1969-05) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a1e941fc-aa21-554b-8a80-8cb5f1de1cb7"
+       },
+       {
+        "reference": "urn:uuid:37cfa8c8-80f9-5b79-9801-f38e8c7e9686"
+       },
+       {
+        "reference": "urn:uuid:cf4b59cc-2965-5adc-8b9a-af64c7c511f2"
+       },
+       {
+        "reference": "urn:uuid:6415ad32-4694-5911-a685-d37f95fa9cb7"
+       },
+       {
+        "reference": "urn:uuid:67b55062-f035-5056-b9a5-170cd1e328fa"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glyco A (date: 1979-10-08; reference range: see report; value: DONE)</li><li>Other Cells (date: 1992; unit: %; value: 1.5)</li><li>Urea Nitrogen (unit: mg/dL; value: 24)</li><li>CD4/CD8 Ratio (unit: Ratio; value: 0.9)</li><li>Absolute CD3 Count (value: 1168) [inactive]</li><li>CA-125 (date: 1968; unit: U/mL; value: 19)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:05cb4a2d-49d6-567e-871e-a88c6a8d010b"
+       },
+       {
+        "reference": "urn:uuid:7cc8af35-6a72-5994-953c-52e9c120093e"
+       },
+       {
+        "reference": "urn:uuid:f1c431d6-3e6a-5804-a327-bf42a9e5a524"
+       },
+       {
+        "reference": "urn:uuid:3f4e2701-d1f9-5b08-b6e6-6875f2ac83ce"
+       },
+       {
+        "reference": "urn:uuid:ea0bb9d3-1f7b-5833-9562-e93f1d43e244"
+       },
+       {
+        "reference": "urn:uuid:2f334bce-96ba-5248-8c73-c3852b3c3815"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1986-03-04) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2f875add-a802-5b01-8211-ca801dcf5537"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Weight</li><li>Blood pressure at home [inactive]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Example, endocrinology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "c5821c6d-2cca-5aef-9c34-1cf5671af6e9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person192 Synthetic, born 1983-08-07. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person192 Synthetic"
+     }
+    ],
+    "birthDate": "1983-08-07",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f65abbc6-6b57-52ee-92d5-f5752830b4b5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f65abbc6-6b57-52ee-92d5-f5752830b4b5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cefdinir 300 mg at bedtime (dose: 2 puffs; frequency: twice a day; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "25037"
+      }
+     ],
+     "text": "cefdinir 300 mg at bedtime"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7eb12c18-79af-5cab-8456-9c17cb13b631",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7eb12c18-79af-5cab-8456-9c17cb13b631",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fluoxetine 10 mg every morning (dose: 1 tablet; end date: 2005-02-02; frequency: twice a day; start date: 2001) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "4493"
+      }
+     ],
+     "text": "fluoxetine 10 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "effectivePeriod": {
+     "start": "2001",
+     "end": "2005-02-02"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0247d03e-448a-5407-a350-53ea936c8dfa",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "0247d03e-448a-5407-a350-53ea936c8dfa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>reaction to latex</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "reaction to latex"
+    },
+    "patient": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c73d2605-1d87-514a-b110-4812d38d6240",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "c73d2605-1d87-514a-b110-4812d38d6240",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings, carry an EpiPen (onset date: 2019-09)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings, carry an EpiPen"
+    },
+    "patient": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "onsetDateTime": "2019-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d0c249d-7a1d-5083-92ec-66debc1a7955",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4d0c249d-7a1d-5083-92ec-66debc1a7955",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>to exclude type 2 diabetes</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "to exclude type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8fbb17a4-3649-50d1-a47b-41b3b727bf30",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "8fbb17a4-3649-50d1-a47b-41b3b727bf30",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>osteoporosis (mild) (onset date: 2003)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "osteoporosis (mild)"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "onsetDateTime": "2003"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:03625fe4-56cc-5f8f-8d45-705a854b1e1d",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "03625fe4-56cc-5f8f-8d45-705a854b1e1d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>COPD (onset date: 1990-01; resolved date: 1980-03) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "COPD"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "onsetDateTime": "1990-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a1e941fc-aa21-554b-8a80-8cb5f1de1cb7",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "a1e941fc-aa21-554b-8a80-8cb5f1de1cb7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had dt(generic) vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "28"
+      }
+     ],
+     "text": "had dt(generic) vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:37cfa8c8-80f9-5b79-9801-f38e8c7e9686",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "37cfa8c8-80f9-5b79-9801-f38e8c7e9686",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone, Quadrivalent (date: 1982-08-13)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "158"
+      }
+     ],
+     "text": "Fluzone, Quadrivalent"
+    },
+    "patient": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "occurrenceDateTime": "1982-08-13",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cf4b59cc-2965-5adc-8b9a-af64c7c511f2",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "cf4b59cc-2965-5adc-8b9a-af64c7c511f2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flulaval quadrivalent vaccine (date: 1985) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "had flulaval quadrivalent vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "occurrenceDateTime": "1985",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6415ad32-4694-5911-a685-d37f95fa9cb7",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "6415ad32-4694-5911-a685-d37f95fa9cb7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had prehevbrio hepatitis b vaccine (recombinant) vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "220"
+      }
+     ],
+     "text": "had prehevbrio hepatitis b vaccine (recombinant) vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:67b55062-f035-5056-b9a5-170cd1e328fa",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "67b55062-f035-5056-b9a5-170cd1e328fa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Flulaval trivalent, preservative free (date: 1969-05) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "140"
+      }
+     ],
+     "text": "Flulaval trivalent, preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "occurrenceDateTime": "1969-05",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:05cb4a2d-49d6-567e-871e-a88c6a8d010b",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "05cb4a2d-49d6-567e-871e-a88c6a8d010b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glyco A (date: 1979-10-08; reference range: see report; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glyco A"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "effectiveDateTime": "1979-10-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7cc8af35-6a72-5994-953c-52e9c120093e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7cc8af35-6a72-5994-953c-52e9c120093e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Other Cells (date: 1992; unit: %; value: 1.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Other Cells"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "effectiveDateTime": "1992",
+    "performer": [
+     {
+      "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.5,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f1c431d6-3e6a-5804-a327-bf42a9e5a524",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f1c431d6-3e6a-5804-a327-bf42a9e5a524",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urea Nitrogen (unit: mg/dL; value: 24)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3094-0"
+      }
+     ],
+     "text": "Urea Nitrogen"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+     }
+    ],
+    "valueQuantity": {
+     "value": 24,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3f4e2701-d1f9-5b08-b6e6-6875f2ac83ce",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3f4e2701-d1f9-5b08-b6e6-6875f2ac83ce",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD4/CD8 Ratio (unit: Ratio; value: 0.9)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD4/CD8 Ratio"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.9,
+     "unit": "Ratio",
+     "system": "http://unitsofmeasure.org",
+     "code": "{ratio}"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ea0bb9d3-1f7b-5833-9562-e93f1d43e244",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ea0bb9d3-1f7b-5833-9562-e93f1d43e244",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Absolute CD3 Count (value: 1168) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "8122-4"
+      }
+     ],
+     "text": "Absolute CD3 Count"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1168
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2f334bce-96ba-5248-8c73-c3852b3c3815",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2f334bce-96ba-5248-8c73-c3852b3c3815",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CA-125 (date: 1968; unit: U/mL; value: 19)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10334-1"
+      }
+     ],
+     "text": "CA-125"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "effectiveDateTime": "1968",
+    "performer": [
+     {
+      "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+     }
+    ],
+    "valueQuantity": {
+     "value": 19,
+     "unit": "U/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "U/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:76693163-45c2-51c5-969f-f28f93f59209",
+   "resource": {
+    "resourceType": "Device",
+    "id": "76693163-45c2-51c5-969f-f28f93f59209",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2f875add-a802-5b01-8211-ca801dcf5537",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "2f875add-a802-5b01-8211-ca801dcf5537",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1986-03-04) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:c5821c6d-2cca-5aef-9c34-1cf5671af6e9"
+    },
+    "timingDateTime": "1986-03-04",
+    "device": {
+     "reference": "urn:uuid:76693163-45c2-51c5-969f-f28f93f59209"
+    }
+   }
+  }
+ ]
+}

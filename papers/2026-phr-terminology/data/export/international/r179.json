@@ -1,0 +1,1145 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:5f01ddfc-e935-578d-80bf-128cc00ecec7"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:52ee739c-2dba-5529-b1d6-c416362ef754",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "52ee739c-2dba-5529-b1d6-c416362ef754",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>citakopram (dose: 1 tablet; frequency: twice a day; start date: 1986-10-22)</li><li>glipizide (dose: 10 mg; frequency: twice a day; route: oral; start date: 1992-07-23) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9f88bf31-5eb5-54a5-94d8-83a47e46ebf0"
+       },
+       {
+        "reference": "urn:uuid:0842c023-964f-5881-a31d-711cbe7c5a51"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs causes swelling (severity: pretty bad)</li><li>possible shellfish allergy [inactive]</li><li>amoxicillin very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very long note</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b0f33cf0-fc93-5e8a-bc61-5c527f2c9ea2"
+       },
+       {
+        "reference": "urn:uuid:a7a55947-a193-5f09-9ef1-c3d13296fefc"
+       },
+       {
+        "reference": "urn:uuid:22df9ea6-20b9-54be-8541-b6b9f7918383"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cervical spondylosis (onset date: 2021-06) [not yet reviewed by the person]</li><li>mastodynia</li><li>gout - doing fine on treatment (onset date: 1964-12)</li><li>bruise</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:fe9f3833-2536-5c88-8b72-97a7397b3199"
+       },
+       {
+        "reference": "urn:uuid:29abbe15-e70d-5bba-b6d0-540e365e5e19"
+       },
+       {
+        "reference": "urn:uuid:68801687-5dc6-5686-8a6d-c2b3ab2c0ad9"
+       },
+       {
+        "reference": "urn:uuid:6612d3eb-eca7-5f0c-b72c-a3a5fde997e5"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had cervarix vaccine [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c441e1cc-5f4f-52e9-9795-a23721dde516"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Breast implant</li><li>Paracentesis (date: 2011)</li><li>Low-dose chest CT (date: 2026-05-03) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1ee41af3-ea78-5cc2-b0db-1d8d8257ac28"
+       },
+       {
+        "reference": "urn:uuid:c0bfd204-1046-5b6c-a5c8-ed3d5959dbe1"
+       },
+       {
+        "reference": "urn:uuid:ea880644-1a5a-582a-a6a3-10b1fda3d13f"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Folate (date: 1993; unit: ng/mL; value: 10.2)</li><li>Prot. Electrophoresis, Urine (date: 2007-06; unit: +/-; value: MULTIPLE PROTEIN BANDS SEEN, WITH ALBUMIN PREDOMINATING)</li><li>Anti-Mitochondrial Antibody (date: 2020; reference range: see report; value: NEGATIVE)</li><li>Cholesterol, LDL, Calculated (date: 1997-09; unit: mg/dL; value: 88.5)</li><li>C-Reactive Protein (value: 235.7)</li><li>CD56 (date: 2026; reference range: see report; value: DONE)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7186b41f-7477-5ac7-a7a9-3aedd3e90aab"
+       },
+       {
+        "reference": "urn:uuid:bc90831d-4258-54be-b766-0756ef363407"
+       },
+       {
+        "reference": "urn:uuid:b0f9380a-5560-5430-963d-b1d9ba31f6e0"
+       },
+       {
+        "reference": "urn:uuid:05a85b88-85b6-5bb2-9dbf-0f0f9090a4c1"
+       },
+       {
+        "reference": "urn:uuid:5170cb60-6e22-54cd-a1f6-d47eb021bcee"
+       },
+       {
+        "reference": "urn:uuid:0485bc85-99db-55de-b697-0d0033393ca8"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 2013) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:42fddbe7-146d-5bdb-b0aa-32b8ccd1627b"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood pressure at home</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia</li><li>Appendicitis [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Father: heart attack at 52</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li><li>Dr. Example, endocrinology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "e0133caf-a051-57cc-b470-5ab6ec486940",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person179 Synthetic, born 1940-11-22. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person179"
+      ]
+     }
+    ],
+    "birthDate": "1940-11-22",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9f88bf31-5eb5-54a5-94d8-83a47e46ebf0",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9f88bf31-5eb5-54a5-94d8-83a47e46ebf0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>citakopram (dose: 1 tablet; frequency: twice a day; start date: 1986-10-22)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "citakopram"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "effectivePeriod": {
+     "start": "1986-10-22"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0842c023-964f-5881-a31d-711cbe7c5a51",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0842c023-964f-5881-a31d-711cbe7c5a51",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>glipizide (dose: 10 mg; frequency: twice a day; route: oral; start date: 1992-07-23) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "4821"
+      }
+     ],
+     "text": "glipizide"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "effectivePeriod": {
+     "start": "1992-07-23",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "dosage": [
+     {
+      "text": "10 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b0f33cf0-fc93-5e8a-bc61-5c527f2c9ea2",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "b0f33cf0-fc93-5e8a-bc61-5c527f2c9ea2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs causes swelling (severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "sulfa drugs causes swelling"
+    },
+    "patient": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a7a55947-a193-5f09-9ef1-c3d13296fefc",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "a7a55947-a193-5f09-9ef1-c3d13296fefc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible shellfish allergy [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "possible shellfish allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:22df9ea6-20b9-54be-8541-b6b9f7918383",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "22df9ea6-20b9-54be-8541-b6b9f7918383",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amoxicillin very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very long note</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "amoxicillin very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very long note"
+    },
+    "patient": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fe9f3833-2536-5c88-8b72-97a7397b3199",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "fe9f3833-2536-5c88-8b72-97a7397b3199",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cervical spondylosis (onset date: 2021-06) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "387800004"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "M47.892"
+      }
+     ],
+     "text": "Cervical spondylosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "onsetDateTime": "2021-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:29abbe15-e70d-5bba-b6d0-540e365e5e19",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "29abbe15-e70d-5bba-b6d0-540e365e5e19",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mastodynia</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "mastodynia"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:68801687-5dc6-5686-8a6d-c2b3ab2c0ad9",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "68801687-5dc6-5686-8a6d-c2b3ab2c0ad9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gout - doing fine on treatment (onset date: 1964-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "gout - doing fine on treatment"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "onsetDateTime": "1964-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6612d3eb-eca7-5f0c-b72c-a3a5fde997e5",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "6612d3eb-eca7-5f0c-b72c-a3a5fde997e5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bruise</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "bruise"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c441e1cc-5f4f-52e9-9795-a23721dde516",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c441e1cc-5f4f-52e9-9795-a23721dde516",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had cervarix vaccine [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "118"
+      }
+     ],
+     "text": "had cervarix vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1ee41af3-ea78-5cc2-b0db-1d8d8257ac28",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "1ee41af3-ea78-5cc2-b0db-1d8d8257ac28",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Breast implant</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "866234000"
+      }
+     ],
+     "text": "Breast implant"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c0bfd204-1046-5b6c-a5c8-ed3d5959dbe1",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "c0bfd204-1046-5b6c-a5c8-ed3d5959dbe1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Paracentesis (date: 2011)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Paracentesis"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "performedDateTime": "2011"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ea880644-1a5a-582a-a6a3-10b1fda3d13f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "ea880644-1a5a-582a-a6a3-10b1fda3d13f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT (date: 2026-05-03) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "performedDateTime": "2026-05-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7186b41f-7477-5ac7-a7a9-3aedd3e90aab",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7186b41f-7477-5ac7-a7a9-3aedd3e90aab",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Folate (date: 1993; unit: ng/mL; value: 10.2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2284-8"
+      }
+     ],
+     "text": "Folate"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "effectiveDateTime": "1993",
+    "performer": [
+     {
+      "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+     }
+    ],
+    "valueQuantity": {
+     "value": 10.2,
+     "unit": "ng/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ng/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bc90831d-4258-54be-b766-0756ef363407",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "bc90831d-4258-54be-b766-0756ef363407",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Prot. Electrophoresis, Urine (date: 2007-06; unit: +/-; value: MULTIPLE PROTEIN BANDS SEEN, WITH ALBUMIN PREDOMINATING)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Prot. Electrophoresis, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "effectiveDateTime": "2007-06",
+    "performer": [
+     {
+      "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+     }
+    ],
+    "valueString": "MULTIPLE PROTEIN BANDS SEEN, WITH ALBUMIN PREDOMINATING +/-"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b0f9380a-5560-5430-963d-b1d9ba31f6e0",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b0f9380a-5560-5430-963d-b1d9ba31f6e0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anti-Mitochondrial Antibody (date: 2020; reference range: see report; value: NEGATIVE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Anti-Mitochondrial Antibody"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "effectiveDateTime": "2020",
+    "performer": [
+     {
+      "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+     }
+    ],
+    "valueString": "NEGATIVE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:05a85b88-85b6-5bb2-9dbf-0f0f9090a4c1",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "05a85b88-85b6-5bb2-9dbf-0f0f9090a4c1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cholesterol, LDL, Calculated (date: 1997-09; unit: mg/dL; value: 88.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "13457-7"
+      }
+     ],
+     "text": "Cholesterol, LDL, Calculated"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "effectiveDateTime": "1997-09",
+    "performer": [
+     {
+      "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+     }
+    ],
+    "valueQuantity": {
+     "value": 88.5,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5170cb60-6e22-54cd-a1f6-d47eb021bcee",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5170cb60-6e22-54cd-a1f6-d47eb021bcee",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>C-Reactive Protein (value: 235.7)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "C-Reactive Protein"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+     }
+    ],
+    "valueQuantity": {
+     "value": 235.7
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0485bc85-99db-55de-b697-0d0033393ca8",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0485bc85-99db-55de-b697-0d0033393ca8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD56 (date: 2026; reference range: see report; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD56"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "effectiveDateTime": "2026",
+    "performer": [
+     {
+      "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:af933790-1ea3-5ed2-b678-68845185cb94",
+   "resource": {
+    "resourceType": "Device",
+    "id": "af933790-1ea3-5ed2-b678-68845185cb94",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:42fddbe7-146d-5bdb-b0aa-32b8ccd1627b",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "42fddbe7-146d-5bdb-b0aa-32b8ccd1627b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 2013) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:e0133caf-a051-57cc-b470-5ab6ec486940"
+    },
+    "timingDateTime": "2013",
+    "device": {
+     "reference": "urn:uuid:af933790-1ea3-5ed2-b678-68845185cb94"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,835 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:fe58cb8d-9c06-546f-a689-5b724d3ba82b"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:0217ab5d-669b-5389-a150-1eba5b14073e",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "0217ab5d-669b-5389-a150-1eba5b14073e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:a9f10b06-a95a-5790-a84d-2f8e2e49b46b"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lamictal every day</li><li>off albuterol now (dose: 1 tablet; frequency: daily; route: oral) [inactive]</li><li>baclofen (dose: 2 puffs; frequency: daily) [inactive]</li><li>Current Prescription Medications: dad is on gabapentin (route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7acd6c93-3326-55ce-a98a-3d8dd5494347"
+       },
+       {
+        "reference": "urn:uuid:7d088eac-c264-5558-9664-59d445c5f977"
+       },
+       {
+        "reference": "urn:uuid:a4acdfe6-4847-5c3d-a5ff-f8061cc79f30"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin - not severe (severity: Moderate)</li><li>can't have penicillin</li><li>dad - latex (severity: Moderate)</li><li>aspirin: no (onset date: 1967; reaction: rash)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0174f8cd-2248-5aa0-8bba-2a26c9f81d4b"
+       },
+       {
+        "reference": "urn:uuid:f7135945-4c6a-5e3a-b1e9-ac5ca399dc30"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Recent Diagnoses: ruled out epilepsy (onset date: 2014) [resolved]</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Brain surgery (date: 2023)</li><li>Skin check by dermatology (result: normal)</li><li>Mammogram (date: 1991-08-12; result: normal)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:cdc9f5f3-980b-528f-8334-511514b23c73"
+       },
+       {
+        "reference": "urn:uuid:a81c359e-0e34-5e0e-aebc-f718173a97e1"
+       },
+       {
+        "reference": "urn:uuid:beb84c15-e77e-5b94-b508-7030a7edb1db"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein/Creatinine Ratio, Urine (unit: Ratio; value: 0.6)</li><li>Spherocytes (date: 2001; value: 1+)</li><li>Potassium, Whole Blood (date: 2020-09-22; reference range: see report; unit: mEq/L; value: 4.05)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:29530b96-d151-5d1a-ba5f-e2b973a9b12e"
+       },
+       {
+        "reference": "urn:uuid:488a8e3b-895d-5999-a1df-93fa287fec31"
+       },
+       {
+        "reference": "urn:uuid:8380aa4e-4b9a-5815-9884-dd718be86972"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li><li>Contact lenses</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6b2764dd-1481-58e9-a044-32f0b20e79d5"
+       },
+       {
+        "reference": "urn:uuid:82e3a0cd-539c-50dc-aa36-3108b059cfc8"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "787a7e80-07aa-5717-ae2a-83ff5b798b1c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person72 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person72"
+      ]
+     }
+    ],
+    "gender": "female",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7acd6c93-3326-55ce-a98a-3d8dd5494347",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7acd6c93-3326-55ce-a98a-3d8dd5494347",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lamictal every day</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "196502"
+      }
+     ],
+     "text": "taking lamictal every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7d088eac-c264-5558-9664-59d445c5f977",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7d088eac-c264-5558-9664-59d445c5f977",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>off albuterol now (dose: 1 tablet; frequency: daily; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "435"
+      }
+     ],
+     "text": "off albuterol now"
+    },
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a4acdfe6-4847-5c3d-a5ff-f8061cc79f30",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a4acdfe6-4847-5c3d-a5ff-f8061cc79f30",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>baclofen (dose: 2 puffs; frequency: daily) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1292"
+      }
+     ],
+     "text": "baclofen"
+    },
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0174f8cd-2248-5aa0-8bba-2a26c9f81d4b",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "0174f8cd-2248-5aa0-8bba-2a26c9f81d4b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin - not severe (severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin - not severe"
+    },
+    "patient": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f7135945-4c6a-5e3a-b1e9-ac5ca399dc30",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "f7135945-4c6a-5e3a-b1e9-ac5ca399dc30",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>can't have penicillin</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "can't have penicillin"
+    },
+    "patient": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cdc9f5f3-980b-528f-8334-511514b23c73",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "cdc9f5f3-980b-528f-8334-511514b23c73",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Brain surgery (date: 2023)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "70586009"
+      }
+     ],
+     "text": "Brain surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "performedDateTime": "2023"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a81c359e-0e34-5e0e-aebc-f718173a97e1",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a81c359e-0e34-5e0e-aebc-f718173a97e1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:beb84c15-e77e-5b94-b508-7030a7edb1db",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "beb84c15-e77e-5b94-b508-7030a7edb1db",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram (date: 1991-08-12; result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "performedDateTime": "1991-08-12",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:29530b96-d151-5d1a-ba5f-e2b973a9b12e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "29530b96-d151-5d1a-ba5f-e2b973a9b12e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein/Creatinine Ratio, Urine (unit: Ratio; value: 0.6)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Protein/Creatinine Ratio, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.6,
+     "unit": "Ratio",
+     "system": "http://unitsofmeasure.org",
+     "code": "{ratio}"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:488a8e3b-895d-5999-a1df-93fa287fec31",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "488a8e3b-895d-5999-a1df-93fa287fec31",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Spherocytes (date: 2001; value: 1+)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "104800-8"
+      }
+     ],
+     "text": "Spherocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "effectiveDateTime": "2001",
+    "performer": [
+     {
+      "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+     }
+    ],
+    "valueString": "1+"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8380aa4e-4b9a-5815-9884-dd718be86972",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "8380aa4e-4b9a-5815-9884-dd718be86972",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Potassium, Whole Blood (date: 2020-09-22; reference range: see report; unit: mEq/L; value: 4.05)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "6298-4"
+      }
+     ],
+     "text": "Potassium, Whole Blood"
+    },
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "effectiveDateTime": "2020-09-22",
+    "performer": [
+     {
+      "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.05,
+     "unit": "mEq/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "meq/L"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0b0da650-6cd0-5d48-a661-7461e974a6b8",
+   "resource": {
+    "resourceType": "Device",
+    "id": "0b0da650-6cd0-5d48-a661-7461e974a6b8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6b2764dd-1481-58e9-a044-32f0b20e79d5",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "6b2764dd-1481-58e9-a044-32f0b20e79d5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:0b0da650-6cd0-5d48-a661-7461e974a6b8"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b9111c19-9440-5a2f-85a6-462bb227a275",
+   "resource": {
+    "resourceType": "Device",
+    "id": "b9111c19-9440-5a2f-85a6-462bb227a275",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:82e3a0cd-539c-50dc-aa36-3108b059cfc8",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "82e3a0cd-539c-50dc-aa36-3108b059cfc8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:787a7e80-07aa-5717-ae2a-83ff5b798b1c"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:b9111c19-9440-5a2f-85a6-462bb227a275"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a9f10b06-a95a-5790-a84d-2f8e2e49b46b",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "a9f10b06-a95a-5790-a84d-2f8e2e49b46b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

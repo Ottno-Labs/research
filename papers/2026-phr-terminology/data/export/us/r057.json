@@ -1,0 +1,326 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:b56542bf-8054-5707-bad6-0ef7e484f3b2"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:5dea5569-5c57-54f8-b6ce-5a1dbe638934",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "5dea5569-5c57-54f8-b6ce-5a1dbe638934",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:4b7e9364-0894-5327-be23-61ceeb89bcd9"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:4b7e9364-0894-5327-be23-61ceeb89bcd9"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:ab5548b2-a67b-575f-8283-8f87d6b779ca"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lanoxin every day</li><li>hydroxychlorroquine (dose: 10 mg; frequency: twice a day; route: oral)</li><li>tizanidine</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ed4070a4-2ebe-5870-a741-7814bade7421"
+       },
+       {
+        "reference": "urn:uuid:72411245-ac0f-5f08-a1ec-830e84cbd602"
+       },
+       {
+        "reference": "urn:uuid:36de37b0-17f4-5f8e-9aeb-78df26977799"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4b7e9364-0894-5327-be23-61ceeb89bcd9",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "4b7e9364-0894-5327-be23-61ceeb89bcd9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person57 Synthetic, born 2006-03-27. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:4b7e9364-0894-5327-be23-61ceeb89bcd9"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person57"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "2006-03-27",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ed4070a4-2ebe-5870-a741-7814bade7421",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ed4070a4-2ebe-5870-a741-7814bade7421",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lanoxin every day</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "202988"
+      }
+     ],
+     "text": "taking lanoxin every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:4b7e9364-0894-5327-be23-61ceeb89bcd9"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4b7e9364-0894-5327-be23-61ceeb89bcd9"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:72411245-ac0f-5f08-a1ec-830e84cbd602",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "72411245-ac0f-5f08-a1ec-830e84cbd602",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hydroxychlorroquine (dose: 10 mg; frequency: twice a day; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "5521"
+      }
+     ],
+     "text": "hydroxychlorroquine"
+    },
+    "subject": {
+     "reference": "urn:uuid:4b7e9364-0894-5327-be23-61ceeb89bcd9"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4b7e9364-0894-5327-be23-61ceeb89bcd9"
+    },
+    "dosage": [
+     {
+      "text": "10 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:36de37b0-17f4-5f8e-9aeb-78df26977799",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "36de37b0-17f4-5f8e-9aeb-78df26977799",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tizanidine</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "57258"
+      }
+     ],
+     "text": "tizanidine"
+    },
+    "subject": {
+     "reference": "urn:uuid:4b7e9364-0894-5327-be23-61ceeb89bcd9"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4b7e9364-0894-5327-be23-61ceeb89bcd9"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ab5548b2-a67b-575f-8283-8f87d6b779ca",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "ab5548b2-a67b-575f-8283-8f87d6b779ca",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

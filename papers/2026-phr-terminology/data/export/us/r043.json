@@ -1,0 +1,752 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:c01e15df-d540-56b7-9a3a-fc94917932f0"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:40cd8381-5e8c-5f01-9fe5-287281523469",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "40cd8381-5e8c-5f01-9fe5-287281523469",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:4c3d15fb-621d-553b-8df0-9c38be64200a"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>albuterol - never started it (dose: 2 puffs; frequency: twice a day; reason: for cholesterol management) [inactive]</li><li>Fabhalta (reason: for stomach acid; start date: 1965-06)</li><li>metformin once daily (dose: 2 puffs; frequency: daily; reason: for cholesterol management)</li><li>Current Prescription Medications: no amlodipine (reason: for blood pressure control; start date: 1981-08)</li><li>Over-the-Counter Medications: don't want amlodipine (dose: 1 tablet; frequency: daily)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2d95f7fe-1043-5d88-b2bd-8099ac7e89be"
+       },
+       {
+        "reference": "urn:uuid:2078c5a1-a868-5582-852b-fea227864672"
+       },
+       {
+        "reference": "urn:uuid:97092a3b-23c0-5bfc-964b-28019a665a60"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs allergy since childhood (reaction: swelling; severity: Moderate) [inactive, not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2669b9c4-aa91-5bf7-b29a-e86c3cca95fb"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hip or thigh injury (onset date: 1962-02-02)</li><li>Chronic obstructive pulmonary disease (onset date: 1992; resolved date: 2019)</li><li>suggestive of osteoporosis (onset date: 2008-03) [inactive]</li><li>Medical Conditions: no findings to indicate atrial fibrillation [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:59675d79-8a7a-556b-b4ac-a7c8a7764249"
+       },
+       {
+        "reference": "urn:uuid:090b7b0e-eca2-589e-80d7-c0051306b3d5"
+       },
+       {
+        "reference": "urn:uuid:703c9eb4-7a06-5a86-b346-c3521f735666"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FLUARIX (date: 2004-08)</li><li>had zostavax vaccine (date: 1979-02)</li><li>influenza vaccine (date: 2023-02)</li><li>RECOMBIVAX-PEDS (date: 1970-11-04)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f5df0c70-cda9-5c95-beb2-fbf136bbc9d6"
+       },
+       {
+        "reference": "urn:uuid:80437d0f-baa8-521b-97c6-dae004439e53"
+       },
+       {
+        "reference": "urn:uuid:ec26fbef-6c37-58fa-8ace-6bbf4ded0249"
+       },
+       {
+        "reference": "urn:uuid:cc1aff6b-1197-5e5f-895c-6976be632964"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Surgical History: not sure if I had cesarean section (date: 1975-06-26; facility: Synthetic General Hospital)</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Epithelial Cells, Urine (date: 2011; unit: #/hpf; value: 0)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ae98361f-5bc9-5d63-8d00-48e6d62a84b1"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "7efb8290-f807-50c5-9211-4539c4eb1224",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person43 Synthetic, born 1946-06-25. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person43"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1946-06-25",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2d95f7fe-1043-5d88-b2bd-8099ac7e89be",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2d95f7fe-1043-5d88-b2bd-8099ac7e89be",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>albuterol - never started it (dose: 2 puffs; frequency: twice a day; reason: for cholesterol management) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "albuterol - never started it"
+    },
+    "subject": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2078c5a1-a868-5582-852b-fea227864672",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2078c5a1-a868-5582-852b-fea227864672",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fabhalta (reason: for stomach acid; start date: 1965-06)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Fabhalta"
+    },
+    "subject": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "effectivePeriod": {
+     "start": "1965-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:97092a3b-23c0-5bfc-964b-28019a665a60",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "97092a3b-23c0-5bfc-964b-28019a665a60",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>metformin once daily (dose: 2 puffs; frequency: daily; reason: for cholesterol management)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6809"
+      }
+     ],
+     "text": "metformin once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2669b9c4-aa91-5bf7-b29a-e86c3cca95fb",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "2669b9c4-aa91-5bf7-b29a-e86c3cca95fb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs allergy since childhood (reaction: swelling; severity: Moderate) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "sulfa drugs allergy since childhood"
+    },
+    "patient": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:59675d79-8a7a-556b-b4ac-a7c8a7764249",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "59675d79-8a7a-556b-b4ac-a7c8a7764249",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hip or thigh injury (onset date: 1962-02-02)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "7523003"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S79.929A"
+      }
+     ],
+     "text": "Hip or thigh injury"
+    },
+    "subject": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "onsetDateTime": "1962-02-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:090b7b0e-eca2-589e-80d7-c0051306b3d5",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "090b7b0e-eca2-589e-80d7-c0051306b3d5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chronic obstructive pulmonary disease (onset date: 1992; resolved date: 2019)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "13645005"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "J44.9"
+      }
+     ],
+     "text": "Chronic obstructive pulmonary disease"
+    },
+    "subject": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "onsetDateTime": "1992"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:703c9eb4-7a06-5a86-b346-c3521f735666",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "703c9eb4-7a06-5a86-b346-c3521f735666",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>suggestive of osteoporosis (onset date: 2008-03) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "suggestive of osteoporosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "onsetDateTime": "2008-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f5df0c70-cda9-5c95-beb2-fbf136bbc9d6",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "f5df0c70-cda9-5c95-beb2-fbf136bbc9d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FLUARIX (date: 2004-08)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "FLUARIX"
+    },
+    "patient": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "occurrenceDateTime": "2004-08",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:80437d0f-baa8-521b-97c6-dae004439e53",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "80437d0f-baa8-521b-97c6-dae004439e53",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had zostavax vaccine (date: 1979-02)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "121"
+      }
+     ],
+     "text": "had zostavax vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "occurrenceDateTime": "1979-02",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ec26fbef-6c37-58fa-8ace-6bbf4ded0249",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "ec26fbef-6c37-58fa-8ace-6bbf4ded0249",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>influenza vaccine (date: 2023-02)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "88"
+      }
+     ],
+     "text": "influenza vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "occurrenceDateTime": "2023-02",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cc1aff6b-1197-5e5f-895c-6976be632964",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "cc1aff6b-1197-5e5f-895c-6976be632964",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RECOMBIVAX-PEDS (date: 1970-11-04)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "08"
+      }
+     ],
+     "text": "RECOMBIVAX-PEDS"
+    },
+    "patient": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "occurrenceDateTime": "1970-11-04",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ae98361f-5bc9-5d63-8d00-48e6d62a84b1",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ae98361f-5bc9-5d63-8d00-48e6d62a84b1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Epithelial Cells, Urine (date: 2011; unit: #/hpf; value: 0)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Epithelial Cells, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+    },
+    "effectiveDateTime": "2011",
+    "performer": [
+     {
+      "reference": "urn:uuid:7efb8290-f807-50c5-9211-4539c4eb1224"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0,
+     "unit": "#/hpf"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c3d15fb-621d-553b-8df0-9c38be64200a",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "4c3d15fb-621d-553b-8df0-9c38be64200a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

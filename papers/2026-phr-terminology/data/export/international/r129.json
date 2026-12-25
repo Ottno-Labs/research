@@ -1,0 +1,486 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:70ea3072-f540-559d-960e-26923355f02f"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:ae4983cc-e349-58db-9141-c7f61c32ea4d",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "ae4983cc-e349-58db-9141-c7f61c32ea4d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:372c5215-d916-56ae-bf64-2616107ab115"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:372c5215-d916-56ae-bf64-2616107ab115"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin allergy, no reaction since 2010 (reaction: swelling) [inactive]</li><li>daughter: bee stings (reaction: trouble breathing; severity: pretty bad)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b50dd987-af1b-55a2-afff-0b057708279e"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flublok trivalent, preservative free vaccine (date: 2011-02-01; lot: LOT2446) [inactive]</li><li>Fluzone High-Dose trivalent, preservative free</li><li>dengue shot (date: 2019)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c3bac407-12db-5e61-a9c7-3568751e1598"
+       },
+       {
+        "reference": "urn:uuid:dfdf68b9-96e1-5e3b-aaeb-61ec323b88de"
+       },
+       {
+        "reference": "urn:uuid:73a44789-8f98-5b08-a788-71ef58681f4d"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Castration</li><li>Mammogram (date: 2001-04; result: normal) [inactive]</li><li>Surgical History: dad's hysterectomy in 2010 (facility: Synthetic General Hospital)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f71913f2-bf68-5131-a68e-488d8fb61f47"
+       },
+       {
+        "reference": "urn:uuid:e5b3f2eb-5172-5de4-8aaf-04e9746ce767"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 2002-12-08)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:80958f13-1f01-5183-aa9c-5417bac12a26"
+       }
+      ]
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer</li><li>Grandfather: stroke</li><li>Sister: type 1 diabetes [not yet reviewed by the person]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:372c5215-d916-56ae-bf64-2616107ab115",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "372c5215-d916-56ae-bf64-2616107ab115",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person129 Synthetic</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person129 Synthetic"
+     }
+    ],
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b50dd987-af1b-55a2-afff-0b057708279e",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "b50dd987-af1b-55a2-afff-0b057708279e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin allergy, no reaction since 2010 (reaction: swelling) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin allergy, no reaction since 2010"
+    },
+    "patient": {
+     "reference": "urn:uuid:372c5215-d916-56ae-bf64-2616107ab115"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c3bac407-12db-5e61-a9c7-3568751e1598",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c3bac407-12db-5e61-a9c7-3568751e1598",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flublok trivalent, preservative free vaccine (date: 2011-02-01; lot: LOT2446) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "155"
+      }
+     ],
+     "text": "had flublok trivalent, preservative free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:372c5215-d916-56ae-bf64-2616107ab115"
+    },
+    "occurrenceDateTime": "2011-02-01",
+    "lotNumber": "LOT2446",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dfdf68b9-96e1-5e3b-aaeb-61ec323b88de",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "dfdf68b9-96e1-5e3b-aaeb-61ec323b88de",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone High-Dose trivalent, preservative free</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "135"
+      }
+     ],
+     "text": "Fluzone High-Dose trivalent, preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:372c5215-d916-56ae-bf64-2616107ab115"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:73a44789-8f98-5b08-a788-71ef58681f4d",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "73a44789-8f98-5b08-a788-71ef58681f4d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dengue shot (date: 2019)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "330"
+      }
+     ],
+     "text": "dengue shot"
+    },
+    "patient": {
+     "reference": "urn:uuid:372c5215-d916-56ae-bf64-2616107ab115"
+    },
+    "occurrenceDateTime": "2019",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f71913f2-bf68-5131-a68e-488d8fb61f47",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f71913f2-bf68-5131-a68e-488d8fb61f47",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Castration</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "274480009"
+      }
+     ],
+     "text": "Castration"
+    },
+    "subject": {
+     "reference": "urn:uuid:372c5215-d916-56ae-bf64-2616107ab115"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e5b3f2eb-5172-5de4-8aaf-04e9746ce767",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "e5b3f2eb-5172-5de4-8aaf-04e9746ce767",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram (date: 2001-04; result: normal) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:372c5215-d916-56ae-bf64-2616107ab115"
+    },
+    "performedDateTime": "2001-04",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:20dbdd14-e09e-56e1-84a0-d5c8e830150e",
+   "resource": {
+    "resourceType": "Device",
+    "id": "20dbdd14-e09e-56e1-84a0-d5c8e830150e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:372c5215-d916-56ae-bf64-2616107ab115"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:80958f13-1f01-5183-aa9c-5417bac12a26",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "80958f13-1f01-5183-aa9c-5417bac12a26",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 2002-12-08)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:372c5215-d916-56ae-bf64-2616107ab115"
+    },
+    "timingDateTime": "2002-12-08",
+    "device": {
+     "reference": "urn:uuid:20dbdd14-e09e-56e1-84a0-d5c8e830150e"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,958 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:fb19c4da-bf14-5b27-9eec-e0306a51306a"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:1d5eb447-2873-5bad-b640-4abf49914021",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "1d5eb447-2873-5bad-b640-4abf49914021",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:b91a1ca2-5397-502f-bfad-5b859e349864"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>duloxetine (dose: 5 mg; frequency: twice a day; reason: for nerve pain relief; route: oral) [not yet reviewed by the person]</li><li>amphetamine/dextroamphetamine at bedtime (dose: 1 tablet; frequency: twice a day; reason: for blood sugar; route: oral; start date: 1965-06)</li><li>cyclobenzarpine (reason: for cholesterol management; route: oral) [inactive]</li><li>risperidone (dose: 10 mg; frequency: twice a day; route: oral; start date: 1981)</li><li>will start amlodipine next month (reason: for thyroid replacement; route: oral) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1822feec-e31d-5e4f-acc9-19e93ab014fe"
+       },
+       {
+        "reference": "urn:uuid:c1c0306d-ee8b-5cb0-b6f5-1519ac3ece18"
+       },
+       {
+        "reference": "urn:uuid:cf70e04b-aeee-549b-af61-72342a5d5443"
+       },
+       {
+        "reference": "urn:uuid:803b6a53-8bc3-56ee-83c3-f1fd18351da7"
+       },
+       {
+        "reference": "urn:uuid:73700ed9-9de4-59a1-ba00-2288d2ccb597"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs (reaction: hives) [resolved]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:39dd5258-4292-5436-aca3-17aef4b98532"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Recent Diagnoses: dad: psoriasis (onset date: 1972-09-27)</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Flulaval quadrivalent, preservative free (date: 1990)</li><li>had td, adsorbed vaccine</li><li>had novavax covid-19 vaccine (non-us tradenames nuvaxovid, covovax) vaccine (lot: LOT5658)</li><li>don't get hepatitis B vaccine (date: 1988-01)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ef0b3f25-d044-5d0a-9f8d-0aae59e4f162"
+       },
+       {
+        "reference": "urn:uuid:65f04e09-f742-5e6a-b487-07d63dab4a98"
+       },
+       {
+        "reference": "urn:uuid:19075d25-f678-548a-88a6-dd40dafefe0a"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penile implant (date: 1995-12; facility: Synthetic General Hospital) [not yet reviewed by the person]</li><li>Pancreas transplant (date: 1983-12; facility: Synthetic General Hospital)</li><li>Colonoscopy (date: 1979)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:847f8901-3d94-5c95-81c1-5b08849ce82a"
+       },
+       {
+        "reference": "urn:uuid:0c6ccba7-9a04-5bf9-b745-d16093bddd85"
+       },
+       {
+        "reference": "urn:uuid:4e99a447-dcf5-5a4c-a0c0-7644846310ba"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Uric Acid (value: 2.4)</li><li>CD13 (date: 2006; reference range: see report; value: DONE)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:baf5c724-71b2-5e77-b663-105d21398476"
+       },
+       {
+        "reference": "urn:uuid:5d812491-fa66-5799-a6bb-a46d0fa5b8d7"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 1991-07-06)</li><li>CPAP machine [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1abfcaba-55bc-5ed6-9f5f-1c420a105e58"
+       },
+       {
+        "reference": "urn:uuid:298dc759-3c53-524e-a170-59d93e93f194"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "dd2e17f2-eeb8-5f97-ac84-989cb26900a2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person107 Synthetic, born 2004-10-22. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person107"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "2004-10-22",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1822feec-e31d-5e4f-acc9-19e93ab014fe",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1822feec-e31d-5e4f-acc9-19e93ab014fe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>duloxetine (dose: 5 mg; frequency: twice a day; reason: for nerve pain relief; route: oral) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "72625"
+      }
+     ],
+     "text": "duloxetine"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c1c0306d-ee8b-5cb0-b6f5-1519ac3ece18",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c1c0306d-ee8b-5cb0-b6f5-1519ac3ece18",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amphetamine/dextroamphetamine at bedtime (dose: 1 tablet; frequency: twice a day; reason: for blood sugar; route: oral; start date: 1965-06)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "amphetamine/dextroamphetamine at bedtime"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "effectivePeriod": {
+     "start": "1965-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cf70e04b-aeee-549b-af61-72342a5d5443",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "cf70e04b-aeee-549b-af61-72342a5d5443",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cyclobenzarpine (reason: for cholesterol management; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "21949"
+      }
+     ],
+     "text": "cyclobenzarpine"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:803b6a53-8bc3-56ee-83c3-f1fd18351da7",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "803b6a53-8bc3-56ee-83c3-f1fd18351da7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>risperidone (dose: 10 mg; frequency: twice a day; route: oral; start date: 1981)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "35636"
+      }
+     ],
+     "text": "risperidone"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "effectivePeriod": {
+     "start": "1981"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "dosage": [
+     {
+      "text": "10 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:73700ed9-9de4-59a1-ba00-2288d2ccb597",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "73700ed9-9de4-59a1-ba00-2288d2ccb597",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>will start amlodipine next month (reason: for thyroid replacement; route: oral) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "17767"
+      }
+     ],
+     "text": "will start amlodipine next month"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:39dd5258-4292-5436-aca3-17aef4b98532",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "39dd5258-4292-5436-aca3-17aef4b98532",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs (reaction: hives) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "sulfa drugs"
+    },
+    "patient": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ef0b3f25-d044-5d0a-9f8d-0aae59e4f162",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "ef0b3f25-d044-5d0a-9f8d-0aae59e4f162",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Flulaval quadrivalent, preservative free (date: 1990)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "150"
+      }
+     ],
+     "text": "Flulaval quadrivalent, preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "occurrenceDateTime": "1990",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:65f04e09-f742-5e6a-b487-07d63dab4a98",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "65f04e09-f742-5e6a-b487-07d63dab4a98",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had td, adsorbed vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "had td, adsorbed vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:19075d25-f678-548a-88a6-dd40dafefe0a",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "19075d25-f678-548a-88a6-dd40dafefe0a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had novavax covid-19 vaccine (non-us tradenames nuvaxovid, covovax) vaccine (lot: LOT5658)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "211"
+      }
+     ],
+     "text": "had novavax covid-19 vaccine (non-us tradenames nuvaxovid, covovax) vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT5658",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:847f8901-3d94-5c95-81c1-5b08849ce82a",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "847f8901-3d94-5c95-81c1-5b08849ce82a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penile implant (date: 1995-12; facility: Synthetic General Hospital) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "47411002"
+      }
+     ],
+     "text": "penile implant"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "performedDateTime": "1995-12",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0c6ccba7-9a04-5bf9-b745-d16093bddd85",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "0c6ccba7-9a04-5bf9-b745-d16093bddd85",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pancreas transplant (date: 1983-12; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "62438007"
+      }
+     ],
+     "text": "Pancreas transplant"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "performedDateTime": "1983-12",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4e99a447-dcf5-5a4c-a0c0-7644846310ba",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "4e99a447-dcf5-5a4c-a0c0-7644846310ba",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1979)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "performedDateTime": "1979"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:baf5c724-71b2-5e77-b663-105d21398476",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "baf5c724-71b2-5e77-b663-105d21398476",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Uric Acid (value: 2.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Uric Acid"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.4
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5d812491-fa66-5799-a6bb-a46d0fa5b8d7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5d812491-fa66-5799-a6bb-a46d0fa5b8d7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD13 (date: 2006; reference range: see report; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD13"
+    },
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "effectiveDateTime": "2006",
+    "performer": [
+     {
+      "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:538a26e5-3672-520d-8e20-f6b1f1b5089f",
+   "resource": {
+    "resourceType": "Device",
+    "id": "538a26e5-3672-520d-8e20-f6b1f1b5089f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1abfcaba-55bc-5ed6-9f5f-1c420a105e58",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "1abfcaba-55bc-5ed6-9f5f-1c420a105e58",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 1991-07-06)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "timingDateTime": "1991-07-06",
+    "device": {
+     "reference": "urn:uuid:538a26e5-3672-520d-8e20-f6b1f1b5089f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4f0966d2-9558-5b17-8a3f-e1962152eec0",
+   "resource": {
+    "resourceType": "Device",
+    "id": "4f0966d2-9558-5b17-8a3f-e1962152eec0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:298dc759-3c53-524e-a170-59d93e93f194",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "298dc759-3c53-524e-a170-59d93e93f194",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:dd2e17f2-eeb8-5f97-ac84-989cb26900a2"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:4f0966d2-9558-5b17-8a3f-e1962152eec0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b91a1ca2-5397-502f-bfad-5b859e349864",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "b91a1ca2-5397-502f-bfad-5b859e349864",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

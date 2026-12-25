@@ -1,0 +1,408 @@
+{"coded": true, "codes": [{"code": "305", "display": "Respiratory syncytial virus (RSV), vaccine, bivalent, protein subunit RSV prefusion F, diluent reconstituted, 0.5 mL, preservative free", "system": "cvx"}], "id": "cvx-001-b"}
+{"coded": true, "codes": [{"code": "305", "display": "Respiratory syncytial virus (RSV), vaccine, bivalent, protein subunit RSV prefusion F, diluent reconstituted, 0.5 mL, preservative free", "system": "cvx"}], "id": "cvx-001-s"}
+{"coded": true, "codes": [{"code": "75", "display": "Vaccinia (smallpox, monkeypox) vaccine, live", "system": "cvx"}], "id": "cvx-002-b"}
+{"coded": true, "codes": [{"code": "75", "display": "Vaccinia (smallpox, monkeypox) vaccine, live", "system": "cvx"}], "id": "cvx-002-s"}
+{"coded": true, "codes": [{"code": "20", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine", "system": "cvx"}], "id": "cvx-003-b"}
+{"coded": true, "codes": [{"code": "20", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine", "system": "cvx"}], "id": "cvx-003-s"}
+{"coded": true, "codes": [{"code": "48", "display": "Haemophilus influenzae type b vaccine, PRP-T conjugate", "system": "cvx"}], "id": "cvx-004-b"}
+{"coded": true, "codes": [{"code": "48", "display": "Haemophilus influenzae type b vaccine, PRP-T conjugate", "system": "cvx"}], "id": "cvx-004-s"}
+{"coded": true, "codes": [{"code": "115", "display": "tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine, adsorbed", "system": "cvx"}], "id": "cvx-005-b"}
+{"coded": true, "codes": [{"code": "115", "display": "tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine, adsorbed", "system": "cvx"}], "id": "cvx-005-s"}
+{"coded": true, "codes": [{"code": "143", "display": "Adenovirus, type 4 and type 7, live, oral", "system": "cvx"}], "id": "cvx-006-b"}
+{"coded": true, "codes": [{"code": "143", "display": "Adenovirus, type 4 and type 7, live, oral", "system": "cvx"}], "id": "cvx-006-s"}
+{"coded": false, "codes": [], "id": "cvx-007-b"}
+{"coded": true, "codes": [{"code": "88", "display": "influenza virus vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-007-s"}
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-008-b"}
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-008-s"}
+{"coded": true, "codes": [{"code": "161", "display": "Influenza, injectable,quadrivalent, preservative free, pediatric", "system": "cvx"}], "id": "cvx-009-b"}
+{"coded": true, "codes": [{"code": "161", "display": "Influenza, injectable,quadrivalent, preservative free, pediatric", "system": "cvx"}], "id": "cvx-009-s"}
+{"coded": true, "codes": [{"code": "158", "display": "Influenza, split virus, quadrivalent, injectable, contains preservative", "system": "cvx"}], "id": "cvx-010-b"}
+{"coded": true, "codes": [{"code": "158", "display": "Influenza, split virus, quadrivalent, injectable, contains preservative", "system": "cvx"}], "id": "cvx-010-s"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-011-b"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-011-s"}
+{"coded": true, "codes": [{"code": "141", "display": "Influenza, split virus, trivalent, injectable, contains preservative", "system": "cvx"}], "id": "cvx-012-b"}
+{"coded": true, "codes": [{"code": "141", "display": "Influenza, split virus, trivalent, injectable, contains preservative", "system": "cvx"}], "id": "cvx-012-s"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-013-b"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-013-s"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-014-b"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-014-s"}
+{"coded": true, "codes": [{"code": "303", "display": "Respiratory syncytial virus (RSV), vaccine, recombinant, protein subunit RSV prefusion F, adjuvant reconstituted, 0.5 mL, preservative free", "system": "cvx"}], "id": "cvx-015-b"}
+{"coded": true, "codes": [{"code": "303", "display": "Respiratory syncytial virus (RSV), vaccine, recombinant, protein subunit RSV prefusion F, adjuvant reconstituted, 0.5 mL, preservative free", "system": "cvx"}], "id": "cvx-015-s"}
+{"coded": false, "codes": [], "id": "cvx-016-b"}
+{"coded": false, "codes": [], "id": "cvx-016-s"}
+{"coded": true, "codes": [{"code": "210", "display": "SARS-COV-2 (COVID-19) vaccine, vector non-replicating, recombinant spike protein-ChAdOx1, preservative free, 0.5 mL", "system": "cvx"}], "id": "cvx-017-b"}
+{"coded": true, "codes": [{"code": "210", "display": "SARS-COV-2 (COVID-19) vaccine, vector non-replicating, recombinant spike protein-ChAdOx1, preservative free, 0.5 mL", "system": "cvx"}], "id": "cvx-017-s"}
+{"coded": true, "codes": [{"code": "05", "display": "measles virus vaccine", "system": "cvx"}], "id": "cvx-018-b"}
+{"coded": true, "codes": [{"code": "05", "display": "measles virus vaccine", "system": "cvx"}], "id": "cvx-018-s"}
+{"coded": true, "codes": [{"code": "163", "display": "meningococcal B vaccine, recombinant, OMV, adjuvanted", "system": "cvx"}], "id": "cvx-019-b"}
+{"coded": true, "codes": [{"code": "163", "display": "meningococcal B vaccine, recombinant, OMV, adjuvanted", "system": "cvx"}], "id": "cvx-019-s"}
+{"coded": false, "codes": [], "id": "cvx-020-b"}
+{"coded": true, "codes": [{"code": "38", "display": "rubella and mumps virus vaccine", "system": "cvx"}], "id": "cvx-021-b"}
+{"coded": true, "codes": [{"code": "38", "display": "rubella and mumps virus vaccine", "system": "cvx"}], "id": "cvx-021-s"}
+{"coded": true, "codes": [{"code": "24", "display": "Anthrax vaccine, adsorbed, pre-exposure and post-exposure prophylaxis", "system": "cvx"}], "id": "cvx-022-b"}
+{"coded": true, "codes": [{"code": "24", "display": "Anthrax vaccine, adsorbed, pre-exposure and post-exposure prophylaxis", "system": "cvx"}], "id": "cvx-022-s"}
+{"coded": true, "codes": [{"code": "115", "display": "tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine, adsorbed", "system": "cvx"}], "id": "cvx-023-b"}
+{"coded": true, "codes": [{"code": "115", "display": "tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine, adsorbed", "system": "cvx"}], "id": "cvx-023-s"}
+{"coded": true, "codes": [{"code": "327", "display": "Pneumococcal conjugate vaccine, 21 valent (PCV21), polysaccharide CRM197 conjugate, preservative free", "system": "cvx"}], "id": "cvx-024-b"}
+{"coded": true, "codes": [{"code": "327", "display": "Pneumococcal conjugate vaccine, 21 valent (PCV21), polysaccharide CRM197 conjugate, preservative free", "system": "cvx"}], "id": "cvx-024-s"}
+{"coded": true, "codes": [{"code": "20", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine", "system": "cvx"}], "id": "cvx-025-b"}
+{"coded": true, "codes": [{"code": "20", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine", "system": "cvx"}], "id": "cvx-025-s"}
+{"coded": true, "codes": [{"code": "118", "display": "human papilloma virus vaccine, bivalent", "system": "cvx"}], "id": "cvx-026-b"}
+{"coded": true, "codes": [{"code": "118", "display": "human papilloma virus vaccine, bivalent", "system": "cvx"}], "id": "cvx-026-s"}
+{"coded": false, "codes": [], "id": "cvx-027-b"}
+{"coded": true, "codes": [{"code": "51", "display": "Haemophilus influenzae type b conjugate and Hepatitis B vaccine", "system": "cvx"}], "id": "cvx-028-b"}
+{"coded": true, "codes": [{"code": "51", "display": "Haemophilus influenzae type b conjugate and Hepatitis B vaccine", "system": "cvx"}], "id": "cvx-028-s"}
+{"coded": true, "codes": [{"code": "506", "display": "SARS-COV-2 COVID-19 Viral Vector Non-replicating Non-US Vaccine Product (CONVIDECIA), CanSino Biological Inc./Beijing Institute of Biotechnology", "system": "cvx"}], "id": "cvx-029-b"}
+{"coded": true, "codes": [{"code": "506", "display": "SARS-COV-2 COVID-19 Viral Vector Non-replicating Non-US Vaccine Product (CONVIDECIA), CanSino Biological Inc./Beijing Institute of Biotechnology", "system": "cvx"}], "id": "cvx-029-s"}
+{"coded": true, "codes": [{"code": "511", "display": "SARS-COV-2 COVID-19 Inactivated Virus Non-US Vaccine Product (CoronaVac, Sinovac)", "system": "cvx"}], "id": "cvx-030-b"}
+{"coded": true, "codes": [{"code": "511", "display": "SARS-COV-2 COVID-19 Inactivated Virus Non-US Vaccine Product (CoronaVac, Sinovac)", "system": "cvx"}], "id": "cvx-030-s"}
+{"coded": true, "codes": [{"code": "502", "display": "SARS-COV-2 COVID-19 Inactivated Virus Non-US Vaccine Product (COVAXIN)", "system": "cvx"}], "id": "cvx-031-b"}
+{"coded": true, "codes": [{"code": "502", "display": "SARS-COV-2 COVID-19 Inactivated Virus Non-US Vaccine Product (COVAXIN)", "system": "cvx"}], "id": "cvx-031-s"}
+{"coded": true, "codes": [{"code": "512", "display": "SARS-COV-2 COVID-19 Virus Like Particle (VLP) Non-US Vaccine Product (Medicago, Covifenz)", "system": "cvx"}], "id": "cvx-032-b"}
+{"coded": true, "codes": [{"code": "512", "display": "SARS-COV-2 COVID-19 Virus Like Particle (VLP) Non-US Vaccine Product (Medicago, Covifenz)", "system": "cvx"}], "id": "cvx-032-s"}
+{"coded": true, "codes": [{"code": "318", "display": "Anthrax vaccine, adsorbed, adjuvanted, post-exposure prophylaxis", "system": "cvx"}], "id": "cvx-033-b"}
+{"coded": true, "codes": [{"code": "318", "display": "Anthrax vaccine, adsorbed, adjuvanted, post-exposure prophylaxis", "system": "cvx"}], "id": "cvx-033-s"}
+{"coded": true, "codes": [{"code": "106", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine, 5 pertussis antigens", "system": "cvx"}], "id": "cvx-034-b"}
+{"coded": true, "codes": [{"code": "106", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine, 5 pertussis antigens", "system": "cvx"}], "id": "cvx-034-s"}
+{"coded": true, "codes": [{"code": "113", "display": "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use (5 Lf of tetanus toxoid and 2 Lf of diphtheria toxoid)", "system": "cvx"}], "id": "cvx-035-b"}
+{"coded": true, "codes": [{"code": "113", "display": "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use (5 Lf of tetanus toxoid and 2 Lf of diphtheria toxoid)", "system": "cvx"}], "id": "cvx-035-s"}
+{"coded": true, "codes": [{"code": "56", "display": "dengue fever vaccine, tetravalent", "system": "cvx"}], "id": "cvx-036-b"}
+{"coded": true, "codes": [{"code": "56", "display": "dengue fever vaccine, tetravalent", "system": "cvx"}], "id": "cvx-036-s"}
+{"coded": true, "codes": [{"code": "75", "display": "Vaccinia (smallpox, monkeypox) vaccine, live", "system": "cvx"}], "id": "cvx-037-b"}
+{"coded": true, "codes": [{"code": "75", "display": "Vaccinia (smallpox, monkeypox) vaccine, live", "system": "cvx"}], "id": "cvx-037-s"}
+{"coded": true, "codes": [{"code": "28", "display": "diphtheria and tetanus toxoids, adsorbed for pediatric use", "system": "cvx"}], "id": "cvx-038-b"}
+{"coded": true, "codes": [{"code": "28", "display": "diphtheria and tetanus toxoids, adsorbed for pediatric use", "system": "cvx"}], "id": "cvx-038-s"}
+{"coded": true, "codes": [{"code": "332", "display": "Respiratory syncytial virus (RSV), monoclonal antibody, IgG1κ, (clesrovimab-cfor), 0.7 mL, neonate and infant, preservative free", "system": "cvx"}], "id": "cvx-039-b"}
+{"coded": true, "codes": [{"code": "332", "display": "Respiratory syncytial virus (RSV), monoclonal antibody, IgG1κ, (clesrovimab-cfor), 0.7 mL, neonate and infant, preservative free", "system": "cvx"}], "id": "cvx-039-s"}
+{"coded": true, "codes": [{"code": "08", "display": "hepatitis B vaccine, pediatric or pediatric/adolescent dosage", "system": "cvx"}], "id": "cvx-040-b"}
+{"coded": true, "codes": [{"code": "08", "display": "hepatitis B vaccine, pediatric or pediatric/adolescent dosage", "system": "cvx"}], "id": "cvx-040-s"}
+{"coded": true, "codes": [{"code": "43", "display": "hepatitis B vaccine, adult dosage", "system": "cvx"}], "id": "cvx-041-b"}
+{"coded": true, "codes": [{"code": "204", "display": "Ebola Zaire vaccine, live, recombinant, 1mL dose", "system": "cvx"}], "id": "cvx-042-b"}
+{"coded": true, "codes": [{"code": "204", "display": "Ebola Zaire vaccine, live, recombinant, 1mL dose", "system": "cvx"}], "id": "cvx-042-s"}
+{"coded": false, "codes": [], "id": "cvx-043-b"}
+{"coded": false, "codes": [], "id": "cvx-043-s"}
+{"coded": true, "codes": [{"code": "205", "display": "Influenza, adjuvanted, inactivated, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-044-b"}
+{"coded": true, "codes": [{"code": "205", "display": "Influenza, adjuvanted, inactivated, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-044-s"}
+{"coded": true, "codes": [{"code": "168", "display": "Influenza, adjuvanted, inactivated, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-045-b"}
+{"coded": true, "codes": [{"code": "168", "display": "Influenza, adjuvanted, inactivated, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-045-s"}
+{"coded": false, "codes": [], "id": "cvx-046-b"}
+{"coded": false, "codes": [], "id": "cvx-046-s"}
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-047-b"}
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-047-s"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-048-b"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-048-s"}
+{"coded": false, "codes": [], "id": "cvx-049-b"}
+{"coded": false, "codes": [], "id": "cvx-049-s"}
+{"coded": true, "codes": [{"code": "185", "display": "Influenza, recombinant, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-050-b"}
+{"coded": true, "codes": [{"code": "185", "display": "Influenza, recombinant, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-050-s"}
+{"coded": true, "codes": [{"code": "185", "display": "Influenza, recombinant, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-051-b"}
+{"coded": true, "codes": [{"code": "185", "display": "Influenza, recombinant, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-051-s"}
+{"coded": true, "codes": [{"code": "155", "display": "Influenza, recombinant, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-052-b"}
+{"coded": true, "codes": [{"code": "155", "display": "Influenza, recombinant, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-052-s"}
+{"coded": false, "codes": [], "id": "cvx-053-b"}
+{"coded": false, "codes": [], "id": "cvx-053-s"}
+{"coded": true, "codes": [{"code": "171", "display": "Influenza, Madin Darby Canine Kidney, subunit, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-054-b"}
+{"coded": true, "codes": [{"code": "171", "display": "Influenza, Madin Darby Canine Kidney, subunit, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-054-s"}
+{"coded": true, "codes": [{"code": "186", "display": "Influenza, Madin Darby Canine Kidney, subunit, quadrivalent, injectable, contains preservative", "system": "cvx"}], "id": "cvx-055-b"}
+{"coded": true, "codes": [{"code": "186", "display": "Influenza, Madin Darby Canine Kidney, subunit, quadrivalent, injectable, contains preservative", "system": "cvx"}], "id": "cvx-055-s"}
+{"coded": true, "codes": [{"code": "153", "display": "Influenza, Madin Darby Canine Kidney, subunit, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-056-b"}
+{"coded": true, "codes": [{"code": "153", "display": "Influenza, Madin Darby Canine Kidney, subunit, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-056-s"}
+{"coded": true, "codes": [{"code": "320", "display": "Influenza, Madin Darby Canine Kidney, subunit, trivalent, injectable, contains preservative", "system": "cvx"}], "id": "cvx-057-b"}
+{"coded": true, "codes": [{"code": "320", "display": "Influenza, Madin Darby Canine Kidney, subunit, trivalent, injectable, contains preservative", "system": "cvx"}], "id": "cvx-057-s"}
+{"coded": false, "codes": [], "id": "cvx-058-b"}
+{"coded": true, "codes": [{"code": "88", "display": "influenza virus vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-058-s"}
+{"coded": false, "codes": [], "id": "cvx-059-b"}
+{"coded": false, "codes": [], "id": "cvx-059-s"}
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-060-b"}
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-060-s"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-061-b"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-061-s"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-062-b"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-062-s"}
+{"coded": false, "codes": [], "id": "cvx-063-b"}
+{"coded": false, "codes": [], "id": "cvx-063-s"}
+{"coded": true, "codes": [{"code": "149", "display": "Influenza, live, quadrivalent, intranasal", "system": "cvx"}], "id": "cvx-064-b"}
+{"coded": true, "codes": [{"code": "149", "display": "Influenza, live, quadrivalent, intranasal", "system": "cvx"}], "id": "cvx-064-s"}
+{"coded": true, "codes": [{"code": "111", "display": "Influenza, live, trivalent, intranasal, preservative free", "system": "cvx"}], "id": "cvx-065-b"}
+{"coded": true, "codes": [{"code": "111", "display": "Influenza, live, trivalent, intranasal, preservative free", "system": "cvx"}], "id": "cvx-065-s"}
+{"coded": true, "codes": [{"code": "333", "display": "Influenza, live, trivalent, intranasal, self or caregiver administered, preservative free", "system": "cvx"}], "id": "cvx-066-b"}
+{"coded": true, "codes": [{"code": "333", "display": "Influenza, live, trivalent, intranasal, self or caregiver administered, preservative free", "system": "cvx"}], "id": "cvx-066-s"}
+{"coded": false, "codes": [], "id": "cvx-067-b"}
+{"coded": false, "codes": [], "id": "cvx-067-s"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-068-b"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-068-s"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-069-b"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-069-s"}
+{"coded": false, "codes": [], "id": "cvx-070-b"}
+{"coded": true, "codes": [{"code": "88", "display": "influenza virus vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-070-s"}
+{"coded": true, "codes": [{"code": "231", "display": "influenza, seasonal, Southern Hemisphere, high-dose, quadrivalent, 0.7mL dose, preservative free", "system": "cvx"}], "id": "cvx-071-b"}
+{"coded": true, "codes": [{"code": "231", "display": "influenza, seasonal, Southern Hemisphere, high-dose, quadrivalent, 0.7mL dose, preservative free", "system": "cvx"}], "id": "cvx-071-s"}
+{"coded": true, "codes": [{"code": "197", "display": "Influenza, high-dose, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-072-b"}
+{"coded": true, "codes": [{"code": "197", "display": "Influenza, high-dose, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-072-s"}
+{"coded": true, "codes": [{"code": "337", "display": "Influenza, Southern Hemisphere, high-dose, split virus, trivalent, 0.5 mL, injectable, preservative free", "system": "cvx"}], "id": "cvx-073-b"}
+{"coded": true, "codes": [{"code": "337", "display": "Influenza, Southern Hemisphere, high-dose, split virus, trivalent, 0.5 mL, injectable, preservative free", "system": "cvx"}], "id": "cvx-073-s"}
+{"coded": true, "codes": [{"code": "135", "display": "Influenza, high-dose, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-074-b"}
+{"coded": true, "codes": [{"code": "135", "display": "Influenza, high-dose, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-074-s"}
+{"coded": true, "codes": [{"code": "166", "display": "influenza, intradermal, quadrivalent, preservative free, injectable", "system": "cvx"}], "id": "cvx-075-b"}
+{"coded": true, "codes": [{"code": "166", "display": "influenza, intradermal, quadrivalent, preservative free, injectable", "system": "cvx"}], "id": "cvx-075-s"}
+{"coded": false, "codes": [], "id": "cvx-076-b"}
+{"coded": true, "codes": [{"code": "200", "display": "influenza, seasonal, Southern Hemisphere, quadrivalent, pediatric 0.25mL dose, preservative free", "system": "cvx"}], "id": "cvx-077-b"}
+{"coded": true, "codes": [{"code": "200", "display": "influenza, seasonal, Southern Hemisphere, quadrivalent, pediatric 0.25mL dose, preservative free", "system": "cvx"}], "id": "cvx-077-s"}
+{"coded": true, "codes": [{"code": "161", "display": "Influenza, injectable,quadrivalent, preservative free, pediatric", "system": "cvx"}], "id": "cvx-078-b"}
+{"coded": true, "codes": [{"code": "161", "display": "Influenza, injectable,quadrivalent, preservative free, pediatric", "system": "cvx"}], "id": "cvx-078-s"}
+{"coded": true, "codes": [{"code": "331", "display": "Influenza, seasonal, Southern Hemisphere, trivalent, 0.5 mL dose, preservative free", "system": "cvx"}], "id": "cvx-079-b"}
+{"coded": false, "codes": [], "id": "cvx-079-s"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-080-b"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-080-s"}
+{"coded": true, "codes": [{"code": "141", "display": "Influenza, split virus, trivalent, injectable, contains preservative", "system": "cvx"}], "id": "cvx-081-b"}
+{"coded": true, "codes": [{"code": "141", "display": "Influenza, split virus, trivalent, injectable, contains preservative", "system": "cvx"}], "id": "cvx-081-s"}
+{"coded": true, "codes": [{"code": "144", "display": "seasonal influenza, intradermal, preservative free", "system": "cvx"}], "id": "cvx-082-b"}
+{"coded": true, "codes": [{"code": "144", "display": "seasonal influenza, intradermal, preservative free", "system": "cvx"}], "id": "cvx-082-s"}
+{"coded": true, "codes": [{"code": "158", "display": "Influenza, split virus, quadrivalent, injectable, contains preservative", "system": "cvx"}], "id": "cvx-083-b"}
+{"coded": false, "codes": [], "id": "cvx-083-s"}
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-084-b"}
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-084-s"}
+{"coded": true, "codes": [{"code": "135", "display": "Influenza, high-dose, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-085-b"}
+{"coded": false, "codes": [], "id": "cvx-085-s"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-086-b"}
+{"coded": true, "codes": [{"code": "140", "display": "Influenza, split virus, trivalent, injectable, preservative free", "system": "cvx"}], "id": "cvx-086-s"}
+{"coded": true, "codes": [{"code": "62", "display": "human papilloma virus vaccine, quadrivalent", "system": "cvx"}], "id": "cvx-087-b"}
+{"coded": true, "codes": [{"code": "62", "display": "human papilloma virus vaccine, quadrivalent", "system": "cvx"}], "id": "cvx-087-s"}
+{"coded": true, "codes": [{"code": "165", "display": "Human Papillomavirus 9-valent vaccine", "system": "cvx"}], "id": "cvx-088-b"}
+{"coded": true, "codes": [{"code": "165", "display": "Human Papillomavirus 9-valent vaccine", "system": "cvx"}], "id": "cvx-088-s"}
+{"coded": true, "codes": [{"code": "52", "display": "hepatitis A vaccine, adult dosage", "system": "cvx"}], "id": "cvx-089-b"}
+{"coded": true, "codes": [{"code": "52", "display": "hepatitis A vaccine, adult dosage", "system": "cvx"}], "id": "cvx-089-s"}
+{"coded": true, "codes": [{"code": "83", "display": "hepatitis A vaccine, pediatric/adolescent dosage, 2 dose schedule", "system": "cvx"}], "id": "cvx-090-b"}
+{"coded": true, "codes": [{"code": "83", "display": "hepatitis A vaccine, pediatric/adolescent dosage, 2 dose schedule", "system": "cvx"}], "id": "cvx-090-s"}
+{"coded": true, "codes": [{"code": "189", "display": "Hepatitis B vaccine (recombinant), CpG adjuvanted", "system": "cvx"}], "id": "cvx-091-b"}
+{"coded": true, "codes": [{"code": "189", "display": "Hepatitis B vaccine (recombinant), CpG adjuvanted", "system": "cvx"}], "id": "cvx-091-s"}
+{"coded": true, "codes": [{"code": "48", "display": "Haemophilus influenzae type b vaccine, PRP-T conjugate", "system": "cvx"}], "id": "cvx-092-b"}
+{"coded": true, "codes": [{"code": "48", "display": "Haemophilus influenzae type b vaccine, PRP-T conjugate", "system": "cvx"}], "id": "cvx-092-s"}
+{"coded": true, "codes": [{"code": "47", "display": "Haemophilus influenzae type b vaccine, HbOC conjugate", "system": "cvx"}], "id": "cvx-093-b"}
+{"coded": true, "codes": [{"code": "47", "display": "Haemophilus influenzae type b vaccine, HbOC conjugate", "system": "cvx"}], "id": "cvx-093-s"}
+{"coded": false, "codes": [], "id": "cvx-094-b"}
+{"coded": true, "codes": [{"code": "40", "display": "rabies vaccine, for intradermal injection", "system": "cvx"}], "id": "cvx-095-b"}
+{"coded": true, "codes": [{"code": "40", "display": "rabies vaccine, for intradermal injection", "system": "cvx"}], "id": "cvx-095-s"}
+{"coded": true, "codes": [{"code": "20", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine", "system": "cvx"}], "id": "cvx-096-b"}
+{"coded": true, "codes": [{"code": "20", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine", "system": "cvx"}], "id": "cvx-096-s"}
+{"coded": true, "codes": [{"code": "160", "display": "Influenza A monovalent (H5N1), adjuvanted, National stockpile 2013", "system": "cvx"}], "id": "cvx-097-b"}
+{"coded": false, "codes": [], "id": "cvx-097-s"}
+{"coded": true, "codes": [{"code": "160", "display": "Influenza A monovalent (H5N1), adjuvanted, National stockpile 2013", "system": "cvx"}], "id": "cvx-098-b"}
+{"coded": true, "codes": [{"code": "160", "display": "Influenza A monovalent (H5N1), adjuvanted, National stockpile 2013", "system": "cvx"}], "id": "cvx-098-s"}
+{"coded": true, "codes": [{"code": "10", "display": "poliovirus vaccine, inactivated", "system": "cvx"}], "id": "cvx-099-b"}
+{"coded": true, "codes": [{"code": "10", "display": "poliovirus vaccine, inactivated", "system": "cvx"}], "id": "cvx-099-s"}
+{"coded": true, "codes": [{"code": "317", "display": "Chikungunya, live attenuated vaccine, 0.5 mL, preservative free", "system": "cvx"}], "id": "cvx-100-b"}
+{"coded": true, "codes": [{"code": "317", "display": "Chikungunya, live attenuated vaccine, 0.5 mL, preservative free", "system": "cvx"}], "id": "cvx-100-s"}
+{"coded": true, "codes": [{"code": "134", "display": "Japanese Encephalitis vaccine for intramuscular administration", "system": "cvx"}], "id": "cvx-101-b"}
+{"coded": true, "codes": [{"code": "134", "display": "Japanese Encephalitis vaccine for intramuscular administration", "system": "cvx"}], "id": "cvx-101-s"}
+{"coded": true, "codes": [{"code": "212", "display": "SARS-COV-2 (COVID-19) vaccine, vector non-replicating, recombinant spike protein-Ad26, preservative free, 0.5 mL", "system": "cvx"}], "id": "cvx-102-b"}
+{"coded": true, "codes": [{"code": "212", "display": "SARS-COV-2 (COVID-19) vaccine, vector non-replicating, recombinant spike protein-Ad26, preservative free, 0.5 mL", "system": "cvx"}], "id": "cvx-102-s"}
+{"coded": true, "codes": [{"code": "39", "display": "Japanese Encephalitis Vaccine SC", "system": "cvx"}], "id": "cvx-103-b"}
+{"coded": true, "codes": [{"code": "39", "display": "Japanese Encephalitis Vaccine SC", "system": "cvx"}], "id": "cvx-103-s"}
+{"coded": true, "codes": [{"code": "206", "display": "Vaccinia, smallpox monkeypox vaccine, live attenuated, preservative free, subcutaneous or intradermal injection", "system": "cvx"}], "id": "cvx-104-b"}
+{"coded": true, "codes": [{"code": "206", "display": "Vaccinia, smallpox monkeypox vaccine, live attenuated, preservative free, subcutaneous or intradermal injection", "system": "cvx"}], "id": "cvx-104-s"}
+{"coded": true, "codes": [{"code": "130", "display": "Diphtheria, tetanus toxoids and acellular pertussis vaccine, and poliovirus vaccine, inactivated", "system": "cvx"}], "id": "cvx-105-b"}
+{"coded": true, "codes": [{"code": "130", "display": "Diphtheria, tetanus toxoids and acellular pertussis vaccine, and poliovirus vaccine, inactivated", "system": "cvx"}], "id": "cvx-105-s"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "cvx-106-b"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "cvx-106-s"}
+{"coded": true, "codes": [{"code": "114", "display": "meningococcal polysaccharide (groups A, C, Y and W-135) diphtheria toxoid conjugate vaccine (MCV4P)", "system": "cvx"}], "id": "cvx-107-b"}
+{"coded": true, "codes": [{"code": "114", "display": "meningococcal polysaccharide (groups A, C, Y and W-135) diphtheria toxoid conjugate vaccine (MCV4P)", "system": "cvx"}], "id": "cvx-107-s"}
+{"coded": true, "codes": [{"code": "148", "display": "Meningococcal Groups C and Y and Haemophilus b Tetanus Toxoid Conjugate Vaccine", "system": "cvx"}], "id": "cvx-108-b"}
+{"coded": true, "codes": [{"code": "148", "display": "Meningococcal Groups C and Y and Haemophilus b Tetanus Toxoid Conjugate Vaccine", "system": "cvx"}], "id": "cvx-108-s"}
+{"coded": true, "codes": [{"code": "32", "display": "meningococcal polysaccharide vaccine (MPSV4)", "system": "cvx"}], "id": "cvx-109-b"}
+{"coded": true, "codes": [{"code": "32", "display": "meningococcal polysaccharide vaccine (MPSV4)", "system": "cvx"}], "id": "cvx-109-s"}
+{"coded": true, "codes": [{"code": "203", "display": "meningococcal polysaccharide (groups A, C, Y, W-135) tetanus toxoid conjugate vaccine 0.5mL dose, preservative free", "system": "cvx"}], "id": "cvx-110-b"}
+{"coded": true, "codes": [{"code": "203", "display": "meningococcal polysaccharide (groups A, C, Y, W-135) tetanus toxoid conjugate vaccine 0.5mL dose, preservative free", "system": "cvx"}], "id": "cvx-110-s"}
+{"coded": true, "codes": [{"code": "136", "display": "meningococcal oligosaccharide (groups A, C, Y and W-135) diphtheria toxoid conjugate vaccine (MCV4O)", "system": "cvx"}], "id": "cvx-111-b"}
+{"coded": true, "codes": [{"code": "136", "display": "meningococcal oligosaccharide (groups A, C, Y and W-135) diphtheria toxoid conjugate vaccine (MCV4O)", "system": "cvx"}], "id": "cvx-111-s"}
+{"coded": true, "codes": [{"code": "06", "display": "rubella virus vaccine", "system": "cvx"}], "id": "cvx-112-b"}
+{"coded": true, "codes": [{"code": "06", "display": "rubella virus vaccine", "system": "cvx"}], "id": "cvx-112-s"}
+{"coded": true, "codes": [{"code": "338", "display": "Influenza, mRNA lipid nanoparticle, trivalent, injectable, 0.38 mL dose, preservative-free", "system": "cvx"}], "id": "cvx-113-b"}
+{"coded": true, "codes": [{"code": "338", "display": "Influenza, mRNA lipid nanoparticle, trivalent, injectable, 0.38 mL dose, preservative-free", "system": "cvx"}], "id": "cvx-113-s"}
+{"coded": true, "codes": [{"code": "334", "display": "SARS-COV-2 (COVID-19) vaccine, mRNA, spike protein, LNP, preservative free, 10 mcg/0.2 mL dose", "system": "cvx"}], "id": "cvx-114-b"}
+{"coded": true, "codes": [{"code": "334", "display": "SARS-COV-2 (COVID-19) vaccine, mRNA, spike protein, LNP, preservative free, 10 mcg/0.2 mL dose", "system": "cvx"}], "id": "cvx-114-s"}
+{"coded": true, "codes": [{"code": "519", "display": "SARS-COV-2 COVID-19 mRNA, bivalent, original/Omicron BA.1, Non-US Vaccine (Spikevax Bivalent), Moderna", "system": "cvx"}], "id": "cvx-115-b"}
+{"coded": true, "codes": [{"code": "519", "display": "SARS-COV-2 COVID-19 mRNA, bivalent, original/Omicron BA.1, Non-US Vaccine (Spikevax Bivalent), Moderna", "system": "cvx"}], "id": "cvx-115-s"}
+{"coded": true, "codes": [{"code": "229", "display": "SARS-COV-2 (COVID-19) vaccine, mRNA, spike protein, LNP, bivalent, preservative free, 50 mcg/0.5 mL or 25 mcg/0.25 mL dose", "system": "cvx"}], "id": "cvx-116-b"}
+{"coded": false, "codes": [], "id": "cvx-117-b"}
+{"coded": false, "codes": [], "id": "cvx-118-b"}
+{"coded": false, "codes": [], "id": "cvx-118-s"}
+{"coded": true, "codes": [{"code": "326", "display": "Respiratory syncytial virus (RSV), mRNA, injectable, preservative free", "system": "cvx"}], "id": "cvx-119-b"}
+{"coded": true, "codes": [{"code": "326", "display": "Respiratory syncytial virus (RSV), mRNA, injectable, preservative free", "system": "cvx"}], "id": "cvx-119-s"}
+{"coded": true, "codes": [{"code": "07", "display": "mumps virus vaccine", "system": "cvx"}], "id": "cvx-120-b"}
+{"coded": true, "codes": [{"code": "07", "display": "mumps virus vaccine", "system": "cvx"}], "id": "cvx-120-s"}
+{"coded": true, "codes": [{"code": "19", "display": "Bacillus Calmette-Guerin vaccine", "system": "cvx"}], "id": "cvx-121-b"}
+{"coded": true, "codes": [{"code": "19", "display": "Bacillus Calmette-Guerin vaccine", "system": "cvx"}], "id": "cvx-121-s"}
+{"coded": true, "codes": [{"code": "211", "display": "SARS-COV-2 (COVID-19) vaccine, subunit, recombinant spike protein-nanoparticle+Matrix-M1 Adjuvant, preservative free, 0.5mL dose", "system": "cvx"}], "id": "cvx-122-b"}
+{"coded": true, "codes": [{"code": "211", "display": "SARS-COV-2 (COVID-19) vaccine, subunit, recombinant spike protein-nanoparticle+Matrix-M1 Adjuvant, preservative free, 0.5mL dose", "system": "cvx"}], "id": "cvx-122-s"}
+{"coded": true, "codes": [{"code": "313", "display": "SARS-COV-2 (COVID-19) vaccine, subunit, recombinant spike protein-nanoparticle+Matrix-M1 Adjuvant, preservative free, 5 mcg/0.5 mL dose", "system": "cvx"}], "id": "cvx-123-b"}
+{"coded": true, "codes": [{"code": "313", "display": "SARS-COV-2 (COVID-19) vaccine, subunit, recombinant spike protein-nanoparticle+Matrix-M1 Adjuvant, preservative free, 5 mcg/0.5 mL dose", "system": "cvx"}], "id": "cvx-123-s"}
+{"coded": true, "codes": [{"code": "128", "display": "Novel influenza-H1N1-09, all formulations", "system": "cvx"}], "id": "cvx-124-b"}
+{"coded": true, "codes": [{"code": "128", "display": "Novel influenza-H1N1-09, all formulations", "system": "cvx"}], "id": "cvx-124-s"}
+{"coded": true, "codes": [{"code": "125", "display": "Novel Influenza-H1N1-09, live virus for nasal administration", "system": "cvx"}], "id": "cvx-125-b"}
+{"coded": true, "codes": [{"code": "125", "display": "Novel Influenza-H1N1-09, live virus for nasal administration", "system": "cvx"}], "id": "cvx-125-s"}
+{"coded": true, "codes": [{"code": "126", "display": "Novel influenza-H1N1-09, preservative-free, injectable", "system": "cvx"}], "id": "cvx-126-b"}
+{"coded": true, "codes": [{"code": "126", "display": "Novel influenza-H1N1-09, preservative-free, injectable", "system": "cvx"}], "id": "cvx-126-s"}
+{"coded": false, "codes": [], "id": "cvx-127-b"}
+{"coded": false, "codes": [], "id": "cvx-127-s"}
+{"coded": true, "codes": [{"code": "48", "display": "Haemophilus influenzae type b vaccine, PRP-T conjugate", "system": "cvx"}], "id": "cvx-128-b"}
+{"coded": true, "codes": [{"code": "48", "display": "Haemophilus influenzae type b vaccine, PRP-T conjugate", "system": "cvx"}], "id": "cvx-128-s"}
+{"coded": true, "codes": [{"code": "02", "display": "trivalent poliovirus vaccine, live, oral", "system": "cvx"}], "id": "cvx-129-b"}
+{"coded": true, "codes": [{"code": "02", "display": "trivalent poliovirus vaccine, live, oral", "system": "cvx"}], "id": "cvx-129-s"}
+{"coded": true, "codes": [{"code": "110", "display": "DTaP-hepatitis B and poliovirus vaccine", "system": "cvx"}], "id": "cvx-130-b"}
+{"coded": true, "codes": [{"code": "110", "display": "DTaP-hepatitis B and poliovirus vaccine", "system": "cvx"}], "id": "cvx-130-s"}
+{"coded": true, "codes": [{"code": "49", "display": "Haemophilus influenzae type b vaccine, PRP-OMP conjugate", "system": "cvx"}], "id": "cvx-131-b"}
+{"coded": true, "codes": [{"code": "49", "display": "Haemophilus influenzae type b vaccine, PRP-OMP conjugate", "system": "cvx"}], "id": "cvx-131-s"}
+{"coded": true, "codes": [{"code": "316", "display": "Meningococcal polysaccharide (groups A, C, Y, W) tetanus toxoid conjugate, meningococcal B recombinant vaccine, 0.5mL, preservative free", "system": "cvx"}], "id": "cvx-132-b"}
+{"coded": true, "codes": [{"code": "316", "display": "Meningococcal polysaccharide (groups A, C, Y, W) tetanus toxoid conjugate, meningococcal B recombinant vaccine, 0.5mL, preservative free", "system": "cvx"}], "id": "cvx-132-s"}
+{"coded": true, "codes": [{"code": "328", "display": "Meningococcal oligosaccharide conjugated (groups A, C, W, Y) and group B, 0.5 mL, preservative free", "system": "cvx"}], "id": "cvx-133-b"}
+{"coded": true, "codes": [{"code": "328", "display": "Meningococcal oligosaccharide conjugated (groups A, C, W, Y) and group B, 0.5 mL, preservative free", "system": "cvx"}], "id": "cvx-133-s"}
+{"coded": true, "codes": [{"code": "120", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine, Haemophilus influenzae type b conjugate, and poliovirus vaccine, inactivated (DTaP-Hib-IPV)", "system": "cvx"}], "id": "cvx-134-b"}
+{"coded": true, "codes": [{"code": "120", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine, Haemophilus influenzae type b conjugate, and poliovirus vaccine, inactivated (DTaP-Hib-IPV)", "system": "cvx"}], "id": "cvx-134-s"}
+{"coded": true, "codes": [{"code": "520", "display": "SARS-COV-2 COVID-19 mRNA, bivalent, original/Omicron BA.1, Non-US Vaccine Product (Comirnaty Bivalent), Pfizer-BioNTech", "system": "cvx"}], "id": "cvx-135-b"}
+{"coded": true, "codes": [{"code": "520", "display": "SARS-COV-2 COVID-19 mRNA, bivalent, original/Omicron BA.1, Non-US Vaccine Product (Comirnaty Bivalent), Pfizer-BioNTech", "system": "cvx"}], "id": "cvx-135-s"}
+{"coded": false, "codes": [], "id": "cvx-136-b"}
+{"coded": false, "codes": [], "id": "cvx-137-b"}
+{"coded": false, "codes": [], "id": "cvx-138-b"}
+{"coded": true, "codes": [{"code": "33", "display": "pneumococcal polysaccharide vaccine, 23 valent", "system": "cvx"}], "id": "cvx-139-b"}
+{"coded": true, "codes": [{"code": "33", "display": "pneumococcal polysaccharide vaccine, 23 valent", "system": "cvx"}], "id": "cvx-139-s"}
+{"coded": true, "codes": [{"code": "220", "display": "Hepatitis B vaccine (recombinant), 3-antigen, Al(OH)3 adjuvanted", "system": "cvx"}], "id": "cvx-140-b"}
+{"coded": true, "codes": [{"code": "220", "display": "Hepatitis B vaccine (recombinant), 3-antigen, Al(OH)3 adjuvanted", "system": "cvx"}], "id": "cvx-140-s"}
+{"coded": true, "codes": [{"code": "133", "display": "pneumococcal conjugate vaccine, 13 valent", "system": "cvx"}], "id": "cvx-141-b"}
+{"coded": true, "codes": [{"code": "133", "display": "pneumococcal conjugate vaccine, 13 valent", "system": "cvx"}], "id": "cvx-141-s"}
+{"coded": true, "codes": [{"code": "216", "display": "Pneumococcal conjugate vaccine 20-valent (PCV20), polysaccharide CRM197 conjugate, adjuvant, preservative free", "system": "cvx"}], "id": "cvx-142-b"}
+{"coded": true, "codes": [{"code": "216", "display": "Pneumococcal conjugate vaccine 20-valent (PCV20), polysaccharide CRM197 conjugate, adjuvant, preservative free", "system": "cvx"}], "id": "cvx-142-s"}
+{"coded": true, "codes": [{"code": "100", "display": "pneumococcal conjugate vaccine, 7 valent", "system": "cvx"}], "id": "cvx-143-b"}
+{"coded": true, "codes": [{"code": "109", "display": "pneumococcal vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-143-s"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "cvx-144-b"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "cvx-144-s"}
+{"coded": true, "codes": [{"code": "46", "display": "Haemophilus influenzae type b vaccine, PRP-D conjugate", "system": "cvx"}], "id": "cvx-145-b"}
+{"coded": true, "codes": [{"code": "46", "display": "Haemophilus influenzae type b vaccine, PRP-D conjugate", "system": "cvx"}], "id": "cvx-145-s"}
+{"coded": true, "codes": [{"code": "94", "display": "measles, mumps, rubella, and varicella virus vaccine", "system": "cvx"}], "id": "cvx-146-b"}
+{"coded": true, "codes": [{"code": "94", "display": "measles, mumps, rubella, and varicella virus vaccine", "system": "cvx"}], "id": "cvx-146-s"}
+{"coded": true, "codes": [{"code": "130", "display": "Diphtheria, tetanus toxoids and acellular pertussis vaccine, and poliovirus vaccine, inactivated", "system": "cvx"}], "id": "cvx-147-b"}
+{"coded": true, "codes": [{"code": "130", "display": "Diphtheria, tetanus toxoids and acellular pertussis vaccine, and poliovirus vaccine, inactivated", "system": "cvx"}], "id": "cvx-147-s"}
+{"coded": true, "codes": [{"code": "176", "display": "Human rabies vaccine from Chicken fibroblast culture", "system": "cvx"}], "id": "cvx-148-b"}
+{"coded": true, "codes": [{"code": "43", "display": "hepatitis B vaccine, adult dosage", "system": "cvx"}], "id": "cvx-149-b"}
+{"coded": true, "codes": [{"code": "43", "display": "hepatitis B vaccine, adult dosage", "system": "cvx"}], "id": "cvx-149-s"}
+{"coded": true, "codes": [{"code": "44", "display": "Hepatitis B vaccine (Hep B), high-dosage, dialysis or immunocompromised patient", "system": "cvx"}], "id": "cvx-150-b"}
+{"coded": true, "codes": [{"code": "44", "display": "Hepatitis B vaccine (Hep B), high-dosage, dialysis or immunocompromised patient", "system": "cvx"}], "id": "cvx-150-s"}
+{"coded": true, "codes": [{"code": "08", "display": "hepatitis B vaccine, pediatric or pediatric/adolescent dosage", "system": "cvx"}], "id": "cvx-151-b"}
+{"coded": true, "codes": [{"code": "08", "display": "hepatitis B vaccine, pediatric or pediatric/adolescent dosage", "system": "cvx"}], "id": "cvx-151-s"}
+{"coded": true, "codes": [{"code": "119", "display": "rotavirus, live, monovalent vaccine", "system": "cvx"}], "id": "cvx-152-b"}
+{"coded": true, "codes": [{"code": "119", "display": "rotavirus, live, monovalent vaccine", "system": "cvx"}], "id": "cvx-152-s"}
+{"coded": true, "codes": [{"code": "116", "display": "rotavirus, live, pentavalent vaccine", "system": "cvx"}], "id": "cvx-153-b"}
+{"coded": true, "codes": [{"code": "116", "display": "rotavirus, live, pentavalent vaccine", "system": "cvx"}], "id": "cvx-153-s"}
+{"coded": false, "codes": [], "id": "cvx-154-b"}
+{"coded": true, "codes": [{"code": "187", "display": "zoster vaccine recombinant", "system": "cvx"}], "id": "cvx-155-b"}
+{"coded": true, "codes": [{"code": "187", "display": "zoster vaccine recombinant", "system": "cvx"}], "id": "cvx-155-s"}
+{"coded": true, "codes": [{"code": "510", "display": "SARS-COV-2 COVID-19 Inactivated Virus Non-US Vaccine Product (BIBP, Sinopharm)", "system": "cvx"}], "id": "cvx-156-b"}
+{"coded": true, "codes": [{"code": "510", "display": "SARS-COV-2 COVID-19 Inactivated Virus Non-US Vaccine Product (BIBP, Sinopharm)", "system": "cvx"}], "id": "cvx-156-s"}
+{"coded": false, "codes": [], "id": "cvx-157-b"}
+{"coded": true, "codes": [{"code": "183", "display": "Yellow fever vaccine live - alternative formulation for vaccine shortage", "system": "cvx"}], "id": "cvx-158-b"}
+{"coded": true, "codes": [{"code": "183", "display": "Yellow fever vaccine live - alternative formulation for vaccine shortage", "system": "cvx"}], "id": "cvx-158-s"}
+{"coded": true, "codes": [{"code": "09", "display": "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use (2 Lf of tetanus toxoid and 2 Lf of diphtheria toxoid)", "system": "cvx"}], "id": "cvx-159-b"}
+{"coded": false, "codes": [], "id": "cvx-159-s"}
+{"coded": true, "codes": [{"code": "09", "display": "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use (2 Lf of tetanus toxoid and 2 Lf of diphtheria toxoid)", "system": "cvx"}], "id": "cvx-160-b"}
+{"coded": true, "codes": [{"code": "09", "display": "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use (2 Lf of tetanus toxoid and 2 Lf of diphtheria toxoid)", "system": "cvx"}], "id": "cvx-160-s"}
+{"coded": true, "codes": [{"code": "113", "display": "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use (5 Lf of tetanus toxoid and 2 Lf of diphtheria toxoid)", "system": "cvx"}], "id": "cvx-161-b"}
+{"coded": true, "codes": [{"code": "113", "display": "tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use (5 Lf of tetanus toxoid and 2 Lf of diphtheria toxoid)", "system": "cvx"}], "id": "cvx-161-s"}
+{"coded": true, "codes": [{"code": "35", "display": "tetanus toxoid, adsorbed", "system": "cvx"}], "id": "cvx-162-b"}
+{"coded": true, "codes": [{"code": "35", "display": "tetanus toxoid, adsorbed", "system": "cvx"}], "id": "cvx-162-s"}
+{"coded": true, "codes": [{"code": "22", "display": "DTP-Haemophilus influenzae type b conjugate vaccine", "system": "cvx"}], "id": "cvx-163-b"}
+{"coded": true, "codes": [{"code": "22", "display": "DTP-Haemophilus influenzae type b conjugate vaccine", "system": "cvx"}], "id": "cvx-163-s"}
+{"coded": true, "codes": [{"code": "19", "display": "Bacillus Calmette-Guerin vaccine", "system": "cvx"}], "id": "cvx-164-b"}
+{"coded": true, "codes": [{"code": "19", "display": "Bacillus Calmette-Guerin vaccine", "system": "cvx"}], "id": "cvx-164-s"}
+{"coded": true, "codes": [{"code": "222", "display": "Tick-borne encephalitis vaccine, unspecified", "system": "cvx"}], "id": "cvx-165-b"}
+{"coded": true, "codes": [{"code": "50", "display": "DTaP-Haemophilus influenzae type b conjugate vaccine", "system": "cvx"}], "id": "cvx-166-b"}
+{"coded": true, "codes": [{"code": "50", "display": "DTaP-Haemophilus influenzae type b conjugate vaccine", "system": "cvx"}], "id": "cvx-166-s"}
+{"coded": true, "codes": [{"code": "20", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine", "system": "cvx"}], "id": "cvx-167-b"}
+{"coded": true, "codes": [{"code": "20", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine", "system": "cvx"}], "id": "cvx-167-s"}
+{"coded": true, "codes": [{"code": "162", "display": "meningococcal B vaccine, fully recombinant", "system": "cvx"}], "id": "cvx-168-b"}
+{"coded": true, "codes": [{"code": "162", "display": "meningococcal B vaccine, fully recombinant", "system": "cvx"}], "id": "cvx-168-s"}
+{"coded": true, "codes": [{"code": "104", "display": "hepatitis A and hepatitis B vaccine", "system": "cvx"}], "id": "cvx-169-b"}
+{"coded": true, "codes": [{"code": "104", "display": "hepatitis A and hepatitis B vaccine", "system": "cvx"}], "id": "cvx-169-s"}
+{"coded": true, "codes": [{"code": "101", "display": "typhoid Vi capsular polysaccharide vaccine", "system": "cvx"}], "id": "cvx-170-b"}
+{"coded": true, "codes": [{"code": "101", "display": "typhoid Vi capsular polysaccharide vaccine", "system": "cvx"}], "id": "cvx-170-s"}
+{"coded": true, "codes": [{"code": "53", "display": "typhoid vaccine, parenteral, acetone-killed, dried (U.S. military)", "system": "cvx"}], "id": "cvx-171-b"}
+{"coded": true, "codes": [{"code": "53", "display": "typhoid vaccine, parenteral, acetone-killed, dried (U.S. military)", "system": "cvx"}], "id": "cvx-171-s"}
+{"coded": true, "codes": [{"code": "52", "display": "hepatitis A vaccine, adult dosage", "system": "cvx"}], "id": "cvx-172-b"}
+{"coded": true, "codes": [{"code": "52", "display": "hepatitis A vaccine, adult dosage", "system": "cvx"}], "id": "cvx-172-s"}
+{"coded": true, "codes": [{"code": "83", "display": "hepatitis A vaccine, pediatric/adolescent dosage, 2 dose schedule", "system": "cvx"}], "id": "cvx-173-b"}
+{"coded": true, "codes": [{"code": "83", "display": "hepatitis A vaccine, pediatric/adolescent dosage, 2 dose schedule", "system": "cvx"}], "id": "cvx-173-s"}
+{"coded": true, "codes": [{"code": "21", "display": "varicella virus vaccine", "system": "cvx"}], "id": "cvx-174-b"}
+{"coded": true, "codes": [{"code": "21", "display": "varicella virus vaccine", "system": "cvx"}], "id": "cvx-174-s"}
+{"coded": true, "codes": [{"code": "174", "display": "cholera, live attenuated", "system": "cvx"}], "id": "cvx-175-b"}
+{"coded": true, "codes": [{"code": "174", "display": "cholera, live attenuated", "system": "cvx"}], "id": "cvx-175-s"}
+{"coded": true, "codes": [{"code": "146", "display": "Diphtheria and Tetanus Toxoids and Acellular Pertussis Adsorbed, Inactivated Poliovirus, Haemophilus b Conjugate (Meningococcal Protein Conjugate), and Hepatitis B (Recombinant) Vaccine.", "system": "cvx"}], "id": "cvx-176-b"}
+{"coded": true, "codes": [{"code": "146", "display": "Diphtheria and Tetanus Toxoids and Acellular Pertussis Adsorbed, Inactivated Poliovirus, Haemophilus b Conjugate (Meningococcal Protein Conjugate), and Hepatitis B (Recombinant) Vaccine.", "system": "cvx"}], "id": "cvx-176-s"}
+{"coded": true, "codes": [{"code": "215", "display": "Pneumococcal conjugate vaccine 15-valent (PCV15), polysaccharide CRM197 conjugate, adjuvant, preservative free", "system": "cvx"}], "id": "cvx-177-b"}
+{"coded": true, "codes": [{"code": "215", "display": "Pneumococcal conjugate vaccine 15-valent (PCV15), polysaccharide CRM197 conjugate, adjuvant, preservative free", "system": "cvx"}], "id": "cvx-177-s"}
+{"coded": true, "codes": [{"code": "329", "display": "Chikungunya, virus-like particle (VLP), recombinant vaccine, 0.8 mL, preservative free", "system": "cvx"}], "id": "cvx-178-b"}
+{"coded": true, "codes": [{"code": "329", "display": "Chikungunya, virus-like particle (VLP), recombinant vaccine, 0.8 mL, preservative free", "system": "cvx"}], "id": "cvx-178-s"}
+{"coded": true, "codes": [{"code": "25", "display": "typhoid vaccine, live, oral", "system": "cvx"}], "id": "cvx-179-b"}
+{"coded": true, "codes": [{"code": "25", "display": "typhoid vaccine, live, oral", "system": "cvx"}], "id": "cvx-179-s"}
+{"coded": true, "codes": [{"code": "25", "display": "typhoid vaccine, live, oral", "system": "cvx"}], "id": "cvx-180-b"}
+{"coded": true, "codes": [{"code": "25", "display": "typhoid vaccine, live, oral", "system": "cvx"}], "id": "cvx-180-s"}
+{"coded": true, "codes": [{"code": "25", "display": "typhoid vaccine, live, oral", "system": "cvx"}], "id": "cvx-181-b"}
+{"coded": true, "codes": [{"code": "25", "display": "typhoid vaccine, live, oral", "system": "cvx"}], "id": "cvx-181-s"}
+{"coded": true, "codes": [{"code": "37", "display": "yellow fever vaccine live", "system": "cvx"}], "id": "cvx-182-b"}
+{"coded": true, "codes": [{"code": "37", "display": "yellow fever vaccine live", "system": "cvx"}], "id": "cvx-182-s"}
+{"coded": true, "codes": [{"code": "121", "display": "zoster vaccine, live", "system": "cvx"}], "id": "cvx-183-b"}
+{"coded": true, "codes": [{"code": "121", "display": "zoster vaccine, live", "system": "cvx"}], "id": "cvx-183-s"}
+{"coded": true, "codes": [{"code": "319", "display": "Anthrax vaccine, unspecified", "system": "cvx"}], "id": "cvx-lay-01-a"}
+{"coded": true, "codes": [{"code": "319", "display": "Anthrax vaccine, unspecified", "system": "cvx"}], "id": "cvx-lay-01-b"}
+{"coded": true, "codes": [{"code": "19", "display": "Bacillus Calmette-Guerin vaccine", "system": "cvx"}], "id": "cvx-lay-02-a"}
+{"coded": true, "codes": [{"code": "19", "display": "Bacillus Calmette-Guerin vaccine", "system": "cvx"}], "id": "cvx-lay-02-b"}
+{"coded": true, "codes": [{"code": "213", "display": "SARS-COV-2 (COVID-19) vaccine, UNSPECIFIED", "system": "cvx"}], "id": "cvx-lay-03-a"}
+{"coded": false, "codes": [], "id": "cvx-lay-03-b"}
+{"coded": true, "codes": [{"code": "330", "display": "Dengue fever, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-04-a"}
+{"coded": true, "codes": [{"code": "330", "display": "Dengue fever, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-04-b"}
+{"coded": true, "codes": [{"code": "107", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-05-a"}
+{"coded": true, "codes": [{"code": "107", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-05-b"}
+{"coded": true, "codes": [{"code": "214", "display": "Ebola, unspecified", "system": "cvx"}], "id": "cvx-lay-06-a"}
+{"coded": true, "codes": [{"code": "214", "display": "Ebola, unspecified", "system": "cvx"}], "id": "cvx-lay-06-b"}
+{"coded": true, "codes": [{"code": "88", "display": "influenza virus vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-07-a"}
+{"coded": true, "codes": [{"code": "88", "display": "influenza virus vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-07-b"}
+{"coded": true, "codes": [{"code": "17", "display": "Haemophilus influenzae type b vaccine, conjugate unspecified formulation", "system": "cvx"}], "id": "cvx-lay-08-a"}
+{"coded": true, "codes": [{"code": "17", "display": "Haemophilus influenzae type b vaccine, conjugate unspecified formulation", "system": "cvx"}], "id": "cvx-lay-08-b"}
+{"coded": true, "codes": [{"code": "137", "display": "HPV, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-09-a"}
+{"coded": true, "codes": [{"code": "137", "display": "HPV, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-09-b"}
+{"coded": true, "codes": [{"code": "85", "display": "hepatitis A vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-10-a"}
+{"coded": true, "codes": [{"code": "85", "display": "hepatitis A vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-10-b"}
+{"coded": true, "codes": [{"code": "45", "display": "hepatitis B vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-11-a"}
+{"coded": true, "codes": [{"code": "45", "display": "hepatitis B vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-11-b"}
+{"coded": true, "codes": [{"code": "129", "display": "Japanese Encephalitis vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-12-a"}
+{"coded": true, "codes": [{"code": "129", "display": "Japanese Encephalitis vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-12-b"}
+{"coded": true, "codes": [{"code": "108", "display": "meningococcal ACWY vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-13-a"}
+{"coded": true, "codes": [{"code": "108", "display": "meningococcal ACWY vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-13-b"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "cvx-lay-14-a"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "cvx-lay-14-b"}
+{"coded": true, "codes": [{"code": "164", "display": "meningococcal B, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-15-a"}
+{"coded": true, "codes": [{"code": "164", "display": "meningococcal B, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-15-b"}
+{"coded": true, "codes": [{"code": "89", "display": "poliovirus vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-16-a"}
+{"coded": true, "codes": [{"code": "89", "display": "poliovirus vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-16-b"}
+{"coded": true, "codes": [{"code": "152", "display": "Pneumococcal Conjugate, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-17-a"}
+{"coded": true, "codes": [{"code": "152", "display": "Pneumococcal Conjugate, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-17-b"}
+{"coded": true, "codes": [{"code": "90", "display": "rabies vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-18-a"}
+{"coded": true, "codes": [{"code": "90", "display": "rabies vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-18-b"}
+{"coded": true, "codes": [{"code": "122", "display": "rotavirus vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-19-a"}
+{"coded": true, "codes": [{"code": "122", "display": "rotavirus vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-19-b"}
+{"coded": true, "codes": [{"code": "314", "display": "Respiratory syncytial virus (RSV) vaccine, unspecified", "system": "cvx"}], "id": "cvx-lay-20-a"}
+{"coded": false, "codes": [], "id": "cvx-lay-20-b"}
+{"coded": true, "codes": [{"code": "115", "display": "tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine, adsorbed", "system": "cvx"}], "id": "cvx-lay-21-a"}
+{"coded": false, "codes": [], "id": "cvx-lay-21-b"}
+{"coded": true, "codes": [{"code": "91", "display": "typhoid vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-22-a"}
+{"coded": true, "codes": [{"code": "91", "display": "typhoid vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-22-b"}
+{"coded": true, "codes": [{"code": "139", "display": "Td(adult) unspecified formulation", "system": "cvx"}], "id": "cvx-lay-23-a"}
+{"coded": true, "codes": [{"code": "139", "display": "Td(adult) unspecified formulation", "system": "cvx"}], "id": "cvx-lay-23-b"}
+{"coded": true, "codes": [{"code": "222", "display": "Tick-borne encephalitis vaccine, unspecified", "system": "cvx"}], "id": "cvx-lay-24-a"}
+{"coded": true, "codes": [{"code": "222", "display": "Tick-borne encephalitis vaccine, unspecified", "system": "cvx"}], "id": "cvx-lay-24-b"}
+{"coded": true, "codes": [{"code": "21", "display": "varicella virus vaccine", "system": "cvx"}], "id": "cvx-lay-25-a"}
+{"coded": true, "codes": [{"code": "21", "display": "varicella virus vaccine", "system": "cvx"}], "id": "cvx-lay-25-b"}
+{"coded": true, "codes": [{"code": "184", "display": "Yellow fever vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-26-a"}
+{"coded": true, "codes": [{"code": "184", "display": "Yellow fever vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-26-b"}
+{"coded": true, "codes": [{"code": "188", "display": "zoster vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-27-a"}
+{"coded": true, "codes": [{"code": "188", "display": "zoster vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-27-b"}
+{"coded": true, "codes": [{"code": "26", "display": "cholera vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-28-a"}
+{"coded": true, "codes": [{"code": "26", "display": "cholera vaccine, unspecified formulation", "system": "cvx"}], "id": "cvx-lay-28-b"}

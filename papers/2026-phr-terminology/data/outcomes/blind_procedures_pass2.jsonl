@@ -1,0 +1,365 @@
+{"coded": true, "codes": [{"code": "80146002", "display": "Excision of appendix (procedure)", "system": "snomed"}], "id": "proc-001-c"}
+{"coded": false, "codes": [], "id": "proc-001-s"}
+{"coded": true, "codes": [{"code": "13091001", "display": "Dilation and curettage (procedure)", "system": "snomed"}], "id": "proc-002-c"}
+{"coded": false, "codes": [], "id": "proc-002-s"}
+{"coded": true, "codes": [{"code": "236886002", "display": "Hysterectomy (procedure)", "system": "snomed"}], "id": "proc-003-c"}
+{"coded": false, "codes": [], "id": "proc-003-s"}
+{"coded": false, "codes": [], "id": "proc-004-c"}
+{"coded": false, "codes": [], "id": "proc-004-s"}
+{"coded": true, "codes": [{"code": "307303006", "display": "Billroth I gastric antrectomy (procedure)", "system": "snomed"}], "id": "proc-005-c"}
+{"coded": false, "codes": [], "id": "proc-005-s"}
+{"coded": false, "codes": [], "id": "proc-006-c"}
+{"coded": true, "codes": [{"code": "233174007", "display": "Cardiac pacemaker procedure (procedure)", "system": "snomed"}], "id": "proc-007-c"}
+{"coded": true, "codes": [{"code": "307280005", "display": "Implantation of cardiac pacemaker (procedure)", "system": "snomed"}], "id": "proc-007-s"}
+{"coded": true, "codes": [{"code": "398740003", "display": "Colostomy (procedure)", "system": "snomed"}], "id": "proc-008-c"}
+{"coded": false, "codes": [], "id": "proc-008-s"}
+{"coded": true, "codes": [{"code": "54956002", "display": "Gastrostomy (procedure)", "system": "snomed"}], "id": "proc-009-c"}
+{"coded": false, "codes": [], "id": "proc-009-s"}
+{"coded": true, "codes": [{"code": "13619001", "display": "Thyroidectomy (procedure)", "system": "snomed"}], "id": "proc-010-c"}
+{"coded": true, "codes": [{"code": "26452005", "display": "Total gastrectomy (procedure)", "system": "snomed"}], "id": "proc-011-c"}
+{"coded": true, "codes": [{"code": "49209004", "display": "Subtotal gastrectomy (procedure)", "system": "snomed"}], "id": "proc-012-c"}
+{"coded": true, "codes": [{"code": "38102005", "display": "Cholecystectomy (procedure)", "system": "snomed"}], "id": "proc-013-c"}
+{"coded": false, "codes": [], "id": "proc-013-s"}
+{"coded": true, "codes": [{"code": "359571009", "display": "Right colectomy (procedure)", "system": "snomed"}], "id": "proc-014-c"}
+{"coded": true, "codes": [{"code": "23968004", "display": "Excision of colon (procedure)", "system": "snomed"}], "id": "proc-014-s"}
+{"coded": true, "codes": [{"code": "90199006", "display": "Transurethral prostatectomy (procedure)", "system": "snomed"}], "id": "proc-015-c"}
+{"coded": true, "codes": [{"code": "90199006", "display": "Transurethral prostatectomy (procedure)", "system": "snomed"}], "id": "proc-015-s"}
+{"coded": true, "codes": [{"code": "90470006", "display": "Prostatectomy (procedure)", "system": "snomed"}], "id": "proc-016-c"}
+{"coded": true, "codes": [{"code": "26294005", "display": "Radical prostatectomy (procedure)", "system": "snomed"}], "id": "proc-016-s"}
+{"coded": true, "codes": [{"code": "175905003", "display": "Total nephrectomy (procedure)", "system": "snomed"}], "id": "proc-017-c"}
+{"coded": true, "codes": [{"code": "77543007", "display": "Ligation of fallopian tube (procedure)", "system": "snomed"}], "id": "proc-018-c"}
+{"coded": false, "codes": [], "id": "proc-018-s"}
+{"coded": true, "codes": [{"code": "274480009", "display": "Cast removal (procedure)", "system": "snomed"}], "id": "proc-019-c"}
+{"coded": true, "codes": [{"code": "69031006", "display": "Excision of breast tissue (procedure)", "system": "snomed"}], "id": "proc-020-c"}
+{"coded": true, "codes": [{"code": "69031006", "display": "Excision of breast tissue (procedure)", "system": "snomed"}], "id": "proc-020-s"}
+{"coded": true, "codes": [{"code": "110473004", "display": "Cataract surgery (procedure)", "system": "snomed"}], "id": "proc-021-c"}
+{"coded": true, "codes": [{"code": "176837007", "display": "Intrauterine contraceptive device procedure (procedure)", "system": "snomed"}], "id": "proc-022-c"}
+{"coded": false, "codes": [], "id": "proc-022-s"}
+{"coded": true, "codes": [{"code": "25353009", "display": "Craniotomy (procedure)", "system": "snomed"}], "id": "proc-023-c"}
+{"coded": true, "codes": [{"code": "50465008", "display": "Hernia repair (procedure)", "system": "snomed"}], "id": "proc-024-c"}
+{"coded": false, "codes": [], "id": "proc-024-s"}
+{"coded": true, "codes": [{"code": "301784005", "display": "Ileostomy operation (procedure)", "system": "snomed"}], "id": "proc-025-c"}
+{"coded": true, "codes": [{"code": "33149006", "display": "Pancreatectomy (procedure)", "system": "snomed"}], "id": "proc-026-c"}
+{"coded": true, "codes": [{"code": "122548005", "display": "Biopsy of breast (procedure)", "system": "snomed"}], "id": "proc-027-c"}
+{"coded": true, "codes": [{"code": "122548005", "display": "Biopsy of breast (procedure)", "system": "snomed"}], "id": "proc-027-s"}
+{"coded": true, "codes": [{"code": "386671008", "display": "Abdominal cavity operation (procedure)", "system": "snomed"}], "id": "proc-028-c"}
+{"coded": true, "codes": [{"code": "697984004", "display": "Exteriorization of trachea (procedure)", "system": "snomed"}], "id": "proc-029-c"}
+{"coded": false, "codes": [], "id": "proc-029-s"}
+{"coded": true, "codes": [{"code": "392090004", "display": "Operation on breast (procedure)", "system": "snomed"}], "id": "proc-030-c"}
+{"coded": true, "codes": [{"code": "373385008", "display": "Surgical repair of head and neck structure (procedure)", "system": "snomed"}], "id": "proc-031-c"}
+{"coded": true, "codes": [{"code": "119746007", "display": "Lung excision (procedure)", "system": "snomed"}], "id": "proc-032-c"}
+{"coded": true, "codes": [{"code": "43450002", "display": "Total thymectomy (procedure)", "system": "snomed"}], "id": "proc-033-c"}
+{"coded": true, "codes": [{"code": "48114000", "display": "Operation on esophagus (procedure)", "system": "snomed"}], "id": "proc-034-c"}
+{"coded": false, "codes": [], "id": "proc-034-s"}
+{"coded": true, "codes": [{"code": "3041000", "display": "Repair of stomach (procedure)", "system": "snomed"}], "id": "proc-035-c"}
+{"coded": true, "codes": [{"code": "275230005", "display": "Repair of duodenum (procedure)", "system": "snomed"}], "id": "proc-036-c"}
+{"coded": true, "codes": [{"code": "82764005", "display": "Operation on duodenum (procedure)", "system": "snomed"}], "id": "proc-037-c"}
+{"coded": true, "codes": [{"code": "107936001", "display": "Operative procedure on small intestine (procedure)", "system": "snomed"}], "id": "proc-038-c"}
+{"coded": true, "codes": [{"code": "82874003", "display": "Operation on colon (procedure)", "system": "snomed"}], "id": "proc-039-c"}
+{"coded": true, "codes": [{"code": "107949006", "display": "Operative procedure on rectum AND/OR anus (procedure)", "system": "snomed"}], "id": "proc-040-c"}
+{"coded": true, "codes": [{"code": "274025005", "display": "Colonic polypectomy (procedure)", "system": "snomed"}], "id": "proc-041-c"}
+{"coded": true, "codes": [{"code": "4974007", "display": "Operation on liver (procedure)", "system": "snomed"}], "id": "proc-042-c"}
+{"coded": true, "codes": [{"code": "24496007", "display": "Hemorrhoidectomy (procedure)", "system": "snomed"}], "id": "proc-043-c"}
+{"coded": true, "codes": [{"code": "233444007", "display": "Portosystemic shunt operation (procedure)", "system": "snomed"}], "id": "proc-044-c"}
+{"coded": false, "codes": [], "id": "proc-045-c"}
+{"coded": true, "codes": [{"code": "42560003", "display": "Operation on biliary tract (procedure)", "system": "snomed"}], "id": "proc-046-c"}
+{"coded": true, "codes": [{"code": "29630005", "display": "Operation on pancreas (procedure)", "system": "snomed"}], "id": "proc-047-c"}
+{"coded": true, "codes": [{"code": "234319005", "display": "Splenectomy (procedure)", "system": "snomed"}], "id": "proc-048-c"}
+{"coded": true, "codes": [{"code": "396692006", "display": "Radical orchiectomy (procedure)", "system": "snomed"}], "id": "proc-049-c"}
+{"coded": true, "codes": [{"code": "118674002", "display": "Procedure on genitourinary system (procedure)", "system": "snomed"}], "id": "proc-050-c"}
+{"coded": true, "codes": [{"code": "83152002", "display": "Oophorectomy (procedure)", "system": "snomed"}], "id": "proc-051-c"}
+{"coded": false, "codes": [], "id": "proc-051-s"}
+{"coded": true, "codes": [{"code": "307279007", "display": "Prosthetic replacement of heart valve (procedure)", "system": "snomed"}], "id": "proc-052-c"}
+{"coded": false, "codes": [], "id": "proc-052-s"}
+{"coded": false, "codes": [], "id": "proc-053-c"}
+{"coded": true, "codes": [{"code": "232717009", "display": "Coronary artery bypass grafting (procedure)", "system": "snomed"}], "id": "proc-054-c"}
+{"coded": false, "codes": [], "id": "proc-054-s"}
+{"coded": true, "codes": [{"code": "64915003", "display": "Operation on heart (procedure)", "system": "snomed"}], "id": "proc-055-c"}
+{"coded": true, "codes": [{"code": "62858004", "display": "Operation on pericardium (procedure)", "system": "snomed"}], "id": "proc-056-c"}
+{"coded": false, "codes": [], "id": "proc-056-s"}
+{"coded": true, "codes": [{"code": "392242000", "display": "Repair of artery (procedure)", "system": "snomed"}], "id": "proc-057-c"}
+{"coded": true, "codes": [{"code": "57071006", "display": "Sympathectomy (procedure)", "system": "snomed"}], "id": "proc-058-c"}
+{"coded": true, "codes": [{"code": "274023003", "display": "Varicose vein operation (procedure)", "system": "snomed"}], "id": "proc-059-c"}
+{"coded": true, "codes": [{"code": "30904006", "display": "Vascular surgery procedure (procedure)", "system": "snomed"}], "id": "proc-060-c"}
+{"coded": true, "codes": [{"code": "52051006", "display": "Operative procedure on wrist and hand (procedure)", "system": "snomed"}], "id": "proc-061-c"}
+{"coded": true, "codes": [{"code": "31904001", "display": "Adrenalectomy (procedure)", "system": "snomed"}], "id": "proc-062-c"}
+{"coded": true, "codes": [{"code": "397117006", "display": "Amputation of lower limb (procedure)", "system": "snomed"}], "id": "proc-063-c"}
+{"coded": true, "codes": [{"code": "53304009", "display": "Parathyroidectomy (procedure)", "system": "snomed"}], "id": "proc-064-c"}
+{"coded": true, "codes": [{"code": "70536003", "display": "Transplant of kidney (procedure)", "system": "snomed"}], "id": "proc-065-c"}
+{"coded": true, "codes": [{"code": "251929001", "display": "Arteriovenous fistula operation (procedure)", "system": "snomed"}], "id": "proc-066-c"}
+{"coded": true, "codes": [{"code": "400136002", "display": "Amputation of upper limb (procedure)", "system": "snomed"}], "id": "proc-067-c"}
+{"coded": true, "codes": [{"code": "400136002", "display": "Amputation of upper limb (procedure)", "system": "snomed"}], "id": "proc-067-s"}
+{"coded": true, "codes": [{"code": "238181003", "display": "Procedure on spine (procedure)", "system": "snomed"}], "id": "proc-068-c"}
+{"coded": true, "codes": [{"code": "129152004", "display": "Procedure on back (procedure)", "system": "snomed"}], "id": "proc-068-s"}
+{"coded": true, "codes": [{"code": "118880008", "display": "Procedure on peripheral nerve (procedure)", "system": "snomed"}], "id": "proc-069-c"}
+{"coded": true, "codes": [{"code": "108300008", "display": "Nuclear medicine diagnostic procedure on nervous system (procedure)", "system": "snomed"}], "id": "proc-070-c"}
+{"coded": true, "codes": [{"code": "26452005", "display": "Total gastrectomy (procedure)", "system": "snomed"}], "id": "proc-071-c"}
+{"coded": true, "codes": [{"code": "53442002", "display": "Excision of stomach structure (procedure)", "system": "snomed"}], "id": "proc-071-s"}
+{"coded": true, "codes": [{"code": "53266006", "display": "Operation on diaphragm (procedure)", "system": "snomed"}], "id": "proc-072-c"}
+{"coded": true, "codes": [{"code": "386765006", "display": "Operation on mediastinum (procedure)", "system": "snomed"}], "id": "proc-073-c"}
+{"coded": true, "codes": [{"code": "18692006", "display": "Bypass gastroenterostomy (procedure)", "system": "snomed"}], "id": "proc-074-c"}
+{"coded": true, "codes": [{"code": "81569000", "display": "Selective vagotomy with pyloroplasty (procedure)", "system": "snomed"}], "id": "proc-075-c"}
+{"coded": true, "codes": [{"code": "81569000", "display": "Selective vagotomy with pyloroplasty (procedure)", "system": "snomed"}], "id": "proc-075-s"}
+{"coded": true, "codes": [{"code": "173788005", "display": "Pyloromyotomy (procedure)", "system": "snomed"}], "id": "proc-076-c"}
+{"coded": true, "codes": [{"code": "173887007", "display": "Duodenal ulcer operation (procedure)", "system": "snomed"}], "id": "proc-077-c"}
+{"coded": true, "codes": [{"code": "275230005", "display": "Repair of duodenum (procedure)", "system": "snomed"}], "id": "proc-078-c"}
+{"coded": true, "codes": [{"code": "232990001", "display": "Ligation of superior vena cava (procedure)", "system": "snomed"}], "id": "proc-079-c"}
+{"coded": false, "codes": [], "id": "proc-080-c"}
+{"coded": false, "codes": [], "id": "proc-080-s"}
+{"coded": true, "codes": [{"code": "234647001", "display": "Repair of cleft lip (procedure)", "system": "snomed"}], "id": "proc-081-c"}
+{"coded": true, "codes": [{"code": "273987005", "display": "Nerve operation (procedure)", "system": "snomed"}], "id": "proc-082-c"}
+{"coded": true, "codes": [{"code": "171841007", "display": "Endoscopic carpal tunnel release (procedure)", "system": "snomed"}], "id": "proc-082-s"}
+{"coded": false, "codes": [], "id": "proc-083-c"}
+{"coded": true, "codes": [{"code": "363187007", "display": "Limb operation (procedure)", "system": "snomed"}], "id": "proc-084-c"}
+{"coded": false, "codes": [], "id": "proc-085-c"}
+{"coded": true, "codes": [{"code": "273987005", "display": "Nerve operation (procedure)", "system": "snomed"}], "id": "proc-086-c"}
+{"coded": true, "codes": [{"code": "173422009", "display": "Tonsillectomy (procedure)", "system": "snomed"}], "id": "proc-087-c"}
+{"coded": true, "codes": [{"code": "129252005", "display": "Suprapubic cystostomy (procedure)", "system": "snomed"}], "id": "proc-088-c"}
+{"coded": true, "codes": [{"code": "301784005", "display": "Ileostomy operation (procedure)", "system": "snomed"}], "id": "proc-089-c"}
+{"coded": true, "codes": [{"code": "91602002", "display": "Thoracentesis (procedure)", "system": "snomed"}], "id": "proc-090-c"}
+{"coded": false, "codes": [], "id": "proc-090-s"}
+{"coded": false, "codes": [], "id": "proc-091-c"}
+{"coded": false, "codes": [], "id": "proc-091-s"}
+{"coded": true, "codes": [{"code": "34289000", "display": "Operation on vertebra (procedure)", "system": "snomed"}], "id": "proc-092-c"}
+{"coded": true, "codes": [{"code": "81733005", "display": "Dental surgical procedure (procedure)", "system": "snomed"}], "id": "proc-093-c"}
+{"coded": true, "codes": [{"code": "175942005", "display": "Simple nephrolithotomy (procedure)", "system": "snomed"}], "id": "proc-094-c"}
+{"coded": true, "codes": [{"code": "22523008", "display": "Vasectomy (procedure)", "system": "snomed"}], "id": "proc-095-c"}
+{"coded": true, "codes": [{"code": "11466000", "display": "Cesarean section (procedure)", "system": "snomed"}], "id": "proc-096-c"}
+{"coded": true, "codes": [{"code": "11466000", "display": "Cesarean section (procedure)", "system": "snomed"}], "id": "proc-096-s"}
+{"coded": true, "codes": [{"code": "51346007", "display": "Ileectomy (procedure)", "system": "snomed"}], "id": "proc-097-c"}
+{"coded": true, "codes": [{"code": "72310004", "display": "Circumcision (procedure)", "system": "snomed"}], "id": "proc-098-c"}
+{"coded": false, "codes": [], "id": "proc-099-c"}
+{"coded": true, "codes": [{"code": "176108005", "display": "Simple cystectomy (procedure)", "system": "snomed"}], "id": "proc-100-c"}
+{"coded": true, "codes": [{"code": "108034003", "display": "Urinary bladder excision (procedure)", "system": "snomed"}], "id": "proc-100-s"}
+{"coded": true, "codes": [{"code": "118442004", "display": "Drainage of abscess (procedure)", "system": "snomed"}], "id": "proc-101-c"}
+{"coded": true, "codes": [{"code": "386621005", "display": "Operation on gastrointestinal tract (procedure)", "system": "snomed"}], "id": "proc-102-c"}
+{"coded": false, "codes": [], "id": "proc-102-s"}
+{"coded": true, "codes": [{"code": "80983001", "display": "Bone graft (procedure)", "system": "snomed"}], "id": "proc-103-c"}
+{"coded": true, "codes": [{"code": "57168000", "display": "Operation on bone (procedure)", "system": "snomed"}], "id": "proc-104-c"}
+{"coded": false, "codes": [], "id": "proc-105-c"}
+{"coded": true, "codes": [{"code": "302325008", "display": "Procedure on brain ventricular shunt (procedure)", "system": "snomed"}], "id": "proc-105-s"}
+{"coded": true, "codes": [{"code": "386718000", "display": "Endoscopic retrograde cholangiopancreatography (procedure)", "system": "snomed"}], "id": "proc-106-c"}
+{"coded": true, "codes": [{"code": "174651007", "display": "Endoscopic retrograde pancreatography (procedure)", "system": "snomed"}], "id": "proc-106-s"}
+{"coded": false, "codes": [], "id": "proc-107-c"}
+{"coded": false, "codes": [], "id": "proc-107-s"}
+{"coded": true, "codes": [{"code": "784396007", "display": "Graft of skin to skin (procedure)", "system": "snomed"}], "id": "proc-108-c"}
+{"coded": false, "codes": [], "id": "proc-108-s"}
+{"coded": false, "codes": [], "id": "proc-109-c"}
+{"coded": true, "codes": [{"code": "119954001", "display": "Adenoid excision (procedure)", "system": "snomed"}], "id": "proc-110-c"}
+{"coded": true, "codes": [{"code": "79537002", "display": "Operation on endocrine system (procedure)", "system": "snomed"}], "id": "proc-111-c"}
+{"coded": true, "codes": [{"code": "60463004", "display": "Salpingostomy (procedure)", "system": "snomed"}], "id": "proc-112-c"}
+{"coded": true, "codes": [{"code": "39250009", "display": "Enucleation (procedure)", "system": "snomed"}], "id": "proc-113-c"}
+{"coded": false, "codes": [], "id": "proc-113-s"}
+{"coded": true, "codes": [{"code": "72791001", "display": "Laryngectomy (procedure)", "system": "snomed"}], "id": "proc-114-c"}
+{"coded": true, "codes": [{"code": "79733001", "display": "Amputation above-knee (procedure)", "system": "snomed"}], "id": "proc-115-c"}
+{"coded": false, "codes": [], "id": "proc-115-s"}
+{"coded": true, "codes": [{"code": "79733001", "display": "Amputation above-knee (procedure)", "system": "snomed"}], "id": "proc-116-c"}
+{"coded": false, "codes": [], "id": "proc-116-s"}
+{"coded": true, "codes": [{"code": "76956004", "display": "Amputation of finger, except thumb (procedure)", "system": "snomed"}], "id": "proc-117-c"}
+{"coded": true, "codes": [{"code": "76956004", "display": "Amputation of finger, except thumb (procedure)", "system": "snomed"}], "id": "proc-117-s"}
+{"coded": true, "codes": [{"code": "866234000", "display": "Mammography of breast implant (procedure)", "system": "snomed"}], "id": "proc-118-c"}
+{"coded": true, "codes": [{"code": "766749008", "display": "Insertion of silicone breast implant into right breast (procedure)", "system": "snomed"}], "id": "proc-118-s"}
+{"coded": true, "codes": [{"code": "116015001", "display": "Placement of gastrostomy tube (procedure)", "system": "snomed"}], "id": "proc-119-c"}
+{"coded": false, "codes": [], "id": "proc-119-s"}
+{"coded": true, "codes": [{"code": "47411002", "display": "Implantation of penile prosthesis (procedure)", "system": "snomed"}], "id": "proc-120-c"}
+{"coded": true, "codes": [{"code": "47411002", "display": "Implantation of penile prosthesis (procedure)", "system": "snomed"}], "id": "proc-120-s"}
+{"coded": true, "codes": [{"code": "90131007", "display": "Arthrocentesis (procedure)", "system": "snomed"}], "id": "proc-121-c"}
+{"coded": true, "codes": [{"code": "274426001", "display": "Therapeutic aspiration - joint (procedure)", "system": "snomed"}], "id": "proc-121-s"}
+{"coded": false, "codes": [], "id": "proc-122-c"}
+{"coded": false, "codes": [], "id": "proc-122-s"}
+{"coded": true, "codes": [{"code": "34536000", "display": "Amniocentesis (procedure)", "system": "snomed"}], "id": "proc-123-c"}
+{"coded": true, "codes": [{"code": "11101003", "display": "Percutaneous transluminal coronary angioplasty (procedure)", "system": "snomed"}], "id": "proc-124-c"}
+{"coded": false, "codes": [], "id": "proc-124-s"}
+{"coded": true, "codes": [{"code": "260647003", "display": "Total laminectomy (procedure)", "system": "snomed"}], "id": "proc-125-c"}
+{"coded": true, "codes": [{"code": "129152004", "display": "Procedure on back (procedure)", "system": "snomed"}], "id": "proc-125-s"}
+{"coded": true, "codes": [{"code": "713522003", "display": "Total hip resurfacing arthroplasty (procedure)", "system": "snomed"}], "id": "proc-126-c"}
+{"coded": true, "codes": [{"code": "713686009", "display": "Partial hip replacement with bipolar prosthesis (procedure)", "system": "snomed"}], "id": "proc-126-s"}
+{"coded": true, "codes": [{"code": "19063003", "display": "Arthroplasty of knee (procedure)", "system": "snomed"}], "id": "proc-127-c"}
+{"coded": false, "codes": [], "id": "proc-127-s"}
+{"coded": true, "codes": [{"code": "133863002", "display": "Open reduction with internal fixation (procedure)", "system": "snomed"}], "id": "proc-128-c"}
+{"coded": false, "codes": [], "id": "proc-128-s"}
+{"coded": true, "codes": [{"code": "55162003", "display": "Tooth extraction (procedure)", "system": "snomed"}], "id": "proc-129-c"}
+{"coded": false, "codes": [], "id": "proc-130-c"}
+{"coded": true, "codes": [{"code": "74422001", "display": "Fasciectomy (procedure)", "system": "snomed"}], "id": "proc-131-c"}
+{"coded": true, "codes": [{"code": "178669008", "display": "Laser discectomy (procedure)", "system": "snomed"}], "id": "proc-132-c"}
+{"coded": true, "codes": [{"code": "129152004", "display": "Procedure on back (procedure)", "system": "snomed"}], "id": "proc-132-s"}
+{"coded": true, "codes": [{"code": "86481000", "display": "Laparotomy (procedure)", "system": "snomed"}], "id": "proc-133-c"}
+{"coded": true, "codes": [{"code": "74770008", "display": "Exploratory laparotomy (procedure)", "system": "snomed"}], "id": "proc-133-s"}
+{"coded": true, "codes": [{"code": "26212005", "display": "Replacement of aortic valve (procedure)", "system": "snomed"}], "id": "proc-134-c"}
+{"coded": false, "codes": [], "id": "proc-134-s"}
+{"coded": true, "codes": [{"code": "53059001", "display": "Replacement of mitral valve (procedure)", "system": "snomed"}], "id": "proc-135-c"}
+{"coded": false, "codes": [], "id": "proc-135-s"}
+{"coded": true, "codes": [{"code": "288014001", "display": "Bladder sphincteroplasty (procedure)", "system": "snomed"}], "id": "proc-136-c"}
+{"coded": true, "codes": [{"code": "288014001", "display": "Bladder sphincteroplasty (procedure)", "system": "snomed"}], "id": "proc-136-s"}
+{"coded": true, "codes": [{"code": "73632009", "display": "Laparoscopy (procedure)", "system": "snomed"}], "id": "proc-137-c"}
+{"coded": true, "codes": [{"code": "450352001", "display": "Insertion of tube into jejunum (procedure)", "system": "snomed"}], "id": "proc-138-c"}
+{"coded": false, "codes": [], "id": "proc-138-s"}
+{"coded": false, "codes": [], "id": "proc-139-c"}
+{"coded": false, "codes": [], "id": "proc-139-s"}
+{"coded": true, "codes": [{"code": "171757002", "display": "Creation of lumboperitoneal shunt (procedure)", "system": "snomed"}], "id": "proc-140-c"}
+{"coded": false, "codes": [], "id": "proc-140-s"}
+{"coded": true, "codes": [{"code": "45595009", "display": "Laparoscopic cholecystectomy (procedure)", "system": "snomed"}], "id": "proc-141-c"}
+{"coded": false, "codes": [], "id": "proc-141-s"}
+{"coded": true, "codes": [{"code": "66951008", "display": "Carotid endarterectomy (procedure)", "system": "snomed"}], "id": "proc-142-c"}
+{"coded": false, "codes": [], "id": "proc-142-s"}
+{"coded": true, "codes": [{"code": "359887003", "display": "Nissen fundoplication (procedure)", "system": "snomed"}], "id": "proc-143-c"}
+{"coded": false, "codes": [], "id": "proc-143-s"}
+{"coded": true, "codes": [{"code": "107938000", "display": "Small intestine excision (procedure)", "system": "snomed"}], "id": "proc-144-c"}
+{"coded": false, "codes": [], "id": "proc-145-c"}
+{"coded": true, "codes": [{"code": "405525004", "display": "Repair of aneurysm of abdominal aorta (procedure)", "system": "snomed"}], "id": "proc-145-s"}
+{"coded": true, "codes": [{"code": "18027006", "display": "Transplantation of liver (procedure)", "system": "snomed"}], "id": "proc-146-c"}
+{"coded": true, "codes": [{"code": "2598006", "display": "Open heart surgery (procedure)", "system": "snomed"}], "id": "proc-147-c"}
+{"coded": true, "codes": [{"code": "32413006", "display": "Transplantation of heart (procedure)", "system": "snomed"}], "id": "proc-148-c"}
+{"coded": true, "codes": [{"code": "49942007", "display": "Take-down of esophagostomy (procedure)", "system": "snomed"}], "id": "proc-149-c"}
+{"coded": true, "codes": [{"code": "174140006", "display": "Dilation of colostomy stoma (procedure)", "system": "snomed"}], "id": "proc-149-s"}
+{"coded": true, "codes": [{"code": "281951001", "display": "Removal of external fixation (procedure)", "system": "snomed"}], "id": "proc-150-c"}
+{"coded": true, "codes": [{"code": "302617002", "display": "Application of external fixator system (procedure)", "system": "snomed"}], "id": "proc-150-s"}
+{"coded": true, "codes": [{"code": "699347000", "display": "Mechanical heart valve replacement (procedure)", "system": "snomed"}], "id": "proc-151-c"}
+{"coded": true, "codes": [{"code": "47432005", "display": "Implantation of heart valve prosthesis or synthetic device (procedure)", "system": "snomed"}], "id": "proc-151-s"}
+{"coded": true, "codes": [{"code": "51302004", "display": "Turbinectomy (procedure)", "system": "snomed"}], "id": "proc-152-c"}
+{"coded": true, "codes": [{"code": "372246008", "display": "Intracranial procedure (procedure)", "system": "snomed"}], "id": "proc-153-c"}
+{"coded": true, "codes": [{"code": "44426009", "display": "Ophthalmic service or procedure (procedure)", "system": "snomed"}], "id": "proc-154-c"}
+{"coded": false, "codes": [], "id": "proc-155-c"}
+{"coded": true, "codes": [{"code": "404628003", "display": "Intracapsular cataract extraction (procedure)", "system": "snomed"}], "id": "proc-156-c"}
+{"coded": false, "codes": [], "id": "proc-156-s"}
+{"coded": true, "codes": [{"code": "443030008", "display": "Insertion of percutaneous gastrojejunostomy tube using radiologic guidance (procedure)", "system": "snomed"}], "id": "proc-157-c"}
+{"coded": false, "codes": [], "id": "proc-157-s"}
+{"coded": true, "codes": [{"code": "66775000", "display": "Injection of therapeutic substance into joint (procedure)", "system": "snomed"}], "id": "proc-158-c"}
+{"coded": true, "codes": [{"code": "180030006", "display": "Amputation of the foot (procedure)", "system": "snomed"}], "id": "proc-159-c"}
+{"coded": true, "codes": [{"code": "180030006", "display": "Amputation of the foot (procedure)", "system": "snomed"}], "id": "proc-159-s"}
+{"coded": true, "codes": [{"code": "397028007", "display": "Thrombectomy of vein (procedure)", "system": "snomed"}], "id": "proc-160-c"}
+{"coded": true, "codes": [{"code": "287367008", "display": "Removal of vessel clot (procedure)", "system": "snomed"}], "id": "proc-160-s"}
+{"coded": true, "codes": [{"code": "90854001", "display": "Revision of filtering bleb (procedure)", "system": "snomed"}], "id": "proc-161-c"}
+{"coded": false, "codes": [], "id": "proc-162-c"}
+{"coded": false, "codes": [], "id": "proc-162-s"}
+{"coded": true, "codes": [{"code": "275978004", "display": "Screening for malignant neoplasm of colon (procedure)", "system": "snomed"}], "id": "proc-163-c"}
+{"coded": true, "codes": [{"code": "442395000", "display": "Implantation of artificial sphincter (procedure)", "system": "snomed"}], "id": "proc-164-c"}
+{"coded": false, "codes": [], "id": "proc-164-s"}
+{"coded": true, "codes": [{"code": "418024000", "display": "Mohs surgery (procedure)", "system": "snomed"}], "id": "proc-165-c"}
+{"coded": false, "codes": [], "id": "proc-166-c"}
+{"coded": true, "codes": [{"code": "430715008", "display": "Bariatric operative procedure (procedure)", "system": "snomed"}], "id": "proc-166-s"}
+{"coded": false, "codes": [], "id": "proc-167-c"}
+{"coded": false, "codes": [], "id": "proc-167-s"}
+{"coded": true, "codes": [{"code": "182561004", "display": "Immobilization of wound (procedure)", "system": "snomed"}], "id": "proc-168-c"}
+{"coded": true, "codes": [{"code": "182641004", "display": "Injection of carpal tunnel (procedure)", "system": "snomed"}], "id": "proc-169-c"}
+{"coded": false, "codes": [], "id": "proc-170-c"}
+{"coded": true, "codes": [{"code": "86273004", "display": "Biopsy (procedure)", "system": "snomed"}], "id": "proc-171-c"}
+{"coded": false, "codes": [], "id": "proc-172-c"}
+{"coded": true, "codes": [{"code": "265636007", "display": "Cerclage of cervix (procedure)", "system": "snomed"}], "id": "proc-173-c"}
+{"coded": true, "codes": [{"code": "56306000", "display": "Cosmetic surgery (procedure)", "system": "snomed"}], "id": "proc-174-c"}
+{"coded": true, "codes": [{"code": "195565004", "display": "Dilation of esophagus (procedure)", "system": "snomed"}], "id": "proc-175-c"}
+{"coded": true, "codes": [{"code": "88039007", "display": "Transplant of lung (procedure)", "system": "snomed"}], "id": "proc-176-c"}
+{"coded": true, "codes": [{"code": "74770008", "display": "Exploratory laparotomy (procedure)", "system": "snomed"}], "id": "proc-177-c"}
+{"coded": true, "codes": [{"code": "234336002", "display": "Hemopoietic stem cell transplant (procedure)", "system": "snomed"}], "id": "proc-178-c"}
+{"coded": true, "codes": [{"code": "44218004", "display": "Implantation of cochlear electrode (procedure)", "system": "snomed"}], "id": "proc-179-c"}
+{"coded": true, "codes": [{"code": "284181007", "display": "Incision and drainage of abscess (procedure)", "system": "snomed"}], "id": "proc-180-c"}
+{"coded": true, "codes": [{"code": "80402001", "display": "Insertion of implantable venous access port (procedure)", "system": "snomed"}], "id": "proc-181-c"}
+{"coded": false, "codes": [], "id": "proc-182-c"}
+{"coded": true, "codes": [{"code": "428817001", "display": "Insertion of stent into ureter (procedure)", "system": "snomed"}], "id": "proc-183-c"}
+{"coded": true, "codes": [{"code": "399867007", "display": "Laser photocoagulation to retina (procedure)", "system": "snomed"}], "id": "proc-184-c"}
+{"coded": true, "codes": [{"code": "133864008", "display": "Lithotripsy (procedure)", "system": "snomed"}], "id": "proc-185-c"}
+{"coded": true, "codes": [{"code": "17081006", "display": "Mammoplasty revision (procedure)", "system": "snomed"}], "id": "proc-186-c"}
+{"coded": true, "codes": [{"code": "50445001", "display": "Mastoidectomy (procedure)", "system": "snomed"}], "id": "proc-187-c"}
+{"coded": false, "codes": [], "id": "proc-188-c"}
+{"coded": true, "codes": [{"code": "5781000", "display": "Operation on nasal septum (procedure)", "system": "snomed"}], "id": "proc-189-c"}
+{"coded": true, "codes": [{"code": "26294005", "display": "Radical prostatectomy (procedure)", "system": "snomed"}], "id": "proc-190-c"}
+{"coded": true, "codes": [{"code": "122465003", "display": "Reconstruction procedure (procedure)", "system": "snomed"}], "id": "proc-191-c"}
+{"coded": true, "codes": [{"code": "59214008", "display": "Reduction mammoplasty (procedure)", "system": "snomed"}], "id": "proc-192-c"}
+{"coded": true, "codes": [{"code": "237421005", "display": "Biesenberger bilateral reduction mammoplasty (procedure)", "system": "snomed"}], "id": "proc-193-c"}
+{"coded": true, "codes": [{"code": "44946007", "display": "Repair of umbilical hernia (procedure)", "system": "snomed"}], "id": "proc-194-c"}
+{"coded": true, "codes": [{"code": "233456008", "display": "Stripping of vein (procedure)", "system": "snomed"}], "id": "proc-195-c"}
+{"coded": false, "codes": [], "id": "proc-196-c"}
+{"coded": true, "codes": [{"code": "67097003", "display": "Partial splenectomy (procedure)", "system": "snomed"}], "id": "proc-197-c"}
+{"coded": true, "codes": [{"code": "233445008", "display": "Transjugular intrahepatic portosystemic shunt (procedure)", "system": "snomed"}], "id": "proc-198-c"}
+{"coded": true, "codes": [{"code": "62438007", "display": "Transplantation of pancreas (procedure)", "system": "snomed"}], "id": "proc-199-c"}
+{"coded": true, "codes": [{"code": "56283009", "display": "Transplantation of small intestine (procedure)", "system": "snomed"}], "id": "proc-200-c"}
+{"coded": true, "codes": [{"code": "47020004", "display": "Ventriculoperitoneal shunt (procedure)", "system": "snomed"}], "id": "proc-201-c"}
+{"coded": true, "codes": [{"code": "302325008", "display": "Procedure on brain ventricular shunt (procedure)", "system": "snomed"}], "id": "proc-201-s"}
+{"coded": true, "codes": [{"code": "400053006", "display": "Amputation of limb (procedure)", "system": "snomed"}], "id": "proc-202-c"}
+{"coded": true, "codes": [{"code": "233370007", "display": "Aortic aneurysm repair (procedure)", "system": "snomed"}], "id": "proc-203-c"}
+{"coded": true, "codes": [{"code": "118855008", "display": "Procedure on bladder (procedure)", "system": "snomed"}], "id": "proc-204-c"}
+{"coded": false, "codes": [], "id": "proc-205-c"}
+{"coded": false, "codes": [], "id": "proc-206-c"}
+{"coded": true, "codes": [{"code": "171841007", "display": "Endoscopic carpal tunnel release (procedure)", "system": "snomed"}], "id": "proc-207-c"}
+{"coded": true, "codes": [{"code": "41339005", "display": "Coronary angioplasty (procedure)", "system": "snomed"}], "id": "proc-208-c"}
+{"coded": true, "codes": [{"code": "373385008", "display": "Surgical repair of head and neck structure (procedure)", "system": "snomed"}], "id": "proc-209-c"}
+{"coded": true, "codes": [{"code": "395218007", "display": "Implantation of internal cardiac defibrillator (procedure)", "system": "snomed"}], "id": "proc-210-c"}
+{"coded": true, "codes": [{"code": "307280005", "display": "Implantation of cardiac pacemaker (procedure)", "system": "snomed"}], "id": "proc-211-c"}
+{"coded": true, "codes": [{"code": "52734007", "display": "Total replacement of hip (procedure)", "system": "snomed"}], "id": "proc-212-c"}
+{"coded": false, "codes": [], "id": "proc-213-c"}
+{"coded": true, "codes": [{"code": "609588000", "display": "Total knee replacement (procedure)", "system": "snomed"}], "id": "proc-214-c"}
+{"coded": false, "codes": [], "id": "proc-215-c"}
+{"coded": true, "codes": [{"code": "88039007", "display": "Transplant of lung (procedure)", "system": "snomed"}], "id": "proc-216-c"}
+{"coded": false, "codes": [], "id": "proc-217-c"}
+{"coded": true, "codes": [{"code": "234784009", "display": "Insertion or fixation of tooth restoration (procedure)", "system": "snomed"}], "id": "proc-218-c"}
+{"coded": false, "codes": [], "id": "proc-219-c"}
+{"coded": false, "codes": [], "id": "proc-220-c"}
+{"coded": false, "codes": [], "id": "proc-221-c"}
+{"coded": false, "codes": [], "id": "proc-222-c"}
+{"coded": true, "codes": [{"code": "77969008", "display": "Reconstructive repair of pectus excavatum (procedure)", "system": "snomed"}], "id": "proc-223-c"}
+{"coded": true, "codes": [{"code": "392031002", "display": "Endarterectomy (procedure)", "system": "snomed"}], "id": "proc-224-c"}
+{"coded": false, "codes": [], "id": "proc-225-c"}
+{"coded": true, "codes": [{"code": "35631009", "display": "Laser surgery (procedure)", "system": "snomed"}], "id": "proc-226-c"}
+{"coded": true, "codes": [{"code": "41453009", "display": "Strabismus surgery (procedure)", "system": "snomed"}], "id": "proc-227-c"}
+{"coded": false, "codes": [], "id": "proc-228-c"}
+{"coded": true, "codes": [{"code": "234647001", "display": "Repair of cleft lip (procedure)", "system": "snomed"}], "id": "proc-229-c"}
+{"coded": false, "codes": [], "id": "proc-230-c"}
+{"coded": false, "codes": [], "id": "proc-231-c"}
+{"coded": false, "codes": [], "id": "proc-232-c"}
+{"coded": false, "codes": [], "id": "proc-233-c"}
+{"coded": true, "codes": [{"code": "89305009", "display": "Abdominal paracentesis (procedure)", "system": "snomed"}], "id": "proc-234-c"}
+{"coded": true, "codes": [{"code": "234326005", "display": "Bone marrow sampling (procedure)", "system": "snomed"}], "id": "proc-235-c"}
+{"coded": true, "codes": [{"code": "112697007", "display": "Operation on musculoskeletal system (procedure)", "system": "snomed"}], "id": "proc-236-c"}
+{"coded": true, "codes": [{"code": "608849003", "display": "Surgical procedure on eye proper using laser (procedure)", "system": "snomed"}], "id": "proc-237-c"}
+{"coded": false, "codes": [], "id": "proc-238-c"}
+{"coded": false, "codes": [], "id": "proc-239-c"}
+{"coded": true, "codes": [{"code": "387713003", "display": "Surgical procedure (procedure)", "system": "snomed"}], "id": "proc-240-c"}
+{"coded": false, "codes": [], "id": "proc-241-c"}
+{"coded": true, "codes": [{"code": "309721001", "display": "Laser removal of hair (procedure)", "system": "snomed"}], "id": "proc-242-c"}
+{"coded": true, "codes": [{"code": "443187002", "display": "Removal of tattoo of skin (procedure)", "system": "snomed"}], "id": "proc-243-c"}
+{"coded": false, "codes": [], "id": "proc-244-c"}
+{"coded": true, "codes": [{"code": "45495006", "display": "Incision of lip (procedure)", "system": "snomed"}], "id": "proc-245-c"}
+{"coded": true, "codes": [{"code": "50843001", "display": "Fixation of pendulous breast (procedure)", "system": "snomed"}], "id": "proc-246-c"}
+{"coded": true, "codes": [{"code": "13846009", "display": "Augmentation of buttock (procedure)", "system": "snomed"}], "id": "proc-247-c"}
+{"coded": true, "codes": [{"code": "37158000", "display": "Reduction of buttocks (procedure)", "system": "snomed"}], "id": "proc-248-c"}
+{"coded": false, "codes": [], "id": "proc-249-c"}
+{"coded": true, "codes": [{"code": "177246004", "display": "Browlift (procedure)", "system": "snomed"}], "id": "proc-250-c"}
+{"coded": true, "codes": [{"code": "234900007", "display": "Cheek operation (procedure)", "system": "snomed"}], "id": "proc-251-c"}
+{"coded": false, "codes": [], "id": "proc-252-c"}
+{"coded": false, "codes": [], "id": "proc-253-c"}
+{"coded": true, "codes": [{"code": "429241001", "display": "Injection of collagen (procedure)", "system": "snomed"}], "id": "proc-254-c"}
+{"coded": false, "codes": [], "id": "proc-255-c"}
+{"coded": false, "codes": [], "id": "proc-256-c"}
+{"coded": true, "codes": [{"code": "103725003", "display": "Laser resurfacing of skin (procedure)", "system": "snomed"}], "id": "proc-257-c"}
+{"coded": true, "codes": [{"code": "2580007", "display": "Transplant of hair follicles to scalp (procedure)", "system": "snomed"}], "id": "proc-258-c"}
+{"coded": true, "codes": [{"code": "116241004", "display": "Pancreaticoduodenectomy (procedure)", "system": "snomed"}], "id": "proc-259-c"}
+{"coded": true, "codes": [{"code": "699120002", "display": "Arthroscopic repair of rotator cuff (procedure)", "system": "snomed"}], "id": "proc-260-c"}
+{"coded": true, "codes": [{"code": "392021009", "display": "Lumpectomy of breast (procedure)", "system": "snomed"}], "id": "proc-261-c"}
+{"coded": false, "codes": [], "id": "proc-262-c"}
+{"coded": false, "codes": [], "id": "proc-263-c"}
+{"coded": true, "codes": [{"code": "233139006", "display": "Norwood type operation (procedure)", "system": "snomed"}], "id": "proc-264-c"}
+{"coded": true, "codes": [{"code": "233227005", "display": "Modified Blalock-Taussig shunt (procedure)", "system": "snomed"}], "id": "proc-265-c"}
+{"coded": false, "codes": [], "id": "proc-266-c"}
+{"coded": true, "codes": [{"code": "57168000", "display": "Operation on bone (procedure)", "system": "snomed"}], "id": "proc-266-s"}
+{"coded": true, "codes": [{"code": "239283000", "display": "Fixation of fracture using screws (procedure)", "system": "snomed"}], "id": "proc-267-c"}
+{"coded": true, "codes": [{"code": "57168000", "display": "Operation on bone (procedure)", "system": "snomed"}], "id": "proc-267-s"}
+{"coded": true, "codes": [{"code": "230897007", "display": "Intracranial aneurysm operation (procedure)", "system": "snomed"}], "id": "proc-268-c"}
+{"coded": false, "codes": [], "id": "proc-269-c"}
+{"coded": false, "codes": [], "id": "proc-270-c"}
+{"coded": true, "codes": [{"code": "70586009", "display": "Operation on brain (procedure)", "system": "snomed"}], "id": "proc-270-s"}
+{"coded": true, "codes": [{"code": "230898002", "display": "Clipping of intracranial aneurysm (procedure)", "system": "snomed"}], "id": "proc-271-c"}
+{"coded": false, "codes": [], "id": "proc-272-c"}
+{"coded": true, "codes": [{"code": "70586009", "display": "Operation on brain (procedure)", "system": "snomed"}], "id": "proc-272-s"}
+{"coded": true, "codes": [{"code": "34068001", "display": "Heart valve replacement (procedure)", "system": "snomed"}], "id": "proc-273-c"}
+{"coded": true, "codes": [{"code": "34068001", "display": "Heart valve replacement (procedure)", "system": "snomed"}], "id": "proc-273-s"}
+{"coded": false, "codes": [], "id": "proc-274-c"}
+{"coded": true, "codes": [{"code": "265056007", "display": "Vaginal hysterectomy (procedure)", "system": "snomed"}], "id": "proc-275-c"}
+{"coded": true, "codes": [{"code": "116143008", "display": "Total abdominal hysterectomy (procedure)", "system": "snomed"}], "id": "proc-276-c"}
+{"coded": true, "codes": [{"code": "10516001", "display": "Postpartum ligation of fallopian tubes (procedure)", "system": "snomed"}], "id": "proc-277-c"}
+{"coded": true, "codes": [{"code": "177250006", "display": "Abdominoplasty (procedure)", "system": "snomed"}], "id": "proc-278-c"}
+{"coded": true, "codes": [{"code": "77343006", "display": "Angiography (procedure)", "system": "snomed"}], "id": "proc-279-c"}
+{"coded": true, "codes": [{"code": "13714004", "display": "Arthroscopy (procedure)", "system": "snomed"}], "id": "proc-280-c"}
+{"coded": true, "codes": [{"code": "22890008", "display": "Augmentation mammoplasty (procedure)", "system": "snomed"}], "id": "proc-281-c"}
+{"coded": false, "codes": [], "id": "proc-282-c"}
+{"coded": true, "codes": [{"code": "287664005", "display": "Ligation of bilateral fallopian tubes (procedure)", "system": "snomed"}], "id": "proc-283-c"}
+{"coded": true, "codes": [{"code": "22132000", "display": "Chemexfoliation of face (procedure)", "system": "snomed"}], "id": "proc-284-c"}

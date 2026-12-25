@@ -1,0 +1,488 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:03b339ce-21bc-576a-98ed-217491b9bc78"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:cc9164d4-48a1-5b1b-8144-eacb58922817",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "cc9164d4-48a1-5b1b-8144-eacb58922817",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:05024a0d-bfb3-57f3-8188-64d589d11e02"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thrombin (date: 1987; reference range: see report; value: 18.4)</li><li>Young Cells (date: 1994; value: 7.5)</li><li>Magnesium (value: 2) [inactive]</li><li>Plasma, Ascites (date: 1997-02-04; unit: %; value: 3) [not yet reviewed by the person]</li><li>C-Reactive Protein (date: 1974; reference range: see report; value: 235.7)</li><li>Oxygen (date: 2026-08-10; value: 50)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d863562c-c8bb-596e-869d-090b6abbec89"
+       },
+       {
+        "reference": "urn:uuid:82efd8e8-f890-52d8-96b5-187d31c4cb88"
+       },
+       {
+        "reference": "urn:uuid:15ef039b-9bbc-5326-a0b9-29603f8303d0"
+       },
+       {
+        "reference": "urn:uuid:8207821b-4dc8-5fed-8172-975485411b3f"
+       },
+       {
+        "reference": "urn:uuid:2cc5a09b-cd3a-5215-9f1d-66d57442a4ea"
+       },
+       {
+        "reference": "urn:uuid:838f17ba-f0bd-5e72-b1e1-3c7f2a1ad2b9"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "50296829-0546-58bf-95d8-f7acc4ed8398",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person167 Synthetic, born 1956-07-02</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person167"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1956-07-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d863562c-c8bb-596e-869d-090b6abbec89",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d863562c-c8bb-596e-869d-090b6abbec89",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thrombin (date: 1987; reference range: see report; value: 18.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Thrombin"
+    },
+    "subject": {
+     "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+    },
+    "effectiveDateTime": "1987",
+    "performer": [
+     {
+      "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+     }
+    ],
+    "valueQuantity": {
+     "value": 18.4
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:82efd8e8-f890-52d8-96b5-187d31c4cb88",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "82efd8e8-f890-52d8-96b5-187d31c4cb88",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Young Cells (date: 1994; value: 7.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Young Cells"
+    },
+    "subject": {
+     "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+    },
+    "effectiveDateTime": "1994",
+    "performer": [
+     {
+      "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7.5
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:15ef039b-9bbc-5326-a0b9-29603f8303d0",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "15ef039b-9bbc-5326-a0b9-29603f8303d0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Magnesium (value: 2) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Magnesium"
+    },
+    "subject": {
+     "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8207821b-4dc8-5fed-8172-975485411b3f",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "8207821b-4dc8-5fed-8172-975485411b3f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Plasma, Ascites (date: 1997-02-04; unit: %; value: 3) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Plasma, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+    },
+    "effectiveDateTime": "1997-02-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2cc5a09b-cd3a-5215-9f1d-66d57442a4ea",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2cc5a09b-cd3a-5215-9f1d-66d57442a4ea",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>C-Reactive Protein (date: 1974; reference range: see report; value: 235.7)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "C-Reactive Protein"
+    },
+    "subject": {
+     "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+    },
+    "effectiveDateTime": "1974",
+    "performer": [
+     {
+      "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+     }
+    ],
+    "valueQuantity": {
+     "value": 235.7
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:838f17ba-f0bd-5e72-b1e1-3c7f2a1ad2b9",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "838f17ba-f0bd-5e72-b1e1-3c7f2a1ad2b9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Oxygen (date: 2026-08-10; value: 50)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Oxygen"
+    },
+    "subject": {
+     "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+    },
+    "effectiveDateTime": "2026-08-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:50296829-0546-58bf-95d8-f7acc4ed8398"
+     }
+    ],
+    "valueQuantity": {
+     "value": 50
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:05024a0d-bfb3-57f3-8188-64d589d11e02",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "05024a0d-bfb3-57f3-8188-64d589d11e02",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

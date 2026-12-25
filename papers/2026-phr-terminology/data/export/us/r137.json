@@ -1,0 +1,451 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:418c196c-9c2c-59a2-b18e-5124b7c103c4"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:dcf0bdd1-5054-5d5e-ae17-7819f92b7ed9",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "dcf0bdd1-5054-5d5e-ae17-7819f92b7ed9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:5a7100a5-c856-54ac-b999-460f10142480"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:5a7100a5-c856-54ac-b999-460f10142480"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:96b3ba23-56aa-566e-92bc-751a5835f129"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PE (onset date: 2006-05)</li><li>sacroiliac strain [not yet reviewed by the person]</li><li>candidal vulvovaginitis (onset date: 1984-07-12) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4d5f3c2a-8b6c-544b-9cdf-df6d76f67933"
+       },
+       {
+        "reference": "urn:uuid:b04ec9ae-588b-5686-aab2-d19e5190925f"
+       },
+       {
+        "reference": "urn:uuid:9aa0167c-522d-5449-bf32-4ea57546b53d"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bladder sphincterotomy (date: 1976-11; facility: Synthetic General Hospital)</li><li>Low-dose chest CT</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e15fecc6-0204-5f3c-8833-b29003ea5611"
+       },
+       {
+        "reference": "urn:uuid:4b10b828-91ee-5964-bd7a-466cbd53e4da"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5a7100a5-c856-54ac-b999-460f10142480",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "5a7100a5-c856-54ac-b999-460f10142480",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person137 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:5a7100a5-c856-54ac-b999-460f10142480"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person137"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d5f3c2a-8b6c-544b-9cdf-df6d76f67933",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4d5f3c2a-8b6c-544b-9cdf-df6d76f67933",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PE (onset date: 2006-05)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "PE"
+    },
+    "subject": {
+     "reference": "urn:uuid:5a7100a5-c856-54ac-b999-460f10142480"
+    },
+    "onsetDateTime": "2006-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b04ec9ae-588b-5686-aab2-d19e5190925f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b04ec9ae-588b-5686-aab2-d19e5190925f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sacroiliac strain [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "111653006"
+      }
+     ],
+     "text": "sacroiliac strain"
+    },
+    "subject": {
+     "reference": "urn:uuid:5a7100a5-c856-54ac-b999-460f10142480"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9aa0167c-522d-5449-bf32-4ea57546b53d",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9aa0167c-522d-5449-bf32-4ea57546b53d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>candidal vulvovaginitis (onset date: 1984-07-12) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "72605008"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "A60.04"
+      }
+     ],
+     "text": "candidal vulvovaginitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:5a7100a5-c856-54ac-b999-460f10142480"
+    },
+    "onsetDateTime": "1984-07-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e15fecc6-0204-5f3c-8833-b29003ea5611",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "e15fecc6-0204-5f3c-8833-b29003ea5611",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bladder sphincterotomy (date: 1976-11; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "288014001"
+      }
+     ],
+     "text": "Bladder sphincterotomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:5a7100a5-c856-54ac-b999-460f10142480"
+    },
+    "performedDateTime": "1976-11",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4b10b828-91ee-5964-bd7a-466cbd53e4da",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "4b10b828-91ee-5964-bd7a-466cbd53e4da",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:5a7100a5-c856-54ac-b999-460f10142480"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:96b3ba23-56aa-566e-92bc-751a5835f129",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "96b3ba23-56aa-566e-92bc-751a5835f129",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

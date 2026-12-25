@@ -1,0 +1,771 @@
+{"code": "83367", "display": "atorvastatin", "gold": ["83367"], "id": "rx-top-001-g", "stratum": "top/generic", "system": "rxnorm", "text": "atorvastatin", "verdict": "exact"}
+{"code": "83367", "display": "atorvastatin", "gold": ["83367"], "id": "rx-top-001-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "atorvastatin 10 mg every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["83367"], "id": "rx-top-001-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "atorrvastatin", "verdict": null}
+{"code": "153165", "display": "lipitor", "gold": ["153165"], "id": "rx-top-001-b", "stratum": "top/brand", "system": "rxnorm", "text": "Lipitor", "verdict": "exact"}
+{"code": "153165", "display": "lipitor", "gold": ["153165"], "id": "rx-top-001-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking lipitor every day", "verdict": "exact"}
+{"code": "17767", "display": "amlodipine", "gold": ["17767"], "id": "rx-top-002-g", "stratum": "top/generic", "system": "rxnorm", "text": "amlodipine", "verdict": "exact"}
+{"code": "17767", "display": "amlodipine", "gold": ["17767"], "id": "rx-top-002-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "amlodipine 1.25 mg twice a day", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["17767"], "id": "rx-top-002-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "amloipine", "verdict": null}
+{"code": "58927", "display": "norvasc", "gold": ["58927"], "id": "rx-top-002-b", "stratum": "top/brand", "system": "rxnorm", "text": "Norvasc", "verdict": "exact"}
+{"code": "58927", "display": "norvasc", "gold": ["58927"], "id": "rx-top-002-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking norvasc every day", "verdict": "exact"}
+{"code": "10582", "display": "levothyroxine", "gold": ["10582"], "id": "rx-top-003-g", "stratum": "top/generic", "system": "rxnorm", "text": "levothyroxine", "verdict": "exact"}
+{"code": "10582", "display": "levothyroxine", "gold": ["10582"], "id": "rx-top-003-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "levothyroxine once daily", "verdict": "exact"}
+{"code": "10582", "display": "levothyroxine", "gold": ["10582"], "id": "rx-top-003-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "levothyrroxine", "verdict": "exact"}
+{"code": "224920", "display": "synthroid", "gold": ["224920"], "id": "rx-top-003-b", "stratum": "top/brand", "system": "rxnorm", "text": "Synthroid", "verdict": "exact"}
+{"code": "224920", "display": "synthroid", "gold": ["224920"], "id": "rx-top-003-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking synthroid every day", "verdict": "exact"}
+{"code": "25480", "display": "gabapentin", "gold": ["25480"], "id": "rx-top-004-g", "stratum": "top/generic", "system": "rxnorm", "text": "gabapentin", "verdict": "exact"}
+{"code": "25480", "display": "gabapentin", "gold": ["25480"], "id": "rx-top-004-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "gabapentin 100 mg once daily", "verdict": "exact"}
+{"code": "25480", "display": "gabapentin", "gold": ["25480"], "id": "rx-top-004-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "gabaprntin", "verdict": "exact"}
+{"code": "1095698", "display": "horizant", "gold": ["1095698"], "id": "rx-top-004-b", "stratum": "top/brand", "system": "rxnorm", "text": "Horizant", "verdict": "exact"}
+{"code": "1095698", "display": "horizant", "gold": ["1095698"], "id": "rx-top-004-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking horizant every day", "verdict": "exact"}
+{"code": "29046", "display": "lisinopril", "gold": ["29046"], "id": "rx-top-005-g", "stratum": "top/generic", "system": "rxnorm", "text": "lisinopril", "verdict": "exact"}
+{"code": "29046", "display": "lisinopril", "gold": ["29046"], "id": "rx-top-005-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "lisinopril 10 mg every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["29046"], "id": "rx-top-005-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "liinopril", "verdict": null}
+{"code": "196472", "display": "zestril", "gold": ["196472"], "id": "rx-top-005-b", "stratum": "top/brand", "system": "rxnorm", "text": "Zestril", "verdict": "exact"}
+{"code": "196472", "display": "zestril", "gold": ["196472"], "id": "rx-top-005-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking zestril every day", "verdict": "exact"}
+{"code": "52175", "display": "losartan", "gold": ["52175"], "id": "rx-top-006-g", "stratum": "top/generic", "system": "rxnorm", "text": "losartan", "verdict": "exact"}
+{"code": "52175", "display": "losartan", "gold": ["52175"], "id": "rx-top-006-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "losartan as needed", "verdict": "exact"}
+{"code": "52175", "display": "losartan", "gold": ["52175"], "id": "rx-top-006-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "losrtan", "verdict": "exact"}
+{"code": "151558", "display": "cozaar", "gold": ["151558"], "id": "rx-top-006-b", "stratum": "top/brand", "system": "rxnorm", "text": "Cozaar", "verdict": "exact"}
+{"code": "151558", "display": "cozaar", "gold": ["151558"], "id": "rx-top-006-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking cozaar every day", "verdict": "exact"}
+{"code": "6918", "display": "metoprolol", "gold": ["6918"], "id": "rx-top-007-g", "stratum": "top/generic", "system": "rxnorm", "text": "metoprolol", "verdict": "exact"}
+{"code": "6918", "display": "metoprolol", "gold": ["6918"], "id": "rx-top-007-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "metoprolol at bedtime", "verdict": "exact"}
+{"code": "6918", "display": "metoprolol", "gold": ["6918"], "id": "rx-top-007-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "metoprrolol", "verdict": "exact"}
+{"code": "203344", "display": "lopressor", "gold": ["203344"], "id": "rx-top-007-b", "stratum": "top/brand", "system": "rxnorm", "text": "Lopressor", "verdict": "exact"}
+{"code": "203344", "display": "lopressor", "gold": ["203344"], "id": "rx-top-007-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking lopressor every day", "verdict": "exact"}
+{"code": "301542", "display": "rosuvastatin", "gold": ["301542"], "id": "rx-top-008-g", "stratum": "top/generic", "system": "rxnorm", "text": "rosuvastatin", "verdict": "exact"}
+{"code": "301542", "display": "rosuvastatin", "gold": ["301542"], "id": "rx-top-008-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "rosuvastatin 10 mg every morning", "verdict": "exact"}
+{"code": "301542", "display": "rosuvastatin", "gold": ["301542"], "id": "rx-top-008-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "rosuvsstatin", "verdict": "exact"}
+{"code": "320864", "display": "crestor", "gold": ["320864"], "id": "rx-top-008-b", "stratum": "top/brand", "system": "rxnorm", "text": "Crestor", "verdict": "exact"}
+{"code": "320864", "display": "crestor", "gold": ["320864"], "id": "rx-top-008-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking crestor every day", "verdict": "exact"}
+{"code": "7646", "display": "omeprazole", "gold": ["7646"], "id": "rx-top-009-g", "stratum": "top/generic", "system": "rxnorm", "text": "omeprazole", "verdict": "exact"}
+{"code": "7646", "display": "omeprazole", "gold": ["7646"], "id": "rx-top-009-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "omeprazole 10 mg once daily", "verdict": "exact"}
+{"code": "7646", "display": "omeprazole", "gold": ["7646"], "id": "rx-top-009-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "omepraole", "verdict": "exact"}
+{"code": "203345", "display": "prilosec", "gold": ["203345"], "id": "rx-top-009-b", "stratum": "top/brand", "system": "rxnorm", "text": "Prilosec", "verdict": "exact"}
+{"code": "203345", "display": "prilosec", "gold": ["203345"], "id": "rx-top-009-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking prilosec every day", "verdict": "exact"}
+{"code": "40790", "display": "pantoprazole", "gold": ["40790"], "id": "rx-top-010-g", "stratum": "top/generic", "system": "rxnorm", "text": "pantoprazole", "verdict": "exact"}
+{"code": "40790", "display": "pantoprazole", "gold": ["40790"], "id": "rx-top-010-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "pantoprazole 20 mg every morning", "verdict": "exact"}
+{"code": "40790", "display": "pantoprazole", "gold": ["40790"], "id": "rx-top-010-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "pantopprazole", "verdict": "exact"}
+{"code": "261624", "display": "protonix", "gold": ["261624"], "id": "rx-top-010-b", "stratum": "top/brand", "system": "rxnorm", "text": "Protonix", "verdict": "exact"}
+{"code": "261624", "display": "protonix", "gold": ["261624"], "id": "rx-top-010-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking protonix every day", "verdict": "exact"}
+{"code": "1364430", "display": "apixaban", "gold": ["1364430"], "id": "rx-top-011-g", "stratum": "top/generic", "system": "rxnorm", "text": "apixaban", "verdict": "exact"}
+{"code": "1364430", "display": "apixaban", "gold": ["1364430"], "id": "rx-top-011-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "apixaban 0.15 mg every morning", "verdict": "exact"}
+{"code": "1364430", "display": "apixaban", "gold": ["1364430"], "id": "rx-top-011-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "apixban", "verdict": "exact"}
+{"code": "1364436", "display": "eliquis", "gold": ["1364436"], "id": "rx-top-011-b", "stratum": "top/brand", "system": "rxnorm", "text": "Eliquis", "verdict": "exact"}
+{"code": "1364436", "display": "eliquis", "gold": ["1364436"], "id": "rx-top-011-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking eliquis every day", "verdict": "exact"}
+{"code": "6809", "display": "metformin", "gold": ["6809"], "id": "rx-top-012-g", "stratum": "top/generic", "system": "rxnorm", "text": "metformin", "verdict": "exact"}
+{"code": "6809", "display": "metformin", "gold": ["6809"], "id": "rx-top-012-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "metformin once daily", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["6809"], "id": "rx-top-012-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "metfomrin", "verdict": null}
+{"code": "645109", "display": "glumetza", "gold": ["645109"], "id": "rx-top-012-b", "stratum": "top/brand", "system": "rxnorm", "text": "Glumetza", "verdict": "exact"}
+{"code": "645109", "display": "glumetza", "gold": ["645109"], "id": "rx-top-012-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking glumetza every day", "verdict": "exact"}
+{"code": "4603", "display": "furosemide", "gold": ["4603"], "id": "rx-top-013-g", "stratum": "top/generic", "system": "rxnorm", "text": "furosemide", "verdict": "exact"}
+{"code": "4603", "display": "furosemide", "gold": ["4603"], "id": "rx-top-013-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "furosemide 12.5 mg once daily", "verdict": "exact"}
+{"code": "4603", "display": "furosemide", "gold": ["4603"], "id": "rx-top-013-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "furosemiide", "verdict": "exact"}
+{"code": "202991", "display": "lasix", "gold": ["202991"], "id": "rx-top-013-b", "stratum": "top/brand", "system": "rxnorm", "text": "Lasix", "verdict": "exact"}
+{"code": "202991", "display": "lasix", "gold": ["202991"], "id": "rx-top-013-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking lasix every day", "verdict": "exact"}
+{"code": "77492", "display": "tamsulosin", "gold": ["77492"], "id": "rx-top-014-g", "stratum": "top/generic", "system": "rxnorm", "text": "tamsulosin", "verdict": "exact"}
+{"code": "77492", "display": "tamsulosin", "gold": ["77492"], "id": "rx-top-014-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "tamsulosin as needed", "verdict": "exact"}
+{"code": "77492", "display": "tamsulosin", "gold": ["77492"], "id": "rx-top-014-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "tamslosin", "verdict": "exact"}
+{"code": "190283", "display": "flomax", "gold": ["190283"], "id": "rx-top-014-b", "stratum": "top/brand", "system": "rxnorm", "text": "Flomax", "verdict": "exact"}
+{"code": "190283", "display": "flomax", "gold": ["190283"], "id": "rx-top-014-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking flomax every day", "verdict": "exact"}
+{"code": "214182", "display": "acetaminophen / hydrocodone", "gold": ["214182"], "id": "rx-top-015-g", "stratum": "top/generic", "system": "rxnorm", "text": "acetaminophen/hydrocodone", "verdict": "exact"}
+{"code": "214182", "display": "acetaminophen / hydrocodone", "gold": ["214182"], "id": "rx-top-015-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "acetaminophen/hydrocodone as needed", "verdict": "exact"}
+{"code": "5487", "display": "hydrochlorothiazide", "gold": ["5487"], "id": "rx-top-016-g", "stratum": "top/generic", "system": "rxnorm", "text": "hydrochlorothiazide", "verdict": "exact"}
+{"code": "5487", "display": "hydrochlorothiazide", "gold": ["5487"], "id": "rx-top-016-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "hydrochlorothiazide 12.5 mg once daily", "verdict": "exact"}
+{"code": "5487", "display": "hydrochlorothiazide", "gold": ["5487"], "id": "rx-top-016-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "hydrochllorothiazide", "verdict": "exact"}
+{"code": "10737", "display": "trazodone", "gold": ["10737"], "id": "rx-top-017-g", "stratum": "top/generic", "system": "rxnorm", "text": "trazodone", "verdict": "exact"}
+{"code": "10737", "display": "trazodone", "gold": ["10737"], "id": "rx-top-017-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "trazodone 75 mg twice a day", "verdict": "exact"}
+{"code": "10737", "display": "trazodone", "gold": ["10737"], "id": "rx-top-017-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "trazpdone", "verdict": "exact"}
+{"code": "36437", "display": "sertraline", "gold": ["36437"], "id": "rx-top-018-g", "stratum": "top/generic", "system": "rxnorm", "text": "sertraline", "verdict": "exact"}
+{"code": "36437", "display": "sertraline", "gold": ["36437"], "id": "rx-top-018-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "sertraline 100 mg at bedtime", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["36437"], "id": "rx-top-018-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "sertaline", "verdict": null}
+{"code": "82728", "display": "zoloft", "gold": ["82728"], "id": "rx-top-018-b", "stratum": "top/brand", "system": "rxnorm", "text": "Zoloft", "verdict": "exact"}
+{"code": "82728", "display": "zoloft", "gold": ["82728"], "id": "rx-top-018-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking zoloft every day", "verdict": "exact"}
+{"code": "8640", "display": "prednisone", "gold": ["8640"], "id": "rx-top-019-g", "stratum": "top/generic", "system": "rxnorm", "text": "prednisone", "verdict": "exact"}
+{"code": "8640", "display": "prednisone", "gold": ["8640"], "id": "rx-top-019-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "prednisone 1 mg twice a day", "verdict": "exact"}
+{"code": "8640", "display": "prednisone", "gold": ["8640"], "id": "rx-top-019-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "preednisone", "verdict": "exact"}
+{"code": "1303126", "display": "rayos", "gold": ["1303126"], "id": "rx-top-019-b", "stratum": "top/brand", "system": "rxnorm", "text": "Rayos", "verdict": "exact"}
+{"code": "1303126", "display": "rayos", "gold": ["1303126"], "id": "rx-top-019-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking rayos every day", "verdict": "exact"}
+{"code": "20352", "display": "carvedilol", "gold": ["20352"], "id": "rx-top-020-g", "stratum": "top/generic", "system": "rxnorm", "text": "carvedilol", "verdict": "exact"}
+{"code": "20352", "display": "carvedilol", "gold": ["20352"], "id": "rx-top-020-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "carvedilol 12.5 mg as needed", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["20352"], "id": "rx-top-020-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "carrvedilol", "verdict": null}
+{"code": "216221", "display": "coreg", "gold": ["216221"], "id": "rx-top-020-b", "stratum": "top/brand", "system": "rxnorm", "text": "Coreg", "verdict": "exact"}
+{"code": "216221", "display": "coreg", "gold": ["216221"], "id": "rx-top-020-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking coreg every day", "verdict": "exact"}
+{"code": "36567", "display": "simvastatin", "gold": ["36567"], "id": "rx-top-021-g", "stratum": "top/generic", "system": "rxnorm", "text": "simvastatin", "verdict": "exact"}
+{"code": "36567", "display": "simvastatin", "gold": ["36567"], "id": "rx-top-021-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "simvastatin 10 mg every morning", "verdict": "exact"}
+{"code": "36567", "display": "simvastatin", "gold": ["36567"], "id": "rx-top-021-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "simvasttatin", "verdict": "exact"}
+{"code": "196503", "display": "zocor", "gold": ["196503"], "id": "rx-top-021-b", "stratum": "top/brand", "system": "rxnorm", "text": "Zocor", "verdict": "exact"}
+{"code": "196503", "display": "zocor", "gold": ["196503"], "id": "rx-top-021-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking zocor every day", "verdict": "exact"}
+{"code": "8591", "display": "potassium chloride", "gold": ["8591"], "id": "rx-top-022-g", "stratum": "top/generic", "system": "rxnorm", "text": "potassium chloride", "verdict": "exact"}
+{"code": "8591", "display": "potassium chloride", "gold": ["8591"], "id": "rx-top-022-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "potassium chloride 1.33 meq twice a day", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["8591"], "id": "rx-top-022-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "potasssium chloride", "verdict": null}
+{"code": "217905", "display": "klor-con", "gold": ["217905"], "id": "rx-top-022-b", "stratum": "top/brand", "system": "rxnorm", "text": "Klor-Con", "verdict": "exact"}
+{"code": "217905", "display": "klor-con", "gold": ["217905"], "id": "rx-top-022-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking klor-con every day", "verdict": "exact"}
+{"code": "4278", "display": "famotidine", "gold": ["4278"], "id": "rx-top-023-g", "stratum": "top/generic", "system": "rxnorm", "text": "famotidine", "verdict": "exact"}
+{"code": "4278", "display": "famotidine", "gold": ["4278"], "id": "rx-top-023-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "famotidine 10 mg twice a day", "verdict": "exact"}
+{"code": "4278", "display": "famotidine", "gold": ["4278"], "id": "rx-top-023-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "famotiine", "verdict": "exact"}
+{"code": "32968", "display": "clopidogrel", "gold": ["32968"], "id": "rx-top-024-g", "stratum": "top/generic", "system": "rxnorm", "text": "clopidogrel", "verdict": "exact"}
+{"code": "32968", "display": "clopidogrel", "gold": ["32968"], "id": "rx-top-024-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "clopidogrel 300 mg as needed", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["32968"], "id": "rx-top-024-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "clopidogerl", "verdict": null}
+{"code": "174742", "display": "plavix", "gold": ["174742"], "id": "rx-top-024-b", "stratum": "top/brand", "system": "rxnorm", "text": "Plavix", "verdict": "exact"}
+{"code": "174742", "display": "plavix", "gold": ["174742"], "id": "rx-top-024-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking plavix every day", "verdict": "exact"}
+{"code": "72625", "display": "duloxetine", "gold": ["72625"], "id": "rx-top-025-g", "stratum": "top/generic", "system": "rxnorm", "text": "duloxetine", "verdict": "exact"}
+{"code": "72625", "display": "duloxetine", "gold": ["72625"], "id": "rx-top-025-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "duloxetine 120 mg every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["72625"], "id": "rx-top-025-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "duloextine", "verdict": null}
+{"code": "482574", "display": "cymbalta", "gold": ["482574"], "id": "rx-top-025-b", "stratum": "top/brand", "system": "rxnorm", "text": "Cymbalta", "verdict": "exact"}
+{"code": "482574", "display": "cymbalta", "gold": ["482574"], "id": "rx-top-025-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking cymbalta every day", "verdict": "exact"}
+{"code": "10689", "display": "tramadol", "gold": ["10689"], "id": "rx-top-026-g", "stratum": "top/generic", "system": "rxnorm", "text": "tramadol", "verdict": "exact"}
+{"code": "10689", "display": "tramadol", "gold": ["10689"], "id": "rx-top-026-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "tramadol twice a day", "verdict": "exact"}
+{"code": "10689", "display": "tramadol", "gold": ["10689"], "id": "rx-top-026-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "tramaddol", "verdict": "exact"}
+{"code": "321988", "display": "escitalopram", "gold": ["321988"], "id": "rx-top-027-g", "stratum": "top/generic", "system": "rxnorm", "text": "escitalopram", "verdict": "exact"}
+{"code": "321988", "display": "escitalopram", "gold": ["321988"], "id": "rx-top-027-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "escitalopram 10 mg at bedtime", "verdict": "exact"}
+{"code": "321988", "display": "escitalopram", "gold": ["321988"], "id": "rx-top-027-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "escitaloparm", "verdict": "exact"}
+{"code": "352741", "display": "lexapro", "gold": ["352741"], "id": "rx-top-027-b", "stratum": "top/brand", "system": "rxnorm", "text": "Lexapro", "verdict": "exact"}
+{"code": "352741", "display": "lexapro", "gold": ["352741"], "id": "rx-top-027-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking lexapro every day", "verdict": "exact"}
+{"code": "88249", "display": "montelukast", "gold": ["88249"], "id": "rx-top-028-g", "stratum": "top/generic", "system": "rxnorm", "text": "montelukast", "verdict": "exact"}
+{"code": "88249", "display": "montelukast", "gold": ["88249"], "id": "rx-top-028-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "montelukast 10 mg every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["88249"], "id": "rx-top-028-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "monelukast", "verdict": null}
+{"code": "153889", "display": "singulair", "gold": ["153889"], "id": "rx-top-028-b", "stratum": "top/brand", "system": "rxnorm", "text": "Singulair", "verdict": "exact"}
+{"code": "153889", "display": "singulair", "gold": ["153889"], "id": "rx-top-028-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking singulair every day", "verdict": "exact"}
+{"code": "41493", "display": "meloxicam", "gold": ["41493"], "id": "rx-top-029-g", "stratum": "top/generic", "system": "rxnorm", "text": "meloxicam", "verdict": "exact"}
+{"code": "41493", "display": "meloxicam", "gold": ["41493"], "id": "rx-top-029-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "meloxicam 10 mg once daily", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["41493"], "id": "rx-top-029-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "meoxicam", "verdict": null}
+{"code": "596", "display": "alprazolam", "gold": ["596"], "id": "rx-top-030-g", "stratum": "top/generic", "system": "rxnorm", "text": "alprazolam", "verdict": "exact"}
+{"code": "596", "display": "alprazolam", "gold": ["596"], "id": "rx-top-030-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "alprazolam 0.25 mg at bedtime", "verdict": "exact"}
+{"code": "596", "display": "alprazolam", "gold": ["596"], "id": "rx-top-030-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "alprazloam", "verdict": "exact"}
+{"code": "202363", "display": "xanax", "gold": ["202363"], "id": "rx-top-030-b", "stratum": "top/brand", "system": "rxnorm", "text": "Xanax", "verdict": "exact"}
+{"code": "202363", "display": "xanax", "gold": ["202363"], "id": "rx-top-030-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking xanax every day", "verdict": "exact"}
+{"code": "1545653", "display": "empagliflozin", "gold": ["1545653"], "id": "rx-top-031-g", "stratum": "top/generic", "system": "rxnorm", "text": "empagliflozin", "verdict": "exact"}
+{"code": "1545653", "display": "empagliflozin", "gold": ["1545653"], "id": "rx-top-031-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "empagliflozin 10 mg as needed", "verdict": "exact"}
+{"code": "1545653", "display": "empagliflozin", "gold": ["1545653"], "id": "rx-top-031-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "empagkiflozin", "verdict": "exact"}
+{"code": "1545659", "display": "jardiance", "gold": ["1545659"], "id": "rx-top-031-b", "stratum": "top/brand", "system": "rxnorm", "text": "Jardiance", "verdict": "exact"}
+{"code": "1545659", "display": "jardiance", "gold": ["1545659"], "id": "rx-top-031-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking jardiance every day", "verdict": "exact"}
+{"code": "43611", "display": "latanoprost", "gold": ["43611"], "id": "rx-top-032-g", "stratum": "top/generic", "system": "rxnorm", "text": "latanoprost", "verdict": "exact"}
+{"code": "43611", "display": "latanoprost", "gold": ["43611"], "id": "rx-top-032-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "latanoprost once daily", "verdict": "exact"}
+{"code": "43611", "display": "latanoprost", "gold": ["43611"], "id": "rx-top-032-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "latanorpost", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["2642280"], "id": "rx-top-032-b", "stratum": "top/brand", "system": "rxnorm", "text": "Iyuzeh", "verdict": null}
+{"code": null, "display": null, "gold": ["2642280"], "id": "rx-top-032-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking iyuzeh every day", "verdict": null}
+{"code": "1991302", "display": "semaglutide", "gold": ["1991302"], "id": "rx-top-033-g", "stratum": "top/generic", "system": "rxnorm", "text": "semaglutide", "verdict": "exact"}
+{"code": "1991302", "display": "semaglutide", "gold": ["1991302"], "id": "rx-top-033-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "semaglutide 1.5 mg at bedtime", "verdict": "exact"}
+{"code": "1991302", "display": "semaglutide", "gold": ["1991302"], "id": "rx-top-033-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "semagglutide", "verdict": "exact"}
+{"code": "1991307", "display": "ozempic", "gold": ["1991307"], "id": "rx-top-033-b", "stratum": "top/brand", "system": "rxnorm", "text": "Ozempic", "verdict": "exact"}
+{"code": "1991307", "display": "ozempic", "gold": ["1991307"], "id": "rx-top-033-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking ozempic every day", "verdict": "exact"}
+{"code": "519", "display": "allopurinol", "gold": ["519"], "id": "rx-top-034-g", "stratum": "top/generic", "system": "rxnorm", "text": "allopurinol", "verdict": "exact"}
+{"code": "519", "display": "allopurinol", "gold": ["519"], "id": "rx-top-034-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "allopurinol 100 mg at bedtime", "verdict": "exact"}
+{"code": "519", "display": "allopurinol", "gold": ["519"], "id": "rx-top-034-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "allopurimol", "verdict": "exact"}
+{"code": "723", "display": "amoxicillin", "gold": ["723"], "id": "rx-top-035-g", "stratum": "top/generic", "system": "rxnorm", "text": "amoxicillin", "verdict": "exact"}
+{"code": "723", "display": "amoxicillin", "gold": ["723"], "id": "rx-top-035-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "amoxicillin 100 mg as needed", "verdict": "exact"}
+{"code": "723", "display": "amoxicillin", "gold": ["723"], "id": "rx-top-035-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "amoixcillin", "verdict": "exact"}
+{"code": "42463", "display": "pravastatin", "gold": ["42463"], "id": "rx-top-036-g", "stratum": "top/generic", "system": "rxnorm", "text": "pravastatin", "verdict": "exact"}
+{"code": "42463", "display": "pravastatin", "gold": ["42463"], "id": "rx-top-036-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "pravastatin twice a day", "verdict": "exact"}
+{"code": "42463", "display": "pravastatin", "gold": ["42463"], "id": "rx-top-036-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "pravasratin", "verdict": "exact"}
+{"code": "51272", "display": "quetiapine", "gold": ["51272"], "id": "rx-top-037-g", "stratum": "top/generic", "system": "rxnorm", "text": "quetiapine", "verdict": "exact"}
+{"code": "51272", "display": "quetiapine", "gold": ["51272"], "id": "rx-top-037-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "quetiapine 100 mg every morning", "verdict": "exact"}
+{"code": "51272", "display": "quetiapine", "gold": ["51272"], "id": "rx-top-037-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "quetiiapine", "verdict": "exact"}
+{"code": "83553", "display": "seroquel", "gold": ["83553"], "id": "rx-top-037-b", "stratum": "top/brand", "system": "rxnorm", "text": "Seroquel", "verdict": "exact"}
+{"code": "83553", "display": "seroquel", "gold": ["83553"], "id": "rx-top-037-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking seroquel every day", "verdict": "exact"}
+{"code": "7804", "display": "oxycodone", "gold": ["7804"], "id": "rx-top-038-g", "stratum": "top/generic", "system": "rxnorm", "text": "oxycodone", "verdict": "exact"}
+{"code": "7804", "display": "oxycodone", "gold": ["7804"], "id": "rx-top-038-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "oxycodone every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["7804"], "id": "rx-top-038-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "oxyxodone", "verdict": null}
+{"code": "218986", "display": "oxycontin", "gold": ["218986"], "id": "rx-top-038-b", "stratum": "top/brand", "system": "rxnorm", "text": "Oxycontin", "verdict": "exact"}
+{"code": "218986", "display": "oxycontin", "gold": ["218986"], "id": "rx-top-038-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking oxycontin every day", "verdict": "exact"}
+{"code": "9997", "display": "spironolactone", "gold": ["9997"], "id": "rx-top-039-g", "stratum": "top/generic", "system": "rxnorm", "text": "spironolactone", "verdict": "exact"}
+{"code": "9997", "display": "spironolactone", "gold": ["9997"], "id": "rx-top-039-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "spironolactone 100 mg every morning", "verdict": "exact"}
+{"code": "9997", "display": "spironolactone", "gold": ["9997"], "id": "rx-top-039-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "spiromolactone", "verdict": "exact"}
+{"code": "151317", "display": "aldactone", "gold": ["151317"], "id": "rx-top-039-b", "stratum": "top/brand", "system": "rxnorm", "text": "Aldactone", "verdict": "exact"}
+{"code": "151317", "display": "aldactone", "gold": ["151317"], "id": "rx-top-039-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking aldactone every day", "verdict": "exact"}
+{"code": "214183", "display": "acetaminophen / oxycodone", "gold": ["214183"], "id": "rx-top-040-g", "stratum": "top/generic", "system": "rxnorm", "text": "acetaminophen/oxycodone", "verdict": "exact"}
+{"code": "214183", "display": "acetaminophen / oxycodone", "gold": ["214183"], "id": "rx-top-040-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "acetaminophen/oxycodone as needed", "verdict": "exact"}
+{"code": "216903", "display": "endocet", "gold": ["216903"], "id": "rx-top-040-b", "stratum": "top/brand", "system": "rxnorm", "text": "Endocet", "verdict": "exact"}
+{"code": "216903", "display": "endocet", "gold": ["216903"], "id": "rx-top-040-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking endocet every day", "verdict": "exact"}
+{"code": "2598", "display": "clonazepam", "gold": ["2598"], "id": "rx-top-041-g", "stratum": "top/generic", "system": "rxnorm", "text": "clonazepam", "verdict": "exact"}
+{"code": "2598", "display": "clonazepam", "gold": ["2598"], "id": "rx-top-041-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "clonazepam 0.125 mg at bedtime", "verdict": "exact"}
+{"code": "2598", "display": "clonazepam", "gold": ["2598"], "id": "rx-top-041-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "clonazeapm", "verdict": "exact"}
+{"code": "202585", "display": "klonopin", "gold": ["202585"], "id": "rx-top-041-b", "stratum": "top/brand", "system": "rxnorm", "text": "Klonopin", "verdict": "exact"}
+{"code": "202585", "display": "klonopin", "gold": ["202585"], "id": "rx-top-041-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking klonopin every day", "verdict": "exact"}
+{"code": "46041", "display": "alendronate", "gold": ["46041"], "id": "rx-top-042-g", "stratum": "top/generic", "system": "rxnorm", "text": "alendronate", "verdict": "exact"}
+{"code": "46041", "display": "alendronate", "gold": ["46041"], "id": "rx-top-042-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "alendronate twice a day", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["46041"], "id": "rx-top-042-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "alendonate", "verdict": null}
+{"code": "114265", "display": "fosamax", "gold": ["114265"], "id": "rx-top-042-b", "stratum": "top/brand", "system": "rxnorm", "text": "Fosamax", "verdict": "exact"}
+{"code": "114265", "display": "fosamax", "gold": ["114265"], "id": "rx-top-042-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking fosamax every day", "verdict": "exact"}
+{"code": "341248", "display": "ezetimibe", "gold": ["341248"], "id": "rx-top-043-g", "stratum": "top/generic", "system": "rxnorm", "text": "ezetimibe", "verdict": "exact"}
+{"code": "341248", "display": "ezetimibe", "gold": ["341248"], "id": "rx-top-043-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "ezetimibe 10 mg at bedtime", "verdict": "exact"}
+{"code": "341248", "display": "ezetimibe", "gold": ["341248"], "id": "rx-top-043-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "ezetmibe", "verdict": "exact"}
+{"code": "353099", "display": "zetia", "gold": ["353099"], "id": "rx-top-043-b", "stratum": "top/brand", "system": "rxnorm", "text": "Zetia", "verdict": "exact"}
+{"code": "353099", "display": "zetia", "gold": ["353099"], "id": "rx-top-043-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking zetia every day", "verdict": "exact"}
+{"code": "15996", "display": "mirtazapine", "gold": ["15996"], "id": "rx-top-044-g", "stratum": "top/generic", "system": "rxnorm", "text": "mirtazapine", "verdict": "exact"}
+{"code": "15996", "display": "mirtazapine", "gold": ["15996"], "id": "rx-top-044-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "mirtazapine 15 mg once daily", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["15996"], "id": "rx-top-044-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "mitrazapine", "verdict": null}
+{"code": "134774", "display": "remeron", "gold": ["134774"], "id": "rx-top-044-b", "stratum": "top/brand", "system": "rxnorm", "text": "Remeron", "verdict": "exact"}
+{"code": "134774", "display": "remeron", "gold": ["134774"], "id": "rx-top-044-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking remeron every day", "verdict": "exact"}
+{"code": "6470", "display": "lorazepam", "gold": ["6470"], "id": "rx-top-045-g", "stratum": "top/generic", "system": "rxnorm", "text": "lorazepam", "verdict": "exact"}
+{"code": "6470", "display": "lorazepam", "gold": ["6470"], "id": "rx-top-045-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "lorazepam 0.5 mg every morning", "verdict": "exact"}
+{"code": "6470", "display": "lorazepam", "gold": ["6470"], "id": "rx-top-045-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "loraxepam", "verdict": "exact"}
+{"code": "202479", "display": "ativan", "gold": ["202479"], "id": "rx-top-045-b", "stratum": "top/brand", "system": "rxnorm", "text": "Ativan", "verdict": "exact"}
+{"code": "202479", "display": "ativan", "gold": ["202479"], "id": "rx-top-045-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking ativan every day", "verdict": "exact"}
+{"code": "135447", "display": "donepezil", "gold": ["135447"], "id": "rx-top-046-g", "stratum": "top/generic", "system": "rxnorm", "text": "donepezil", "verdict": "exact"}
+{"code": "135447", "display": "donepezil", "gold": ["135447"], "id": "rx-top-046-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "donepezil once daily", "verdict": "exact"}
+{"code": "135447", "display": "donepezil", "gold": ["135447"], "id": "rx-top-046-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "donepexil", "verdict": "exact"}
+{"code": "2597448", "display": "adlarity", "gold": ["2597448"], "id": "rx-top-046-b", "stratum": "top/brand", "system": "rxnorm", "text": "Adlarity", "verdict": "exact"}
+{"code": "2597448", "display": "adlarity", "gold": ["2597448"], "id": "rx-top-046-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking adlarity every day", "verdict": "exact"}
+{"code": "1827", "display": "buspirone", "gold": ["1827"], "id": "rx-top-047-g", "stratum": "top/generic", "system": "rxnorm", "text": "buspirone", "verdict": "exact"}
+{"code": "1827", "display": "buspirone", "gold": ["1827"], "id": "rx-top-047-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "buspirone once daily", "verdict": "exact"}
+{"code": "1827", "display": "buspirone", "gold": ["1827"], "id": "rx-top-047-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "busirone", "verdict": "exact"}
+{"code": "39993", "display": "zolpidem", "gold": ["39993"], "id": "rx-top-048-g", "stratum": "top/generic", "system": "rxnorm", "text": "zolpidem", "verdict": "exact"}
+{"code": "39993", "display": "zolpidem", "gold": ["39993"], "id": "rx-top-048-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "zolpidem twice a day", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["39993"], "id": "rx-top-048-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "zoplidem", "verdict": null}
+{"code": "131725", "display": "ambien", "gold": ["131725"], "id": "rx-top-048-b", "stratum": "top/brand", "system": "rxnorm", "text": "Ambien", "verdict": "exact"}
+{"code": "131725", "display": "ambien", "gold": ["131725"], "id": "rx-top-048-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking ambien every day", "verdict": "exact"}
+{"code": "187832", "display": "pregabalin", "gold": ["187832"], "id": "rx-top-049-g", "stratum": "top/generic", "system": "rxnorm", "text": "pregabalin", "verdict": "exact"}
+{"code": "187832", "display": "pregabalin", "gold": ["187832"], "id": "rx-top-049-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "pregabalin 100 mg as needed", "verdict": "exact"}
+{"code": "187832", "display": "pregabalin", "gold": ["187832"], "id": "rx-top-049-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "pregabslin", "verdict": "exact"}
+{"code": "593441", "display": "lyrica", "gold": ["593441"], "id": "rx-top-049-b", "stratum": "top/brand", "system": "rxnorm", "text": "Lyrica", "verdict": "exact"}
+{"code": "593441", "display": "lyrica", "gold": ["593441"], "id": "rx-top-049-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking lyrica every day", "verdict": "exact"}
+{"code": "2231", "display": "cephalexin", "gold": ["2231"], "id": "rx-top-050-g", "stratum": "top/generic", "system": "rxnorm", "text": "cephalexin", "verdict": "exact"}
+{"code": "2231", "display": "cephalexin", "gold": ["2231"], "id": "rx-top-050-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "cephalexin 150 mg every morning", "verdict": "exact"}
+{"code": "2231", "display": "cephalexin", "gold": ["2231"], "id": "rx-top-050-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "cephhalexin", "verdict": "exact"}
+{"code": "4493", "display": "fluoxetine", "gold": ["4493"], "id": "rx-top-051-g", "stratum": "top/generic", "system": "rxnorm", "text": "fluoxetine", "verdict": "exact"}
+{"code": "4493", "display": "fluoxetine", "gold": ["4493"], "id": "rx-top-051-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "fluoxetine 10 mg every morning", "verdict": "exact"}
+{"code": "4493", "display": "fluoxetine", "gold": ["4493"], "id": "rx-top-051-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "fluoxxetine", "verdict": "exact"}
+{"code": "58827", "display": "prozac", "gold": ["58827"], "id": "rx-top-051-b", "stratum": "top/brand", "system": "rxnorm", "text": "Prozac", "verdict": "exact"}
+{"code": "58827", "display": "prozac", "gold": ["58827"], "id": "rx-top-051-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking prozac every day", "verdict": "exact"}
+{"code": "21949", "display": "cyclobenzaprine", "gold": ["21949"], "id": "rx-top-052-g", "stratum": "top/generic", "system": "rxnorm", "text": "cyclobenzaprine", "verdict": "exact"}
+{"code": "21949", "display": "cyclobenzaprine", "gold": ["21949"], "id": "rx-top-052-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "cyclobenzaprine as needed", "verdict": "exact"}
+{"code": "21949", "display": "cyclobenzaprine", "gold": ["21949"], "id": "rx-top-052-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "cyclobenzarpine", "verdict": "exact"}
+{"code": "25025", "display": "finasteride", "gold": ["25025"], "id": "rx-top-053-g", "stratum": "top/generic", "system": "rxnorm", "text": "finasteride", "verdict": "exact"}
+{"code": "25025", "display": "finasteride", "gold": ["25025"], "id": "rx-top-053-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "finasteride 1 mg once daily", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["25025"], "id": "rx-top-053-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "fimasteride", "verdict": null}
+{"code": "196476", "display": "proscar", "gold": ["196476"], "id": "rx-top-053-b", "stratum": "top/brand", "system": "rxnorm", "text": "Proscar", "verdict": "exact"}
+{"code": "196476", "display": "proscar", "gold": ["196476"], "id": "rx-top-053-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking proscar every day", "verdict": "exact"}
+{"code": "5640", "display": "ibuprofen", "gold": ["5640"], "id": "rx-top-054-g", "stratum": "top/generic", "system": "rxnorm", "text": "ibuprofen", "verdict": "exact"}
+{"code": "5640", "display": "ibuprofen", "gold": ["5640"], "id": "rx-top-054-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "ibuprofen 100 mg every morning", "verdict": "exact"}
+{"code": "5640", "display": "ibuprofen", "gold": ["5640"], "id": "rx-top-054-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "ibuuprofen", "verdict": "exact"}
+{"code": "217693", "display": "ibu", "gold": ["217693"], "id": "rx-top-054-b", "stratum": "top/brand", "system": "rxnorm", "text": "Ibu", "verdict": "exact"}
+{"code": "217693", "display": "ibu", "gold": ["217693"], "id": "rx-top-054-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking ibu every day", "verdict": "exact"}
+{"code": "57258", "display": "tizanidine", "gold": ["57258"], "id": "rx-top-055-g", "stratum": "top/generic", "system": "rxnorm", "text": "tizanidine", "verdict": "exact"}
+{"code": "57258", "display": "tizanidine", "gold": ["57258"], "id": "rx-top-055-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "tizanidine 2 mg every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["57258"], "id": "rx-top-055-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "tiznaidine", "verdict": null}
+{"code": "153736", "display": "zanaflex", "gold": ["153736"], "id": "rx-top-055-b", "stratum": "top/brand", "system": "rxnorm", "text": "Zanaflex", "verdict": "exact"}
+{"code": "153736", "display": "zanaflex", "gold": ["153736"], "id": "rx-top-055-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking zanaflex every day", "verdict": "exact"}
+{"code": "2556", "display": "citalopram", "gold": ["2556"], "id": "rx-top-056-g", "stratum": "top/generic", "system": "rxnorm", "text": "citalopram", "verdict": "exact"}
+{"code": "2556", "display": "citalopram", "gold": ["2556"], "id": "rx-top-056-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "citalopram 10 mg once daily", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["2556"], "id": "rx-top-056-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "citakopram", "verdict": null}
+{"code": "215928", "display": "celexa", "gold": ["215928"], "id": "rx-top-056-b", "stratum": "top/brand", "system": "rxnorm", "text": "Celexa", "verdict": "exact"}
+{"code": "215928", "display": "celexa", "gold": ["215928"], "id": "rx-top-056-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking celexa every day", "verdict": "exact"}
+{"code": "3355", "display": "diclofenac", "gold": ["3355"], "id": "rx-top-057-g", "stratum": "top/generic", "system": "rxnorm", "text": "diclofenac", "verdict": "exact"}
+{"code": "3355", "display": "diclofenac", "gold": ["3355"], "id": "rx-top-057-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "diclofenac 18 mg every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["3355"], "id": "rx-top-057-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "dilcofenac", "verdict": null}
+{"code": "2385121", "display": "licart", "gold": ["2385121"], "id": "rx-top-057-b", "stratum": "top/brand", "system": "rxnorm", "text": "Licart", "verdict": "exact"}
+{"code": "2385121", "display": "licart", "gold": ["2385121"], "id": "rx-top-057-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking licart every day", "verdict": "exact"}
+{"code": "1114195", "display": "rivaroxaban", "gold": ["1114195"], "id": "rx-top-058-g", "stratum": "top/generic", "system": "rxnorm", "text": "rivaroxaban", "verdict": "exact"}
+{"code": "1114195", "display": "rivaroxaban", "gold": ["1114195"], "id": "rx-top-058-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "rivaroxaban 10 mg twice a day", "verdict": "exact"}
+{"code": "1114195", "display": "rivaroxaban", "gold": ["1114195"], "id": "rx-top-058-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "rivaroxban", "verdict": "exact"}
+{"code": "1114199", "display": "xarelto", "gold": ["1114199"], "id": "rx-top-058-b", "stratum": "top/brand", "system": "rxnorm", "text": "Xarelto", "verdict": "exact"}
+{"code": "1114199", "display": "xarelto", "gold": ["1114199"], "id": "rx-top-058-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking xarelto every day", "verdict": "exact"}
+{"code": "10759", "display": "triamcinolone", "gold": ["10759"], "id": "rx-top-059-g", "stratum": "top/generic", "system": "rxnorm", "text": "triamcinolone", "verdict": "exact"}
+{"code": "10759", "display": "triamcinolone", "gold": ["10759"], "id": "rx-top-059-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "triamcinolone 1 mg once daily", "verdict": "exact"}
+{"code": "10759", "display": "triamcinolone", "gold": ["10759"], "id": "rx-top-059-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "triamcimolone", "verdict": "exact"}
+{"code": "1947125", "display": "zilretta", "gold": ["1947125"], "id": "rx-top-059-b", "stratum": "top/brand", "system": "rxnorm", "text": "Zilretta", "verdict": "exact"}
+{"code": "1947125", "display": "zilretta", "gold": ["1947125"], "id": "rx-top-059-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking zilretta every day", "verdict": "exact"}
+{"code": "1202", "display": "atenolol", "gold": ["1202"], "id": "rx-top-060-g", "stratum": "top/generic", "system": "rxnorm", "text": "atenolol", "verdict": "exact"}
+{"code": "1202", "display": "atenolol", "gold": ["1202"], "id": "rx-top-060-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "atenolol 100 mg as needed", "verdict": "exact"}
+{"code": "1202", "display": "atenolol", "gold": ["1202"], "id": "rx-top-060-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "atenokol", "verdict": "exact"}
+{"code": "152413", "display": "tenormin", "gold": ["152413"], "id": "rx-top-060-b", "stratum": "top/brand", "system": "rxnorm", "text": "Tenormin", "verdict": "exact"}
+{"code": "152413", "display": "tenormin", "gold": ["152413"], "id": "rx-top-060-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking tenormin every day", "verdict": "exact"}
+{"code": "6902", "display": "methylprednisolone", "gold": ["6902"], "id": "rx-top-061-g", "stratum": "top/generic", "system": "rxnorm", "text": "methylprednisolone", "verdict": "exact"}
+{"code": "6902", "display": "methylprednisolone", "gold": ["6902"], "id": "rx-top-061-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "methylprednisolone 100 mg twice a day", "verdict": "exact"}
+{"code": "6902", "display": "methylprednisolone", "gold": ["6902"], "id": "rx-top-061-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "methylprednissolone", "verdict": "exact"}
+{"code": "203856", "display": "solu-medrol", "gold": ["203856"], "id": "rx-top-061-b", "stratum": "top/brand", "system": "rxnorm", "text": "Solu-Medrol", "verdict": "exact"}
+{"code": "203856", "display": "solu-medrol", "gold": ["203856"], "id": "rx-top-061-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking solu-medrol every day", "verdict": "exact"}
+{"code": "140587", "display": "celecoxib", "gold": ["140587"], "id": "rx-top-062-g", "stratum": "top/generic", "system": "rxnorm", "text": "celecoxib", "verdict": "exact"}
+{"code": "140587", "display": "celecoxib", "gold": ["140587"], "id": "rx-top-062-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "celecoxib 100 mg twice a day", "verdict": "exact"}
+{"code": "140587", "display": "celecoxib", "gold": ["140587"], "id": "rx-top-062-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "celecoixb", "verdict": "exact"}
+{"code": "215927", "display": "celebrex", "gold": ["215927"], "id": "rx-top-062-b", "stratum": "top/brand", "system": "rxnorm", "text": "Celebrex", "verdict": "exact"}
+{"code": "215927", "display": "celebrex", "gold": ["215927"], "id": "rx-top-062-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking celebrex every day", "verdict": "exact"}
+{"code": "214618", "display": "hydrochlorothiazide / lisinopril", "gold": ["214618"], "id": "rx-top-063-g", "stratum": "top/generic", "system": "rxnorm", "text": "hydrochlorothiazide/lisinopril", "verdict": "exact"}
+{"code": "214618", "display": "hydrochlorothiazide / lisinopril", "gold": ["214618"], "id": "rx-top-063-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "hydrochlorothiazide/lisinopril every morning", "verdict": "exact"}
+{"code": "85783", "display": "zestoretic", "gold": ["85783"], "id": "rx-top-063-b", "stratum": "top/brand", "system": "rxnorm", "text": "Zestoretic", "verdict": "exact"}
+{"code": "85783", "display": "zestoretic", "gold": ["85783"], "id": "rx-top-063-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking zestoretic every day", "verdict": "exact"}
+{"code": "1488564", "display": "dapagliflozin", "gold": ["1488564"], "id": "rx-top-064-g", "stratum": "top/generic", "system": "rxnorm", "text": "dapagliflozin", "verdict": "exact"}
+{"code": "1488564", "display": "dapagliflozin", "gold": ["1488564"], "id": "rx-top-064-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "dapagliflozin 10 mg twice a day", "verdict": "exact"}
+{"code": "1488564", "display": "dapagliflozin", "gold": ["1488564"], "id": "rx-top-064-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "dapaglifolzin", "verdict": "exact"}
+{"code": "1486972", "display": "farxiga", "gold": ["1486972"], "id": "rx-top-064-b", "stratum": "top/brand", "system": "rxnorm", "text": "Farxiga", "verdict": "exact"}
+{"code": "1486972", "display": "farxiga", "gold": ["1486972"], "id": "rx-top-064-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking farxiga every day", "verdict": "exact"}
+{"code": "6719", "display": "memantine", "gold": ["6719"], "id": "rx-top-065-g", "stratum": "top/generic", "system": "rxnorm", "text": "memantine", "verdict": "exact"}
+{"code": "6719", "display": "memantine", "gold": ["6719"], "id": "rx-top-065-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "memantine twice a day", "verdict": "exact"}
+{"code": "6719", "display": "memantine", "gold": ["6719"], "id": "rx-top-065-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "memantne", "verdict": "exact"}
+{"code": "405206", "display": "namenda", "gold": ["405206"], "id": "rx-top-065-b", "stratum": "top/brand", "system": "rxnorm", "text": "Namenda", "verdict": "exact"}
+{"code": "405206", "display": "namenda", "gold": ["405206"], "id": "rx-top-065-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking namenda every day", "verdict": "exact"}
+{"code": "214619", "display": "hydrochlorothiazide / losartan", "gold": ["214619"], "id": "rx-top-066-g", "stratum": "top/generic", "system": "rxnorm", "text": "hydrochlorothiazide/losartan", "verdict": "exact"}
+{"code": "214619", "display": "hydrochlorothiazide / losartan", "gold": ["214619"], "id": "rx-top-066-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "hydrochlorothiazide/losartan as needed", "verdict": "exact"}
+{"code": "217681", "display": "hyzaar", "gold": ["217681"], "id": "rx-top-066-b", "stratum": "top/brand", "system": "rxnorm", "text": "Hyzaar", "verdict": "exact"}
+{"code": "217681", "display": "hyzaar", "gold": ["217681"], "id": "rx-top-066-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking hyzaar every day", "verdict": "exact"}
+{"code": "1292", "display": "baclofen", "gold": ["1292"], "id": "rx-top-067-g", "stratum": "top/generic", "system": "rxnorm", "text": "baclofen", "verdict": "exact"}
+{"code": "1292", "display": "baclofen", "gold": ["1292"], "id": "rx-top-067-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "baclofen 10 mg once daily", "verdict": "exact"}
+{"code": "1292", "display": "baclofen", "gold": ["1292"], "id": "rx-top-067-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "baclogen", "verdict": "exact"}
+{"code": "2586590", "display": "lyvispah", "gold": ["2586590"], "id": "rx-top-067-b", "stratum": "top/brand", "system": "rxnorm", "text": "Lyvispah", "verdict": "exact"}
+{"code": "2586590", "display": "lyvispah", "gold": ["2586590"], "id": "rx-top-067-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking lyvispah every day", "verdict": "exact"}
+{"code": "2601723", "display": "tirzepatide", "gold": ["2601723"], "id": "rx-top-068-g", "stratum": "top/generic", "system": "rxnorm", "text": "tirzepatide", "verdict": "exact"}
+{"code": "2601723", "display": "tirzepatide", "gold": ["2601723"], "id": "rx-top-068-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "tirzepatide twice a day", "verdict": "exact"}
+{"code": "2601723", "display": "tirzepatide", "gold": ["2601723"], "id": "rx-top-068-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "tirzpatide", "verdict": "exact"}
+{"code": "2601734", "display": "mounjaro", "gold": ["2601734"], "id": "rx-top-068-b", "stratum": "top/brand", "system": "rxnorm", "text": "Mounjaro", "verdict": "exact"}
+{"code": "2601734", "display": "mounjaro", "gold": ["2601734"], "id": "rx-top-068-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking mounjaro every day", "verdict": "exact"}
+{"code": "10831", "display": "sulfamethoxazole / trimethoprim", "gold": ["10831"], "id": "rx-top-069-g", "stratum": "top/generic", "system": "rxnorm", "text": "sulfamethoxazole/trimethoprim", "verdict": "exact"}
+{"code": "10831", "display": "sulfamethoxazole / trimethoprim", "gold": ["10831"], "id": "rx-top-069-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "sulfamethoxazole/trimethoprim every morning", "verdict": "exact"}
+{"code": "69749", "display": "valsartan", "gold": ["69749"], "id": "rx-top-070-g", "stratum": "top/generic", "system": "rxnorm", "text": "valsartan", "verdict": "exact"}
+{"code": "69749", "display": "valsartan", "gold": ["69749"], "id": "rx-top-070-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "valsartan 160 mg as needed", "verdict": "exact"}
+{"code": "69749", "display": "valsartan", "gold": ["69749"], "id": "rx-top-070-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "valsatran", "verdict": "exact"}
+{"code": "216652", "display": "diovan", "gold": ["216652"], "id": "rx-top-070-b", "stratum": "top/brand", "system": "rxnorm", "text": "Diovan", "verdict": "exact"}
+{"code": "216652", "display": "diovan", "gold": ["216652"], "id": "rx-top-070-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking diovan every day", "verdict": "exact"}
+{"code": "11289", "display": "warfarin", "gold": ["11289"], "id": "rx-top-071-g", "stratum": "top/generic", "system": "rxnorm", "text": "warfarin", "verdict": "exact"}
+{"code": "11289", "display": "warfarin", "gold": ["11289"], "id": "rx-top-071-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "warfarin as needed", "verdict": "exact"}
+{"code": "11289", "display": "warfarin", "gold": ["11289"], "id": "rx-top-071-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "warfatin", "verdict": "exact"}
+{"code": "405155", "display": "jantoven", "gold": ["405155"], "id": "rx-top-071-b", "stratum": "top/brand", "system": "rxnorm", "text": "Jantoven", "verdict": "exact"}
+{"code": "405155", "display": "jantoven", "gold": ["405155"], "id": "rx-top-071-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking jantoven every day", "verdict": "exact"}
+{"code": "114477", "display": "levetiracetam", "gold": ["114477"], "id": "rx-top-072-g", "stratum": "top/generic", "system": "rxnorm", "text": "levetiracetam", "verdict": "exact"}
+{"code": "114477", "display": "levetiracetam", "gold": ["114477"], "id": "rx-top-072-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "levetiracetam 1000 mg at bedtime", "verdict": "exact"}
+{"code": "114477", "display": "levetiracetam", "gold": ["114477"], "id": "rx-top-072-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "levetracetam", "verdict": "exact"}
+{"code": "261547", "display": "keppra", "gold": ["261547"], "id": "rx-top-072-b", "stratum": "top/brand", "system": "rxnorm", "text": "Keppra", "verdict": "exact"}
+{"code": "261547", "display": "keppra", "gold": ["261547"], "id": "rx-top-072-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking keppra every day", "verdict": "exact"}
+{"code": "25789", "display": "glimepiride", "gold": ["25789"], "id": "rx-top-073-g", "stratum": "top/generic", "system": "rxnorm", "text": "glimepiride", "verdict": "exact"}
+{"code": "25789", "display": "glimepiride", "gold": ["25789"], "id": "rx-top-073-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "glimepiride 1 mg as needed", "verdict": "exact"}
+{"code": "25789", "display": "glimepiride", "gold": ["25789"], "id": "rx-top-073-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "glimeppiride", "verdict": "exact"}
+{"code": "4821", "display": "glipizide", "gold": ["4821"], "id": "rx-top-074-g", "stratum": "top/generic", "system": "rxnorm", "text": "glipizide", "verdict": "exact"}
+{"code": "4821", "display": "glipizide", "gold": ["4821"], "id": "rx-top-074-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "glipizide 10 mg once daily", "verdict": "exact"}
+{"code": "4821", "display": "glipizide", "gold": ["4821"], "id": "rx-top-074-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "glippizide", "verdict": "exact"}
+{"code": "1551291", "display": "dulaglutide", "gold": ["1551291"], "id": "rx-top-075-g", "stratum": "top/generic", "system": "rxnorm", "text": "dulaglutide", "verdict": "exact"}
+{"code": "1551291", "display": "dulaglutide", "gold": ["1551291"], "id": "rx-top-075-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "dulaglutide every morning", "verdict": "exact"}
+{"code": "1551291", "display": "dulaglutide", "gold": ["1551291"], "id": "rx-top-075-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "dulagluide", "verdict": "exact"}
+{"code": "1551296", "display": "trulicity", "gold": ["1551296"], "id": "rx-top-075-b", "stratum": "top/brand", "system": "rxnorm", "text": "Trulicity", "verdict": "exact"}
+{"code": "1551296", "display": "trulicity", "gold": ["1551296"], "id": "rx-top-075-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking trulicity every day", "verdict": "exact"}
+{"code": "6135", "display": "ketoconazole", "gold": ["6135"], "id": "rx-top-076-g", "stratum": "top/generic", "system": "rxnorm", "text": "ketoconazole", "verdict": "exact"}
+{"code": "6135", "display": "ketoconazole", "gold": ["6135"], "id": "rx-top-076-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "ketoconazole 200 mg as needed", "verdict": "exact"}
+{"code": "6135", "display": "ketoconazole", "gold": ["6135"], "id": "rx-top-076-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "ketoconzaole", "verdict": "exact"}
+{"code": "2588849", "display": "recorlev", "gold": ["2588849"], "id": "rx-top-076-b", "stratum": "top/brand", "system": "rxnorm", "text": "Recorlev", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["2588849"], "id": "rx-top-076-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking recorlev every day", "verdict": null}
+{"code": "28439", "display": "lamotrigine", "gold": ["28439"], "id": "rx-top-077-g", "stratum": "top/generic", "system": "rxnorm", "text": "lamotrigine", "verdict": "exact"}
+{"code": "28439", "display": "lamotrigine", "gold": ["28439"], "id": "rx-top-077-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "lamotrigine 100 mg as needed", "verdict": "exact"}
+{"code": "28439", "display": "lamotrigine", "gold": ["28439"], "id": "rx-top-077-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "lamotirgine", "verdict": "exact"}
+{"code": "196502", "display": "lamictal", "gold": ["196502"], "id": "rx-top-077-b", "stratum": "top/brand", "system": "rxnorm", "text": "Lamictal", "verdict": "exact"}
+{"code": "196502", "display": "lamictal", "gold": ["196502"], "id": "rx-top-077-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking lamictal every day", "verdict": "exact"}
+{"code": "593411", "display": "sitagliptin", "gold": ["593411"], "id": "rx-top-078-g", "stratum": "top/generic", "system": "rxnorm", "text": "sitagliptin", "verdict": "exact"}
+{"code": "593411", "display": "sitagliptin", "gold": ["593411"], "id": "rx-top-078-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "sitagliptin 100 mg every morning", "verdict": "exact"}
+{"code": "593411", "display": "sitagliptin", "gold": ["593411"], "id": "rx-top-078-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "sitaglipptin", "verdict": "exact"}
+{"code": "638596", "display": "januvia", "gold": ["638596"], "id": "rx-top-078-b", "stratum": "top/brand", "system": "rxnorm", "text": "Januvia", "verdict": "exact"}
+{"code": "638596", "display": "januvia", "gold": ["638596"], "id": "rx-top-078-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking januvia every day", "verdict": "exact"}
+{"code": "1986821", "display": "varicella zoster virus glycoprotein e", "gold": ["1986821"], "id": "rx-top-079-g", "stratum": "top/generic", "system": "rxnorm", "text": "varicella zoster virus glycoprotein E", "verdict": "exact"}
+{"code": "1986821", "display": "varicella zoster virus glycoprotein e", "gold": ["1986821"], "id": "rx-top-079-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "varicella zoster virus glycoprotein E at bedtime", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["1986821"], "id": "rx-top-079-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "varicella zoster virus glycoprrotein E", "verdict": null}
+{"code": "1986826", "display": "shingrix", "gold": ["1986826"], "id": "rx-top-079-b", "stratum": "top/brand", "system": "rxnorm", "text": "Shingrix", "verdict": "exact"}
+{"code": "1986826", "display": "shingrix", "gold": ["1986826"], "id": "rx-top-079-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking shingrix every day", "verdict": "exact"}
+{"code": "42372", "display": "mupirocin", "gold": ["42372"], "id": "rx-top-080-g", "stratum": "top/generic", "system": "rxnorm", "text": "mupirocin", "verdict": "exact"}
+{"code": "42372", "display": "mupirocin", "gold": ["42372"], "id": "rx-top-080-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "mupirocin as needed", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["42372"], "id": "rx-top-080-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "mupircoin", "verdict": null}
+{"code": "1656339", "display": "sacubitril / valsartan", "gold": ["1656339"], "id": "rx-top-081-g", "stratum": "top/generic", "system": "rxnorm", "text": "sacubitril/valsartan", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["1656339"], "id": "rx-top-081-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "sacubitril/valsartan every morning", "verdict": null}
+{"code": "1656341", "display": "entresto", "gold": ["1656341"], "id": "rx-top-081-b", "stratum": "top/brand", "system": "rxnorm", "text": "Entresto", "verdict": "exact"}
+{"code": "1656341", "display": "entresto", "gold": ["1656341"], "id": "rx-top-081-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking entresto every day", "verdict": "exact"}
+{"code": "89013", "display": "aripiprazole", "gold": ["89013"], "id": "rx-top-082-g", "stratum": "top/generic", "system": "rxnorm", "text": "aripiprazole", "verdict": "exact"}
+{"code": "89013", "display": "aripiprazole", "gold": ["89013"], "id": "rx-top-082-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "aripiprazole 10 mg every morning", "verdict": "exact"}
+{"code": "89013", "display": "aripiprazole", "gold": ["89013"], "id": "rx-top-082-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "aripiprazloe", "verdict": "exact"}
+{"code": "352393", "display": "abilify", "gold": ["352393"], "id": "rx-top-082-b", "stratum": "top/brand", "system": "rxnorm", "text": "Abilify", "verdict": "exact"}
+{"code": "352393", "display": "abilify", "gold": ["352393"], "id": "rx-top-082-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking abilify every day", "verdict": "exact"}
+{"code": "8638", "display": "prednisolone", "gold": ["8638"], "id": "rx-top-083-g", "stratum": "top/generic", "system": "rxnorm", "text": "prednisolone", "verdict": "exact"}
+{"code": "8638", "display": "prednisolone", "gold": ["8638"], "id": "rx-top-083-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "prednisolone 1 mg every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["8638"], "id": "rx-top-083-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "prednsiolone", "verdict": null}
+{"code": "202844", "display": "pred forte", "gold": ["202844"], "id": "rx-top-083-b", "stratum": "top/brand", "system": "rxnorm", "text": "Pred Forte", "verdict": "exact"}
+{"code": "202844", "display": "pred forte", "gold": ["202844"], "id": "rx-top-083-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking pred forte every day", "verdict": "exact"}
+{"code": "4450", "display": "fluconazole", "gold": ["4450"], "id": "rx-top-084-g", "stratum": "top/generic", "system": "rxnorm", "text": "fluconazole", "verdict": "exact"}
+{"code": "4450", "display": "fluconazole", "gold": ["4450"], "id": "rx-top-084-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "fluconazole 100 mg twice a day", "verdict": "exact"}
+{"code": "4450", "display": "fluconazole", "gold": ["4450"], "id": "rx-top-084-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "fluconazzole", "verdict": "exact"}
+{"code": "704", "display": "amitriptyline", "gold": ["704"], "id": "rx-top-085-g", "stratum": "top/generic", "system": "rxnorm", "text": "amitriptyline", "verdict": "exact"}
+{"code": "704", "display": "amitriptyline", "gold": ["704"], "id": "rx-top-085-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "amitriptyline every morning", "verdict": "exact"}
+{"code": "704", "display": "amitriptyline", "gold": ["704"], "id": "rx-top-085-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "amitriptlyine", "verdict": "exact"}
+{"code": "35636", "display": "risperidone", "gold": ["35636"], "id": "rx-top-086-g", "stratum": "top/generic", "system": "rxnorm", "text": "risperidone", "verdict": "exact"}
+{"code": "35636", "display": "risperidone", "gold": ["35636"], "id": "rx-top-086-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "risperidone 0.25 mg at bedtime", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["35636"], "id": "rx-top-086-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "risprridone", "verdict": null}
+{"code": null, "display": null, "gold": ["2636035"], "id": "rx-top-086-b", "stratum": "top/brand", "system": "rxnorm", "text": "Uzedy", "verdict": null}
+{"code": null, "display": null, "gold": ["2636035"], "id": "rx-top-086-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking uzedy every day", "verdict": null}
+{"code": "40254", "display": "valproate", "gold": ["40254"], "id": "rx-top-087-g", "stratum": "top/generic", "system": "rxnorm", "text": "valproate", "verdict": "exact"}
+{"code": "40254", "display": "valproate", "gold": ["40254"], "id": "rx-top-087-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "valproate every morning", "verdict": "exact"}
+{"code": "40254", "display": "valproate", "gold": ["40254"], "id": "rx-top-087-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "valporate", "verdict": "exact"}
+{"code": "216459", "display": "depakote", "gold": ["216459"], "id": "rx-top-087-b", "stratum": "top/brand", "system": "rxnorm", "text": "Depakote", "verdict": "exact"}
+{"code": "216459", "display": "depakote", "gold": ["216459"], "id": "rx-top-087-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking depakote every day", "verdict": "exact"}
+{"code": "321064", "display": "olmesartan", "gold": ["321064"], "id": "rx-top-088-g", "stratum": "top/generic", "system": "rxnorm", "text": "olmesartan", "verdict": "exact"}
+{"code": "321064", "display": "olmesartan", "gold": ["321064"], "id": "rx-top-088-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "olmesartan once daily", "verdict": "exact"}
+{"code": "321064", "display": "olmesartan", "gold": ["321064"], "id": "rx-top-088-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "olmesarrtan", "verdict": "exact"}
+{"code": "327503", "display": "benicar", "gold": ["327503"], "id": "rx-top-088-b", "stratum": "top/brand", "system": "rxnorm", "text": "Benicar", "verdict": "exact"}
+{"code": "327503", "display": "benicar", "gold": ["327503"], "id": "rx-top-088-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking benicar every day", "verdict": "exact"}
+{"code": "2599", "display": "clonidine", "gold": ["2599"], "id": "rx-top-089-g", "stratum": "top/generic", "system": "rxnorm", "text": "clonidine", "verdict": "exact"}
+{"code": "2599", "display": "clonidine", "gold": ["2599"], "id": "rx-top-089-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "clonidine twice a day", "verdict": "exact"}
+{"code": "2599", "display": "clonidine", "gold": ["2599"], "id": "rx-top-089-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "cloniidne", "verdict": "exact"}
+{"code": "1300786", "display": "mirabegron", "gold": ["1300786"], "id": "rx-top-090-g", "stratum": "top/generic", "system": "rxnorm", "text": "mirabegron", "verdict": "exact"}
+{"code": "1300786", "display": "mirabegron", "gold": ["1300786"], "id": "rx-top-090-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "mirabegron once daily", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["1300786"], "id": "rx-top-090-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "mitabegron", "verdict": null}
+{"code": "1300792", "display": "myrbetriq", "gold": ["1300792"], "id": "rx-top-090-b", "stratum": "top/brand", "system": "rxnorm", "text": "Myrbetriq", "verdict": "exact"}
+{"code": "1300792", "display": "myrbetriq", "gold": ["1300792"], "id": "rx-top-090-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking myrbetriq every day", "verdict": "exact"}
+{"code": "72302", "display": "ropinirole", "gold": ["72302"], "id": "rx-top-091-g", "stratum": "top/generic", "system": "rxnorm", "text": "ropinirole", "verdict": "exact"}
+{"code": "72302", "display": "ropinirole", "gold": ["72302"], "id": "rx-top-091-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "ropinirole 0.25 mg at bedtime", "verdict": "exact"}
+{"code": "72302", "display": "ropinirole", "gold": ["72302"], "id": "rx-top-091-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "roponirole", "verdict": "exact"}
+{"code": "32937", "display": "paroxetine", "gold": ["32937"], "id": "rx-top-092-g", "stratum": "top/generic", "system": "rxnorm", "text": "paroxetine", "verdict": "exact"}
+{"code": "32937", "display": "paroxetine", "gold": ["32937"], "id": "rx-top-092-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "paroxetine every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["32937"], "id": "rx-top-092-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "paroetine", "verdict": null}
+{"code": "114228", "display": "paxil", "gold": ["114228"], "id": "rx-top-092-b", "stratum": "top/brand", "system": "rxnorm", "text": "Paxil", "verdict": "exact"}
+{"code": "114228", "display": "paxil", "gold": ["114228"], "id": "rx-top-092-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking paxil every day", "verdict": "exact"}
+{"code": "38404", "display": "topiramate", "gold": ["38404"], "id": "rx-top-093-g", "stratum": "top/generic", "system": "rxnorm", "text": "topiramate", "verdict": "exact"}
+{"code": "38404", "display": "topiramate", "gold": ["38404"], "id": "rx-top-093-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "topiramate 100 mg as needed", "verdict": "exact"}
+{"code": "38404", "display": "topiramate", "gold": ["38404"], "id": "rx-top-093-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "topiarmate", "verdict": "exact"}
+{"code": "220343", "display": "topamax", "gold": ["220343"], "id": "rx-top-093-b", "stratum": "top/brand", "system": "rxnorm", "text": "Topamax", "verdict": "exact"}
+{"code": "220343", "display": "topamax", "gold": ["220343"], "id": "rx-top-093-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking topamax every day", "verdict": "exact"}
+{"code": "73645", "display": "valacyclovir", "gold": ["73645"], "id": "rx-top-094-g", "stratum": "top/generic", "system": "rxnorm", "text": "valacyclovir", "verdict": "exact"}
+{"code": "73645", "display": "valacyclovir", "gold": ["73645"], "id": "rx-top-094-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "valacyclovir 1000 mg twice a day", "verdict": "exact"}
+{"code": "73645", "display": "valacyclovir", "gold": ["73645"], "id": "rx-top-094-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "valacycllovir", "verdict": "exact"}
+{"code": "152490", "display": "valtrex", "gold": ["152490"], "id": "rx-top-094-b", "stratum": "top/brand", "system": "rxnorm", "text": "Valtrex", "verdict": "exact"}
+{"code": "152490", "display": "valtrex", "gold": ["152490"], "id": "rx-top-094-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking valtrex every day", "verdict": "exact"}
+{"code": "33738", "display": "pioglitazone", "gold": ["33738"], "id": "rx-top-095-g", "stratum": "top/generic", "system": "rxnorm", "text": "pioglitazone", "verdict": "exact"}
+{"code": "33738", "display": "pioglitazone", "gold": ["33738"], "id": "rx-top-095-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "pioglitazone 15 mg twice a day", "verdict": "exact"}
+{"code": "33738", "display": "pioglitazone", "gold": ["33738"], "id": "rx-top-095-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "piogliitazone", "verdict": "exact"}
+{"code": "261442", "display": "actos", "gold": ["261442"], "id": "rx-top-095-b", "stratum": "top/brand", "system": "rxnorm", "text": "Actos", "verdict": "exact"}
+{"code": "261442", "display": "actos", "gold": ["261442"], "id": "rx-top-095-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking actos every day", "verdict": "exact"}
+{"code": "6845", "display": "methocarbamol", "gold": ["6845"], "id": "rx-top-096-g", "stratum": "top/generic", "system": "rxnorm", "text": "methocarbamol", "verdict": "exact"}
+{"code": "6845", "display": "methocarbamol", "gold": ["6845"], "id": "rx-top-096-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "methocarbamol 1000 mg every morning", "verdict": "exact"}
+{"code": "6845", "display": "methocarbamol", "gold": ["6845"], "id": "rx-top-096-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "methcarbamol", "verdict": "exact"}
+{"code": "6676", "display": "meclizine", "gold": ["6676"], "id": "rx-top-097-g", "stratum": "top/generic", "system": "rxnorm", "text": "meclizine", "verdict": "exact"}
+{"code": "6676", "display": "meclizine", "gold": ["6676"], "id": "rx-top-097-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "meclizine every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["6676"], "id": "rx-top-097-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "mecllizine", "verdict": null}
+{"code": "38413", "display": "torsemide", "gold": ["38413"], "id": "rx-top-098-g", "stratum": "top/generic", "system": "rxnorm", "text": "torsemide", "verdict": "exact"}
+{"code": "38413", "display": "torsemide", "gold": ["38413"], "id": "rx-top-098-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "torsemide 10 mg once daily", "verdict": "exact"}
+{"code": "38413", "display": "torsemide", "gold": ["38413"], "id": "rx-top-098-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "torrsemide", "verdict": "exact"}
+{"code": "2589872", "display": "soaanz", "gold": ["2589872"], "id": "rx-top-098-b", "stratum": "top/brand", "system": "rxnorm", "text": "Soaanz", "verdict": "exact"}
+{"code": "2589872", "display": "soaanz", "gold": ["2589872"], "id": "rx-top-098-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking soaanz every day", "verdict": "exact"}
+{"code": "7597", "display": "nystatin", "gold": ["7597"], "id": "rx-top-099-g", "stratum": "top/generic", "system": "rxnorm", "text": "nystatin", "verdict": "exact"}
+{"code": "7597", "display": "nystatin", "gold": ["7597"], "id": "rx-top-099-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "nystatin 100000 units at bedtime", "verdict": "exact"}
+{"code": "7597", "display": "nystatin", "gold": ["7597"], "id": "rx-top-099-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "nysttain", "verdict": "exact"}
+{"code": "218830", "display": "nystop", "gold": ["218830"], "id": "rx-top-099-b", "stratum": "top/brand", "system": "rxnorm", "text": "Nystop", "verdict": "exact"}
+{"code": "218830", "display": "nystop", "gold": ["218830"], "id": "rx-top-099-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking nystop every day", "verdict": "exact"}
+{"code": "3322", "display": "diazepam", "gold": ["3322"], "id": "rx-top-100-g", "stratum": "top/generic", "system": "rxnorm", "text": "diazepam", "verdict": "exact"}
+{"code": "3322", "display": "diazepam", "gold": ["3322"], "id": "rx-top-100-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "diazepam 10 mg every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["3322"], "id": "rx-top-100-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "diaxepam", "verdict": null}
+{"code": "2272614", "display": "valtoco", "gold": ["2272614"], "id": "rx-top-100-b", "stratum": "top/brand", "system": "rxnorm", "text": "Valtoco", "verdict": "exact"}
+{"code": "2272614", "display": "valtoco", "gold": ["2272614"], "id": "rx-top-100-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking valtoco every day", "verdict": "exact"}
+{"code": "103990", "display": "carbidopa / levodopa", "gold": ["103990"], "id": "rx-top-101-g", "stratum": "top/generic", "system": "rxnorm", "text": "carbidopa/levodopa", "verdict": "exact"}
+{"code": "103990", "display": "carbidopa / levodopa", "gold": ["103990"], "id": "rx-top-101-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "carbidopa/levodopa at bedtime", "verdict": "exact"}
+{"code": "1599245", "display": "rytary", "gold": ["1599245"], "id": "rx-top-101-b", "stratum": "top/brand", "system": "rxnorm", "text": "Rytary", "verdict": "exact"}
+{"code": "1599245", "display": "rytary", "gold": ["1599245"], "id": "rx-top-101-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking rytary every day", "verdict": "exact"}
+{"code": "662263", "display": "dorzolamide / timolol", "gold": ["662263"], "id": "rx-top-102-g", "stratum": "top/generic", "system": "rxnorm", "text": "dorzolamide/timolol", "verdict": "exact"}
+{"code": "662263", "display": "dorzolamide / timolol", "gold": ["662263"], "id": "rx-top-102-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "dorzolamide/timolol once daily", "verdict": "exact"}
+{"code": "216253", "display": "cosopt", "gold": ["216253"], "id": "rx-top-102-b", "stratum": "top/brand", "system": "rxnorm", "text": "Cosopt", "verdict": "exact"}
+{"code": "216253", "display": "cosopt", "gold": ["216253"], "id": "rx-top-102-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking cosopt every day", "verdict": "exact"}
+{"code": "2409", "display": "chlorthalidone", "gold": ["2409"], "id": "rx-top-103-g", "stratum": "top/generic", "system": "rxnorm", "text": "chlorthalidone", "verdict": "exact"}
+{"code": "2409", "display": "chlorthalidone", "gold": ["2409"], "id": "rx-top-103-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "chlorthalidone 12.5 mg twice a day", "verdict": "exact"}
+{"code": "2409", "display": "chlorthalidone", "gold": ["2409"], "id": "rx-top-103-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "chlorthalidoone", "verdict": "exact"}
+{"code": "203477", "display": "thalitone", "gold": ["203477"], "id": "rx-top-103-b", "stratum": "top/brand", "system": "rxnorm", "text": "Thalitone", "verdict": "exact"}
+{"code": "203477", "display": "thalitone", "gold": ["203477"], "id": "rx-top-103-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking thalitone every day", "verdict": "exact"}
+{"code": "283742", "display": "esomeprazole", "gold": ["283742"], "id": "rx-top-104-g", "stratum": "top/generic", "system": "rxnorm", "text": "esomeprazole", "verdict": "exact"}
+{"code": "283742", "display": "esomeprazole", "gold": ["283742"], "id": "rx-top-104-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "esomeprazole 10 mg as needed", "verdict": "exact"}
+{"code": "283742", "display": "esomeprazole", "gold": ["283742"], "id": "rx-top-104-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "esomeprazle", "verdict": "exact"}
+{"code": "284799", "display": "nexium", "gold": ["284799"], "id": "rx-top-104-b", "stratum": "top/brand", "system": "rxnorm", "text": "Nexium", "verdict": "exact"}
+{"code": "284799", "display": "nexium", "gold": ["284799"], "id": "rx-top-104-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking nexium every day", "verdict": "exact"}
+{"code": "7258", "display": "naproxen", "gold": ["7258"], "id": "rx-top-105-g", "stratum": "top/generic", "system": "rxnorm", "text": "naproxen", "verdict": "exact"}
+{"code": "7258", "display": "naproxen", "gold": ["7258"], "id": "rx-top-105-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "naproxen 200 mg once daily", "verdict": "exact"}
+{"code": "7258", "display": "naproxen", "gold": ["7258"], "id": "rx-top-105-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "naroxen", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["2636589"], "id": "rx-top-106-g", "stratum": "top/generic", "system": "rxnorm", "text": "respiratory syncytial virus pre-fusion F protein", "verdict": null}
+{"code": null, "display": null, "gold": ["2636589"], "id": "rx-top-106-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "respiratory syncytial virus pre-fusion F protein every morning", "verdict": null}
+{"code": null, "display": null, "gold": ["2636589"], "id": "rx-top-106-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "respiratroy syncytial virus pre-fusion F protein", "verdict": null}
+{"code": null, "display": null, "gold": ["2636595"], "id": "rx-top-106-b", "stratum": "top/brand", "system": "rxnorm", "text": "Arexvy", "verdict": null}
+{"code": null, "display": null, "gold": ["2636595"], "id": "rx-top-106-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking arexvy every day", "verdict": null}
+{"code": "258337", "display": "hydrochlorothiazide / triamterene", "gold": ["258337"], "id": "rx-top-107-g", "stratum": "top/generic", "system": "rxnorm", "text": "hydrochlorothiazide/triamterene", "verdict": "exact"}
+{"code": "258337", "display": "hydrochlorothiazide / triamterene", "gold": ["258337"], "id": "rx-top-107-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "hydrochlorothiazide/triamterene once daily", "verdict": "exact"}
+{"code": "2590", "display": "clobetasol", "gold": ["2590"], "id": "rx-top-108-g", "stratum": "top/generic", "system": "rxnorm", "text": "clobetasol", "verdict": "exact"}
+{"code": "2590", "display": "clobetasol", "gold": ["2590"], "id": "rx-top-108-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "clobetasol once daily", "verdict": "exact"}
+{"code": "2590", "display": "clobetasol", "gold": ["2590"], "id": "rx-top-108-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "clobetsaol", "verdict": "exact"}
+{"code": "2358", "display": "chlorhexidine", "gold": ["2358"], "id": "rx-top-109-g", "stratum": "top/generic", "system": "rxnorm", "text": "chlorhexidine", "verdict": "exact"}
+{"code": "2358", "display": "chlorhexidine", "gold": ["2358"], "id": "rx-top-109-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "chlorhexidine at bedtime", "verdict": "exact"}
+{"code": "2358", "display": "chlorhexidine", "gold": ["2358"], "id": "rx-top-109-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "chlorhexdiine", "verdict": "exact"}
+{"code": "219169", "display": "periogard", "gold": ["219169"], "id": "rx-top-109-b", "stratum": "top/brand", "system": "rxnorm", "text": "Periogard", "verdict": "exact"}
+{"code": "219169", "display": "periogard", "gold": ["219169"], "id": "rx-top-109-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking periogard every day", "verdict": "exact"}
+{"code": "284635", "display": "fluticasone / salmeterol", "gold": ["284635"], "id": "rx-top-110-g", "stratum": "top/generic", "system": "rxnorm", "text": "fluticasone/salmeterol", "verdict": "exact"}
+{"code": "284635", "display": "fluticasone / salmeterol", "gold": ["284635"], "id": "rx-top-110-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "fluticasone/salmeterol twice a day", "verdict": "exact"}
+{"code": "83818", "display": "irbesartan", "gold": ["83818"], "id": "rx-top-111-g", "stratum": "top/generic", "system": "rxnorm", "text": "irbesartan", "verdict": "exact"}
+{"code": "83818", "display": "irbesartan", "gold": ["83818"], "id": "rx-top-111-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "irbesartan 150 mg twice a day", "verdict": "exact"}
+{"code": "83818", "display": "irbesartan", "gold": ["83818"], "id": "rx-top-111-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "irbesarran", "verdict": "exact"}
+{"code": "153668", "display": "avapro", "gold": ["153668"], "id": "rx-top-111-b", "stratum": "top/brand", "system": "rxnorm", "text": "Avapro", "verdict": "exact"}
+{"code": "153668", "display": "avapro", "gold": ["153668"], "id": "rx-top-111-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking avapro every day", "verdict": "exact"}
+{"code": "5521", "display": "hydroxychloroquine", "gold": ["5521"], "id": "rx-top-112-g", "stratum": "top/generic", "system": "rxnorm", "text": "hydroxychloroquine", "verdict": "exact"}
+{"code": "5521", "display": "hydroxychloroquine", "gold": ["5521"], "id": "rx-top-112-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "hydroxychloroquine every morning", "verdict": "exact"}
+{"code": "5521", "display": "hydroxychloroquine", "gold": ["5521"], "id": "rx-top-112-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "hydroxychlorroquine", "verdict": "exact"}
+{"code": "202462", "display": "plaquenil", "gold": ["202462"], "id": "rx-top-112-b", "stratum": "top/brand", "system": "rxnorm", "text": "Plaquenil", "verdict": "exact"}
+{"code": "202462", "display": "plaquenil", "gold": ["202462"], "id": "rx-top-112-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking plaquenil every day", "verdict": "exact"}
+{"code": "6472", "display": "lovastatin", "gold": ["6472"], "id": "rx-top-113-g", "stratum": "top/generic", "system": "rxnorm", "text": "lovastatin", "verdict": "exact"}
+{"code": "6472", "display": "lovastatin", "gold": ["6472"], "id": "rx-top-113-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "lovastatin 10 mg as needed", "verdict": "exact"}
+{"code": "6472", "display": "lovastatin", "gold": ["6472"], "id": "rx-top-113-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "lovasttin", "verdict": "exact"}
+{"code": "541841", "display": "altoprev", "gold": ["541841"], "id": "rx-top-113-b", "stratum": "top/brand", "system": "rxnorm", "text": "Altoprev", "verdict": "exact"}
+{"code": "541841", "display": "altoprev", "gold": ["541841"], "id": "rx-top-113-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking altoprev every day", "verdict": "exact"}
+{"code": "1307404", "display": "linaclotide", "gold": ["1307404"], "id": "rx-top-114-g", "stratum": "top/generic", "system": "rxnorm", "text": "linaclotide", "verdict": "exact"}
+{"code": "1307404", "display": "linaclotide", "gold": ["1307404"], "id": "rx-top-114-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "linaclotide 0.072 mg once daily", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["1307404"], "id": "rx-top-114-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "linaclptide", "verdict": null}
+{"code": "1307410", "display": "linzess", "gold": ["1307410"], "id": "rx-top-114-b", "stratum": "top/brand", "system": "rxnorm", "text": "Linzess", "verdict": "exact"}
+{"code": "1307410", "display": "linzess", "gold": ["1307410"], "id": "rx-top-114-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking linzess every day", "verdict": "exact"}
+{"code": "82122", "display": "levofloxacin", "gold": ["82122"], "id": "rx-top-115-g", "stratum": "top/generic", "system": "rxnorm", "text": "levofloxacin", "verdict": "exact"}
+{"code": "82122", "display": "levofloxacin", "gold": ["82122"], "id": "rx-top-115-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "levofloxacin 250 mg every morning", "verdict": "exact"}
+{"code": "82122", "display": "levofloxacin", "gold": ["82122"], "id": "rx-top-115-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "levofolxacin", "verdict": "exact"}
+{"code": "134615", "display": "brimonidine", "gold": ["134615"], "id": "rx-top-116-g", "stratum": "top/generic", "system": "rxnorm", "text": "brimonidine", "verdict": "exact"}
+{"code": "134615", "display": "brimonidine", "gold": ["134615"], "id": "rx-top-116-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "brimonidine every morning", "verdict": "exact"}
+{"code": "134615", "display": "brimonidine", "gold": ["134615"], "id": "rx-top-116-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "brimoindine", "verdict": "exact"}
+{"code": "6851", "display": "methotrexate", "gold": ["6851"], "id": "rx-top-117-g", "stratum": "top/generic", "system": "rxnorm", "text": "methotrexate", "verdict": "exact"}
+{"code": "6851", "display": "methotrexate", "gold": ["6851"], "id": "rx-top-117-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "methotrexate 10 mg once daily", "verdict": "exact"}
+{"code": "6851", "display": "methotrexate", "gold": ["6851"], "id": "rx-top-117-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "methootrexate", "verdict": "exact"}
+{"code": "1544379", "display": "rasuvo", "gold": ["1544379"], "id": "rx-top-117-b", "stratum": "top/brand", "system": "rxnorm", "text": "Rasuvo", "verdict": "exact"}
+{"code": "1544379", "display": "rasuvo", "gold": ["1544379"], "id": "rx-top-117-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking rasuvo every day", "verdict": "exact"}
+{"code": "1808", "display": "bumetanide", "gold": ["1808"], "id": "rx-top-118-g", "stratum": "top/generic", "system": "rxnorm", "text": "bumetanide", "verdict": "exact"}
+{"code": "1808", "display": "bumetanide", "gold": ["1808"], "id": "rx-top-118-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "bumetanide 0.5 mg once daily", "verdict": "exact"}
+{"code": "1808", "display": "bumetanide", "gold": ["1808"], "id": "rx-top-118-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "bumeetanide", "verdict": "exact"}
+{"code": "10156", "display": "sucralfate", "gold": ["10156"], "id": "rx-top-119-g", "stratum": "top/generic", "system": "rxnorm", "text": "sucralfate", "verdict": "exact"}
+{"code": "10156", "display": "sucralfate", "gold": ["10156"], "id": "rx-top-119-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "sucralfate 1000 mg once daily", "verdict": "exact"}
+{"code": "10156", "display": "sucralfate", "gold": ["10156"], "id": "rx-top-119-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "suralfate", "verdict": "exact"}
+{"code": "227743", "display": "carafate", "gold": ["227743"], "id": "rx-top-119-b", "stratum": "top/brand", "system": "rxnorm", "text": "Carafate", "verdict": "exact"}
+{"code": "227743", "display": "carafate", "gold": ["227743"], "id": "rx-top-119-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking carafate every day", "verdict": "exact"}
+{"code": "4917", "display": "nitroglycerin", "gold": ["4917"], "id": "rx-top-120-g", "stratum": "top/generic", "system": "rxnorm", "text": "nitroglycerin", "verdict": "exact"}
+{"code": "4917", "display": "nitroglycerin", "gold": ["4917"], "id": "rx-top-120-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "nitroglycerin 0.3 mg every morning", "verdict": "exact"}
+{"code": "4917", "display": "nitroglycerin", "gold": ["4917"], "id": "rx-top-120-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "nitoglycerin", "verdict": "exact"}
+{"code": "202516", "display": "nitro-bid", "gold": ["202516"], "id": "rx-top-120-b", "stratum": "top/brand", "system": "rxnorm", "text": "Nitro-Bid", "verdict": "exact"}
+{"code": "202516", "display": "nitro-bid", "gold": ["202516"], "id": "rx-top-120-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking nitro-bid every day", "verdict": "exact"}
+{"code": "356887", "display": "levocetirizine", "gold": ["356887"], "id": "rx-top-121-g", "stratum": "top/generic", "system": "rxnorm", "text": "levocetirizine", "verdict": "exact"}
+{"code": "356887", "display": "levocetirizine", "gold": ["356887"], "id": "rx-top-121-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "levocetirizine twice a day", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["356887"], "id": "rx-top-121-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "leocetirizine", "verdict": null}
+{"code": "25037", "display": "cefdinir", "gold": ["25037"], "id": "rx-top-122-g", "stratum": "top/generic", "system": "rxnorm", "text": "cefdinir", "verdict": "exact"}
+{"code": "25037", "display": "cefdinir", "gold": ["25037"], "id": "rx-top-122-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "cefdinir 300 mg at bedtime", "verdict": "exact"}
+{"code": "25037", "display": "cefdinir", "gold": ["25037"], "id": "rx-top-122-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "cefdiinr", "verdict": "exact"}
+{"code": "817579", "display": "acetaminophen / codeine", "gold": ["817579"], "id": "rx-top-123-g", "stratum": "top/generic", "system": "rxnorm", "text": "acetaminophen/codeine", "verdict": "exact"}
+{"code": "817579", "display": "acetaminophen / codeine", "gold": ["817579"], "id": "rx-top-123-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "acetaminophen/codeine once daily", "verdict": "exact"}
+{"code": "10355", "display": "temazepam", "gold": ["10355"], "id": "rx-top-124-g", "stratum": "top/generic", "system": "rxnorm", "text": "temazepam", "verdict": "exact"}
+{"code": "10355", "display": "temazepam", "gold": ["10355"], "id": "rx-top-124-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "temazepam 10 mg twice a day", "verdict": "exact"}
+{"code": "10355", "display": "temazepam", "gold": ["10355"], "id": "rx-top-124-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "temazpeam", "verdict": "exact"}
+{"code": "49276", "display": "doxazosin", "gold": ["49276"], "id": "rx-top-125-g", "stratum": "top/generic", "system": "rxnorm", "text": "doxazosin", "verdict": "exact"}
+{"code": "49276", "display": "doxazosin", "gold": ["49276"], "id": "rx-top-125-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "doxazosin 1 mg twice a day", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["49276"], "id": "rx-top-125-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "doxszosin", "verdict": null}
+{"code": "196468", "display": "cardura", "gold": ["196468"], "id": "rx-top-125-b", "stratum": "top/brand", "system": "rxnorm", "text": "Cardura", "verdict": "exact"}
+{"code": "196468", "display": "cardura", "gold": ["196468"], "id": "rx-top-125-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking cardura every day", "verdict": "exact"}
+{"code": "2582", "display": "clindamycin", "gold": ["2582"], "id": "rx-top-126-g", "stratum": "top/generic", "system": "rxnorm", "text": "clindamycin", "verdict": "exact"}
+{"code": "2582", "display": "clindamycin", "gold": ["2582"], "id": "rx-top-126-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "clindamycin 100 mg every morning", "verdict": "exact"}
+{"code": "2582", "display": "clindamycin", "gold": ["2582"], "id": "rx-top-126-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "clindamyxin", "verdict": "exact"}
+{"code": "18867", "display": "benazepril", "gold": ["18867"], "id": "rx-top-127-g", "stratum": "top/generic", "system": "rxnorm", "text": "benazepril", "verdict": "exact"}
+{"code": "18867", "display": "benazepril", "gold": ["18867"], "id": "rx-top-127-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "benazepril at bedtime", "verdict": "exact"}
+{"code": "18867", "display": "benazepril", "gold": ["18867"], "id": "rx-top-127-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "benazrpril", "verdict": "exact"}
+{"code": "8703", "display": "fenofibrate", "gold": ["8703"], "id": "rx-top-128-g", "stratum": "top/generic", "system": "rxnorm", "text": "fenofibrate", "verdict": "exact"}
+{"code": "8703", "display": "fenofibrate", "gold": ["8703"], "id": "rx-top-128-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "fenofibrate 100 mg as needed", "verdict": "exact"}
+{"code": "8703", "display": "fenofibrate", "gold": ["8703"], "id": "rx-top-128-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "fenofibrtae", "verdict": "exact"}
+{"code": "220456", "display": "tricor", "gold": ["220456"], "id": "rx-top-128-b", "stratum": "top/brand", "system": "rxnorm", "text": "Tricor", "verdict": "exact"}
+{"code": "220456", "display": "tricor", "gold": ["220456"], "id": "rx-top-128-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking tricor every day", "verdict": "exact"}
+{"code": "281", "display": "acyclovir", "gold": ["281"], "id": "rx-top-129-g", "stratum": "top/generic", "system": "rxnorm", "text": "acyclovir", "verdict": "exact"}
+{"code": "281", "display": "acyclovir", "gold": ["281"], "id": "rx-top-129-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "acyclovir 1000 mg once daily", "verdict": "exact"}
+{"code": "281", "display": "acyclovir", "gold": ["281"], "id": "rx-top-129-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "acycovir", "verdict": "exact"}
+{"code": "152535", "display": "zovirax", "gold": ["152535"], "id": "rx-top-129-b", "stratum": "top/brand", "system": "rxnorm", "text": "Zovirax", "verdict": "exact"}
+{"code": "152535", "display": "zovirax", "gold": ["152535"], "id": "rx-top-129-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking zovirax every day", "verdict": "exact"}
+{"code": "3827", "display": "enalapril", "gold": ["3827"], "id": "rx-top-130-g", "stratum": "top/generic", "system": "rxnorm", "text": "enalapril", "verdict": "exact"}
+{"code": "3827", "display": "enalapril", "gold": ["3827"], "id": "rx-top-130-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "enalapril at bedtime", "verdict": "exact"}
+{"code": "3827", "display": "enalapril", "gold": ["3827"], "id": "rx-top-130-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "enalapil", "verdict": "exact"}
+{"code": "224921", "display": "vasotec", "gold": ["224921"], "id": "rx-top-130-b", "stratum": "top/brand", "system": "rxnorm", "text": "Vasotec", "verdict": "exact"}
+{"code": "224921", "display": "vasotec", "gold": ["224921"], "id": "rx-top-130-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking vasotec every day", "verdict": "exact"}
+{"code": "32675", "display": "oxybutynin", "gold": ["32675"], "id": "rx-top-131-g", "stratum": "top/generic", "system": "rxnorm", "text": "oxybutynin", "verdict": "exact"}
+{"code": "32675", "display": "oxybutynin", "gold": ["32675"], "id": "rx-top-131-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "oxybutynin every morning", "verdict": "exact"}
+{"code": "32675", "display": "oxybutynin", "gold": ["32675"], "id": "rx-top-131-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "oxybuynin", "verdict": "exact"}
+{"code": "356886", "display": "oxytrol", "gold": ["356886"], "id": "rx-top-131-b", "stratum": "top/brand", "system": "rxnorm", "text": "Oxytrol", "verdict": "exact"}
+{"code": "356886", "display": "oxytrol", "gold": ["356886"], "id": "rx-top-131-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking oxytrol every day", "verdict": "exact"}
+{"code": "3640", "display": "doxycycline", "gold": ["3640"], "id": "rx-top-132-g", "stratum": "top/generic", "system": "rxnorm", "text": "doxycycline", "verdict": "exact"}
+{"code": "3640", "display": "doxycycline", "gold": ["3640"], "id": "rx-top-132-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "doxycycline 75 mg every morning", "verdict": "exact"}
+{"code": "3640", "display": "doxycycline", "gold": ["3640"], "id": "rx-top-132-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "doxycycliine", "verdict": "exact"}
+{"code": "643822", "display": "oracea", "gold": ["643822"], "id": "rx-top-132-b", "stratum": "top/brand", "system": "rxnorm", "text": "Oracea", "verdict": "exact"}
+{"code": "643822", "display": "oracea", "gold": ["643822"], "id": "rx-top-132-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking oracea every day", "verdict": "exact"}
+{"code": "389132", "display": "budesonide / formoterol", "gold": ["389132"], "id": "rx-top-133-g", "stratum": "top/generic", "system": "rxnorm", "text": "budesonide/formoterol", "verdict": "exact"}
+{"code": "389132", "display": "budesonide / formoterol", "gold": ["389132"], "id": "rx-top-133-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "budesonide/formoterol once daily", "verdict": "exact"}
+{"code": "327148", "display": "symbicort", "gold": ["327148"], "id": "rx-top-133-b", "stratum": "top/brand", "system": "rxnorm", "text": "Symbicort", "verdict": "exact"}
+{"code": "327148", "display": "symbicort", "gold": ["327148"], "id": "rx-top-133-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking symbicort every day", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["106928"], "id": "rx-top-134-g", "stratum": "top/generic", "system": "rxnorm", "text": "betamethasone/clotrimazole", "verdict": null}
+{"code": null, "display": null, "gold": ["106928"], "id": "rx-top-134-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "betamethasone/clotrimazole once daily", "verdict": null}
+{"code": "746741", "display": "pramipexole", "gold": ["746741"], "id": "rx-top-135-g", "stratum": "top/generic", "system": "rxnorm", "text": "pramipexole", "verdict": "exact"}
+{"code": "746741", "display": "pramipexole", "gold": ["746741"], "id": "rx-top-135-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "pramipexole once daily", "verdict": "exact"}
+{"code": "746741", "display": "pramipexole", "gold": ["746741"], "id": "rx-top-135-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "pramipexoole", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["253146"], "id": "rx-top-136-g", "stratum": "top/generic", "system": "rxnorm", "text": "amphetamine/dextroamphetamine", "verdict": null}
+{"code": null, "display": null, "gold": ["253146"], "id": "rx-top-136-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "amphetamine/dextroamphetamine at bedtime", "verdict": null}
+{"code": "4018", "display": "ergocalciferol", "gold": ["4018"], "id": "rx-top-137-g", "stratum": "top/generic", "system": "rxnorm", "text": "ergocalciferol", "verdict": "exact"}
+{"code": "4018", "display": "ergocalciferol", "gold": ["4018"], "id": "rx-top-137-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "ergocalciferol 0.01 mg as needed", "verdict": "exact"}
+{"code": "4018", "display": "ergocalciferol", "gold": ["4018"], "id": "rx-top-137-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "ergoaclciferol", "verdict": "exact"}
+{"code": "214626", "display": "hydrochlorothiazide / valsartan", "gold": ["214626"], "id": "rx-top-138-g", "stratum": "top/generic", "system": "rxnorm", "text": "hydrochlorothiazide/valsartan", "verdict": "exact"}
+{"code": "214626", "display": "hydrochlorothiazide / valsartan", "gold": ["214626"], "id": "rx-top-138-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "hydrochlorothiazide/valsartan as needed", "verdict": "exact"}
+{"code": "216653", "display": "diovan hct", "gold": ["216653"], "id": "rx-top-138-b", "stratum": "top/brand", "system": "rxnorm", "text": "Diovan HCT", "verdict": "exact"}
+{"code": "216653", "display": "diovan hct", "gold": ["216653"], "id": "rx-top-138-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking diovan hct every day", "verdict": "exact"}
+{"code": "84857", "display": "anastrozole", "gold": ["84857"], "id": "rx-top-139-g", "stratum": "top/generic", "system": "rxnorm", "text": "anastrozole", "verdict": "exact"}
+{"code": "84857", "display": "anastrozole", "gold": ["84857"], "id": "rx-top-139-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "anastrozole 1 mg once daily", "verdict": "exact"}
+{"code": "84857", "display": "anastrozole", "gold": ["84857"], "id": "rx-top-139-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "anastrzole", "verdict": "exact"}
+{"code": "262485", "display": "arimidex", "gold": ["262485"], "id": "rx-top-139-b", "stratum": "top/brand", "system": "rxnorm", "text": "Arimidex", "verdict": "exact"}
+{"code": "262485", "display": "arimidex", "gold": ["262485"], "id": "rx-top-139-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking arimidex every day", "verdict": "exact"}
+{"code": "214223", "display": "amlodipine / benazepril", "gold": ["214223"], "id": "rx-top-140-g", "stratum": "top/generic", "system": "rxnorm", "text": "amlodipine/benazepril", "verdict": "exact"}
+{"code": "214223", "display": "amlodipine / benazepril", "gold": ["214223"], "id": "rx-top-140-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "amlodipine/benazepril every morning", "verdict": "exact"}
+{"code": "218090", "display": "lotrel", "gold": ["218090"], "id": "rx-top-140-b", "stratum": "top/brand", "system": "rxnorm", "text": "Lotrel", "verdict": "exact"}
+{"code": "218090", "display": "lotrel", "gold": ["218090"], "id": "rx-top-140-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking lotrel every day", "verdict": "exact"}
+{"code": "35827", "display": "ketorolac", "gold": ["35827"], "id": "rx-top-141-g", "stratum": "top/generic", "system": "rxnorm", "text": "ketorolac", "verdict": "exact"}
+{"code": "35827", "display": "ketorolac", "gold": ["35827"], "id": "rx-top-141-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "ketorolac as needed", "verdict": "exact"}
+{"code": "35827", "display": "ketorolac", "gold": ["35827"], "id": "rx-top-141-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "ketorloac", "verdict": "exact"}
+{"code": "992421", "display": "sprix", "gold": ["992421"], "id": "rx-top-141-b", "stratum": "top/brand", "system": "rxnorm", "text": "Sprix", "verdict": "exact"}
+{"code": "992421", "display": "sprix", "gold": ["992421"], "id": "rx-top-141-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking sprix every day", "verdict": "exact"}
+{"code": "6387", "display": "lidocaine", "gold": ["6387"], "id": "rx-top-142-g", "stratum": "top/generic", "system": "rxnorm", "text": "lidocaine", "verdict": "exact"}
+{"code": "6387", "display": "lidocaine", "gold": ["6387"], "id": "rx-top-142-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "lidocaine 50 mg every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["6387"], "id": "rx-top-142-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "lidocsine", "verdict": null}
+{"code": "2001435", "display": "ztlido", "gold": ["2001435"], "id": "rx-top-142-b", "stratum": "top/brand", "system": "rxnorm", "text": "ZTlido", "verdict": "exact"}
+{"code": "2001435", "display": "ztlido", "gold": ["2001435"], "id": "rx-top-142-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking ztlido every day", "verdict": "exact"}
+{"code": "6963", "display": "midodrine", "gold": ["6963"], "id": "rx-top-143-g", "stratum": "top/generic", "system": "rxnorm", "text": "midodrine", "verdict": "exact"}
+{"code": "6963", "display": "midodrine", "gold": ["6963"], "id": "rx-top-143-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "midodrine every morning", "verdict": "exact"}
+{"code": "6963", "display": "midodrine", "gold": ["6963"], "id": "rx-top-143-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "midoodrine", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["352364"], "id": "rx-top-144-g", "stratum": "top/generic", "system": "rxnorm", "text": "buprenorphine/naloxone", "verdict": null}
+{"code": null, "display": null, "gold": ["352364"], "id": "rx-top-144-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "buprenorphine/naloxone twice a day", "verdict": null}
+{"code": "352990", "display": "suboxone", "gold": ["352990"], "id": "rx-top-144-b", "stratum": "top/brand", "system": "rxnorm", "text": "Suboxone", "verdict": "exact"}
+{"code": "352990", "display": "suboxone", "gold": ["352990"], "id": "rx-top-144-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking suboxone every day", "verdict": "exact"}
+{"code": "3407", "display": "digoxin", "gold": ["3407"], "id": "rx-top-145-g", "stratum": "top/generic", "system": "rxnorm", "text": "digoxin", "verdict": "exact"}
+{"code": "3407", "display": "digoxin", "gold": ["3407"], "id": "rx-top-145-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "digoxin 0.05 mg once daily", "verdict": "exact"}
+{"code": "3407", "display": "digoxin", "gold": ["3407"], "id": "rx-top-145-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "diggoxin", "verdict": "exact"}
+{"code": "202988", "display": "lanoxin", "gold": ["202988"], "id": "rx-top-145-b", "stratum": "top/brand", "system": "rxnorm", "text": "Lanoxin", "verdict": "exact"}
+{"code": "202988", "display": "lanoxin", "gold": ["202988"], "id": "rx-top-145-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking lanoxin every day", "verdict": "exact"}
+{"code": "5553", "display": "hydroxyzine", "gold": ["5553"], "id": "rx-top-146-g", "stratum": "top/generic", "system": "rxnorm", "text": "hydroxyzine", "verdict": "exact"}
+{"code": "5553", "display": "hydroxyzine", "gold": ["5553"], "id": "rx-top-146-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "hydroxyzine as needed", "verdict": "exact"}
+{"code": "5553", "display": "hydroxyzine", "gold": ["5553"], "id": "rx-top-146-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "hydroxyzzine", "verdict": "exact"}
+{"code": "6218", "display": "lactulose", "gold": ["6218"], "id": "rx-top-147-g", "stratum": "top/generic", "system": "rxnorm", "text": "lactulose", "verdict": "exact"}
+{"code": "6218", "display": "lactulose", "gold": ["6218"], "id": "rx-top-147-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "lactulose 10000 mg every morning", "verdict": "exact"}
+{"code": "6218", "display": "lactulose", "gold": ["6218"], "id": "rx-top-147-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "lactylose", "verdict": "exact"}
+{"code": "216928", "display": "enulose", "gold": ["216928"], "id": "rx-top-147-b", "stratum": "top/brand", "system": "rxnorm", "text": "Enulose", "verdict": "exact"}
+{"code": "216928", "display": "enulose", "gold": ["216928"], "id": "rx-top-147-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking enulose every day", "verdict": "exact"}
+{"code": "35296", "display": "ramipril", "gold": ["35296"], "id": "rx-top-148-g", "stratum": "top/generic", "system": "rxnorm", "text": "ramipril", "verdict": "exact"}
+{"code": "35296", "display": "ramipril", "gold": ["35296"], "id": "rx-top-148-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "ramipril 1.25 mg as needed", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["35296"], "id": "rx-top-148-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "ramiipril", "verdict": null}
+{"code": "262418", "display": "altace", "gold": ["262418"], "id": "rx-top-148-b", "stratum": "top/brand", "system": "rxnorm", "text": "Altace", "verdict": "exact"}
+{"code": "262418", "display": "altace", "gold": ["262418"], "id": "rx-top-148-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking altace every day", "verdict": "exact"}
+{"code": "2683", "display": "colchicine", "gold": ["2683"], "id": "rx-top-149-g", "stratum": "top/generic", "system": "rxnorm", "text": "colchicine", "verdict": "exact"}
+{"code": "2683", "display": "colchicine", "gold": ["2683"], "id": "rx-top-149-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "colchicine 0.5 mg every morning", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["2683"], "id": "rx-top-149-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "colchicne", "verdict": null}
+{"code": "1550941", "display": "mitigare", "gold": ["1550941"], "id": "rx-top-149-b", "stratum": "top/brand", "system": "rxnorm", "text": "Mitigare", "verdict": "exact"}
+{"code": "1550941", "display": "mitigare", "gold": ["1550941"], "id": "rx-top-149-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking mitigare every day", "verdict": "exact"}
+{"code": "1304974", "display": "icosapent ethyl", "gold": ["1304974"], "id": "rx-top-150-g", "stratum": "top/generic", "system": "rxnorm", "text": "icosapent ethyl", "verdict": "exact"}
+{"code": "1304974", "display": "icosapent ethyl", "gold": ["1304974"], "id": "rx-top-150-gs", "stratum": "top/generic_with_sig", "system": "rxnorm", "text": "icosapent ethyl 1000 mg twice a day", "verdict": "exact"}
+{"code": "1304974", "display": "icosapent ethyl", "gold": ["1304974"], "id": "rx-top-150-gt", "stratum": "top/generic_typo", "system": "rxnorm", "text": "icosapeent ethyl", "verdict": "exact"}
+{"code": "1304980", "display": "vascepa", "gold": ["1304980"], "id": "rx-top-150-b", "stratum": "top/brand", "system": "rxnorm", "text": "Vascepa", "verdict": "exact"}
+{"code": "1304980", "display": "vascepa", "gold": ["1304980"], "id": "rx-top-150-bl", "stratum": "top/brand_in_sentence", "system": "rxnorm", "text": "taking vascepa every day", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["2694283"], "id": "rx-new-001-g", "stratum": "recent/generic", "system": "rxnorm", "text": "arimoclomol", "verdict": null}
+{"code": null, "display": null, "gold": ["2694289"], "id": "rx-new-001-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Miplyffa", "verdict": null}
+{"code": null, "display": null, "gold": ["2639155"], "id": "rx-new-002-g", "stratum": "recent/generic", "system": "rxnorm", "text": "rezafungin", "verdict": null}
+{"code": null, "display": null, "gold": ["2639161"], "id": "rx-new-002-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Rezzayo", "verdict": null}
+{"code": null, "display": null, "gold": ["2732215"], "id": "rx-new-003-g", "stratum": "recent/generic", "system": "rxnorm", "text": "copper histidinate", "verdict": null}
+{"code": null, "display": null, "gold": ["2732220"], "id": "rx-new-003-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Zycubo", "verdict": null}
+{"code": null, "display": null, "gold": ["2670179"], "id": "rx-new-004-g", "stratum": "recent/generic", "system": "rxnorm", "text": "fruquintinib", "verdict": null}
+{"code": null, "display": null, "gold": ["2670185"], "id": "rx-new-004-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Fruzaqla", "verdict": null}
+{"code": null, "display": null, "gold": ["2686619"], "id": "rx-new-005-g", "stratum": "recent/generic", "system": "rxnorm", "text": "crovalimab", "verdict": null}
+{"code": null, "display": null, "gold": ["2686628"], "id": "rx-new-005-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Piasky", "verdict": null}
+{"code": null, "display": null, "gold": ["2716802"], "id": "rx-new-006-g", "stratum": "recent/generic", "system": "rxnorm", "text": "clesrovimab", "verdict": null}
+{"code": null, "display": null, "gold": ["2716811"], "id": "rx-new-006-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Enflonsia", "verdict": null}
+{"code": "32915", "display": "teriparatide", "gold": ["32915"], "id": "rx-new-007-g", "stratum": "recent/generic", "system": "rxnorm", "text": "teriparatide", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["2693639"], "id": "rx-new-007-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Yorvipath", "verdict": null}
+{"code": null, "display": null, "gold": ["2641595"], "id": "rx-new-008-g", "stratum": "recent/generic", "system": "rxnorm", "text": "ritlecitinib", "verdict": null}
+{"code": null, "display": null, "gold": ["2641602"], "id": "rx-new-008-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Litfulo", "verdict": null}
+{"code": null, "display": null, "gold": ["2629338"], "id": "rx-new-009-g", "stratum": "recent/generic", "system": "rxnorm", "text": "pirtobrutinib", "verdict": null}
+{"code": null, "display": null, "gold": ["2629344"], "id": "rx-new-009-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Jaypirca", "verdict": null}
+{"code": null, "display": null, "gold": ["2675287"], "id": "rx-new-010-g", "stratum": "recent/generic", "system": "rxnorm", "text": "nedosiran", "verdict": null}
+{"code": null, "display": null, "gold": ["2675305"], "id": "rx-new-010-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Rivfloza", "verdict": null}
+{"code": null, "display": null, "gold": ["2642274"], "id": "rx-new-011-g", "stratum": "recent/generic", "system": "rxnorm", "text": "rozanolixizumab", "verdict": null}
+{"code": null, "display": null, "gold": ["2642290"], "id": "rx-new-011-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Rystiggo", "verdict": null}
+{"code": null, "display": null, "gold": ["2682434"], "id": "rx-new-012-g", "stratum": "recent/generic", "system": "rxnorm", "text": "tovorafenib", "verdict": null}
+{"code": null, "display": null, "gold": ["2682440"], "id": "rx-new-012-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Ojemda", "verdict": null}
+{"code": null, "display": null, "gold": ["2645108"], "id": "rx-new-013-g", "stratum": "recent/generic", "system": "rxnorm", "text": "avacincaptad pegol", "verdict": null}
+{"code": null, "display": null, "gold": ["2645114"], "id": "rx-new-013-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Izervay", "verdict": null}
+{"code": null, "display": null, "gold": ["2743398"], "id": "rx-new-014-g", "stratum": "recent/generic", "system": "rxnorm", "text": "baxdrostat", "verdict": null}
+{"code": null, "display": null, "gold": ["2743404"], "id": "rx-new-014-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Baxfendy", "verdict": null}
+{"code": null, "display": null, "gold": ["2633005"], "id": "rx-new-015-g", "stratum": "recent/generic", "system": "rxnorm", "text": "leniolisib", "verdict": null}
+{"code": null, "display": null, "gold": ["2633016"], "id": "rx-new-015-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Joenja", "verdict": null}
+{"code": null, "display": null, "gold": ["2738648"], "id": "rx-new-016-g", "stratum": "recent/generic", "system": "rxnorm", "text": "pegzilarginase", "verdict": null}
+{"code": null, "display": null, "gold": ["2738657"], "id": "rx-new-016-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Loargys", "verdict": null}
+{"code": null, "display": null, "gold": ["2728380"], "id": "rx-new-017-g", "stratum": "recent/generic", "system": "rxnorm", "text": "sibeprenlimab", "verdict": null}
+{"code": null, "display": null, "gold": ["2728402"], "id": "rx-new-017-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Voyxact", "verdict": null}
+{"code": null, "display": null, "gold": ["2747209"], "id": "rx-new-018-g", "stratum": "recent/generic", "system": "rxnorm", "text": "atacicept", "verdict": null}
+{"code": null, "display": null, "gold": ["2747239"], "id": "rx-new-018-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Trutakna", "verdict": null}
+{"code": null, "display": null, "gold": ["2698312"], "id": "rx-new-019-g", "stratum": "recent/generic", "system": "rxnorm", "text": "acoramidis", "verdict": null}
+{"code": null, "display": null, "gold": ["2698319"], "id": "rx-new-019-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Attruby", "verdict": null}
+{"code": null, "display": null, "gold": ["2679296"], "id": "rx-new-020-g", "stratum": "recent/generic", "system": "rxnorm", "text": "vadadustat", "verdict": null}
+{"code": null, "display": null, "gold": ["2679302"], "id": "rx-new-020-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Vafseo", "verdict": null}
+{"code": null, "display": null, "gold": ["2669406"], "id": "rx-new-021-g", "stratum": "recent/generic", "system": "rxnorm", "text": "toripalimab", "verdict": null}
+{"code": null, "display": null, "gold": ["2669415"], "id": "rx-new-021-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Loqtorzi", "verdict": null}
+{"code": null, "display": null, "gold": ["2691526"], "id": "rx-new-022-g", "stratum": "recent/generic", "system": "rxnorm", "text": "axatilimab", "verdict": null}
+{"code": null, "display": null, "gold": ["2691536"], "id": "rx-new-022-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Niktimvo", "verdict": null}
+{"code": null, "display": null, "gold": ["2678889"], "id": "rx-new-023-g", "stratum": "recent/generic", "system": "rxnorm", "text": "givinostat", "verdict": null}
+{"code": null, "display": null, "gold": ["2678895"], "id": "rx-new-023-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Duvyzat", "verdict": null}
+{"code": null, "display": null, "gold": ["2664896"], "id": "rx-new-024-g", "stratum": "recent/generic", "system": "rxnorm", "text": "motixafortide", "verdict": null}
+{"code": null, "display": null, "gold": ["2664902"], "id": "rx-new-024-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Aphexda", "verdict": null}
+{"code": null, "display": null, "gold": ["2695869"], "id": "rx-new-025-g", "stratum": "recent/generic", "system": "rxnorm", "text": "zolbetuximab", "verdict": null}
+{"code": null, "display": null, "gold": ["2695877"], "id": "rx-new-025-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Vyloy", "verdict": null}
+{"code": null, "display": null, "gold": ["2719416"], "id": "rx-new-026-g", "stratum": "recent/generic", "system": "rxnorm", "text": "linvoseltamab", "verdict": null}
+{"code": null, "display": null, "gold": ["2719485"], "id": "rx-new-026-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Lynozyfic", "verdict": null}
+{"code": null, "display": null, "gold": ["2756626"], "id": "rx-new-027-g", "stratum": "recent/generic", "system": "rxnorm", "text": "gefurulimab", "verdict": null}
+{"code": null, "display": null, "gold": ["2756634"], "id": "rx-new-027-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Klygefa", "verdict": null}
+{"code": null, "display": null, "gold": ["2712070"], "id": "rx-new-028-g", "stratum": "recent/generic", "system": "rxnorm", "text": "landiolol", "verdict": null}
+{"code": null, "display": null, "gold": ["2712075"], "id": "rx-new-028-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Rapiblyk", "verdict": null}
+{"code": null, "display": null, "gold": ["2756663"], "id": "rx-new-029-g", "stratum": "recent/generic", "system": "rxnorm", "text": "cemdisiran", "verdict": null}
+{"code": null, "display": null, "gold": ["2756669"], "id": "rx-new-029-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Livsayis", "verdict": null}
+{"code": null, "display": null, "gold": ["2639782"], "id": "rx-new-030-g", "stratum": "recent/generic", "system": "rxnorm", "text": "glofitamab", "verdict": null}
+{"code": null, "display": null, "gold": ["2639788"], "id": "rx-new-030-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Columvi", "verdict": null}
+{"code": null, "display": null, "gold": ["2682678"], "id": "rx-new-031-g", "stratum": "recent/generic", "system": "rxnorm", "text": "nogapendekin alfa inbakicept", "verdict": null}
+{"code": null, "display": null, "gold": ["2682686"], "id": "rx-new-031-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Anktiva", "verdict": null}
+{"code": null, "display": null, "gold": ["2721163"], "id": "rx-new-032-g", "stratum": "recent/generic", "system": "rxnorm", "text": "delgocitinib", "verdict": null}
+{"code": null, "display": null, "gold": ["2721168"], "id": "rx-new-032-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Anzupgo", "verdict": null}
+{"code": null, "display": null, "gold": ["2712546"], "id": "rx-new-033-g", "stratum": "recent/generic", "system": "rxnorm", "text": "ensartinib", "verdict": null}
+{"code": null, "display": null, "gold": ["2712635"], "id": "rx-new-033-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Ensacove", "verdict": null}
+{"code": null, "display": null, "gold": ["2709439"], "id": "rx-new-034-g", "stratum": "recent/generic", "system": "rxnorm", "text": "fitusiran", "verdict": null}
+{"code": null, "display": null, "gold": ["2709454"], "id": "rx-new-034-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Qfitlia", "verdict": null}
+{"code": null, "display": null, "gold": ["2698325"], "id": "rx-new-035-g", "stratum": "recent/generic", "system": "rxnorm", "text": "revumenib", "verdict": null}
+{"code": null, "display": null, "gold": ["2698332"], "id": "rx-new-035-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Revuforj", "verdict": null}
+{"code": null, "display": null, "gold": ["2671061"], "id": "rx-new-036-g", "stratum": "recent/generic", "system": "rxnorm", "text": "iptacopan", "verdict": null}
+{"code": null, "display": null, "gold": ["2671075"], "id": "rx-new-036-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Fabhalta", "verdict": null}
+{"code": null, "display": null, "gold": ["2753030"], "id": "rx-new-037-g", "stratum": "recent/generic", "system": "rxnorm", "text": "zilganersen", "verdict": null}
+{"code": null, "display": null, "gold": ["2753036"], "id": "rx-new-037-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Zanvastro", "verdict": null}
+{"code": null, "display": null, "gold": ["2723757"], "id": "rx-new-038-g", "stratum": "recent/generic", "system": "rxnorm", "text": "berahyaluronidase alfa/pembrolizumab", "verdict": null}
+{"code": null, "display": null, "gold": ["2723764"], "id": "rx-new-038-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Keytruda Qlex", "verdict": null}
+{"code": null, "display": null, "gold": ["2744296"], "id": "rx-new-039-g", "stratum": "recent/generic", "system": "rxnorm", "text": "pivekimab sunirine", "verdict": null}
+{"code": null, "display": null, "gold": ["2744304"], "id": "rx-new-039-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Decnupaz", "verdict": null}
+{"code": null, "display": null, "gold": ["2677426"], "id": "rx-new-040-g", "stratum": "recent/generic", "system": "rxnorm", "text": "tislelizumab", "verdict": null}
+{"code": null, "display": null, "gold": ["2677434"], "id": "rx-new-040-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Tevimbra", "verdict": null}
+{"code": null, "display": null, "gold": ["2691150"], "id": "rx-new-041-g", "stratum": "recent/generic", "system": "rxnorm", "text": "lazertinib", "verdict": null}
+{"code": null, "display": null, "gold": ["2691157"], "id": "rx-new-041-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Lazcluze", "verdict": null}
+{"code": null, "display": null, "gold": ["2739838"], "id": "rx-new-042-g", "stratum": "recent/generic", "system": "rxnorm", "text": "orforglipron", "verdict": null}
+{"code": null, "display": null, "gold": ["2739845"], "id": "rx-new-042-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Foundayo", "verdict": null}
+{"code": null, "display": null, "gold": ["2705378"], "id": "rx-new-043-g", "stratum": "recent/generic", "system": "rxnorm", "text": "vimseltinib", "verdict": null}
+{"code": null, "display": null, "gold": ["2705407"], "id": "rx-new-043-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Romvimza", "verdict": null}
+{"code": null, "display": null, "gold": ["2637134"], "id": "rx-new-044-g", "stratum": "recent/generic", "system": "rxnorm", "text": "fezolinetant", "verdict": null}
+{"code": null, "display": null, "gold": ["2637142"], "id": "rx-new-044-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Veozah", "verdict": null}
+{"code": null, "display": null, "gold": ["2754360"], "id": "rx-new-045-g", "stratum": "recent/generic", "system": "rxnorm", "text": "tavapadon", "verdict": null}
+{"code": null, "display": null, "gold": ["2754366"], "id": "rx-new-045-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Juvmo", "verdict": null}
+{"code": null, "display": null, "gold": ["2731469"], "id": "rx-new-046-g", "stratum": "recent/generic", "system": "rxnorm", "text": "aficamten", "verdict": null}
+{"code": null, "display": null, "gold": ["2731475"], "id": "rx-new-046-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Myqorzo", "verdict": null}
+{"code": null, "display": null, "gold": ["2739506"], "id": "rx-new-047-g", "stratum": "recent/generic", "system": "rxnorm", "text": "tradipitant", "verdict": null}
+{"code": null, "display": null, "gold": ["2739512"], "id": "rx-new-047-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Nereus", "verdict": null}
+{"code": null, "display": null, "gold": ["2670631"], "id": "rx-new-048-g", "stratum": "recent/generic", "system": "rxnorm", "text": "nirogacestat", "verdict": null}
+{"code": null, "display": null, "gold": ["2670638"], "id": "rx-new-048-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Ogsiveo", "verdict": null}
+{"code": null, "display": null, "gold": ["2754647"], "id": "rx-new-049-g", "stratum": "recent/generic", "system": "rxnorm", "text": "zilurgisertib", "verdict": null}
+{"code": null, "display": null, "gold": ["2754653"], "id": "rx-new-049-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Atebrioz", "verdict": null}
+{"code": null, "display": null, "gold": ["2750185"], "id": "rx-new-050-g", "stratum": "recent/generic", "system": "rxnorm", "text": "tebipenem pivoxil", "verdict": null}
+{"code": null, "display": null, "gold": ["2750191"], "id": "rx-new-050-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Utebzi", "verdict": null}
+{"code": null, "display": null, "gold": ["2754983"], "id": "rx-new-051-g", "stratum": "recent/generic", "system": "rxnorm", "text": "bepirovirsen", "verdict": null}
+{"code": null, "display": null, "gold": ["2754990"], "id": "rx-new-051-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Hibsago", "verdict": null}
+{"code": null, "display": null, "gold": ["2691310"], "id": "rx-new-052-g", "stratum": "recent/generic", "system": "rxnorm", "text": "nemolizumab", "verdict": null}
+{"code": null, "display": null, "gold": ["2691317"], "id": "rx-new-052-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Nemluvio", "verdict": null}
+{"code": null, "display": null, "gold": ["2701386"], "id": "rx-new-053-g", "stratum": "recent/generic", "system": "rxnorm", "text": "crinecerfont", "verdict": null}
+{"code": null, "display": null, "gold": ["2701392"], "id": "rx-new-053-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Crenessity", "verdict": null}
+{"code": null, "display": null, "gold": ["2709212"], "id": "rx-new-054-g", "stratum": "recent/generic", "system": "rxnorm", "text": "gepotidacin", "verdict": null}
+{"code": null, "display": null, "gold": ["2709219"], "id": "rx-new-054-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Blujepa", "verdict": null}
+{"code": null, "display": null, "gold": ["2705551"], "id": "rx-new-055-g", "stratum": "recent/generic", "system": "rxnorm", "text": "mirdametinib", "verdict": null}
+{"code": null, "display": null, "gold": ["2705618"], "id": "rx-new-055-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Gomekli", "verdict": null}
+{"code": null, "display": null, "gold": ["2725600"], "id": "rx-new-056-g", "stratum": "recent/generic", "system": "rxnorm", "text": "elamipretide", "verdict": null}
+{"code": null, "display": null, "gold": ["2725606"], "id": "rx-new-056-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Forzinity", "verdict": null}
+{"code": null, "display": null, "gold": ["2724365"], "id": "rx-new-057-g", "stratum": "recent/generic", "system": "rxnorm", "text": "remibrutinib", "verdict": null}
+{"code": null, "display": null, "gold": ["2724393"], "id": "rx-new-057-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Rhapsido", "verdict": null}
+{"code": null, "display": null, "gold": ["2748283"], "id": "rx-new-058-g", "stratum": "recent/generic", "system": "rxnorm", "text": "zidesamtinib", "verdict": null}
+{"code": null, "display": null, "gold": ["2748289"], "id": "rx-new-058-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Jideytro", "verdict": null}
+{"code": null, "display": null, "gold": ["2665204"], "id": "rx-new-059-g", "stratum": "recent/generic", "system": "rxnorm", "text": "momelotinib", "verdict": null}
+{"code": null, "display": null, "gold": ["2665211"], "id": "rx-new-059-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Ojjaara", "verdict": null}
+{"code": null, "display": null, "gold": ["2663938"], "id": "rx-new-060-g", "stratum": "recent/generic", "system": "rxnorm", "text": "pozelimab", "verdict": null}
+{"code": null, "display": null, "gold": ["2663947"], "id": "rx-new-060-b", "stratum": "recent/brand", "system": "rxnorm", "text": "Veopoz", "verdict": null}

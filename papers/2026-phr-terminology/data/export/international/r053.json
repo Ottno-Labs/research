@@ -1,0 +1,851 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:3c0c625d-f1e9-5228-ba06-23b4a2c29445"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:d6e872aa-bb74-5cca-9c99-ca1bb39645eb",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "d6e872aa-bb74-5cca-9c99-ca1bb39645eb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Oxytrol (dose: 2 puffs; frequency: twice a day; route: oral; start date: 2022-07)</li><li>clindamycin (end date: 1988-06) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8765fe01-0970-569e-8136-dda392f3803f"
+       },
+       {
+        "reference": "urn:uuid:c8d59414-0aa5-5eca-a7c7-242751b31e17"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>husband can't have penicillin</li><li>husband can't have sulfa drugs (onset date: 1976-02; severity: Moderate)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>epilepsy since 2019 (onset date: 2014-09)</li><li>Cervical sprain [resolved]</li><li>Bells palsy (onset date: 2008)</li><li>Bunion (resolved date: 1969)</li><li>they checked and it's not gout</li><li>Recent Diagnoses: no cause of atrial fibrillation (onset date: 1965)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c986f4a4-77ce-5c0d-8b8e-8ff9d1c4f3cd"
+       },
+       {
+        "reference": "urn:uuid:0f838835-0ab8-5060-ad83-1e11735ce268"
+       },
+       {
+        "reference": "urn:uuid:572577d3-7e39-5064-807d-c05c308fc68f"
+       },
+       {
+        "reference": "urn:uuid:65e270f5-4332-5d70-9828-83771070256c"
+       },
+       {
+        "reference": "urn:uuid:b2d97d18-b0ed-5816-ab40-48c512d13e20"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FLUZONE High-Dose Trivalent Southern Hemisphere [inactive]</li><li>got hepatitis B vaccine last fall (date: 1992-01)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7ad092fd-eaa1-5f38-aed5-976d122d28cf"
+       },
+       {
+        "reference": "urn:uuid:40beb87f-a201-5a9b-9a90-c710058ed8a4"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bladder sphincterotomy (date: 1967-09) [not yet reviewed by the person]</li><li>Low-dose chest CT [inactive]</li><li>Colonoscopy (date: 1985)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b6f20b73-f21a-5fb3-b1ff-00fbdc2c08bf"
+       },
+       {
+        "reference": "urn:uuid:7f659a81-9748-5c5c-9a01-139771f6a369"
+       },
+       {
+        "reference": "urn:uuid:b2d70cba-9e4d-5f19-be89-7fde9e86539f"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Carbamazepine (date: 2025-10; value: 7.8) [inactive, not yet reviewed by the person]</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a54744ad-53d4-58e4-9b55-c50b0dad5c3e"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1976-03-13) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8473314c-36c1-5741-9134-e14ee8d2e8e8"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Broken hip</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sister: type 1 diabetes</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "4f31ab64-5629-5ab2-9472-af33d771411f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person53 Synthetic, born 1994-01-04. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person53"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1994-01-04",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8765fe01-0970-569e-8136-dda392f3803f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8765fe01-0970-569e-8136-dda392f3803f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Oxytrol (dose: 2 puffs; frequency: twice a day; route: oral; start date: 2022-07)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "356886"
+      }
+     ],
+     "text": "Oxytrol"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "effectivePeriod": {
+     "start": "2022-07"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c8d59414-0aa5-5eca-a7c7-242751b31e17",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c8d59414-0aa5-5eca-a7c7-242751b31e17",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>clindamycin (end date: 1988-06) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2582"
+      }
+     ],
+     "text": "clindamycin"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "effectivePeriod": {
+     "end": "1988-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c986f4a4-77ce-5c0d-8b8e-8ff9d1c4f3cd",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c986f4a4-77ce-5c0d-8b8e-8ff9d1c4f3cd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>epilepsy since 2019 (onset date: 2014-09)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "84757009"
+      }
+     ],
+     "text": "epilepsy since 2019"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "onsetDateTime": "2014-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0f838835-0ab8-5060-ad83-1e11735ce268",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "0f838835-0ab8-5060-ad83-1e11735ce268",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cervical sprain [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "209557005"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S13.4XXA"
+      }
+     ],
+     "text": "Cervical sprain"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:572577d3-7e39-5064-807d-c05c308fc68f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "572577d3-7e39-5064-807d-c05c308fc68f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bells palsy (onset date: 2008)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "193093009"
+      }
+     ],
+     "text": "Bells palsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "onsetDateTime": "2008"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:65e270f5-4332-5d70-9828-83771070256c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "65e270f5-4332-5d70-9828-83771070256c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bunion (resolved date: 1969)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bunion"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b2d97d18-b0ed-5816-ab40-48c512d13e20",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b2d97d18-b0ed-5816-ab40-48c512d13e20",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>they checked and it's not gout</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "they checked and it's not gout"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7ad092fd-eaa1-5f38-aed5-976d122d28cf",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "7ad092fd-eaa1-5f38-aed5-976d122d28cf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FLUZONE High-Dose Trivalent Southern Hemisphere [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "337"
+      }
+     ],
+     "text": "FLUZONE High-Dose Trivalent Southern Hemisphere"
+    },
+    "patient": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:40beb87f-a201-5a9b-9a90-c710058ed8a4",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "40beb87f-a201-5a9b-9a90-c710058ed8a4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>got hepatitis B vaccine last fall (date: 1992-01)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "45"
+      }
+     ],
+     "text": "got hepatitis B vaccine last fall"
+    },
+    "patient": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "occurrenceDateTime": "1992-01",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b6f20b73-f21a-5fb3-b1ff-00fbdc2c08bf",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "b6f20b73-f21a-5fb3-b1ff-00fbdc2c08bf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bladder sphincterotomy (date: 1967-09) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "288014001"
+      }
+     ],
+     "text": "Bladder sphincterotomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "performedDateTime": "1967-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7f659a81-9748-5c5c-9a01-139771f6a369",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "7f659a81-9748-5c5c-9a01-139771f6a369",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b2d70cba-9e4d-5f19-be89-7fde9e86539f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "b2d70cba-9e4d-5f19-be89-7fde9e86539f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1985)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "performedDateTime": "1985"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a54744ad-53d4-58e4-9b55-c50b0dad5c3e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a54744ad-53d4-58e4-9b55-c50b0dad5c3e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Carbamazepine (date: 2025-10; value: 7.8) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Carbamazepine"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "effectiveDateTime": "2025-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7.8
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2cadd3f2-ee99-52b0-8723-c919bbb091bb",
+   "resource": {
+    "resourceType": "Device",
+    "id": "2cadd3f2-ee99-52b0-8723-c919bbb091bb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8473314c-36c1-5741-9134-e14ee8d2e8e8",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "8473314c-36c1-5741-9134-e14ee8d2e8e8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1976-03-13) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:4f31ab64-5629-5ab2-9472-af33d771411f"
+    },
+    "timingDateTime": "1976-03-13",
+    "device": {
+     "reference": "urn:uuid:2cadd3f2-ee99-52b0-8723-c919bbb091bb"
+    }
+   }
+  }
+ ]
+}

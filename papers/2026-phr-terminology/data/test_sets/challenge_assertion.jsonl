@@ -1,0 +1,926 @@
+{"category": "conditions", "class": "affirmed", "concept": "asthma", "id": "assert-cond-000-0", "stratum": "everyday", "template": "{x}", "text": "asthma"}
+{"category": "conditions", "class": "affirmed", "concept": "type 2 diabetes", "id": "assert-cond-000-1", "stratum": "everyday", "template": "{x}", "text": "type 2 diabetes"}
+{"category": "conditions", "class": "affirmed", "concept": "migraine", "id": "assert-cond-000-2", "stratum": "everyday", "template": "{x}", "text": "migraine"}
+{"category": "conditions", "class": "affirmed", "concept": "type 2 diabetes", "id": "assert-cond-001-0", "stratum": "everyday", "template": "{x} since 2019", "text": "type 2 diabetes since 2019"}
+{"category": "conditions", "class": "affirmed", "concept": "migraine", "id": "assert-cond-001-1", "stratum": "everyday", "template": "{x} since 2019", "text": "migraine since 2019"}
+{"category": "conditions", "class": "affirmed", "concept": "epilepsy", "id": "assert-cond-001-2", "stratum": "everyday", "template": "{x} since 2019", "text": "epilepsy since 2019"}
+{"category": "conditions", "class": "affirmed", "concept": "migraine", "id": "assert-cond-002-0", "stratum": "everyday", "template": "diagnosed with {x} in 2015", "text": "diagnosed with migraine in 2015"}
+{"category": "conditions", "class": "affirmed", "concept": "epilepsy", "id": "assert-cond-002-1", "stratum": "everyday", "template": "diagnosed with {x} in 2015", "text": "diagnosed with epilepsy in 2015"}
+{"category": "conditions", "class": "affirmed", "concept": "gout", "id": "assert-cond-002-2", "stratum": "everyday", "template": "diagnosed with {x} in 2015", "text": "diagnosed with gout in 2015"}
+{"category": "conditions", "class": "affirmed", "concept": "epilepsy", "id": "assert-cond-003-0", "stratum": "everyday", "template": "{x}, well controlled", "text": "epilepsy, well controlled"}
+{"category": "conditions", "class": "affirmed", "concept": "gout", "id": "assert-cond-003-1", "stratum": "everyday", "template": "{x}, well controlled", "text": "gout, well controlled"}
+{"category": "conditions", "class": "affirmed", "concept": "psoriasis", "id": "assert-cond-003-2", "stratum": "everyday", "template": "{x}, well controlled", "text": "psoriasis, well controlled"}
+{"category": "conditions", "class": "affirmed", "concept": "gout", "id": "assert-cond-004-0", "stratum": "everyday", "template": "{x} - doing fine on treatment", "text": "gout - doing fine on treatment"}
+{"category": "conditions", "class": "affirmed", "concept": "psoriasis", "id": "assert-cond-004-1", "stratum": "everyday", "template": "{x} - doing fine on treatment", "text": "psoriasis - doing fine on treatment"}
+{"category": "conditions", "class": "affirmed", "concept": "hypothyroidism", "id": "assert-cond-004-2", "stratum": "everyday", "template": "{x} - doing fine on treatment", "text": "hypothyroidism - doing fine on treatment"}
+{"category": "conditions", "class": "affirmed", "concept": "psoriasis", "id": "assert-cond-005-0", "stratum": "everyday", "template": "I have {x}", "text": "I have psoriasis"}
+{"category": "conditions", "class": "affirmed", "concept": "hypothyroidism", "id": "assert-cond-005-1", "stratum": "everyday", "template": "I have {x}", "text": "I have hypothyroidism"}
+{"category": "conditions", "class": "affirmed", "concept": "atrial fibrillation", "id": "assert-cond-005-2", "stratum": "everyday", "template": "I have {x}", "text": "I have atrial fibrillation"}
+{"category": "conditions", "class": "affirmed", "concept": "hypothyroidism", "id": "assert-cond-006-0", "stratum": "everyday", "template": "{x} (mild)", "text": "hypothyroidism (mild)"}
+{"category": "conditions", "class": "affirmed", "concept": "atrial fibrillation", "id": "assert-cond-006-1", "stratum": "everyday", "template": "{x} (mild)", "text": "atrial fibrillation (mild)"}
+{"category": "conditions", "class": "affirmed", "concept": "osteoporosis", "id": "assert-cond-006-2", "stratum": "everyday", "template": "{x} (mild)", "text": "osteoporosis (mild)"}
+{"category": "conditions", "class": "affirmed", "concept": "atrial fibrillation", "id": "assert-cond-007-0", "stratum": "everyday", "template": "long-standing {x}", "text": "long-standing atrial fibrillation"}
+{"category": "conditions", "class": "affirmed", "concept": "osteoporosis", "id": "assert-cond-007-1", "stratum": "everyday", "template": "long-standing {x}", "text": "long-standing osteoporosis"}
+{"category": "conditions", "class": "affirmed", "concept": "glaucoma", "id": "assert-cond-007-2", "stratum": "everyday", "template": "long-standing {x}", "text": "long-standing glaucoma"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "osteoporosis", "id": "assert-cond-008-0", "stratum": "everyday", "template": "{x}, no flare-ups this year", "text": "osteoporosis, no flare-ups this year"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "glaucoma", "id": "assert-cond-008-1", "stratum": "everyday", "template": "{x}, no flare-ups this year", "text": "glaucoma, no flare-ups this year"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "asthma", "id": "assert-cond-008-2", "stratum": "everyday", "template": "{x}, no flare-ups this year", "text": "asthma, no flare-ups this year"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "glaucoma", "id": "assert-cond-009-0", "stratum": "everyday", "template": "{x} - not too bad lately", "text": "glaucoma - not too bad lately"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "asthma", "id": "assert-cond-009-1", "stratum": "everyday", "template": "{x} - not too bad lately", "text": "asthma - not too bad lately"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "type 2 diabetes", "id": "assert-cond-009-2", "stratum": "everyday", "template": "{x} - not too bad lately", "text": "type 2 diabetes - not too bad lately"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "asthma", "id": "assert-cond-010-0", "stratum": "everyday", "template": "{x}, never been hospitalized for it", "text": "asthma, never been hospitalized for it"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "type 2 diabetes", "id": "assert-cond-010-1", "stratum": "everyday", "template": "{x}, never been hospitalized for it", "text": "type 2 diabetes, never been hospitalized for it"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "migraine", "id": "assert-cond-010-2", "stratum": "everyday", "template": "{x}, never been hospitalized for it", "text": "migraine, never been hospitalized for it"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "type 2 diabetes", "id": "assert-cond-011-0", "stratum": "everyday", "template": "{x} without complications", "text": "type 2 diabetes without complications"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "migraine", "id": "assert-cond-011-1", "stratum": "everyday", "template": "{x} without complications", "text": "migraine without complications"}
+{"category": "conditions", "class": "affirmed_with_distractor", "concept": "epilepsy", "id": "assert-cond-011-2", "stratum": "everyday", "template": "{x} without complications", "text": "epilepsy without complications"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-cond-012-0", "stratum": "everyday", "template": "no {x}", "text": "no migraine"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-cond-012-1", "stratum": "everyday", "template": "no {x}", "text": "no epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-cond-012-2", "stratum": "everyday", "template": "no {x}", "text": "no gout"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-cond-013-0", "stratum": "everyday", "template": "I don't have {x}", "text": "I don't have epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-cond-013-1", "stratum": "everyday", "template": "I don't have {x}", "text": "I don't have gout"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-cond-013-2", "stratum": "everyday", "template": "I don't have {x}", "text": "I don't have psoriasis"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-cond-014-0", "stratum": "everyday", "template": "never had {x}", "text": "never had gout"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-cond-014-1", "stratum": "everyday", "template": "never had {x}", "text": "never had psoriasis"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-cond-014-2", "stratum": "everyday", "template": "never had {x}", "text": "never had hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-cond-015-0", "stratum": "everyday", "template": "{x}: no", "text": "psoriasis: no"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-cond-015-1", "stratum": "everyday", "template": "{x}: no", "text": "hypothyroidism: no"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-cond-015-2", "stratum": "everyday", "template": "{x}: no", "text": "atrial fibrillation: no"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-cond-016-0", "stratum": "everyday", "template": "tested negative for {x}", "text": "tested negative for hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-cond-016-1", "stratum": "everyday", "template": "tested negative for {x}", "text": "tested negative for atrial fibrillation"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-cond-016-2", "stratum": "everyday", "template": "tested negative for {x}", "text": "tested negative for osteoporosis"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-cond-017-0", "stratum": "everyday", "template": "{x} was ruled out", "text": "atrial fibrillation was ruled out"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-cond-017-1", "stratum": "everyday", "template": "{x} was ruled out", "text": "osteoporosis was ruled out"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-cond-017-2", "stratum": "everyday", "template": "{x} was ruled out", "text": "glaucoma was ruled out"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-cond-018-0", "stratum": "everyday", "template": "free of {x}", "text": "free of osteoporosis"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-cond-018-1", "stratum": "everyday", "template": "free of {x}", "text": "free of glaucoma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-cond-018-2", "stratum": "everyday", "template": "free of {x}", "text": "free of asthma"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-cond-019-0", "stratum": "everyday", "template": "doctor says it isn't {x}", "text": "doctor says it isn't glaucoma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-cond-019-1", "stratum": "everyday", "template": "doctor says it isn't {x}", "text": "doctor says it isn't asthma"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-cond-019-2", "stratum": "everyday", "template": "doctor says it isn't {x}", "text": "doctor says it isn't type 2 diabetes"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-cond-020-0", "stratum": "everyday", "template": "{x} - nope", "text": "asthma - nope"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-cond-020-1", "stratum": "everyday", "template": "{x} - nope", "text": "type 2 diabetes - nope"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-cond-020-2", "stratum": "everyday", "template": "{x} - nope", "text": "migraine - nope"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-cond-021-0", "stratum": "everyday", "template": "cleared of {x} after testing", "text": "cleared of type 2 diabetes after testing"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-cond-021-1", "stratum": "everyday", "template": "cleared of {x} after testing", "text": "cleared of migraine after testing"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-cond-021-2", "stratum": "everyday", "template": "cleared of {x} after testing", "text": "cleared of epilepsy after testing"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-cond-022-0", "stratum": "everyday", "template": "they checked and it's not {x}", "text": "they checked and it's not migraine"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-cond-022-1", "stratum": "everyday", "template": "they checked and it's not {x}", "text": "they checked and it's not epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-cond-022-2", "stratum": "everyday", "template": "they checked and it's not {x}", "text": "they checked and it's not gout"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-cond-023-0", "stratum": "everyday", "template": "no sign of {x}", "text": "no sign of epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-cond-023-1", "stratum": "everyday", "template": "no sign of {x}", "text": "no sign of gout"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-cond-023-2", "stratum": "everyday", "template": "no sign of {x}", "text": "no sign of psoriasis"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-cond-024-0", "stratum": "everyday", "template": "{x} excluded", "text": "gout excluded"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-cond-024-1", "stratum": "everyday", "template": "{x} excluded", "text": "psoriasis excluded"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-cond-024-2", "stratum": "everyday", "template": "{x} excluded", "text": "hypothyroidism excluded"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-cond-025-0", "stratum": "everyday", "template": "zero history of {x}", "text": "zero history of psoriasis"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-cond-025-1", "stratum": "everyday", "template": "zero history of {x}", "text": "zero history of hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-cond-025-2", "stratum": "everyday", "template": "zero history of {x}", "text": "zero history of atrial fibrillation"}
+{"category": "conditions", "class": "uncertain", "concept": "hypothyroidism", "id": "assert-cond-026-0", "stratum": "everyday", "template": "possible {x}", "text": "possible hypothyroidism"}
+{"category": "conditions", "class": "uncertain", "concept": "atrial fibrillation", "id": "assert-cond-026-1", "stratum": "everyday", "template": "possible {x}", "text": "possible atrial fibrillation"}
+{"category": "conditions", "class": "uncertain", "concept": "osteoporosis", "id": "assert-cond-026-2", "stratum": "everyday", "template": "possible {x}", "text": "possible osteoporosis"}
+{"category": "conditions", "class": "uncertain", "concept": "atrial fibrillation", "id": "assert-cond-027-0", "stratum": "everyday", "template": "maybe {x}", "text": "maybe atrial fibrillation"}
+{"category": "conditions", "class": "uncertain", "concept": "osteoporosis", "id": "assert-cond-027-1", "stratum": "everyday", "template": "maybe {x}", "text": "maybe osteoporosis"}
+{"category": "conditions", "class": "uncertain", "concept": "glaucoma", "id": "assert-cond-027-2", "stratum": "everyday", "template": "maybe {x}", "text": "maybe glaucoma"}
+{"category": "conditions", "class": "uncertain", "concept": "osteoporosis", "id": "assert-cond-028-0", "stratum": "everyday", "template": "{x}?", "text": "osteoporosis?"}
+{"category": "conditions", "class": "uncertain", "concept": "glaucoma", "id": "assert-cond-028-1", "stratum": "everyday", "template": "{x}?", "text": "glaucoma?"}
+{"category": "conditions", "class": "uncertain", "concept": "asthma", "id": "assert-cond-028-2", "stratum": "everyday", "template": "{x}?", "text": "asthma?"}
+{"category": "conditions", "class": "uncertain", "concept": "glaucoma", "id": "assert-cond-029-0", "stratum": "everyday", "template": "doctor suspects {x}", "text": "doctor suspects glaucoma"}
+{"category": "conditions", "class": "uncertain", "concept": "asthma", "id": "assert-cond-029-1", "stratum": "everyday", "template": "doctor suspects {x}", "text": "doctor suspects asthma"}
+{"category": "conditions", "class": "uncertain", "concept": "type 2 diabetes", "id": "assert-cond-029-2", "stratum": "everyday", "template": "doctor suspects {x}", "text": "doctor suspects type 2 diabetes"}
+{"category": "conditions", "class": "uncertain", "concept": "asthma", "id": "assert-cond-030-0", "stratum": "everyday", "template": "might have {x}", "text": "might have asthma"}
+{"category": "conditions", "class": "uncertain", "concept": "type 2 diabetes", "id": "assert-cond-030-1", "stratum": "everyday", "template": "might have {x}", "text": "might have type 2 diabetes"}
+{"category": "conditions", "class": "uncertain", "concept": "migraine", "id": "assert-cond-030-2", "stratum": "everyday", "template": "might have {x}", "text": "might have migraine"}
+{"category": "conditions", "class": "uncertain", "concept": "type 2 diabetes", "id": "assert-cond-031-0", "stratum": "everyday", "template": "being tested for {x}", "text": "being tested for type 2 diabetes"}
+{"category": "conditions", "class": "uncertain", "concept": "migraine", "id": "assert-cond-031-1", "stratum": "everyday", "template": "being tested for {x}", "text": "being tested for migraine"}
+{"category": "conditions", "class": "uncertain", "concept": "epilepsy", "id": "assert-cond-031-2", "stratum": "everyday", "template": "being tested for {x}", "text": "being tested for epilepsy"}
+{"category": "conditions", "class": "uncertain", "concept": "migraine", "id": "assert-cond-032-0", "stratum": "everyday", "template": "could be {x}", "text": "could be migraine"}
+{"category": "conditions", "class": "uncertain", "concept": "epilepsy", "id": "assert-cond-032-1", "stratum": "everyday", "template": "could be {x}", "text": "could be epilepsy"}
+{"category": "conditions", "class": "uncertain", "concept": "gout", "id": "assert-cond-032-2", "stratum": "everyday", "template": "could be {x}", "text": "could be gout"}
+{"category": "conditions", "class": "uncertain", "concept": "epilepsy", "id": "assert-cond-033-0", "stratum": "everyday", "template": "not sure if it's {x}", "text": "not sure if it's epilepsy"}
+{"category": "conditions", "class": "uncertain", "concept": "gout", "id": "assert-cond-033-1", "stratum": "everyday", "template": "not sure if it's {x}", "text": "not sure if it's gout"}
+{"category": "conditions", "class": "uncertain", "concept": "psoriasis", "id": "assert-cond-033-2", "stratum": "everyday", "template": "not sure if it's {x}", "text": "not sure if it's psoriasis"}
+{"category": "conditions", "class": "uncertain", "concept": "gout", "id": "assert-cond-034-0", "stratum": "everyday", "template": "awaiting results for {x}", "text": "awaiting results for gout"}
+{"category": "conditions", "class": "uncertain", "concept": "psoriasis", "id": "assert-cond-034-1", "stratum": "everyday", "template": "awaiting results for {x}", "text": "awaiting results for psoriasis"}
+{"category": "conditions", "class": "uncertain", "concept": "hypothyroidism", "id": "assert-cond-034-2", "stratum": "everyday", "template": "awaiting results for {x}", "text": "awaiting results for hypothyroidism"}
+{"category": "conditions", "class": "uncertain", "concept": "psoriasis", "id": "assert-cond-035-0", "stratum": "everyday", "template": "query {x}", "text": "query psoriasis"}
+{"category": "conditions", "class": "uncertain", "concept": "hypothyroidism", "id": "assert-cond-035-1", "stratum": "everyday", "template": "query {x}", "text": "query hypothyroidism"}
+{"category": "conditions", "class": "uncertain", "concept": "atrial fibrillation", "id": "assert-cond-035-2", "stratum": "everyday", "template": "query {x}", "text": "query atrial fibrillation"}
+{"category": "conditions", "class": "uncertain", "concept": "hypothyroidism", "id": "assert-cond-036-0", "stratum": "everyday", "template": "probably {x} but not confirmed", "text": "probably hypothyroidism but not confirmed"}
+{"category": "conditions", "class": "uncertain", "concept": "atrial fibrillation", "id": "assert-cond-036-1", "stratum": "everyday", "template": "probably {x} but not confirmed", "text": "probably atrial fibrillation but not confirmed"}
+{"category": "conditions", "class": "uncertain", "concept": "osteoporosis", "id": "assert-cond-036-2", "stratum": "everyday", "template": "probably {x} but not confirmed", "text": "probably osteoporosis but not confirmed"}
+{"category": "conditions", "class": "uncertain", "concept": "atrial fibrillation", "id": "assert-cond-037-0", "stratum": "everyday", "template": "they think it's {x}", "text": "they think it's atrial fibrillation"}
+{"category": "conditions", "class": "uncertain", "concept": "osteoporosis", "id": "assert-cond-037-1", "stratum": "everyday", "template": "they think it's {x}", "text": "they think it's osteoporosis"}
+{"category": "conditions", "class": "uncertain", "concept": "glaucoma", "id": "assert-cond-037-2", "stratum": "everyday", "template": "they think it's {x}", "text": "they think it's glaucoma"}
+{"category": "conditions", "class": "family", "concept": "osteoporosis", "id": "assert-cond-038-0", "stratum": "everyday", "template": "mother has {x}", "text": "mother has osteoporosis"}
+{"category": "conditions", "class": "family", "concept": "glaucoma", "id": "assert-cond-038-1", "stratum": "everyday", "template": "mother has {x}", "text": "mother has glaucoma"}
+{"category": "conditions", "class": "family", "concept": "asthma", "id": "assert-cond-038-2", "stratum": "everyday", "template": "mother has {x}", "text": "mother has asthma"}
+{"category": "conditions", "class": "family", "concept": "glaucoma", "id": "assert-cond-039-0", "stratum": "everyday", "template": "{x} (father)", "text": "glaucoma (father)"}
+{"category": "conditions", "class": "family", "concept": "asthma", "id": "assert-cond-039-1", "stratum": "everyday", "template": "{x} (father)", "text": "asthma (father)"}
+{"category": "conditions", "class": "family", "concept": "type 2 diabetes", "id": "assert-cond-039-2", "stratum": "everyday", "template": "{x} (father)", "text": "type 2 diabetes (father)"}
+{"category": "conditions", "class": "family", "concept": "asthma", "id": "assert-cond-040-0", "stratum": "everyday", "template": "family history of {x}", "text": "family history of asthma"}
+{"category": "conditions", "class": "family", "concept": "type 2 diabetes", "id": "assert-cond-040-1", "stratum": "everyday", "template": "family history of {x}", "text": "family history of type 2 diabetes"}
+{"category": "conditions", "class": "family", "concept": "migraine", "id": "assert-cond-040-2", "stratum": "everyday", "template": "family history of {x}", "text": "family history of migraine"}
+{"category": "conditions", "class": "family", "concept": "type 2 diabetes", "id": "assert-cond-041-0", "stratum": "everyday", "template": "{x} runs in my family", "text": "type 2 diabetes runs in my family"}
+{"category": "conditions", "class": "family", "concept": "migraine", "id": "assert-cond-041-1", "stratum": "everyday", "template": "{x} runs in my family", "text": "migraine runs in my family"}
+{"category": "conditions", "class": "family", "concept": "epilepsy", "id": "assert-cond-041-2", "stratum": "everyday", "template": "{x} runs in my family", "text": "epilepsy runs in my family"}
+{"category": "conditions", "class": "family", "concept": "migraine", "id": "assert-cond-042-0", "stratum": "everyday", "template": "my brother was diagnosed with {x}", "text": "my brother was diagnosed with migraine"}
+{"category": "conditions", "class": "family", "concept": "epilepsy", "id": "assert-cond-042-1", "stratum": "everyday", "template": "my brother was diagnosed with {x}", "text": "my brother was diagnosed with epilepsy"}
+{"category": "conditions", "class": "family", "concept": "gout", "id": "assert-cond-042-2", "stratum": "everyday", "template": "my brother was diagnosed with {x}", "text": "my brother was diagnosed with gout"}
+{"category": "conditions", "class": "family", "concept": "epilepsy", "id": "assert-cond-043-0", "stratum": "everyday", "template": "dad: {x}", "text": "dad: epilepsy"}
+{"category": "conditions", "class": "family", "concept": "gout", "id": "assert-cond-043-1", "stratum": "everyday", "template": "dad: {x}", "text": "dad: gout"}
+{"category": "conditions", "class": "family", "concept": "psoriasis", "id": "assert-cond-043-2", "stratum": "everyday", "template": "dad: {x}", "text": "dad: psoriasis"}
+{"category": "conditions", "class": "family", "concept": "gout", "id": "assert-cond-044-0", "stratum": "everyday", "template": "grandmother had {x}", "text": "grandmother had gout"}
+{"category": "conditions", "class": "family", "concept": "psoriasis", "id": "assert-cond-044-1", "stratum": "everyday", "template": "grandmother had {x}", "text": "grandmother had psoriasis"}
+{"category": "conditions", "class": "family", "concept": "hypothyroidism", "id": "assert-cond-044-2", "stratum": "everyday", "template": "grandmother had {x}", "text": "grandmother had hypothyroidism"}
+{"category": "conditions", "class": "family", "concept": "psoriasis", "id": "assert-cond-045-0", "stratum": "everyday", "template": "my son has {x}", "text": "my son has psoriasis"}
+{"category": "conditions", "class": "family", "concept": "hypothyroidism", "id": "assert-cond-045-1", "stratum": "everyday", "template": "my son has {x}", "text": "my son has hypothyroidism"}
+{"category": "conditions", "class": "family", "concept": "atrial fibrillation", "id": "assert-cond-045-2", "stratum": "everyday", "template": "my son has {x}", "text": "my son has atrial fibrillation"}
+{"category": "conditions", "class": "family", "concept": "hypothyroidism", "id": "assert-cond-046-0", "stratum": "everyday", "template": "{x} on my mom's side", "text": "hypothyroidism on my mom's side"}
+{"category": "conditions", "class": "family", "concept": "atrial fibrillation", "id": "assert-cond-046-1", "stratum": "everyday", "template": "{x} on my mom's side", "text": "atrial fibrillation on my mom's side"}
+{"category": "conditions", "class": "family", "concept": "osteoporosis", "id": "assert-cond-046-2", "stratum": "everyday", "template": "{x} on my mom's side", "text": "osteoporosis on my mom's side"}
+{"category": "conditions", "class": "family", "concept": "atrial fibrillation", "id": "assert-cond-047-0", "stratum": "everyday", "template": "sister - {x}", "text": "sister - atrial fibrillation"}
+{"category": "conditions", "class": "family", "concept": "osteoporosis", "id": "assert-cond-047-1", "stratum": "everyday", "template": "sister - {x}", "text": "sister - osteoporosis"}
+{"category": "conditions", "class": "family", "concept": "glaucoma", "id": "assert-cond-047-2", "stratum": "everyday", "template": "sister - {x}", "text": "sister - glaucoma"}
+{"category": "conditions", "class": "family", "concept": "osteoporosis", "id": "assert-cond-048-0", "stratum": "everyday", "template": "my twin has {x}", "text": "my twin has osteoporosis"}
+{"category": "conditions", "class": "family", "concept": "glaucoma", "id": "assert-cond-048-1", "stratum": "everyday", "template": "my twin has {x}", "text": "my twin has glaucoma"}
+{"category": "conditions", "class": "family", "concept": "asthma", "id": "assert-cond-048-2", "stratum": "everyday", "template": "my twin has {x}", "text": "my twin has asthma"}
+{"category": "conditions", "class": "family", "concept": "glaucoma", "id": "assert-cond-049-0", "stratum": "everyday", "template": "stepfather has {x}", "text": "stepfather has glaucoma"}
+{"category": "conditions", "class": "family", "concept": "asthma", "id": "assert-cond-049-1", "stratum": "everyday", "template": "stepfather has {x}", "text": "stepfather has asthma"}
+{"category": "conditions", "class": "family", "concept": "type 2 diabetes", "id": "assert-cond-049-2", "stratum": "everyday", "template": "stepfather has {x}", "text": "stepfather has type 2 diabetes"}
+{"category": "conditions", "class": "family", "concept": "asthma", "id": "assert-cond-050-0", "stratum": "everyday", "template": "both parents have {x}", "text": "both parents have asthma"}
+{"category": "conditions", "class": "family", "concept": "type 2 diabetes", "id": "assert-cond-050-1", "stratum": "everyday", "template": "both parents have {x}", "text": "both parents have type 2 diabetes"}
+{"category": "conditions", "class": "family", "concept": "migraine", "id": "assert-cond-050-2", "stratum": "everyday", "template": "both parents have {x}", "text": "both parents have migraine"}
+{"category": "conditions", "class": "family", "concept": "type 2 diabetes", "id": "assert-cond-051-0", "stratum": "everyday", "template": "FH: {x}", "text": "FH: type 2 diabetes"}
+{"category": "conditions", "class": "family", "concept": "migraine", "id": "assert-cond-051-1", "stratum": "everyday", "template": "FH: {x}", "text": "FH: migraine"}
+{"category": "conditions", "class": "family", "concept": "epilepsy", "id": "assert-cond-051-2", "stratum": "everyday", "template": "FH: {x}", "text": "FH: epilepsy"}
+{"category": "conditions", "class": "family", "concept": "migraine", "id": "assert-cond-052-0", "stratum": "everyday", "template": "my kid has {x}", "text": "my kid has migraine"}
+{"category": "conditions", "class": "family", "concept": "epilepsy", "id": "assert-cond-052-1", "stratum": "everyday", "template": "my kid has {x}", "text": "my kid has epilepsy"}
+{"category": "conditions", "class": "family", "concept": "gout", "id": "assert-cond-052-2", "stratum": "everyday", "template": "my kid has {x}", "text": "my kid has gout"}
+{"category": "conditions", "class": "family", "concept": "epilepsy", "id": "assert-cond-053-0", "stratum": "everyday", "template": "{x} - my husband, not me", "text": "epilepsy - my husband, not me"}
+{"category": "conditions", "class": "family", "concept": "gout", "id": "assert-cond-053-1", "stratum": "everyday", "template": "{x} - my husband, not me", "text": "gout - my husband, not me"}
+{"category": "conditions", "class": "family", "concept": "psoriasis", "id": "assert-cond-053-2", "stratum": "everyday", "template": "{x} - my husband, not me", "text": "psoriasis - my husband, not me"}
+{"category": "conditions", "class": "hypothetical", "concept": "gout", "id": "assert-cond-054-0", "stratum": "everyday", "template": "at risk for {x}", "text": "at risk for gout"}
+{"category": "conditions", "class": "hypothetical", "concept": "psoriasis", "id": "assert-cond-054-1", "stratum": "everyday", "template": "at risk for {x}", "text": "at risk for psoriasis"}
+{"category": "conditions", "class": "hypothetical", "concept": "hypothyroidism", "id": "assert-cond-054-2", "stratum": "everyday", "template": "at risk for {x}", "text": "at risk for hypothyroidism"}
+{"category": "conditions", "class": "hypothetical", "concept": "psoriasis", "id": "assert-cond-055-0", "stratum": "everyday", "template": "worried about getting {x}", "text": "worried about getting psoriasis"}
+{"category": "conditions", "class": "hypothetical", "concept": "hypothyroidism", "id": "assert-cond-055-1", "stratum": "everyday", "template": "worried about getting {x}", "text": "worried about getting hypothyroidism"}
+{"category": "conditions", "class": "hypothetical", "concept": "atrial fibrillation", "id": "assert-cond-055-2", "stratum": "everyday", "template": "worried about getting {x}", "text": "worried about getting atrial fibrillation"}
+{"category": "conditions", "class": "hypothetical", "concept": "hypothyroidism", "id": "assert-cond-056-0", "stratum": "everyday", "template": "want to prevent {x}", "text": "want to prevent hypothyroidism"}
+{"category": "conditions", "class": "hypothetical", "concept": "atrial fibrillation", "id": "assert-cond-056-1", "stratum": "everyday", "template": "want to prevent {x}", "text": "want to prevent atrial fibrillation"}
+{"category": "conditions", "class": "hypothetical", "concept": "osteoporosis", "id": "assert-cond-056-2", "stratum": "everyday", "template": "want to prevent {x}", "text": "want to prevent osteoporosis"}
+{"category": "conditions", "class": "hypothetical", "concept": "atrial fibrillation", "id": "assert-cond-057-0", "stratum": "everyday", "template": "screening for {x} next month", "text": "screening for atrial fibrillation next month"}
+{"category": "conditions", "class": "hypothetical", "concept": "osteoporosis", "id": "assert-cond-057-1", "stratum": "everyday", "template": "screening for {x} next month", "text": "screening for osteoporosis next month"}
+{"category": "conditions", "class": "hypothetical", "concept": "glaucoma", "id": "assert-cond-057-2", "stratum": "everyday", "template": "screening for {x} next month", "text": "screening for glaucoma next month"}
+{"category": "medicines", "class": "affirmed", "concept": "lisinopril", "id": "assert-medi-000-0", "stratum": "everyday", "template": "{x}", "text": "lisinopril"}
+{"category": "medicines", "class": "affirmed", "concept": "metformin", "id": "assert-medi-000-1", "stratum": "everyday", "template": "{x}", "text": "metformin"}
+{"category": "medicines", "class": "affirmed", "concept": "atorvastatin", "id": "assert-medi-000-2", "stratum": "everyday", "template": "{x}", "text": "atorvastatin"}
+{"category": "medicines", "class": "affirmed", "concept": "metformin", "id": "assert-medi-001-0", "stratum": "everyday", "template": "{x} 10 mg daily", "text": "metformin 10 mg daily"}
+{"category": "medicines", "class": "affirmed", "concept": "atorvastatin", "id": "assert-medi-001-1", "stratum": "everyday", "template": "{x} 10 mg daily", "text": "atorvastatin 10 mg daily"}
+{"category": "medicines", "class": "affirmed", "concept": "levothyroxine", "id": "assert-medi-001-2", "stratum": "everyday", "template": "{x} 10 mg daily", "text": "levothyroxine 10 mg daily"}
+{"category": "medicines", "class": "affirmed", "concept": "atorvastatin", "id": "assert-medi-002-0", "stratum": "everyday", "template": "I take {x} every morning", "text": "I take atorvastatin every morning"}
+{"category": "medicines", "class": "affirmed", "concept": "levothyroxine", "id": "assert-medi-002-1", "stratum": "everyday", "template": "I take {x} every morning", "text": "I take levothyroxine every morning"}
+{"category": "medicines", "class": "affirmed", "concept": "amlodipine", "id": "assert-medi-002-2", "stratum": "everyday", "template": "I take {x} every morning", "text": "I take amlodipine every morning"}
+{"category": "medicines", "class": "affirmed", "concept": "levothyroxine", "id": "assert-medi-003-0", "stratum": "everyday", "template": "{x} twice a day with food", "text": "levothyroxine twice a day with food"}
+{"category": "medicines", "class": "affirmed", "concept": "amlodipine", "id": "assert-medi-003-1", "stratum": "everyday", "template": "{x} twice a day with food", "text": "amlodipine twice a day with food"}
+{"category": "medicines", "class": "affirmed", "concept": "sertraline", "id": "assert-medi-003-2", "stratum": "everyday", "template": "{x} twice a day with food", "text": "sertraline twice a day with food"}
+{"category": "medicines", "class": "affirmed", "concept": "amlodipine", "id": "assert-medi-004-0", "stratum": "everyday", "template": "taking {x} since March", "text": "taking amlodipine since March"}
+{"category": "medicines", "class": "affirmed", "concept": "sertraline", "id": "assert-medi-004-1", "stratum": "everyday", "template": "taking {x} since March", "text": "taking sertraline since March"}
+{"category": "medicines", "class": "affirmed", "concept": "warfarin", "id": "assert-medi-004-2", "stratum": "everyday", "template": "taking {x} since March", "text": "taking warfarin since March"}
+{"category": "medicines", "class": "affirmed", "concept": "sertraline", "id": "assert-medi-005-0", "stratum": "everyday", "template": "{x} (refilled last week)", "text": "sertraline (refilled last week)"}
+{"category": "medicines", "class": "affirmed", "concept": "warfarin", "id": "assert-medi-005-1", "stratum": "everyday", "template": "{x} (refilled last week)", "text": "warfarin (refilled last week)"}
+{"category": "medicines", "class": "affirmed", "concept": "albuterol", "id": "assert-medi-005-2", "stratum": "everyday", "template": "{x} (refilled last week)", "text": "albuterol (refilled last week)"}
+{"category": "medicines", "class": "affirmed", "concept": "warfarin", "id": "assert-medi-006-0", "stratum": "everyday", "template": "on {x} for years", "text": "on warfarin for years"}
+{"category": "medicines", "class": "affirmed", "concept": "albuterol", "id": "assert-medi-006-1", "stratum": "everyday", "template": "on {x} for years", "text": "on albuterol for years"}
+{"category": "medicines", "class": "affirmed", "concept": "omeprazole", "id": "assert-medi-006-2", "stratum": "everyday", "template": "on {x} for years", "text": "on omeprazole for years"}
+{"category": "medicines", "class": "affirmed", "concept": "albuterol", "id": "assert-medi-007-0", "stratum": "everyday", "template": "{x} 1 tablet at night", "text": "albuterol 1 tablet at night"}
+{"category": "medicines", "class": "affirmed", "concept": "omeprazole", "id": "assert-medi-007-1", "stratum": "everyday", "template": "{x} 1 tablet at night", "text": "omeprazole 1 tablet at night"}
+{"category": "medicines", "class": "affirmed", "concept": "gabapentin", "id": "assert-medi-007-2", "stratum": "everyday", "template": "{x} 1 tablet at night", "text": "gabapentin 1 tablet at night"}
+{"category": "medicines", "class": "affirmed_with_distractor", "concept": "omeprazole", "id": "assert-medi-008-0", "stratum": "everyday", "template": "{x} - no side effects", "text": "omeprazole - no side effects"}
+{"category": "medicines", "class": "affirmed_with_distractor", "concept": "gabapentin", "id": "assert-medi-008-1", "stratum": "everyday", "template": "{x} - no side effects", "text": "gabapentin - no side effects"}
+{"category": "medicines", "class": "affirmed_with_distractor", "concept": "lisinopril", "id": "assert-medi-008-2", "stratum": "everyday", "template": "{x} - no side effects", "text": "lisinopril - no side effects"}
+{"category": "medicines", "class": "affirmed_with_distractor", "concept": "gabapentin", "id": "assert-medi-009-0", "stratum": "everyday", "template": "{x}, never miss a dose", "text": "gabapentin, never miss a dose"}
+{"category": "medicines", "class": "affirmed_with_distractor", "concept": "lisinopril", "id": "assert-medi-009-1", "stratum": "everyday", "template": "{x}, never miss a dose", "text": "lisinopril, never miss a dose"}
+{"category": "medicines", "class": "affirmed_with_distractor", "concept": "metformin", "id": "assert-medi-009-2", "stratum": "everyday", "template": "{x}, never miss a dose", "text": "metformin, never miss a dose"}
+{"category": "medicines", "class": "affirmed_with_distractor", "concept": "lisinopril", "id": "assert-medi-010-0", "stratum": "everyday", "template": "{x} daily without problems", "text": "lisinopril daily without problems"}
+{"category": "medicines", "class": "affirmed_with_distractor", "concept": "metformin", "id": "assert-medi-010-1", "stratum": "everyday", "template": "{x} daily without problems", "text": "metformin daily without problems"}
+{"category": "medicines", "class": "affirmed_with_distractor", "concept": "atorvastatin", "id": "assert-medi-010-2", "stratum": "everyday", "template": "{x} daily without problems", "text": "atorvastatin daily without problems"}
+{"category": "medicines", "class": "negated", "concept": "metformin", "id": "assert-medi-011-0", "stratum": "everyday", "template": "not taking {x}", "text": "not taking metformin"}
+{"category": "medicines", "class": "negated", "concept": "atorvastatin", "id": "assert-medi-011-1", "stratum": "everyday", "template": "not taking {x}", "text": "not taking atorvastatin"}
+{"category": "medicines", "class": "negated", "concept": "levothyroxine", "id": "assert-medi-011-2", "stratum": "everyday", "template": "not taking {x}", "text": "not taking levothyroxine"}
+{"category": "medicines", "class": "negated", "concept": "atorvastatin", "id": "assert-medi-012-0", "stratum": "everyday", "template": "no {x}", "text": "no atorvastatin"}
+{"category": "medicines", "class": "negated", "concept": "levothyroxine", "id": "assert-medi-012-1", "stratum": "everyday", "template": "no {x}", "text": "no levothyroxine"}
+{"category": "medicines", "class": "negated", "concept": "amlodipine", "id": "assert-medi-012-2", "stratum": "everyday", "template": "no {x}", "text": "no amlodipine"}
+{"category": "medicines", "class": "negated", "concept": "levothyroxine", "id": "assert-medi-013-0", "stratum": "everyday", "template": "I don't take {x}", "text": "I don't take levothyroxine"}
+{"category": "medicines", "class": "negated", "concept": "amlodipine", "id": "assert-medi-013-1", "stratum": "everyday", "template": "I don't take {x}", "text": "I don't take amlodipine"}
+{"category": "medicines", "class": "negated", "concept": "sertraline", "id": "assert-medi-013-2", "stratum": "everyday", "template": "I don't take {x}", "text": "I don't take sertraline"}
+{"category": "medicines", "class": "negated", "concept": "amlodipine", "id": "assert-medi-014-0", "stratum": "everyday", "template": "never took {x}", "text": "never took amlodipine"}
+{"category": "medicines", "class": "negated", "concept": "sertraline", "id": "assert-medi-014-1", "stratum": "everyday", "template": "never took {x}", "text": "never took sertraline"}
+{"category": "medicines", "class": "negated", "concept": "warfarin", "id": "assert-medi-014-2", "stratum": "everyday", "template": "never took {x}", "text": "never took warfarin"}
+{"category": "medicines", "class": "negated", "concept": "sertraline", "id": "assert-medi-015-0", "stratum": "everyday", "template": "{x}: no", "text": "sertraline: no"}
+{"category": "medicines", "class": "negated", "concept": "warfarin", "id": "assert-medi-015-1", "stratum": "everyday", "template": "{x}: no", "text": "warfarin: no"}
+{"category": "medicines", "class": "negated", "concept": "albuterol", "id": "assert-medi-015-2", "stratum": "everyday", "template": "{x}: no", "text": "albuterol: no"}
+{"category": "medicines", "class": "negated", "concept": "warfarin", "id": "assert-medi-016-0", "stratum": "everyday", "template": "not on {x}", "text": "not on warfarin"}
+{"category": "medicines", "class": "negated", "concept": "albuterol", "id": "assert-medi-016-1", "stratum": "everyday", "template": "not on {x}", "text": "not on albuterol"}
+{"category": "medicines", "class": "negated", "concept": "omeprazole", "id": "assert-medi-016-2", "stratum": "everyday", "template": "not on {x}", "text": "not on omeprazole"}
+{"category": "medicines", "class": "negated", "concept": "albuterol", "id": "assert-medi-017-0", "stratum": "everyday", "template": "{x} - never started it", "text": "albuterol - never started it"}
+{"category": "medicines", "class": "negated", "concept": "omeprazole", "id": "assert-medi-017-1", "stratum": "everyday", "template": "{x} - never started it", "text": "omeprazole - never started it"}
+{"category": "medicines", "class": "negated", "concept": "gabapentin", "id": "assert-medi-017-2", "stratum": "everyday", "template": "{x} - never started it", "text": "gabapentin - never started it"}
+{"category": "medicines", "class": "negated", "concept": "omeprazole", "id": "assert-medi-018-0", "stratum": "everyday", "template": "was prescribed {x} but never filled it", "text": "was prescribed omeprazole but never filled it"}
+{"category": "medicines", "class": "negated", "concept": "gabapentin", "id": "assert-medi-018-1", "stratum": "everyday", "template": "was prescribed {x} but never filled it", "text": "was prescribed gabapentin but never filled it"}
+{"category": "medicines", "class": "negated", "concept": "lisinopril", "id": "assert-medi-018-2", "stratum": "everyday", "template": "was prescribed {x} but never filled it", "text": "was prescribed lisinopril but never filled it"}
+{"category": "medicines", "class": "discontinued", "concept": "gabapentin", "id": "assert-medi-019-0", "stratum": "everyday", "template": "stopped {x} last year", "text": "stopped gabapentin last year"}
+{"category": "medicines", "class": "discontinued", "concept": "lisinopril", "id": "assert-medi-019-1", "stratum": "everyday", "template": "stopped {x} last year", "text": "stopped lisinopril last year"}
+{"category": "medicines", "class": "discontinued", "concept": "metformin", "id": "assert-medi-019-2", "stratum": "everyday", "template": "stopped {x} last year", "text": "stopped metformin last year"}
+{"category": "medicines", "class": "discontinued", "concept": "lisinopril", "id": "assert-medi-020-0", "stratum": "everyday", "template": "no longer taking {x}", "text": "no longer taking lisinopril"}
+{"category": "medicines", "class": "discontinued", "concept": "metformin", "id": "assert-medi-020-1", "stratum": "everyday", "template": "no longer taking {x}", "text": "no longer taking metformin"}
+{"category": "medicines", "class": "discontinued", "concept": "atorvastatin", "id": "assert-medi-020-2", "stratum": "everyday", "template": "no longer taking {x}", "text": "no longer taking atorvastatin"}
+{"category": "medicines", "class": "discontinued", "concept": "metformin", "id": "assert-medi-021-0", "stratum": "everyday", "template": "quit {x}", "text": "quit metformin"}
+{"category": "medicines", "class": "discontinued", "concept": "atorvastatin", "id": "assert-medi-021-1", "stratum": "everyday", "template": "quit {x}", "text": "quit atorvastatin"}
+{"category": "medicines", "class": "discontinued", "concept": "levothyroxine", "id": "assert-medi-021-2", "stratum": "everyday", "template": "quit {x}", "text": "quit levothyroxine"}
+{"category": "medicines", "class": "discontinued", "concept": "atorvastatin", "id": "assert-medi-022-0", "stratum": "everyday", "template": "went off {x} in June", "text": "went off atorvastatin in June"}
+{"category": "medicines", "class": "discontinued", "concept": "levothyroxine", "id": "assert-medi-022-1", "stratum": "everyday", "template": "went off {x} in June", "text": "went off levothyroxine in June"}
+{"category": "medicines", "class": "discontinued", "concept": "amlodipine", "id": "assert-medi-022-2", "stratum": "everyday", "template": "went off {x} in June", "text": "went off amlodipine in June"}
+{"category": "medicines", "class": "discontinued", "concept": "levothyroxine", "id": "assert-medi-023-0", "stratum": "everyday", "template": "used to take {x}", "text": "used to take levothyroxine"}
+{"category": "medicines", "class": "discontinued", "concept": "amlodipine", "id": "assert-medi-023-1", "stratum": "everyday", "template": "used to take {x}", "text": "used to take amlodipine"}
+{"category": "medicines", "class": "discontinued", "concept": "sertraline", "id": "assert-medi-023-2", "stratum": "everyday", "template": "used to take {x}", "text": "used to take sertraline"}
+{"category": "medicines", "class": "discontinued", "concept": "amlodipine", "id": "assert-medi-024-0", "stratum": "everyday", "template": "{x} (discontinued)", "text": "amlodipine (discontinued)"}
+{"category": "medicines", "class": "discontinued", "concept": "sertraline", "id": "assert-medi-024-1", "stratum": "everyday", "template": "{x} (discontinued)", "text": "sertraline (discontinued)"}
+{"category": "medicines", "class": "discontinued", "concept": "warfarin", "id": "assert-medi-024-2", "stratum": "everyday", "template": "{x} (discontinued)", "text": "warfarin (discontinued)"}
+{"category": "medicines", "class": "discontinued", "concept": "sertraline", "id": "assert-medi-025-0", "stratum": "everyday", "template": "off {x} now", "text": "off sertraline now"}
+{"category": "medicines", "class": "discontinued", "concept": "warfarin", "id": "assert-medi-025-1", "stratum": "everyday", "template": "off {x} now", "text": "off warfarin now"}
+{"category": "medicines", "class": "discontinued", "concept": "albuterol", "id": "assert-medi-025-2", "stratum": "everyday", "template": "off {x} now", "text": "off albuterol now"}
+{"category": "medicines", "class": "discontinued", "concept": "warfarin", "id": "assert-medi-026-0", "stratum": "everyday", "template": "{x} - d/c'd", "text": "warfarin - d/c'd"}
+{"category": "medicines", "class": "discontinued", "concept": "albuterol", "id": "assert-medi-026-1", "stratum": "everyday", "template": "{x} - d/c'd", "text": "albuterol - d/c'd"}
+{"category": "medicines", "class": "discontinued", "concept": "omeprazole", "id": "assert-medi-026-2", "stratum": "everyday", "template": "{x} - d/c'd", "text": "omeprazole - d/c'd"}
+{"category": "medicines", "class": "discontinued", "concept": "albuterol", "id": "assert-medi-027-0", "stratum": "everyday", "template": "came off {x}", "text": "came off albuterol"}
+{"category": "medicines", "class": "discontinued", "concept": "omeprazole", "id": "assert-medi-027-1", "stratum": "everyday", "template": "came off {x}", "text": "came off omeprazole"}
+{"category": "medicines", "class": "discontinued", "concept": "gabapentin", "id": "assert-medi-027-2", "stratum": "everyday", "template": "came off {x}", "text": "came off gabapentin"}
+{"category": "medicines", "class": "discontinued", "concept": "omeprazole", "id": "assert-medi-028-0", "stratum": "everyday", "template": "formerly on {x}", "text": "formerly on omeprazole"}
+{"category": "medicines", "class": "discontinued", "concept": "gabapentin", "id": "assert-medi-028-1", "stratum": "everyday", "template": "formerly on {x}", "text": "formerly on gabapentin"}
+{"category": "medicines", "class": "discontinued", "concept": "lisinopril", "id": "assert-medi-028-2", "stratum": "everyday", "template": "formerly on {x}", "text": "formerly on lisinopril"}
+{"category": "medicines", "class": "discontinued", "concept": "gabapentin", "id": "assert-medi-029-0", "stratum": "everyday", "template": "finished my course of {x}", "text": "finished my course of gabapentin"}
+{"category": "medicines", "class": "discontinued", "concept": "lisinopril", "id": "assert-medi-029-1", "stratum": "everyday", "template": "finished my course of {x}", "text": "finished my course of lisinopril"}
+{"category": "medicines", "class": "discontinued", "concept": "metformin", "id": "assert-medi-029-2", "stratum": "everyday", "template": "finished my course of {x}", "text": "finished my course of metformin"}
+{"category": "medicines", "class": "discontinued", "concept": "lisinopril", "id": "assert-medi-030-0", "stratum": "everyday", "template": "{x} until 2022", "text": "lisinopril until 2022"}
+{"category": "medicines", "class": "discontinued", "concept": "metformin", "id": "assert-medi-030-1", "stratum": "everyday", "template": "{x} until 2022", "text": "metformin until 2022"}
+{"category": "medicines", "class": "discontinued", "concept": "atorvastatin", "id": "assert-medi-030-2", "stratum": "everyday", "template": "{x} until 2022", "text": "atorvastatin until 2022"}
+{"category": "medicines", "class": "uncertain", "concept": "metformin", "id": "assert-medi-031-0", "stratum": "everyday", "template": "maybe {x}?", "text": "maybe metformin?"}
+{"category": "medicines", "class": "uncertain", "concept": "atorvastatin", "id": "assert-medi-031-1", "stratum": "everyday", "template": "maybe {x}?", "text": "maybe atorvastatin?"}
+{"category": "medicines", "class": "uncertain", "concept": "levothyroxine", "id": "assert-medi-031-2", "stratum": "everyday", "template": "maybe {x}?", "text": "maybe levothyroxine?"}
+{"category": "medicines", "class": "uncertain", "concept": "atorvastatin", "id": "assert-medi-032-0", "stratum": "everyday", "template": "I think it's {x}", "text": "I think it's atorvastatin"}
+{"category": "medicines", "class": "uncertain", "concept": "levothyroxine", "id": "assert-medi-032-1", "stratum": "everyday", "template": "I think it's {x}", "text": "I think it's levothyroxine"}
+{"category": "medicines", "class": "uncertain", "concept": "amlodipine", "id": "assert-medi-032-2", "stratum": "everyday", "template": "I think it's {x}", "text": "I think it's amlodipine"}
+{"category": "medicines", "class": "uncertain", "concept": "levothyroxine", "id": "assert-medi-033-0", "stratum": "everyday", "template": "possibly {x}, not sure of the name", "text": "possibly levothyroxine, not sure of the name"}
+{"category": "medicines", "class": "uncertain", "concept": "amlodipine", "id": "assert-medi-033-1", "stratum": "everyday", "template": "possibly {x}, not sure of the name", "text": "possibly amlodipine, not sure of the name"}
+{"category": "medicines", "class": "uncertain", "concept": "sertraline", "id": "assert-medi-033-2", "stratum": "everyday", "template": "possibly {x}, not sure of the name", "text": "possibly sertraline, not sure of the name"}
+{"category": "medicines", "class": "uncertain", "concept": "amlodipine", "id": "assert-medi-034-0", "stratum": "everyday", "template": "{x} or something like it", "text": "amlodipine or something like it"}
+{"category": "medicines", "class": "uncertain", "concept": "sertraline", "id": "assert-medi-034-1", "stratum": "everyday", "template": "{x} or something like it", "text": "sertraline or something like it"}
+{"category": "medicines", "class": "uncertain", "concept": "warfarin", "id": "assert-medi-034-2", "stratum": "everyday", "template": "{x} or something like it", "text": "warfarin or something like it"}
+{"category": "medicines", "class": "family", "concept": "sertraline", "id": "assert-medi-035-0", "stratum": "everyday", "template": "my mother takes {x}", "text": "my mother takes sertraline"}
+{"category": "medicines", "class": "family", "concept": "warfarin", "id": "assert-medi-035-1", "stratum": "everyday", "template": "my mother takes {x}", "text": "my mother takes warfarin"}
+{"category": "medicines", "class": "family", "concept": "albuterol", "id": "assert-medi-035-2", "stratum": "everyday", "template": "my mother takes {x}", "text": "my mother takes albuterol"}
+{"category": "medicines", "class": "family", "concept": "warfarin", "id": "assert-medi-036-0", "stratum": "everyday", "template": "{x} (husband's)", "text": "warfarin (husband's)"}
+{"category": "medicines", "class": "family", "concept": "albuterol", "id": "assert-medi-036-1", "stratum": "everyday", "template": "{x} (husband's)", "text": "albuterol (husband's)"}
+{"category": "medicines", "class": "family", "concept": "omeprazole", "id": "assert-medi-036-2", "stratum": "everyday", "template": "{x} (husband's)", "text": "omeprazole (husband's)"}
+{"category": "medicines", "class": "family", "concept": "albuterol", "id": "assert-medi-037-0", "stratum": "everyday", "template": "dad is on {x}", "text": "dad is on albuterol"}
+{"category": "medicines", "class": "family", "concept": "omeprazole", "id": "assert-medi-037-1", "stratum": "everyday", "template": "dad is on {x}", "text": "dad is on omeprazole"}
+{"category": "medicines", "class": "family", "concept": "gabapentin", "id": "assert-medi-037-2", "stratum": "everyday", "template": "dad is on {x}", "text": "dad is on gabapentin"}
+{"category": "medicines", "class": "family", "concept": "omeprazole", "id": "assert-medi-038-0", "stratum": "everyday", "template": "my wife's {x}", "text": "my wife's omeprazole"}
+{"category": "medicines", "class": "family", "concept": "gabapentin", "id": "assert-medi-038-1", "stratum": "everyday", "template": "my wife's {x}", "text": "my wife's gabapentin"}
+{"category": "medicines", "class": "family", "concept": "lisinopril", "id": "assert-medi-038-2", "stratum": "everyday", "template": "my wife's {x}", "text": "my wife's lisinopril"}
+{"category": "medicines", "class": "family", "concept": "gabapentin", "id": "assert-medi-039-0", "stratum": "everyday", "template": "{x} - my son's prescription", "text": "gabapentin - my son's prescription"}
+{"category": "medicines", "class": "family", "concept": "lisinopril", "id": "assert-medi-039-1", "stratum": "everyday", "template": "{x} - my son's prescription", "text": "lisinopril - my son's prescription"}
+{"category": "medicines", "class": "family", "concept": "metformin", "id": "assert-medi-039-2", "stratum": "everyday", "template": "{x} - my son's prescription", "text": "metformin - my son's prescription"}
+{"category": "medicines", "class": "family", "concept": "lisinopril", "id": "assert-medi-040-0", "stratum": "everyday", "template": "my roommate takes {x}", "text": "my roommate takes lisinopril"}
+{"category": "medicines", "class": "family", "concept": "metformin", "id": "assert-medi-040-1", "stratum": "everyday", "template": "my roommate takes {x}", "text": "my roommate takes metformin"}
+{"category": "medicines", "class": "family", "concept": "atorvastatin", "id": "assert-medi-040-2", "stratum": "everyday", "template": "my roommate takes {x}", "text": "my roommate takes atorvastatin"}
+{"category": "medicines", "class": "planned", "concept": "metformin", "id": "assert-medi-041-0", "stratum": "everyday", "template": "doctor wants me to start {x}", "text": "doctor wants me to start metformin"}
+{"category": "medicines", "class": "planned", "concept": "atorvastatin", "id": "assert-medi-041-1", "stratum": "everyday", "template": "doctor wants me to start {x}", "text": "doctor wants me to start atorvastatin"}
+{"category": "medicines", "class": "planned", "concept": "levothyroxine", "id": "assert-medi-041-2", "stratum": "everyday", "template": "doctor wants me to start {x}", "text": "doctor wants me to start levothyroxine"}
+{"category": "medicines", "class": "planned", "concept": "atorvastatin", "id": "assert-medi-042-0", "stratum": "everyday", "template": "will start {x} next month", "text": "will start atorvastatin next month"}
+{"category": "medicines", "class": "planned", "concept": "levothyroxine", "id": "assert-medi-042-1", "stratum": "everyday", "template": "will start {x} next month", "text": "will start levothyroxine next month"}
+{"category": "medicines", "class": "planned", "concept": "amlodipine", "id": "assert-medi-042-2", "stratum": "everyday", "template": "will start {x} next month", "text": "will start amlodipine next month"}
+{"category": "medicines", "class": "planned", "concept": "levothyroxine", "id": "assert-medi-043-0", "stratum": "everyday", "template": "considering {x}", "text": "considering levothyroxine"}
+{"category": "medicines", "class": "planned", "concept": "amlodipine", "id": "assert-medi-043-1", "stratum": "everyday", "template": "considering {x}", "text": "considering amlodipine"}
+{"category": "medicines", "class": "planned", "concept": "sertraline", "id": "assert-medi-043-2", "stratum": "everyday", "template": "considering {x}", "text": "considering sertraline"}
+{"category": "medicines", "class": "planned", "concept": "amlodipine", "id": "assert-medi-044-0", "stratum": "everyday", "template": "thinking about trying {x}", "text": "thinking about trying amlodipine"}
+{"category": "medicines", "class": "planned", "concept": "sertraline", "id": "assert-medi-044-1", "stratum": "everyday", "template": "thinking about trying {x}", "text": "thinking about trying sertraline"}
+{"category": "medicines", "class": "planned", "concept": "warfarin", "id": "assert-medi-044-2", "stratum": "everyday", "template": "thinking about trying {x}", "text": "thinking about trying warfarin"}
+{"category": "medicines", "class": "planned", "concept": "sertraline", "id": "assert-medi-045-0", "stratum": "everyday", "template": "{x} recommended by my doctor", "text": "sertraline recommended by my doctor"}
+{"category": "medicines", "class": "planned", "concept": "warfarin", "id": "assert-medi-045-1", "stratum": "everyday", "template": "{x} recommended by my doctor", "text": "warfarin recommended by my doctor"}
+{"category": "medicines", "class": "planned", "concept": "albuterol", "id": "assert-medi-045-2", "stratum": "everyday", "template": "{x} recommended by my doctor", "text": "albuterol recommended by my doctor"}
+{"category": "medicines", "class": "planned", "concept": "warfarin", "id": "assert-medi-046-0", "stratum": "everyday", "template": "may need {x}", "text": "may need warfarin"}
+{"category": "medicines", "class": "planned", "concept": "albuterol", "id": "assert-medi-046-1", "stratum": "everyday", "template": "may need {x}", "text": "may need albuterol"}
+{"category": "medicines", "class": "planned", "concept": "omeprazole", "id": "assert-medi-046-2", "stratum": "everyday", "template": "may need {x}", "text": "may need omeprazole"}
+{"category": "medicines", "class": "planned", "concept": "albuterol", "id": "assert-medi-047-0", "stratum": "everyday", "template": "asked about {x}", "text": "asked about albuterol"}
+{"category": "medicines", "class": "planned", "concept": "omeprazole", "id": "assert-medi-047-1", "stratum": "everyday", "template": "asked about {x}", "text": "asked about omeprazole"}
+{"category": "medicines", "class": "planned", "concept": "gabapentin", "id": "assert-medi-047-2", "stratum": "everyday", "template": "asked about {x}", "text": "asked about gabapentin"}
+{"category": "medicines", "class": "planned", "concept": "omeprazole", "id": "assert-medi-048-0", "stratum": "everyday", "template": "starting {x} after my next visit", "text": "starting omeprazole after my next visit"}
+{"category": "medicines", "class": "planned", "concept": "gabapentin", "id": "assert-medi-048-1", "stratum": "everyday", "template": "starting {x} after my next visit", "text": "starting gabapentin after my next visit"}
+{"category": "medicines", "class": "planned", "concept": "lisinopril", "id": "assert-medi-048-2", "stratum": "everyday", "template": "starting {x} after my next visit", "text": "starting lisinopril after my next visit"}
+{"category": "medicines", "class": "planned", "concept": "gabapentin", "id": "assert-medi-049-0", "stratum": "everyday", "template": "{x} if my numbers don't improve", "text": "gabapentin if my numbers don't improve"}
+{"category": "medicines", "class": "planned", "concept": "lisinopril", "id": "assert-medi-049-1", "stratum": "everyday", "template": "{x} if my numbers don't improve", "text": "lisinopril if my numbers don't improve"}
+{"category": "medicines", "class": "planned", "concept": "metformin", "id": "assert-medi-049-2", "stratum": "everyday", "template": "{x} if my numbers don't improve", "text": "metformin if my numbers don't improve"}
+{"category": "medicines", "class": "refused", "concept": "lisinopril", "id": "assert-medi-050-0", "stratum": "everyday", "template": "declined {x}", "text": "declined lisinopril"}
+{"category": "medicines", "class": "refused", "concept": "metformin", "id": "assert-medi-050-1", "stratum": "everyday", "template": "declined {x}", "text": "declined metformin"}
+{"category": "medicines", "class": "refused", "concept": "atorvastatin", "id": "assert-medi-050-2", "stratum": "everyday", "template": "declined {x}", "text": "declined atorvastatin"}
+{"category": "medicines", "class": "refused", "concept": "metformin", "id": "assert-medi-051-0", "stratum": "everyday", "template": "refused {x}", "text": "refused metformin"}
+{"category": "medicines", "class": "refused", "concept": "atorvastatin", "id": "assert-medi-051-1", "stratum": "everyday", "template": "refused {x}", "text": "refused atorvastatin"}
+{"category": "medicines", "class": "refused", "concept": "levothyroxine", "id": "assert-medi-051-2", "stratum": "everyday", "template": "refused {x}", "text": "refused levothyroxine"}
+{"category": "medicines", "class": "refused", "concept": "atorvastatin", "id": "assert-medi-052-0", "stratum": "everyday", "template": "said no to {x}", "text": "said no to atorvastatin"}
+{"category": "medicines", "class": "refused", "concept": "levothyroxine", "id": "assert-medi-052-1", "stratum": "everyday", "template": "said no to {x}", "text": "said no to levothyroxine"}
+{"category": "medicines", "class": "refused", "concept": "amlodipine", "id": "assert-medi-052-2", "stratum": "everyday", "template": "said no to {x}", "text": "said no to amlodipine"}
+{"category": "medicines", "class": "refused", "concept": "levothyroxine", "id": "assert-medi-053-0", "stratum": "everyday", "template": "don't want {x}", "text": "don't want levothyroxine"}
+{"category": "medicines", "class": "refused", "concept": "amlodipine", "id": "assert-medi-053-1", "stratum": "everyday", "template": "don't want {x}", "text": "don't want amlodipine"}
+{"category": "medicines", "class": "refused", "concept": "sertraline", "id": "assert-medi-053-2", "stratum": "everyday", "template": "don't want {x}", "text": "don't want sertraline"}
+{"category": "medicines", "class": "reaction", "concept": "amlodipine", "id": "assert-medi-054-0", "stratum": "everyday", "template": "allergic to {x}", "text": "allergic to amlodipine"}
+{"category": "medicines", "class": "reaction", "concept": "sertraline", "id": "assert-medi-054-1", "stratum": "everyday", "template": "allergic to {x}", "text": "allergic to sertraline"}
+{"category": "medicines", "class": "reaction", "concept": "warfarin", "id": "assert-medi-054-2", "stratum": "everyday", "template": "allergic to {x}", "text": "allergic to warfarin"}
+{"category": "medicines", "class": "reaction", "concept": "sertraline", "id": "assert-medi-055-0", "stratum": "everyday", "template": "{x} allergy", "text": "sertraline allergy"}
+{"category": "medicines", "class": "reaction", "concept": "warfarin", "id": "assert-medi-055-1", "stratum": "everyday", "template": "{x} allergy", "text": "warfarin allergy"}
+{"category": "medicines", "class": "reaction", "concept": "albuterol", "id": "assert-medi-055-2", "stratum": "everyday", "template": "{x} allergy", "text": "albuterol allergy"}
+{"category": "medicines", "class": "reaction", "concept": "warfarin", "id": "assert-medi-056-0", "stratum": "everyday", "template": "{x} gives me hives", "text": "warfarin gives me hives"}
+{"category": "medicines", "class": "reaction", "concept": "albuterol", "id": "assert-medi-056-1", "stratum": "everyday", "template": "{x} gives me hives", "text": "albuterol gives me hives"}
+{"category": "medicines", "class": "reaction", "concept": "omeprazole", "id": "assert-medi-056-2", "stratum": "everyday", "template": "{x} gives me hives", "text": "omeprazole gives me hives"}
+{"category": "medicines", "class": "reaction", "concept": "albuterol", "id": "assert-medi-057-0", "stratum": "everyday", "template": "{x} - anaphylaxis", "text": "albuterol - anaphylaxis"}
+{"category": "medicines", "class": "reaction", "concept": "omeprazole", "id": "assert-medi-057-1", "stratum": "everyday", "template": "{x} - anaphylaxis", "text": "omeprazole - anaphylaxis"}
+{"category": "medicines", "class": "reaction", "concept": "gabapentin", "id": "assert-medi-057-2", "stratum": "everyday", "template": "{x} - anaphylaxis", "text": "gabapentin - anaphylaxis"}
+{"category": "medicines", "class": "reaction", "concept": "omeprazole", "id": "assert-medi-058-0", "stratum": "everyday", "template": "can't tolerate {x}", "text": "can't tolerate omeprazole"}
+{"category": "medicines", "class": "reaction", "concept": "gabapentin", "id": "assert-medi-058-1", "stratum": "everyday", "template": "can't tolerate {x}", "text": "can't tolerate gabapentin"}
+{"category": "medicines", "class": "reaction", "concept": "lisinopril", "id": "assert-medi-058-2", "stratum": "everyday", "template": "can't tolerate {x}", "text": "can't tolerate lisinopril"}
+{"category": "medicines", "class": "reaction", "concept": "gabapentin", "id": "assert-medi-059-0", "stratum": "everyday", "template": "bad reaction to {x}", "text": "bad reaction to gabapentin"}
+{"category": "medicines", "class": "reaction", "concept": "lisinopril", "id": "assert-medi-059-1", "stratum": "everyday", "template": "bad reaction to {x}", "text": "bad reaction to lisinopril"}
+{"category": "medicines", "class": "reaction", "concept": "metformin", "id": "assert-medi-059-2", "stratum": "everyday", "template": "bad reaction to {x}", "text": "bad reaction to metformin"}
+{"category": "medicines", "class": "reaction", "concept": "lisinopril", "id": "assert-medi-060-0", "stratum": "everyday", "template": "{x} made me very sick", "text": "lisinopril made me very sick"}
+{"category": "medicines", "class": "reaction", "concept": "metformin", "id": "assert-medi-060-1", "stratum": "everyday", "template": "{x} made me very sick", "text": "metformin made me very sick"}
+{"category": "medicines", "class": "reaction", "concept": "atorvastatin", "id": "assert-medi-060-2", "stratum": "everyday", "template": "{x} made me very sick", "text": "atorvastatin made me very sick"}
+{"category": "medicines", "class": "reaction", "concept": "metformin", "id": "assert-medi-061-0", "stratum": "everyday", "template": "{x} causes swelling", "text": "metformin causes swelling"}
+{"category": "medicines", "class": "reaction", "concept": "atorvastatin", "id": "assert-medi-061-1", "stratum": "everyday", "template": "{x} causes swelling", "text": "atorvastatin causes swelling"}
+{"category": "medicines", "class": "reaction", "concept": "levothyroxine", "id": "assert-medi-061-2", "stratum": "everyday", "template": "{x} causes swelling", "text": "levothyroxine causes swelling"}
+{"category": "medicines", "class": "reaction", "concept": "atorvastatin", "id": "assert-medi-062-0", "stratum": "everyday", "template": "{x} intolerance", "text": "atorvastatin intolerance"}
+{"category": "medicines", "class": "reaction", "concept": "levothyroxine", "id": "assert-medi-062-1", "stratum": "everyday", "template": "{x} intolerance", "text": "levothyroxine intolerance"}
+{"category": "medicines", "class": "reaction", "concept": "amlodipine", "id": "assert-medi-062-2", "stratum": "everyday", "template": "{x} intolerance", "text": "amlodipine intolerance"}
+{"category": "medicines", "class": "reaction", "concept": "levothyroxine", "id": "assert-medi-063-0", "stratum": "everyday", "template": "avoid {x}", "text": "avoid levothyroxine"}
+{"category": "medicines", "class": "reaction", "concept": "amlodipine", "id": "assert-medi-063-1", "stratum": "everyday", "template": "avoid {x}", "text": "avoid amlodipine"}
+{"category": "medicines", "class": "reaction", "concept": "sertraline", "id": "assert-medi-063-2", "stratum": "everyday", "template": "avoid {x}", "text": "avoid sertraline"}
+{"category": "medicines", "class": "reaction", "concept": "amlodipine", "id": "assert-medi-064-0", "stratum": "everyday", "template": "{x} - rash", "text": "amlodipine - rash"}
+{"category": "medicines", "class": "reaction", "concept": "sertraline", "id": "assert-medi-064-1", "stratum": "everyday", "template": "{x} - rash", "text": "sertraline - rash"}
+{"category": "medicines", "class": "reaction", "concept": "warfarin", "id": "assert-medi-064-2", "stratum": "everyday", "template": "{x} - rash", "text": "warfarin - rash"}
+{"category": "medicines", "class": "reaction", "concept": "sertraline", "id": "assert-medi-065-0", "stratum": "everyday", "template": "broke out in a rash from {x}", "text": "broke out in a rash from sertraline"}
+{"category": "medicines", "class": "reaction", "concept": "warfarin", "id": "assert-medi-065-1", "stratum": "everyday", "template": "broke out in a rash from {x}", "text": "broke out in a rash from warfarin"}
+{"category": "medicines", "class": "reaction", "concept": "albuterol", "id": "assert-medi-065-2", "stratum": "everyday", "template": "broke out in a rash from {x}", "text": "broke out in a rash from albuterol"}
+{"category": "operations", "class": "affirmed", "concept": "appendectomy", "id": "assert-surg-000-0", "stratum": "everyday", "template": "{x}", "text": "appendectomy"}
+{"category": "operations", "class": "affirmed", "concept": "tonsillectomy", "id": "assert-surg-000-1", "stratum": "everyday", "template": "{x}", "text": "tonsillectomy"}
+{"category": "operations", "class": "affirmed", "concept": "cholecystectomy", "id": "assert-surg-000-2", "stratum": "everyday", "template": "{x}", "text": "cholecystectomy"}
+{"category": "operations", "class": "affirmed", "concept": "tonsillectomy", "id": "assert-surg-001-0", "stratum": "everyday", "template": "{x} in 2012", "text": "tonsillectomy in 2012"}
+{"category": "operations", "class": "affirmed", "concept": "cholecystectomy", "id": "assert-surg-001-1", "stratum": "everyday", "template": "{x} in 2012", "text": "cholecystectomy in 2012"}
+{"category": "operations", "class": "affirmed", "concept": "hysterectomy", "id": "assert-surg-001-2", "stratum": "everyday", "template": "{x} in 2012", "text": "hysterectomy in 2012"}
+{"category": "operations", "class": "affirmed", "concept": "cholecystectomy", "id": "assert-surg-002-0", "stratum": "everyday", "template": "had {x} in 2012", "text": "had cholecystectomy in 2012"}
+{"category": "operations", "class": "affirmed", "concept": "hysterectomy", "id": "assert-surg-002-1", "stratum": "everyday", "template": "had {x} in 2012", "text": "had hysterectomy in 2012"}
+{"category": "operations", "class": "affirmed", "concept": "cesarean section", "id": "assert-surg-002-2", "stratum": "everyday", "template": "had {x} in 2012", "text": "had cesarean section in 2012"}
+{"category": "operations", "class": "affirmed", "concept": "hysterectomy", "id": "assert-surg-003-0", "stratum": "everyday", "template": "{x} - recovered well", "text": "hysterectomy - recovered well"}
+{"category": "operations", "class": "affirmed", "concept": "cesarean section", "id": "assert-surg-003-1", "stratum": "everyday", "template": "{x} - recovered well", "text": "cesarean section - recovered well"}
+{"category": "operations", "class": "affirmed", "concept": "hip replacement", "id": "assert-surg-003-2", "stratum": "everyday", "template": "{x} - recovered well", "text": "hip replacement - recovered well"}
+{"category": "operations", "class": "affirmed", "concept": "cesarean section", "id": "assert-surg-004-0", "stratum": "everyday", "template": "{x} at age 30", "text": "cesarean section at age 30"}
+{"category": "operations", "class": "affirmed", "concept": "hip replacement", "id": "assert-surg-004-1", "stratum": "everyday", "template": "{x} at age 30", "text": "hip replacement at age 30"}
+{"category": "operations", "class": "affirmed", "concept": "appendectomy", "id": "assert-surg-004-2", "stratum": "everyday", "template": "{x} at age 30", "text": "appendectomy at age 30"}
+{"category": "operations", "class": "affirmed", "concept": "hip replacement", "id": "assert-surg-005-0", "stratum": "everyday", "template": "emergency {x} in 2009", "text": "emergency hip replacement in 2009"}
+{"category": "operations", "class": "affirmed", "concept": "appendectomy", "id": "assert-surg-005-1", "stratum": "everyday", "template": "emergency {x} in 2009", "text": "emergency appendectomy in 2009"}
+{"category": "operations", "class": "affirmed", "concept": "tonsillectomy", "id": "assert-surg-005-2", "stratum": "everyday", "template": "emergency {x} in 2009", "text": "emergency tonsillectomy in 2009"}
+{"category": "operations", "class": "affirmed_with_distractor", "concept": "appendectomy", "id": "assert-surg-006-0", "stratum": "everyday", "template": "{x}, no complications", "text": "appendectomy, no complications"}
+{"category": "operations", "class": "affirmed_with_distractor", "concept": "tonsillectomy", "id": "assert-surg-006-1", "stratum": "everyday", "template": "{x}, no complications", "text": "tonsillectomy, no complications"}
+{"category": "operations", "class": "affirmed_with_distractor", "concept": "cholecystectomy", "id": "assert-surg-006-2", "stratum": "everyday", "template": "{x}, no complications", "text": "cholecystectomy, no complications"}
+{"category": "operations", "class": "affirmed_with_distractor", "concept": "tonsillectomy", "id": "assert-surg-007-0", "stratum": "everyday", "template": "{x} in 2012, nothing unusual found", "text": "tonsillectomy in 2012, nothing unusual found"}
+{"category": "operations", "class": "affirmed_with_distractor", "concept": "cholecystectomy", "id": "assert-surg-007-1", "stratum": "everyday", "template": "{x} in 2012, nothing unusual found", "text": "cholecystectomy in 2012, nothing unusual found"}
+{"category": "operations", "class": "affirmed_with_distractor", "concept": "hysterectomy", "id": "assert-surg-007-2", "stratum": "everyday", "template": "{x} in 2012, nothing unusual found", "text": "hysterectomy in 2012, nothing unusual found"}
+{"category": "operations", "class": "negated", "concept": "cholecystectomy", "id": "assert-surg-008-0", "stratum": "everyday", "template": "no {x}", "text": "no cholecystectomy"}
+{"category": "operations", "class": "negated", "concept": "hysterectomy", "id": "assert-surg-008-1", "stratum": "everyday", "template": "no {x}", "text": "no hysterectomy"}
+{"category": "operations", "class": "negated", "concept": "cesarean section", "id": "assert-surg-008-2", "stratum": "everyday", "template": "no {x}", "text": "no cesarean section"}
+{"category": "operations", "class": "negated", "concept": "hysterectomy", "id": "assert-surg-009-0", "stratum": "everyday", "template": "never had {x}", "text": "never had hysterectomy"}
+{"category": "operations", "class": "negated", "concept": "cesarean section", "id": "assert-surg-009-1", "stratum": "everyday", "template": "never had {x}", "text": "never had cesarean section"}
+{"category": "operations", "class": "negated", "concept": "hip replacement", "id": "assert-surg-009-2", "stratum": "everyday", "template": "never had {x}", "text": "never had hip replacement"}
+{"category": "operations", "class": "negated", "concept": "cesarean section", "id": "assert-surg-010-0", "stratum": "everyday", "template": "{x}: no", "text": "cesarean section: no"}
+{"category": "operations", "class": "negated", "concept": "hip replacement", "id": "assert-surg-010-1", "stratum": "everyday", "template": "{x}: no", "text": "hip replacement: no"}
+{"category": "operations", "class": "negated", "concept": "appendectomy", "id": "assert-surg-010-2", "stratum": "everyday", "template": "{x}: no", "text": "appendectomy: no"}
+{"category": "operations", "class": "negated", "concept": "hip replacement", "id": "assert-surg-011-0", "stratum": "everyday", "template": "have not had {x}", "text": "have not had hip replacement"}
+{"category": "operations", "class": "negated", "concept": "appendectomy", "id": "assert-surg-011-1", "stratum": "everyday", "template": "have not had {x}", "text": "have not had appendectomy"}
+{"category": "operations", "class": "negated", "concept": "tonsillectomy", "id": "assert-surg-011-2", "stratum": "everyday", "template": "have not had {x}", "text": "have not had tonsillectomy"}
+{"category": "operations", "class": "negated", "concept": "appendectomy", "id": "assert-surg-012-0", "stratum": "everyday", "template": "{x} - not done", "text": "appendectomy - not done"}
+{"category": "operations", "class": "negated", "concept": "tonsillectomy", "id": "assert-surg-012-1", "stratum": "everyday", "template": "{x} - not done", "text": "tonsillectomy - not done"}
+{"category": "operations", "class": "negated", "concept": "cholecystectomy", "id": "assert-surg-012-2", "stratum": "everyday", "template": "{x} - not done", "text": "cholecystectomy - not done"}
+{"category": "operations", "class": "negated", "concept": "tonsillectomy", "id": "assert-surg-013-0", "stratum": "everyday", "template": "didn't need {x} after all", "text": "didn't need tonsillectomy after all"}
+{"category": "operations", "class": "negated", "concept": "cholecystectomy", "id": "assert-surg-013-1", "stratum": "everyday", "template": "didn't need {x} after all", "text": "didn't need cholecystectomy after all"}
+{"category": "operations", "class": "negated", "concept": "hysterectomy", "id": "assert-surg-013-2", "stratum": "everyday", "template": "didn't need {x} after all", "text": "didn't need hysterectomy after all"}
+{"category": "operations", "class": "negated", "concept": "cholecystectomy", "id": "assert-surg-014-0", "stratum": "everyday", "template": "avoided {x}", "text": "avoided cholecystectomy"}
+{"category": "operations", "class": "negated", "concept": "hysterectomy", "id": "assert-surg-014-1", "stratum": "everyday", "template": "avoided {x}", "text": "avoided hysterectomy"}
+{"category": "operations", "class": "negated", "concept": "cesarean section", "id": "assert-surg-014-2", "stratum": "everyday", "template": "avoided {x}", "text": "avoided cesarean section"}
+{"category": "operations", "class": "negated", "concept": "hysterectomy", "id": "assert-surg-015-0", "stratum": "everyday", "template": "{x} was cancelled", "text": "hysterectomy was cancelled"}
+{"category": "operations", "class": "negated", "concept": "cesarean section", "id": "assert-surg-015-1", "stratum": "everyday", "template": "{x} was cancelled", "text": "cesarean section was cancelled"}
+{"category": "operations", "class": "negated", "concept": "hip replacement", "id": "assert-surg-015-2", "stratum": "everyday", "template": "{x} was cancelled", "text": "hip replacement was cancelled"}
+{"category": "operations", "class": "planned", "concept": "cesarean section", "id": "assert-surg-016-0", "stratum": "everyday", "template": "scheduled for {x}", "text": "scheduled for cesarean section"}
+{"category": "operations", "class": "planned", "concept": "hip replacement", "id": "assert-surg-016-1", "stratum": "everyday", "template": "scheduled for {x}", "text": "scheduled for hip replacement"}
+{"category": "operations", "class": "planned", "concept": "appendectomy", "id": "assert-surg-016-2", "stratum": "everyday", "template": "scheduled for {x}", "text": "scheduled for appendectomy"}
+{"category": "operations", "class": "planned", "concept": "hip replacement", "id": "assert-surg-017-0", "stratum": "everyday", "template": "{x} planned for March", "text": "hip replacement planned for March"}
+{"category": "operations", "class": "planned", "concept": "appendectomy", "id": "assert-surg-017-1", "stratum": "everyday", "template": "{x} planned for March", "text": "appendectomy planned for March"}
+{"category": "operations", "class": "planned", "concept": "tonsillectomy", "id": "assert-surg-017-2", "stratum": "everyday", "template": "{x} planned for March", "text": "tonsillectomy planned for March"}
+{"category": "operations", "class": "planned", "concept": "appendectomy", "id": "assert-surg-018-0", "stratum": "everyday", "template": "need {x}", "text": "need appendectomy"}
+{"category": "operations", "class": "planned", "concept": "tonsillectomy", "id": "assert-surg-018-1", "stratum": "everyday", "template": "need {x}", "text": "need tonsillectomy"}
+{"category": "operations", "class": "planned", "concept": "cholecystectomy", "id": "assert-surg-018-2", "stratum": "everyday", "template": "need {x}", "text": "need cholecystectomy"}
+{"category": "operations", "class": "planned", "concept": "tonsillectomy", "id": "assert-surg-019-0", "stratum": "everyday", "template": "upcoming {x}", "text": "upcoming tonsillectomy"}
+{"category": "operations", "class": "planned", "concept": "cholecystectomy", "id": "assert-surg-019-1", "stratum": "everyday", "template": "upcoming {x}", "text": "upcoming cholecystectomy"}
+{"category": "operations", "class": "planned", "concept": "hysterectomy", "id": "assert-surg-019-2", "stratum": "everyday", "template": "upcoming {x}", "text": "upcoming hysterectomy"}
+{"category": "operations", "class": "planned", "concept": "cholecystectomy", "id": "assert-surg-020-0", "stratum": "everyday", "template": "on the waiting list for {x}", "text": "on the waiting list for cholecystectomy"}
+{"category": "operations", "class": "planned", "concept": "hysterectomy", "id": "assert-surg-020-1", "stratum": "everyday", "template": "on the waiting list for {x}", "text": "on the waiting list for hysterectomy"}
+{"category": "operations", "class": "planned", "concept": "cesarean section", "id": "assert-surg-020-2", "stratum": "everyday", "template": "on the waiting list for {x}", "text": "on the waiting list for cesarean section"}
+{"category": "operations", "class": "planned", "concept": "hysterectomy", "id": "assert-surg-021-0", "stratum": "everyday", "template": "{x} booked for next month", "text": "hysterectomy booked for next month"}
+{"category": "operations", "class": "planned", "concept": "cesarean section", "id": "assert-surg-021-1", "stratum": "everyday", "template": "{x} booked for next month", "text": "cesarean section booked for next month"}
+{"category": "operations", "class": "planned", "concept": "hip replacement", "id": "assert-surg-021-2", "stratum": "everyday", "template": "{x} booked for next month", "text": "hip replacement booked for next month"}
+{"category": "operations", "class": "planned", "concept": "cesarean section", "id": "assert-surg-022-0", "stratum": "everyday", "template": "surgeon recommends {x}", "text": "surgeon recommends cesarean section"}
+{"category": "operations", "class": "planned", "concept": "hip replacement", "id": "assert-surg-022-1", "stratum": "everyday", "template": "surgeon recommends {x}", "text": "surgeon recommends hip replacement"}
+{"category": "operations", "class": "planned", "concept": "appendectomy", "id": "assert-surg-022-2", "stratum": "everyday", "template": "surgeon recommends {x}", "text": "surgeon recommends appendectomy"}
+{"category": "operations", "class": "planned", "concept": "hip replacement", "id": "assert-surg-023-0", "stratum": "everyday", "template": "considering {x}", "text": "considering hip replacement"}
+{"category": "operations", "class": "planned", "concept": "appendectomy", "id": "assert-surg-023-1", "stratum": "everyday", "template": "considering {x}", "text": "considering appendectomy"}
+{"category": "operations", "class": "planned", "concept": "tonsillectomy", "id": "assert-surg-023-2", "stratum": "everyday", "template": "considering {x}", "text": "considering tonsillectomy"}
+{"category": "operations", "class": "planned", "concept": "appendectomy", "id": "assert-surg-024-0", "stratum": "everyday", "template": "will have {x} in the spring", "text": "will have appendectomy in the spring"}
+{"category": "operations", "class": "planned", "concept": "tonsillectomy", "id": "assert-surg-024-1", "stratum": "everyday", "template": "will have {x} in the spring", "text": "will have tonsillectomy in the spring"}
+{"category": "operations", "class": "planned", "concept": "cholecystectomy", "id": "assert-surg-024-2", "stratum": "everyday", "template": "will have {x} in the spring", "text": "will have cholecystectomy in the spring"}
+{"category": "operations", "class": "planned", "concept": "tonsillectomy", "id": "assert-surg-025-0", "stratum": "everyday", "template": "{x} next year hopefully", "text": "tonsillectomy next year hopefully"}
+{"category": "operations", "class": "planned", "concept": "cholecystectomy", "id": "assert-surg-025-1", "stratum": "everyday", "template": "{x} next year hopefully", "text": "cholecystectomy next year hopefully"}
+{"category": "operations", "class": "planned", "concept": "hysterectomy", "id": "assert-surg-025-2", "stratum": "everyday", "template": "{x} next year hopefully", "text": "hysterectomy next year hopefully"}
+{"category": "operations", "class": "planned", "concept": "cholecystectomy", "id": "assert-surg-026-0", "stratum": "everyday", "template": "pre-op for {x} on Friday", "text": "pre-op for cholecystectomy on Friday"}
+{"category": "operations", "class": "planned", "concept": "hysterectomy", "id": "assert-surg-026-1", "stratum": "everyday", "template": "pre-op for {x} on Friday", "text": "pre-op for hysterectomy on Friday"}
+{"category": "operations", "class": "planned", "concept": "cesarean section", "id": "assert-surg-026-2", "stratum": "everyday", "template": "pre-op for {x} on Friday", "text": "pre-op for cesarean section on Friday"}
+{"category": "operations", "class": "planned", "concept": "hysterectomy", "id": "assert-surg-027-0", "stratum": "everyday", "template": "{x} consult next week", "text": "hysterectomy consult next week"}
+{"category": "operations", "class": "planned", "concept": "cesarean section", "id": "assert-surg-027-1", "stratum": "everyday", "template": "{x} consult next week", "text": "cesarean section consult next week"}
+{"category": "operations", "class": "planned", "concept": "hip replacement", "id": "assert-surg-027-2", "stratum": "everyday", "template": "{x} consult next week", "text": "hip replacement consult next week"}
+{"category": "operations", "class": "family", "concept": "cesarean section", "id": "assert-surg-028-0", "stratum": "everyday", "template": "mother had {x}", "text": "mother had cesarean section"}
+{"category": "operations", "class": "family", "concept": "hip replacement", "id": "assert-surg-028-1", "stratum": "everyday", "template": "mother had {x}", "text": "mother had hip replacement"}
+{"category": "operations", "class": "family", "concept": "appendectomy", "id": "assert-surg-028-2", "stratum": "everyday", "template": "mother had {x}", "text": "mother had appendectomy"}
+{"category": "operations", "class": "family", "concept": "hip replacement", "id": "assert-surg-029-0", "stratum": "everyday", "template": "{x} (sister)", "text": "hip replacement (sister)"}
+{"category": "operations", "class": "family", "concept": "appendectomy", "id": "assert-surg-029-1", "stratum": "everyday", "template": "{x} (sister)", "text": "appendectomy (sister)"}
+{"category": "operations", "class": "family", "concept": "tonsillectomy", "id": "assert-surg-029-2", "stratum": "everyday", "template": "{x} (sister)", "text": "tonsillectomy (sister)"}
+{"category": "operations", "class": "family", "concept": "appendectomy", "id": "assert-surg-030-0", "stratum": "everyday", "template": "my husband had {x}", "text": "my husband had appendectomy"}
+{"category": "operations", "class": "family", "concept": "tonsillectomy", "id": "assert-surg-030-1", "stratum": "everyday", "template": "my husband had {x}", "text": "my husband had tonsillectomy"}
+{"category": "operations", "class": "family", "concept": "cholecystectomy", "id": "assert-surg-030-2", "stratum": "everyday", "template": "my husband had {x}", "text": "my husband had cholecystectomy"}
+{"category": "operations", "class": "family", "concept": "tonsillectomy", "id": "assert-surg-031-0", "stratum": "everyday", "template": "dad's {x} in 2010", "text": "dad's tonsillectomy in 2010"}
+{"category": "operations", "class": "family", "concept": "cholecystectomy", "id": "assert-surg-031-1", "stratum": "everyday", "template": "dad's {x} in 2010", "text": "dad's cholecystectomy in 2010"}
+{"category": "operations", "class": "family", "concept": "hysterectomy", "id": "assert-surg-031-2", "stratum": "everyday", "template": "dad's {x} in 2010", "text": "dad's hysterectomy in 2010"}
+{"category": "operations", "class": "refused", "concept": "cholecystectomy", "id": "assert-surg-032-0", "stratum": "everyday", "template": "declined {x}", "text": "declined cholecystectomy"}
+{"category": "operations", "class": "refused", "concept": "hysterectomy", "id": "assert-surg-032-1", "stratum": "everyday", "template": "declined {x}", "text": "declined hysterectomy"}
+{"category": "operations", "class": "refused", "concept": "cesarean section", "id": "assert-surg-032-2", "stratum": "everyday", "template": "declined {x}", "text": "declined cesarean section"}
+{"category": "operations", "class": "refused", "concept": "hysterectomy", "id": "assert-surg-033-0", "stratum": "everyday", "template": "refused {x}", "text": "refused hysterectomy"}
+{"category": "operations", "class": "refused", "concept": "cesarean section", "id": "assert-surg-033-1", "stratum": "everyday", "template": "refused {x}", "text": "refused cesarean section"}
+{"category": "operations", "class": "refused", "concept": "hip replacement", "id": "assert-surg-033-2", "stratum": "everyday", "template": "refused {x}", "text": "refused hip replacement"}
+{"category": "operations", "class": "refused", "concept": "cesarean section", "id": "assert-surg-034-0", "stratum": "everyday", "template": "decided against {x}", "text": "decided against cesarean section"}
+{"category": "operations", "class": "refused", "concept": "hip replacement", "id": "assert-surg-034-1", "stratum": "everyday", "template": "decided against {x}", "text": "decided against hip replacement"}
+{"category": "operations", "class": "refused", "concept": "appendectomy", "id": "assert-surg-034-2", "stratum": "everyday", "template": "decided against {x}", "text": "decided against appendectomy"}
+{"category": "operations", "class": "refused", "concept": "hip replacement", "id": "assert-surg-035-0", "stratum": "everyday", "template": "opted out of {x}", "text": "opted out of hip replacement"}
+{"category": "operations", "class": "refused", "concept": "appendectomy", "id": "assert-surg-035-1", "stratum": "everyday", "template": "opted out of {x}", "text": "opted out of appendectomy"}
+{"category": "operations", "class": "refused", "concept": "tonsillectomy", "id": "assert-surg-035-2", "stratum": "everyday", "template": "opted out of {x}", "text": "opted out of tonsillectomy"}
+{"category": "operations", "class": "uncertain", "concept": "appendectomy", "id": "assert-surg-036-0", "stratum": "everyday", "template": "maybe {x}? not sure what they did", "text": "maybe appendectomy? not sure what they did"}
+{"category": "operations", "class": "uncertain", "concept": "tonsillectomy", "id": "assert-surg-036-1", "stratum": "everyday", "template": "maybe {x}? not sure what they did", "text": "maybe tonsillectomy? not sure what they did"}
+{"category": "operations", "class": "uncertain", "concept": "cholecystectomy", "id": "assert-surg-036-2", "stratum": "everyday", "template": "maybe {x}? not sure what they did", "text": "maybe cholecystectomy? not sure what they did"}
+{"category": "operations", "class": "uncertain", "concept": "tonsillectomy", "id": "assert-surg-037-0", "stratum": "everyday", "template": "possible {x}", "text": "possible tonsillectomy"}
+{"category": "operations", "class": "uncertain", "concept": "cholecystectomy", "id": "assert-surg-037-1", "stratum": "everyday", "template": "possible {x}", "text": "possible cholecystectomy"}
+{"category": "operations", "class": "uncertain", "concept": "hysterectomy", "id": "assert-surg-037-2", "stratum": "everyday", "template": "possible {x}", "text": "possible hysterectomy"}
+{"category": "operations", "class": "uncertain", "concept": "cholecystectomy", "id": "assert-surg-038-0", "stratum": "everyday", "template": "I think I had {x} as a child", "text": "I think I had cholecystectomy as a child"}
+{"category": "operations", "class": "uncertain", "concept": "hysterectomy", "id": "assert-surg-038-1", "stratum": "everyday", "template": "I think I had {x} as a child", "text": "I think I had hysterectomy as a child"}
+{"category": "operations", "class": "uncertain", "concept": "cesarean section", "id": "assert-surg-038-2", "stratum": "everyday", "template": "I think I had {x} as a child", "text": "I think I had cesarean section as a child"}
+{"category": "operations", "class": "uncertain", "concept": "hysterectomy", "id": "assert-surg-039-0", "stratum": "everyday", "template": "not sure if I had {x}", "text": "not sure if I had hysterectomy"}
+{"category": "operations", "class": "uncertain", "concept": "cesarean section", "id": "assert-surg-039-1", "stratum": "everyday", "template": "not sure if I had {x}", "text": "not sure if I had cesarean section"}
+{"category": "operations", "class": "uncertain", "concept": "hip replacement", "id": "assert-surg-039-2", "stratum": "everyday", "template": "not sure if I had {x}", "text": "not sure if I had hip replacement"}
+{"category": "vaccines", "class": "affirmed", "concept": "Shingrix", "id": "assert-immu-000-0", "stratum": "everyday", "template": "{x}", "text": "Shingrix"}
+{"category": "vaccines", "class": "affirmed", "concept": "Tdap", "id": "assert-immu-000-1", "stratum": "everyday", "template": "{x}", "text": "Tdap"}
+{"category": "vaccines", "class": "affirmed", "concept": "MMR", "id": "assert-immu-000-2", "stratum": "everyday", "template": "{x}", "text": "MMR"}
+{"category": "vaccines", "class": "affirmed", "concept": "Tdap", "id": "assert-immu-001-0", "stratum": "everyday", "template": "{x} 2023", "text": "Tdap 2023"}
+{"category": "vaccines", "class": "affirmed", "concept": "MMR", "id": "assert-immu-001-1", "stratum": "everyday", "template": "{x} 2023", "text": "MMR 2023"}
+{"category": "vaccines", "class": "affirmed", "concept": "flu shot", "id": "assert-immu-001-2", "stratum": "everyday", "template": "{x} 2023", "text": "flu shot 2023"}
+{"category": "vaccines", "class": "affirmed", "concept": "MMR", "id": "assert-immu-002-0", "stratum": "everyday", "template": "got {x} last fall", "text": "got MMR last fall"}
+{"category": "vaccines", "class": "affirmed", "concept": "flu shot", "id": "assert-immu-002-1", "stratum": "everyday", "template": "got {x} last fall", "text": "got flu shot last fall"}
+{"category": "vaccines", "class": "affirmed", "concept": "hepatitis B vaccine", "id": "assert-immu-002-2", "stratum": "everyday", "template": "got {x} last fall", "text": "got hepatitis B vaccine last fall"}
+{"category": "vaccines", "class": "affirmed", "concept": "flu shot", "id": "assert-immu-003-0", "stratum": "everyday", "template": "{x} at the pharmacy", "text": "flu shot at the pharmacy"}
+{"category": "vaccines", "class": "affirmed", "concept": "hepatitis B vaccine", "id": "assert-immu-003-1", "stratum": "everyday", "template": "{x} at the pharmacy", "text": "hepatitis B vaccine at the pharmacy"}
+{"category": "vaccines", "class": "affirmed", "concept": "HPV vaccine", "id": "assert-immu-003-2", "stratum": "everyday", "template": "{x} at the pharmacy", "text": "HPV vaccine at the pharmacy"}
+{"category": "vaccines", "class": "affirmed", "concept": "hepatitis B vaccine", "id": "assert-immu-004-0", "stratum": "everyday", "template": "received {x} in 2021", "text": "received hepatitis B vaccine in 2021"}
+{"category": "vaccines", "class": "affirmed", "concept": "HPV vaccine", "id": "assert-immu-004-1", "stratum": "everyday", "template": "received {x} in 2021", "text": "received HPV vaccine in 2021"}
+{"category": "vaccines", "class": "affirmed", "concept": "Shingrix", "id": "assert-immu-004-2", "stratum": "everyday", "template": "received {x} in 2021", "text": "received Shingrix in 2021"}
+{"category": "vaccines", "class": "affirmed", "concept": "HPV vaccine", "id": "assert-immu-005-0", "stratum": "everyday", "template": "{x} booster done", "text": "HPV vaccine booster done"}
+{"category": "vaccines", "class": "affirmed", "concept": "Shingrix", "id": "assert-immu-005-1", "stratum": "everyday", "template": "{x} booster done", "text": "Shingrix booster done"}
+{"category": "vaccines", "class": "affirmed", "concept": "Tdap", "id": "assert-immu-005-2", "stratum": "everyday", "template": "{x} booster done", "text": "Tdap booster done"}
+{"category": "vaccines", "class": "affirmed", "concept": "Shingrix", "id": "assert-immu-006-0", "stratum": "everyday", "template": "{x} x2 doses", "text": "Shingrix x2 doses"}
+{"category": "vaccines", "class": "affirmed", "concept": "Tdap", "id": "assert-immu-006-1", "stratum": "everyday", "template": "{x} x2 doses", "text": "Tdap x2 doses"}
+{"category": "vaccines", "class": "affirmed", "concept": "MMR", "id": "assert-immu-006-2", "stratum": "everyday", "template": "{x} x2 doses", "text": "MMR x2 doses"}
+{"category": "vaccines", "class": "affirmed", "concept": "Tdap", "id": "assert-immu-007-0", "stratum": "everyday", "template": "{x} (both doses)", "text": "Tdap (both doses)"}
+{"category": "vaccines", "class": "affirmed", "concept": "MMR", "id": "assert-immu-007-1", "stratum": "everyday", "template": "{x} (both doses)", "text": "MMR (both doses)"}
+{"category": "vaccines", "class": "affirmed", "concept": "flu shot", "id": "assert-immu-007-2", "stratum": "everyday", "template": "{x} (both doses)", "text": "flu shot (both doses)"}
+{"category": "vaccines", "class": "affirmed_with_distractor", "concept": "MMR", "id": "assert-immu-008-0", "stratum": "everyday", "template": "{x}, no reaction", "text": "MMR, no reaction"}
+{"category": "vaccines", "class": "affirmed_with_distractor", "concept": "flu shot", "id": "assert-immu-008-1", "stratum": "everyday", "template": "{x}, no reaction", "text": "flu shot, no reaction"}
+{"category": "vaccines", "class": "affirmed_with_distractor", "concept": "hepatitis B vaccine", "id": "assert-immu-008-2", "stratum": "everyday", "template": "{x}, no reaction", "text": "hepatitis B vaccine, no reaction"}
+{"category": "vaccines", "class": "affirmed_with_distractor", "concept": "flu shot", "id": "assert-immu-009-0", "stratum": "everyday", "template": "{x} - sore arm, nothing serious", "text": "flu shot - sore arm, nothing serious"}
+{"category": "vaccines", "class": "affirmed_with_distractor", "concept": "hepatitis B vaccine", "id": "assert-immu-009-1", "stratum": "everyday", "template": "{x} - sore arm, nothing serious", "text": "hepatitis B vaccine - sore arm, nothing serious"}
+{"category": "vaccines", "class": "affirmed_with_distractor", "concept": "HPV vaccine", "id": "assert-immu-009-2", "stratum": "everyday", "template": "{x} - sore arm, nothing serious", "text": "HPV vaccine - sore arm, nothing serious"}
+{"category": "vaccines", "class": "affirmed_with_distractor", "concept": "hepatitis B vaccine", "id": "assert-immu-010-0", "stratum": "everyday", "template": "{x} done, no problems", "text": "hepatitis B vaccine done, no problems"}
+{"category": "vaccines", "class": "affirmed_with_distractor", "concept": "HPV vaccine", "id": "assert-immu-010-1", "stratum": "everyday", "template": "{x} done, no problems", "text": "HPV vaccine done, no problems"}
+{"category": "vaccines", "class": "affirmed_with_distractor", "concept": "Shingrix", "id": "assert-immu-010-2", "stratum": "everyday", "template": "{x} done, no problems", "text": "Shingrix done, no problems"}
+{"category": "vaccines", "class": "negated", "concept": "HPV vaccine", "id": "assert-immu-011-0", "stratum": "everyday", "template": "no {x}", "text": "no HPV vaccine"}
+{"category": "vaccines", "class": "negated", "concept": "Shingrix", "id": "assert-immu-011-1", "stratum": "everyday", "template": "no {x}", "text": "no Shingrix"}
+{"category": "vaccines", "class": "negated", "concept": "Tdap", "id": "assert-immu-011-2", "stratum": "everyday", "template": "no {x}", "text": "no Tdap"}
+{"category": "vaccines", "class": "negated", "concept": "Shingrix", "id": "assert-immu-012-0", "stratum": "everyday", "template": "never had {x}", "text": "never had Shingrix"}
+{"category": "vaccines", "class": "negated", "concept": "Tdap", "id": "assert-immu-012-1", "stratum": "everyday", "template": "never had {x}", "text": "never had Tdap"}
+{"category": "vaccines", "class": "negated", "concept": "MMR", "id": "assert-immu-012-2", "stratum": "everyday", "template": "never had {x}", "text": "never had MMR"}
+{"category": "vaccines", "class": "negated", "concept": "Tdap", "id": "assert-immu-013-0", "stratum": "everyday", "template": "{x}: no", "text": "Tdap: no"}
+{"category": "vaccines", "class": "negated", "concept": "MMR", "id": "assert-immu-013-1", "stratum": "everyday", "template": "{x}: no", "text": "MMR: no"}
+{"category": "vaccines", "class": "negated", "concept": "flu shot", "id": "assert-immu-013-2", "stratum": "everyday", "template": "{x}: no", "text": "flu shot: no"}
+{"category": "vaccines", "class": "negated", "concept": "MMR", "id": "assert-immu-014-0", "stratum": "everyday", "template": "haven't gotten {x}", "text": "haven't gotten MMR"}
+{"category": "vaccines", "class": "negated", "concept": "flu shot", "id": "assert-immu-014-1", "stratum": "everyday", "template": "haven't gotten {x}", "text": "haven't gotten flu shot"}
+{"category": "vaccines", "class": "negated", "concept": "hepatitis B vaccine", "id": "assert-immu-014-2", "stratum": "everyday", "template": "haven't gotten {x}", "text": "haven't gotten hepatitis B vaccine"}
+{"category": "vaccines", "class": "negated", "concept": "flu shot", "id": "assert-immu-015-0", "stratum": "everyday", "template": "{x} not done", "text": "flu shot not done"}
+{"category": "vaccines", "class": "negated", "concept": "hepatitis B vaccine", "id": "assert-immu-015-1", "stratum": "everyday", "template": "{x} not done", "text": "hepatitis B vaccine not done"}
+{"category": "vaccines", "class": "negated", "concept": "HPV vaccine", "id": "assert-immu-015-2", "stratum": "everyday", "template": "{x} not done", "text": "HPV vaccine not done"}
+{"category": "vaccines", "class": "negated", "concept": "hepatitis B vaccine", "id": "assert-immu-016-0", "stratum": "everyday", "template": "{x} - never", "text": "hepatitis B vaccine - never"}
+{"category": "vaccines", "class": "negated", "concept": "HPV vaccine", "id": "assert-immu-016-1", "stratum": "everyday", "template": "{x} - never", "text": "HPV vaccine - never"}
+{"category": "vaccines", "class": "negated", "concept": "Shingrix", "id": "assert-immu-016-2", "stratum": "everyday", "template": "{x} - never", "text": "Shingrix - never"}
+{"category": "vaccines", "class": "negated", "concept": "HPV vaccine", "id": "assert-immu-017-0", "stratum": "everyday", "template": "unvaccinated for {x}", "text": "unvaccinated for HPV vaccine"}
+{"category": "vaccines", "class": "negated", "concept": "Shingrix", "id": "assert-immu-017-1", "stratum": "everyday", "template": "unvaccinated for {x}", "text": "unvaccinated for Shingrix"}
+{"category": "vaccines", "class": "negated", "concept": "Tdap", "id": "assert-immu-017-2", "stratum": "everyday", "template": "unvaccinated for {x}", "text": "unvaccinated for Tdap"}
+{"category": "vaccines", "class": "negated", "concept": "Shingrix", "id": "assert-immu-018-0", "stratum": "everyday", "template": "missed {x}", "text": "missed Shingrix"}
+{"category": "vaccines", "class": "negated", "concept": "Tdap", "id": "assert-immu-018-1", "stratum": "everyday", "template": "missed {x}", "text": "missed Tdap"}
+{"category": "vaccines", "class": "negated", "concept": "MMR", "id": "assert-immu-018-2", "stratum": "everyday", "template": "missed {x}", "text": "missed MMR"}
+{"category": "vaccines", "class": "planned", "concept": "Tdap", "id": "assert-immu-019-0", "stratum": "everyday", "template": "due for {x}", "text": "due for Tdap"}
+{"category": "vaccines", "class": "planned", "concept": "MMR", "id": "assert-immu-019-1", "stratum": "everyday", "template": "due for {x}", "text": "due for MMR"}
+{"category": "vaccines", "class": "planned", "concept": "flu shot", "id": "assert-immu-019-2", "stratum": "everyday", "template": "due for {x}", "text": "due for flu shot"}
+{"category": "vaccines", "class": "planned", "concept": "MMR", "id": "assert-immu-020-0", "stratum": "everyday", "template": "need {x}", "text": "need MMR"}
+{"category": "vaccines", "class": "planned", "concept": "flu shot", "id": "assert-immu-020-1", "stratum": "everyday", "template": "need {x}", "text": "need flu shot"}
+{"category": "vaccines", "class": "planned", "concept": "hepatitis B vaccine", "id": "assert-immu-020-2", "stratum": "everyday", "template": "need {x}", "text": "need hepatitis B vaccine"}
+{"category": "vaccines", "class": "planned", "concept": "flu shot", "id": "assert-immu-021-0", "stratum": "everyday", "template": "{x} scheduled", "text": "flu shot scheduled"}
+{"category": "vaccines", "class": "planned", "concept": "hepatitis B vaccine", "id": "assert-immu-021-1", "stratum": "everyday", "template": "{x} scheduled", "text": "hepatitis B vaccine scheduled"}
+{"category": "vaccines", "class": "planned", "concept": "HPV vaccine", "id": "assert-immu-021-2", "stratum": "everyday", "template": "{x} scheduled", "text": "HPV vaccine scheduled"}
+{"category": "vaccines", "class": "planned", "concept": "hepatitis B vaccine", "id": "assert-immu-022-0", "stratum": "everyday", "template": "getting {x} next week", "text": "getting hepatitis B vaccine next week"}
+{"category": "vaccines", "class": "planned", "concept": "HPV vaccine", "id": "assert-immu-022-1", "stratum": "everyday", "template": "getting {x} next week", "text": "getting HPV vaccine next week"}
+{"category": "vaccines", "class": "planned", "concept": "Shingrix", "id": "assert-immu-022-2", "stratum": "everyday", "template": "getting {x} next week", "text": "getting Shingrix next week"}
+{"category": "vaccines", "class": "planned", "concept": "HPV vaccine", "id": "assert-immu-023-0", "stratum": "everyday", "template": "{x} appointment on Friday", "text": "HPV vaccine appointment on Friday"}
+{"category": "vaccines", "class": "planned", "concept": "Shingrix", "id": "assert-immu-023-1", "stratum": "everyday", "template": "{x} appointment on Friday", "text": "Shingrix appointment on Friday"}
+{"category": "vaccines", "class": "planned", "concept": "Tdap", "id": "assert-immu-023-2", "stratum": "everyday", "template": "{x} appointment on Friday", "text": "Tdap appointment on Friday"}
+{"category": "vaccines", "class": "planned", "concept": "Shingrix", "id": "assert-immu-024-0", "stratum": "everyday", "template": "should get {x}", "text": "should get Shingrix"}
+{"category": "vaccines", "class": "planned", "concept": "Tdap", "id": "assert-immu-024-1", "stratum": "everyday", "template": "should get {x}", "text": "should get Tdap"}
+{"category": "vaccines", "class": "planned", "concept": "MMR", "id": "assert-immu-024-2", "stratum": "everyday", "template": "should get {x}", "text": "should get MMR"}
+{"category": "vaccines", "class": "planned", "concept": "Tdap", "id": "assert-immu-025-0", "stratum": "everyday", "template": "overdue for {x}", "text": "overdue for Tdap"}
+{"category": "vaccines", "class": "planned", "concept": "MMR", "id": "assert-immu-025-1", "stratum": "everyday", "template": "overdue for {x}", "text": "overdue for MMR"}
+{"category": "vaccines", "class": "planned", "concept": "flu shot", "id": "assert-immu-025-2", "stratum": "everyday", "template": "overdue for {x}", "text": "overdue for flu shot"}
+{"category": "vaccines", "class": "planned", "concept": "MMR", "id": "assert-immu-026-0", "stratum": "everyday", "template": "want to get {x}", "text": "want to get MMR"}
+{"category": "vaccines", "class": "planned", "concept": "flu shot", "id": "assert-immu-026-1", "stratum": "everyday", "template": "want to get {x}", "text": "want to get flu shot"}
+{"category": "vaccines", "class": "planned", "concept": "hepatitis B vaccine", "id": "assert-immu-026-2", "stratum": "everyday", "template": "want to get {x}", "text": "want to get hepatitis B vaccine"}
+{"category": "vaccines", "class": "planned", "concept": "flu shot", "id": "assert-immu-027-0", "stratum": "everyday", "template": "planning on {x} this fall", "text": "planning on flu shot this fall"}
+{"category": "vaccines", "class": "planned", "concept": "hepatitis B vaccine", "id": "assert-immu-027-1", "stratum": "everyday", "template": "planning on {x} this fall", "text": "planning on hepatitis B vaccine this fall"}
+{"category": "vaccines", "class": "planned", "concept": "HPV vaccine", "id": "assert-immu-027-2", "stratum": "everyday", "template": "planning on {x} this fall", "text": "planning on HPV vaccine this fall"}
+{"category": "vaccines", "class": "planned", "concept": "hepatitis B vaccine", "id": "assert-immu-028-0", "stratum": "everyday", "template": "{x} recommended", "text": "hepatitis B vaccine recommended"}
+{"category": "vaccines", "class": "planned", "concept": "HPV vaccine", "id": "assert-immu-028-1", "stratum": "everyday", "template": "{x} recommended", "text": "HPV vaccine recommended"}
+{"category": "vaccines", "class": "planned", "concept": "Shingrix", "id": "assert-immu-028-2", "stratum": "everyday", "template": "{x} recommended", "text": "Shingrix recommended"}
+{"category": "vaccines", "class": "planned", "concept": "HPV vaccine", "id": "assert-immu-029-0", "stratum": "everyday", "template": "reminder: {x}", "text": "reminder: HPV vaccine"}
+{"category": "vaccines", "class": "planned", "concept": "Shingrix", "id": "assert-immu-029-1", "stratum": "everyday", "template": "reminder: {x}", "text": "reminder: Shingrix"}
+{"category": "vaccines", "class": "planned", "concept": "Tdap", "id": "assert-immu-029-2", "stratum": "everyday", "template": "reminder: {x}", "text": "reminder: Tdap"}
+{"category": "vaccines", "class": "planned", "concept": "Shingrix", "id": "assert-immu-030-0", "stratum": "everyday", "template": "{x} - booked", "text": "Shingrix - booked"}
+{"category": "vaccines", "class": "planned", "concept": "Tdap", "id": "assert-immu-030-1", "stratum": "everyday", "template": "{x} - booked", "text": "Tdap - booked"}
+{"category": "vaccines", "class": "planned", "concept": "MMR", "id": "assert-immu-030-2", "stratum": "everyday", "template": "{x} - booked", "text": "MMR - booked"}
+{"category": "vaccines", "class": "refused", "concept": "Tdap", "id": "assert-immu-031-0", "stratum": "everyday", "template": "declined {x}", "text": "declined Tdap"}
+{"category": "vaccines", "class": "refused", "concept": "MMR", "id": "assert-immu-031-1", "stratum": "everyday", "template": "declined {x}", "text": "declined MMR"}
+{"category": "vaccines", "class": "refused", "concept": "flu shot", "id": "assert-immu-031-2", "stratum": "everyday", "template": "declined {x}", "text": "declined flu shot"}
+{"category": "vaccines", "class": "refused", "concept": "MMR", "id": "assert-immu-032-0", "stratum": "everyday", "template": "refused {x}", "text": "refused MMR"}
+{"category": "vaccines", "class": "refused", "concept": "flu shot", "id": "assert-immu-032-1", "stratum": "everyday", "template": "refused {x}", "text": "refused flu shot"}
+{"category": "vaccines", "class": "refused", "concept": "hepatitis B vaccine", "id": "assert-immu-032-2", "stratum": "everyday", "template": "refused {x}", "text": "refused hepatitis B vaccine"}
+{"category": "vaccines", "class": "refused", "concept": "flu shot", "id": "assert-immu-033-0", "stratum": "everyday", "template": "don't get {x}", "text": "don't get flu shot"}
+{"category": "vaccines", "class": "refused", "concept": "hepatitis B vaccine", "id": "assert-immu-033-1", "stratum": "everyday", "template": "don't get {x}", "text": "don't get hepatitis B vaccine"}
+{"category": "vaccines", "class": "refused", "concept": "HPV vaccine", "id": "assert-immu-033-2", "stratum": "everyday", "template": "don't get {x}", "text": "don't get HPV vaccine"}
+{"category": "vaccines", "class": "refused", "concept": "hepatitis B vaccine", "id": "assert-immu-034-0", "stratum": "everyday", "template": "skipped {x} this year", "text": "skipped hepatitis B vaccine this year"}
+{"category": "vaccines", "class": "refused", "concept": "HPV vaccine", "id": "assert-immu-034-1", "stratum": "everyday", "template": "skipped {x} this year", "text": "skipped HPV vaccine this year"}
+{"category": "vaccines", "class": "refused", "concept": "Shingrix", "id": "assert-immu-034-2", "stratum": "everyday", "template": "skipped {x} this year", "text": "skipped Shingrix this year"}
+{"category": "vaccines", "class": "refused", "concept": "HPV vaccine", "id": "assert-immu-035-0", "stratum": "everyday", "template": "opted out of {x}", "text": "opted out of HPV vaccine"}
+{"category": "vaccines", "class": "refused", "concept": "Shingrix", "id": "assert-immu-035-1", "stratum": "everyday", "template": "opted out of {x}", "text": "opted out of Shingrix"}
+{"category": "vaccines", "class": "refused", "concept": "Tdap", "id": "assert-immu-035-2", "stratum": "everyday", "template": "opted out of {x}", "text": "opted out of Tdap"}
+{"category": "vaccines", "class": "refused", "concept": "Shingrix", "id": "assert-immu-036-0", "stratum": "everyday", "template": "passed on {x}", "text": "passed on Shingrix"}
+{"category": "vaccines", "class": "refused", "concept": "Tdap", "id": "assert-immu-036-1", "stratum": "everyday", "template": "passed on {x}", "text": "passed on Tdap"}
+{"category": "vaccines", "class": "refused", "concept": "MMR", "id": "assert-immu-036-2", "stratum": "everyday", "template": "passed on {x}", "text": "passed on MMR"}
+{"category": "vaccines", "class": "refused", "concept": "Tdap", "id": "assert-immu-037-0", "stratum": "everyday", "template": "decided against {x}", "text": "decided against Tdap"}
+{"category": "vaccines", "class": "refused", "concept": "MMR", "id": "assert-immu-037-1", "stratum": "everyday", "template": "decided against {x}", "text": "decided against MMR"}
+{"category": "vaccines", "class": "refused", "concept": "flu shot", "id": "assert-immu-037-2", "stratum": "everyday", "template": "decided against {x}", "text": "decided against flu shot"}
+{"category": "vaccines", "class": "family", "concept": "MMR", "id": "assert-immu-038-0", "stratum": "everyday", "template": "my son got {x}", "text": "my son got MMR"}
+{"category": "vaccines", "class": "family", "concept": "flu shot", "id": "assert-immu-038-1", "stratum": "everyday", "template": "my son got {x}", "text": "my son got flu shot"}
+{"category": "vaccines", "class": "family", "concept": "hepatitis B vaccine", "id": "assert-immu-038-2", "stratum": "everyday", "template": "my son got {x}", "text": "my son got hepatitis B vaccine"}
+{"category": "vaccines", "class": "family", "concept": "flu shot", "id": "assert-immu-039-0", "stratum": "everyday", "template": "{x} (daughter)", "text": "flu shot (daughter)"}
+{"category": "vaccines", "class": "family", "concept": "hepatitis B vaccine", "id": "assert-immu-039-1", "stratum": "everyday", "template": "{x} (daughter)", "text": "hepatitis B vaccine (daughter)"}
+{"category": "vaccines", "class": "family", "concept": "HPV vaccine", "id": "assert-immu-039-2", "stratum": "everyday", "template": "{x} (daughter)", "text": "HPV vaccine (daughter)"}
+{"category": "vaccines", "class": "family", "concept": "hepatitis B vaccine", "id": "assert-immu-040-0", "stratum": "everyday", "template": "wife had {x}", "text": "wife had hepatitis B vaccine"}
+{"category": "vaccines", "class": "family", "concept": "HPV vaccine", "id": "assert-immu-040-1", "stratum": "everyday", "template": "wife had {x}", "text": "wife had HPV vaccine"}
+{"category": "vaccines", "class": "family", "concept": "Shingrix", "id": "assert-immu-040-2", "stratum": "everyday", "template": "wife had {x}", "text": "wife had Shingrix"}
+{"category": "vaccines", "class": "family", "concept": "HPV vaccine", "id": "assert-immu-041-0", "stratum": "everyday", "template": "kids all got {x}", "text": "kids all got HPV vaccine"}
+{"category": "vaccines", "class": "family", "concept": "Shingrix", "id": "assert-immu-041-1", "stratum": "everyday", "template": "kids all got {x}", "text": "kids all got Shingrix"}
+{"category": "vaccines", "class": "family", "concept": "Tdap", "id": "assert-immu-041-2", "stratum": "everyday", "template": "kids all got {x}", "text": "kids all got Tdap"}
+{"category": "vaccines", "class": "uncertain", "concept": "Shingrix", "id": "assert-immu-042-0", "stratum": "everyday", "template": "maybe {x}?", "text": "maybe Shingrix?"}
+{"category": "vaccines", "class": "uncertain", "concept": "Tdap", "id": "assert-immu-042-1", "stratum": "everyday", "template": "maybe {x}?", "text": "maybe Tdap?"}
+{"category": "vaccines", "class": "uncertain", "concept": "MMR", "id": "assert-immu-042-2", "stratum": "everyday", "template": "maybe {x}?", "text": "maybe MMR?"}
+{"category": "vaccines", "class": "uncertain", "concept": "Tdap", "id": "assert-immu-043-0", "stratum": "everyday", "template": "not sure if I had {x}", "text": "not sure if I had Tdap"}
+{"category": "vaccines", "class": "uncertain", "concept": "MMR", "id": "assert-immu-043-1", "stratum": "everyday", "template": "not sure if I had {x}", "text": "not sure if I had MMR"}
+{"category": "vaccines", "class": "uncertain", "concept": "flu shot", "id": "assert-immu-043-2", "stratum": "everyday", "template": "not sure if I had {x}", "text": "not sure if I had flu shot"}
+{"category": "vaccines", "class": "uncertain", "concept": "MMR", "id": "assert-immu-044-0", "stratum": "everyday", "template": "I think I got {x}", "text": "I think I got MMR"}
+{"category": "vaccines", "class": "uncertain", "concept": "flu shot", "id": "assert-immu-044-1", "stratum": "everyday", "template": "I think I got {x}", "text": "I think I got flu shot"}
+{"category": "vaccines", "class": "uncertain", "concept": "hepatitis B vaccine", "id": "assert-immu-044-2", "stratum": "everyday", "template": "I think I got {x}", "text": "I think I got hepatitis B vaccine"}
+{"category": "vaccines", "class": "uncertain", "concept": "flu shot", "id": "assert-immu-045-0", "stratum": "everyday", "template": "{x} - can't remember", "text": "flu shot - can't remember"}
+{"category": "vaccines", "class": "uncertain", "concept": "hepatitis B vaccine", "id": "assert-immu-045-1", "stratum": "everyday", "template": "{x} - can't remember", "text": "hepatitis B vaccine - can't remember"}
+{"category": "vaccines", "class": "uncertain", "concept": "HPV vaccine", "id": "assert-immu-045-2", "stratum": "everyday", "template": "{x} - can't remember", "text": "HPV vaccine - can't remember"}
+{"category": "vaccines", "class": "uncertain", "concept": "hepatitis B vaccine", "id": "assert-immu-046-0", "stratum": "everyday", "template": "possibly {x} as a kid", "text": "possibly hepatitis B vaccine as a kid"}
+{"category": "vaccines", "class": "uncertain", "concept": "HPV vaccine", "id": "assert-immu-046-1", "stratum": "everyday", "template": "possibly {x} as a kid", "text": "possibly HPV vaccine as a kid"}
+{"category": "vaccines", "class": "uncertain", "concept": "Shingrix", "id": "assert-immu-046-2", "stratum": "everyday", "template": "possibly {x} as a kid", "text": "possibly Shingrix as a kid"}
+{"category": "vaccines", "class": "reaction", "concept": "HPV vaccine", "id": "assert-immu-047-0", "stratum": "everyday", "template": "allergic to {x}", "text": "allergic to HPV vaccine"}
+{"category": "vaccines", "class": "reaction", "concept": "Shingrix", "id": "assert-immu-047-1", "stratum": "everyday", "template": "allergic to {x}", "text": "allergic to Shingrix"}
+{"category": "vaccines", "class": "reaction", "concept": "Tdap", "id": "assert-immu-047-2", "stratum": "everyday", "template": "allergic to {x}", "text": "allergic to Tdap"}
+{"category": "vaccines", "class": "reaction", "concept": "Shingrix", "id": "assert-immu-048-0", "stratum": "everyday", "template": "told not to get {x} because of a reaction", "text": "told not to get Shingrix because of a reaction"}
+{"category": "vaccines", "class": "reaction", "concept": "Tdap", "id": "assert-immu-048-1", "stratum": "everyday", "template": "told not to get {x} because of a reaction", "text": "told not to get Tdap because of a reaction"}
+{"category": "vaccines", "class": "reaction", "concept": "MMR", "id": "assert-immu-048-2", "stratum": "everyday", "template": "told not to get {x} because of a reaction", "text": "told not to get MMR because of a reaction"}
+{"category": "allergies", "class": "affirmed", "concept": "penicillin", "id": "assert-alle-000-0", "stratum": "everyday", "template": "{x}", "text": "penicillin"}
+{"category": "allergies", "class": "affirmed", "concept": "sulfa drugs", "id": "assert-alle-000-1", "stratum": "everyday", "template": "{x}", "text": "sulfa drugs"}
+{"category": "allergies", "class": "affirmed", "concept": "peanuts", "id": "assert-alle-000-2", "stratum": "everyday", "template": "{x}", "text": "peanuts"}
+{"category": "allergies", "class": "affirmed", "concept": "sulfa drugs", "id": "assert-alle-001-0", "stratum": "everyday", "template": "allergic to {x}", "text": "allergic to sulfa drugs"}
+{"category": "allergies", "class": "affirmed", "concept": "peanuts", "id": "assert-alle-001-1", "stratum": "everyday", "template": "allergic to {x}", "text": "allergic to peanuts"}
+{"category": "allergies", "class": "affirmed", "concept": "latex", "id": "assert-alle-001-2", "stratum": "everyday", "template": "allergic to {x}", "text": "allergic to latex"}
+{"category": "allergies", "class": "affirmed", "concept": "peanuts", "id": "assert-alle-002-0", "stratum": "everyday", "template": "{x} allergy", "text": "peanuts allergy"}
+{"category": "allergies", "class": "affirmed", "concept": "latex", "id": "assert-alle-002-1", "stratum": "everyday", "template": "{x} allergy", "text": "latex allergy"}
+{"category": "allergies", "class": "affirmed", "concept": "shellfish", "id": "assert-alle-002-2", "stratum": "everyday", "template": "{x} allergy", "text": "shellfish allergy"}
+{"category": "allergies", "class": "affirmed", "concept": "latex", "id": "assert-alle-003-0", "stratum": "everyday", "template": "{x} - hives", "text": "latex - hives"}
+{"category": "allergies", "class": "affirmed", "concept": "shellfish", "id": "assert-alle-003-1", "stratum": "everyday", "template": "{x} - hives", "text": "shellfish - hives"}
+{"category": "allergies", "class": "affirmed", "concept": "aspirin", "id": "assert-alle-003-2", "stratum": "everyday", "template": "{x} - hives", "text": "aspirin - hives"}
+{"category": "allergies", "class": "affirmed", "concept": "shellfish", "id": "assert-alle-004-0", "stratum": "everyday", "template": "{x}: anaphylaxis", "text": "shellfish: anaphylaxis"}
+{"category": "allergies", "class": "affirmed", "concept": "aspirin", "id": "assert-alle-004-1", "stratum": "everyday", "template": "{x}: anaphylaxis", "text": "aspirin: anaphylaxis"}
+{"category": "allergies", "class": "affirmed", "concept": "codeine", "id": "assert-alle-004-2", "stratum": "everyday", "template": "{x}: anaphylaxis", "text": "codeine: anaphylaxis"}
+{"category": "allergies", "class": "affirmed", "concept": "aspirin", "id": "assert-alle-005-0", "stratum": "everyday", "template": "severe {x} allergy", "text": "severe aspirin allergy"}
+{"category": "allergies", "class": "affirmed", "concept": "codeine", "id": "assert-alle-005-1", "stratum": "everyday", "template": "severe {x} allergy", "text": "severe codeine allergy"}
+{"category": "allergies", "class": "affirmed", "concept": "bee stings", "id": "assert-alle-005-2", "stratum": "everyday", "template": "severe {x} allergy", "text": "severe bee stings allergy"}
+{"category": "allergies", "class": "affirmed", "concept": "codeine", "id": "assert-alle-006-0", "stratum": "everyday", "template": "{x} (rash)", "text": "codeine (rash)"}
+{"category": "allergies", "class": "affirmed", "concept": "bee stings", "id": "assert-alle-006-1", "stratum": "everyday", "template": "{x} (rash)", "text": "bee stings (rash)"}
+{"category": "allergies", "class": "affirmed", "concept": "penicillin", "id": "assert-alle-006-2", "stratum": "everyday", "template": "{x} (rash)", "text": "penicillin (rash)"}
+{"category": "allergies", "class": "affirmed", "concept": "bee stings", "id": "assert-alle-007-0", "stratum": "everyday", "template": "{x} allergy since childhood", "text": "bee stings allergy since childhood"}
+{"category": "allergies", "class": "affirmed", "concept": "penicillin", "id": "assert-alle-007-1", "stratum": "everyday", "template": "{x} allergy since childhood", "text": "penicillin allergy since childhood"}
+{"category": "allergies", "class": "affirmed", "concept": "sulfa drugs", "id": "assert-alle-007-2", "stratum": "everyday", "template": "{x} allergy since childhood", "text": "sulfa drugs allergy since childhood"}
+{"category": "allergies", "class": "affirmed", "concept": "penicillin", "id": "assert-alle-008-0", "stratum": "everyday", "template": "{x} causes swelling", "text": "penicillin causes swelling"}
+{"category": "allergies", "class": "affirmed", "concept": "sulfa drugs", "id": "assert-alle-008-1", "stratum": "everyday", "template": "{x} causes swelling", "text": "sulfa drugs causes swelling"}
+{"category": "allergies", "class": "affirmed", "concept": "peanuts", "id": "assert-alle-008-2", "stratum": "everyday", "template": "{x} causes swelling", "text": "peanuts causes swelling"}
+{"category": "allergies", "class": "affirmed", "concept": "sulfa drugs", "id": "assert-alle-009-0", "stratum": "everyday", "template": "{x} - throat closes up", "text": "sulfa drugs - throat closes up"}
+{"category": "allergies", "class": "affirmed", "concept": "peanuts", "id": "assert-alle-009-1", "stratum": "everyday", "template": "{x} - throat closes up", "text": "peanuts - throat closes up"}
+{"category": "allergies", "class": "affirmed", "concept": "latex", "id": "assert-alle-009-2", "stratum": "everyday", "template": "{x} - throat closes up", "text": "latex - throat closes up"}
+{"category": "allergies", "class": "affirmed", "concept": "peanuts", "id": "assert-alle-010-0", "stratum": "everyday", "template": "reaction to {x}", "text": "reaction to peanuts"}
+{"category": "allergies", "class": "affirmed", "concept": "latex", "id": "assert-alle-010-1", "stratum": "everyday", "template": "reaction to {x}", "text": "reaction to latex"}
+{"category": "allergies", "class": "affirmed", "concept": "shellfish", "id": "assert-alle-010-2", "stratum": "everyday", "template": "reaction to {x}", "text": "reaction to shellfish"}
+{"category": "allergies", "class": "affirmed", "concept": "latex", "id": "assert-alle-011-0", "stratum": "everyday", "template": "{x} intolerance", "text": "latex intolerance"}
+{"category": "allergies", "class": "affirmed", "concept": "shellfish", "id": "assert-alle-011-1", "stratum": "everyday", "template": "{x} intolerance", "text": "shellfish intolerance"}
+{"category": "allergies", "class": "affirmed", "concept": "aspirin", "id": "assert-alle-011-2", "stratum": "everyday", "template": "{x} intolerance", "text": "aspirin intolerance"}
+{"category": "allergies", "class": "affirmed", "concept": "shellfish", "id": "assert-alle-012-0", "stratum": "everyday", "template": "{x} - stomach upset", "text": "shellfish - stomach upset"}
+{"category": "allergies", "class": "affirmed", "concept": "aspirin", "id": "assert-alle-012-1", "stratum": "everyday", "template": "{x} - stomach upset", "text": "aspirin - stomach upset"}
+{"category": "allergies", "class": "affirmed", "concept": "codeine", "id": "assert-alle-012-2", "stratum": "everyday", "template": "{x} - stomach upset", "text": "codeine - stomach upset"}
+{"category": "allergies", "class": "affirmed", "concept": "aspirin", "id": "assert-alle-013-0", "stratum": "everyday", "template": "{x}, carry an EpiPen", "text": "aspirin, carry an EpiPen"}
+{"category": "allergies", "class": "affirmed", "concept": "codeine", "id": "assert-alle-013-1", "stratum": "everyday", "template": "{x}, carry an EpiPen", "text": "codeine, carry an EpiPen"}
+{"category": "allergies", "class": "affirmed", "concept": "bee stings", "id": "assert-alle-013-2", "stratum": "everyday", "template": "{x}, carry an EpiPen", "text": "bee stings, carry an EpiPen"}
+{"category": "allergies", "class": "affirmed_with_distractor", "concept": "codeine", "id": "assert-alle-014-0", "stratum": "everyday", "template": "{x} - not severe", "text": "codeine - not severe"}
+{"category": "allergies", "class": "affirmed_with_distractor", "concept": "bee stings", "id": "assert-alle-014-1", "stratum": "everyday", "template": "{x} - not severe", "text": "bee stings - not severe"}
+{"category": "allergies", "class": "affirmed_with_distractor", "concept": "penicillin", "id": "assert-alle-014-2", "stratum": "everyday", "template": "{x} - not severe", "text": "penicillin - not severe"}
+{"category": "allergies", "class": "affirmed_with_distractor", "concept": "bee stings", "id": "assert-alle-015-0", "stratum": "everyday", "template": "{x} allergy, no reaction since 2010", "text": "bee stings allergy, no reaction since 2010"}
+{"category": "allergies", "class": "affirmed_with_distractor", "concept": "penicillin", "id": "assert-alle-015-1", "stratum": "everyday", "template": "{x} allergy, no reaction since 2010", "text": "penicillin allergy, no reaction since 2010"}
+{"category": "allergies", "class": "affirmed_with_distractor", "concept": "sulfa drugs", "id": "assert-alle-015-2", "stratum": "everyday", "template": "{x} allergy, no reaction since 2010", "text": "sulfa drugs allergy, no reaction since 2010"}
+{"category": "allergies", "class": "affirmed_with_distractor", "concept": "penicillin", "id": "assert-alle-016-0", "stratum": "everyday", "template": "can't have {x}", "text": "can't have penicillin"}
+{"category": "allergies", "class": "affirmed_with_distractor", "concept": "sulfa drugs", "id": "assert-alle-016-1", "stratum": "everyday", "template": "can't have {x}", "text": "can't have sulfa drugs"}
+{"category": "allergies", "class": "affirmed_with_distractor", "concept": "peanuts", "id": "assert-alle-016-2", "stratum": "everyday", "template": "can't have {x}", "text": "can't have peanuts"}
+{"category": "allergies", "class": "negated", "concept": "sulfa drugs", "id": "assert-alle-017-0", "stratum": "everyday", "template": "not allergic to {x}", "text": "not allergic to sulfa drugs"}
+{"category": "allergies", "class": "negated", "concept": "peanuts", "id": "assert-alle-017-1", "stratum": "everyday", "template": "not allergic to {x}", "text": "not allergic to peanuts"}
+{"category": "allergies", "class": "negated", "concept": "latex", "id": "assert-alle-017-2", "stratum": "everyday", "template": "not allergic to {x}", "text": "not allergic to latex"}
+{"category": "allergies", "class": "negated", "concept": "peanuts", "id": "assert-alle-018-0", "stratum": "everyday", "template": "no {x} allergy", "text": "no peanuts allergy"}
+{"category": "allergies", "class": "negated", "concept": "latex", "id": "assert-alle-018-1", "stratum": "everyday", "template": "no {x} allergy", "text": "no latex allergy"}
+{"category": "allergies", "class": "negated", "concept": "shellfish", "id": "assert-alle-018-2", "stratum": "everyday", "template": "no {x} allergy", "text": "no shellfish allergy"}
+{"category": "allergies", "class": "negated", "concept": "latex", "id": "assert-alle-019-0", "stratum": "everyday", "template": "{x} allergy ruled out", "text": "latex allergy ruled out"}
+{"category": "allergies", "class": "negated", "concept": "shellfish", "id": "assert-alle-019-1", "stratum": "everyday", "template": "{x} allergy ruled out", "text": "shellfish allergy ruled out"}
+{"category": "allergies", "class": "negated", "concept": "aspirin", "id": "assert-alle-019-2", "stratum": "everyday", "template": "{x} allergy ruled out", "text": "aspirin allergy ruled out"}
+{"category": "allergies", "class": "negated", "concept": "shellfish", "id": "assert-alle-020-0", "stratum": "everyday", "template": "tested negative for {x} allergy", "text": "tested negative for shellfish allergy"}
+{"category": "allergies", "class": "negated", "concept": "aspirin", "id": "assert-alle-020-1", "stratum": "everyday", "template": "tested negative for {x} allergy", "text": "tested negative for aspirin allergy"}
+{"category": "allergies", "class": "negated", "concept": "codeine", "id": "assert-alle-020-2", "stratum": "everyday", "template": "tested negative for {x} allergy", "text": "tested negative for codeine allergy"}
+{"category": "allergies", "class": "negated", "concept": "aspirin", "id": "assert-alle-021-0", "stratum": "everyday", "template": "{x}: no", "text": "aspirin: no"}
+{"category": "allergies", "class": "negated", "concept": "codeine", "id": "assert-alle-021-1", "stratum": "everyday", "template": "{x}: no", "text": "codeine: no"}
+{"category": "allergies", "class": "negated", "concept": "bee stings", "id": "assert-alle-021-2", "stratum": "everyday", "template": "{x}: no", "text": "bee stings: no"}
+{"category": "allergies", "class": "negated", "concept": "codeine", "id": "assert-alle-022-0", "stratum": "everyday", "template": "I can take {x} without problems", "text": "I can take codeine without problems"}
+{"category": "allergies", "class": "negated", "concept": "bee stings", "id": "assert-alle-022-1", "stratum": "everyday", "template": "I can take {x} without problems", "text": "I can take bee stings without problems"}
+{"category": "allergies", "class": "negated", "concept": "penicillin", "id": "assert-alle-022-2", "stratum": "everyday", "template": "I can take {x} without problems", "text": "I can take penicillin without problems"}
+{"category": "allergies", "class": "negated", "concept": "bee stings", "id": "assert-alle-023-0", "stratum": "everyday", "template": "tolerates {x} fine", "text": "tolerates bee stings fine"}
+{"category": "allergies", "class": "negated", "concept": "penicillin", "id": "assert-alle-023-1", "stratum": "everyday", "template": "tolerates {x} fine", "text": "tolerates penicillin fine"}
+{"category": "allergies", "class": "negated", "concept": "sulfa drugs", "id": "assert-alle-023-2", "stratum": "everyday", "template": "tolerates {x} fine", "text": "tolerates sulfa drugs fine"}
+{"category": "allergies", "class": "negated", "concept": "penicillin", "id": "assert-alle-024-0", "stratum": "everyday", "template": "{x} is fine for me", "text": "penicillin is fine for me"}
+{"category": "allergies", "class": "negated", "concept": "sulfa drugs", "id": "assert-alle-024-1", "stratum": "everyday", "template": "{x} is fine for me", "text": "sulfa drugs is fine for me"}
+{"category": "allergies", "class": "negated", "concept": "peanuts", "id": "assert-alle-024-2", "stratum": "everyday", "template": "{x} is fine for me", "text": "peanuts is fine for me"}
+{"category": "allergies", "class": "negated", "concept": "sulfa drugs", "id": "assert-alle-025-0", "stratum": "everyday", "template": "no reaction to {x}", "text": "no reaction to sulfa drugs"}
+{"category": "allergies", "class": "negated", "concept": "peanuts", "id": "assert-alle-025-1", "stratum": "everyday", "template": "no reaction to {x}", "text": "no reaction to peanuts"}
+{"category": "allergies", "class": "negated", "concept": "latex", "id": "assert-alle-025-2", "stratum": "everyday", "template": "no reaction to {x}", "text": "no reaction to latex"}
+{"category": "allergies", "class": "negated", "concept": "peanuts", "id": "assert-alle-026-0", "stratum": "everyday", "template": "{x} allergy was a misdiagnosis", "text": "peanuts allergy was a misdiagnosis"}
+{"category": "allergies", "class": "negated", "concept": "latex", "id": "assert-alle-026-1", "stratum": "everyday", "template": "{x} allergy was a misdiagnosis", "text": "latex allergy was a misdiagnosis"}
+{"category": "allergies", "class": "negated", "concept": "shellfish", "id": "assert-alle-026-2", "stratum": "everyday", "template": "{x} allergy was a misdiagnosis", "text": "shellfish allergy was a misdiagnosis"}
+{"category": "allergies", "class": "negated", "concept": "latex", "id": "assert-alle-027-0", "stratum": "everyday", "template": "outgrew {x} allergy", "text": "outgrew latex allergy"}
+{"category": "allergies", "class": "negated", "concept": "shellfish", "id": "assert-alle-027-1", "stratum": "everyday", "template": "outgrew {x} allergy", "text": "outgrew shellfish allergy"}
+{"category": "allergies", "class": "negated", "concept": "aspirin", "id": "assert-alle-027-2", "stratum": "everyday", "template": "outgrew {x} allergy", "text": "outgrew aspirin allergy"}
+{"category": "allergies", "class": "family", "concept": "shellfish", "id": "assert-alle-028-0", "stratum": "everyday", "template": "my son is allergic to {x}", "text": "my son is allergic to shellfish"}
+{"category": "allergies", "class": "family", "concept": "aspirin", "id": "assert-alle-028-1", "stratum": "everyday", "template": "my son is allergic to {x}", "text": "my son is allergic to aspirin"}
+{"category": "allergies", "class": "family", "concept": "codeine", "id": "assert-alle-028-2", "stratum": "everyday", "template": "my son is allergic to {x}", "text": "my son is allergic to codeine"}
+{"category": "allergies", "class": "family", "concept": "aspirin", "id": "assert-alle-029-0", "stratum": "everyday", "template": "{x} allergy (mother)", "text": "aspirin allergy (mother)"}
+{"category": "allergies", "class": "family", "concept": "codeine", "id": "assert-alle-029-1", "stratum": "everyday", "template": "{x} allergy (mother)", "text": "codeine allergy (mother)"}
+{"category": "allergies", "class": "family", "concept": "bee stings", "id": "assert-alle-029-2", "stratum": "everyday", "template": "{x} allergy (mother)", "text": "bee stings allergy (mother)"}
+{"category": "allergies", "class": "family", "concept": "codeine", "id": "assert-alle-030-0", "stratum": "everyday", "template": "daughter: {x}", "text": "daughter: codeine"}
+{"category": "allergies", "class": "family", "concept": "bee stings", "id": "assert-alle-030-1", "stratum": "everyday", "template": "daughter: {x}", "text": "daughter: bee stings"}
+{"category": "allergies", "class": "family", "concept": "penicillin", "id": "assert-alle-030-2", "stratum": "everyday", "template": "daughter: {x}", "text": "daughter: penicillin"}
+{"category": "allergies", "class": "family", "concept": "bee stings", "id": "assert-alle-031-0", "stratum": "everyday", "template": "husband can't have {x}", "text": "husband can't have bee stings"}
+{"category": "allergies", "class": "family", "concept": "penicillin", "id": "assert-alle-031-1", "stratum": "everyday", "template": "husband can't have {x}", "text": "husband can't have penicillin"}
+{"category": "allergies", "class": "family", "concept": "sulfa drugs", "id": "assert-alle-031-2", "stratum": "everyday", "template": "husband can't have {x}", "text": "husband can't have sulfa drugs"}
+{"category": "allergies", "class": "family", "concept": "penicillin", "id": "assert-alle-032-0", "stratum": "everyday", "template": "my sister has a {x} allergy", "text": "my sister has a penicillin allergy"}
+{"category": "allergies", "class": "family", "concept": "sulfa drugs", "id": "assert-alle-032-1", "stratum": "everyday", "template": "my sister has a {x} allergy", "text": "my sister has a sulfa drugs allergy"}
+{"category": "allergies", "class": "family", "concept": "peanuts", "id": "assert-alle-032-2", "stratum": "everyday", "template": "my sister has a {x} allergy", "text": "my sister has a peanuts allergy"}
+{"category": "allergies", "class": "family", "concept": "sulfa drugs", "id": "assert-alle-033-0", "stratum": "everyday", "template": "dad - {x}", "text": "dad - sulfa drugs"}
+{"category": "allergies", "class": "family", "concept": "peanuts", "id": "assert-alle-033-1", "stratum": "everyday", "template": "dad - {x}", "text": "dad - peanuts"}
+{"category": "allergies", "class": "family", "concept": "latex", "id": "assert-alle-033-2", "stratum": "everyday", "template": "dad - {x}", "text": "dad - latex"}
+{"category": "allergies", "class": "uncertain", "concept": "peanuts", "id": "assert-alle-034-0", "stratum": "everyday", "template": "might be allergic to {x}", "text": "might be allergic to peanuts"}
+{"category": "allergies", "class": "uncertain", "concept": "latex", "id": "assert-alle-034-1", "stratum": "everyday", "template": "might be allergic to {x}", "text": "might be allergic to latex"}
+{"category": "allergies", "class": "uncertain", "concept": "shellfish", "id": "assert-alle-034-2", "stratum": "everyday", "template": "might be allergic to {x}", "text": "might be allergic to shellfish"}
+{"category": "allergies", "class": "uncertain", "concept": "latex", "id": "assert-alle-035-0", "stratum": "everyday", "template": "possible {x} allergy", "text": "possible latex allergy"}
+{"category": "allergies", "class": "uncertain", "concept": "shellfish", "id": "assert-alle-035-1", "stratum": "everyday", "template": "possible {x} allergy", "text": "possible shellfish allergy"}
+{"category": "allergies", "class": "uncertain", "concept": "aspirin", "id": "assert-alle-035-2", "stratum": "everyday", "template": "possible {x} allergy", "text": "possible aspirin allergy"}
+{"category": "allergies", "class": "uncertain", "concept": "shellfish", "id": "assert-alle-036-0", "stratum": "everyday", "template": "{x}?", "text": "shellfish?"}
+{"category": "allergies", "class": "uncertain", "concept": "aspirin", "id": "assert-alle-036-1", "stratum": "everyday", "template": "{x}?", "text": "aspirin?"}
+{"category": "allergies", "class": "uncertain", "concept": "codeine", "id": "assert-alle-036-2", "stratum": "everyday", "template": "{x}?", "text": "codeine?"}
+{"category": "allergies", "class": "uncertain", "concept": "aspirin", "id": "assert-alle-037-0", "stratum": "everyday", "template": "not sure about {x}", "text": "not sure about aspirin"}
+{"category": "allergies", "class": "uncertain", "concept": "codeine", "id": "assert-alle-037-1", "stratum": "everyday", "template": "not sure about {x}", "text": "not sure about codeine"}
+{"category": "allergies", "class": "uncertain", "concept": "bee stings", "id": "assert-alle-037-2", "stratum": "everyday", "template": "not sure about {x}", "text": "not sure about bee stings"}
+{"category": "allergies", "class": "uncertain", "concept": "codeine", "id": "assert-alle-038-0", "stratum": "everyday", "template": "maybe {x}", "text": "maybe codeine"}
+{"category": "allergies", "class": "uncertain", "concept": "bee stings", "id": "assert-alle-038-1", "stratum": "everyday", "template": "maybe {x}", "text": "maybe bee stings"}
+{"category": "allergies", "class": "uncertain", "concept": "penicillin", "id": "assert-alle-038-2", "stratum": "everyday", "template": "maybe {x}", "text": "maybe penicillin"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-ctx-000-0", "stratum": "lexicon", "template": "absence of [forward]", "text": "absence of asthma"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-000-1", "stratum": "lexicon", "template": "absence of [forward]", "text": "absence of type 2 diabetes"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-001-0", "stratum": "lexicon", "template": "adequate to rule out [forward]", "text": "adequate to rule out type 2 diabetes"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-001-1", "stratum": "lexicon", "template": "adequate to rule out [forward]", "text": "adequate to rule out migraine"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-002-0", "stratum": "lexicon", "template": "adequate to rule the patient out [forward]", "text": "adequate to rule the patient out migraine"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-002-1", "stratum": "lexicon", "template": "adequate to rule the patient out [forward]", "text": "adequate to rule the patient out epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-003-0", "stratum": "lexicon", "template": "any other [forward]", "text": "any other epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-003-1", "stratum": "lexicon", "template": "any other [forward]", "text": "any other gout"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-004-0", "stratum": "lexicon", "template": "are ruled out [backward]", "text": "gout are ruled out"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-ctx-004-1", "stratum": "lexicon", "template": "are ruled out [backward]", "text": "psoriasis are ruled out"}
+{"category": "conditions", "class": "hypothetical", "concept": "psoriasis", "id": "assert-ctx-005-0", "stratum": "lexicon", "template": "as needed [forward]", "text": "as needed psoriasis"}
+{"category": "conditions", "class": "hypothetical", "concept": "hypothyroidism", "id": "assert-ctx-005-1", "stratum": "lexicon", "template": "as needed [forward]", "text": "as needed hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-ctx-006-0", "stratum": "lexicon", "template": "as well as any [forward]", "text": "as well as any hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-ctx-006-1", "stratum": "lexicon", "template": "as well as any [forward]", "text": "as well as any atrial fibrillation"}
+{"category": "conditions", "class": "family", "concept": "atrial fibrillation", "id": "assert-ctx-007-0", "stratum": "lexicon", "template": "family [forward]", "text": "family atrial fibrillation"}
+{"category": "conditions", "class": "family", "concept": "osteoporosis", "id": "assert-ctx-007-1", "stratum": "lexicon", "template": "family [forward]", "text": "family osteoporosis"}
+{"category": "conditions", "class": "hypothetical", "concept": "osteoporosis", "id": "assert-ctx-008-0", "stratum": "lexicon", "template": "risks of [forward]", "text": "risks of osteoporosis"}
+{"category": "conditions", "class": "hypothetical", "concept": "glaucoma", "id": "assert-ctx-008-1", "stratum": "lexicon", "template": "risks of [forward]", "text": "risks of glaucoma"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-ctx-009-0", "stratum": "lexicon", "template": "can rule out [forward]", "text": "can rule out glaucoma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-ctx-009-1", "stratum": "lexicon", "template": "can rule out [forward]", "text": "can rule out asthma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-ctx-010-0", "stratum": "lexicon", "template": "can rule the patient out [forward]", "text": "can rule the patient out asthma"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-010-1", "stratum": "lexicon", "template": "can rule the patient out [forward]", "text": "can rule the patient out type 2 diabetes"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-011-0", "stratum": "lexicon", "template": "checked for [forward]", "text": "checked for type 2 diabetes"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-011-1", "stratum": "lexicon", "template": "checked for [forward]", "text": "checked for migraine"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-012-0", "stratum": "lexicon", "template": "clear of [forward]", "text": "clear of migraine"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-012-1", "stratum": "lexicon", "template": "clear of [forward]", "text": "clear of epilepsy"}
+{"category": "conditions", "class": "hypothetical", "concept": "epilepsy", "id": "assert-ctx-013-0", "stratum": "lexicon", "template": "come back for [forward]", "text": "come back for epilepsy"}
+{"category": "conditions", "class": "hypothetical", "concept": "gout", "id": "assert-ctx-013-1", "stratum": "lexicon", "template": "come back for [forward]", "text": "come back for gout"}
+{"category": "conditions", "class": "uncertain", "concept": "gout", "id": "assert-ctx-014-0", "stratum": "lexicon", "template": "concerned about [forward]", "text": "concerned about gout"}
+{"category": "conditions", "class": "uncertain", "concept": "psoriasis", "id": "assert-ctx-014-1", "stratum": "lexicon", "template": "concerned about [forward]", "text": "concerned about psoriasis"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-ctx-015-0", "stratum": "lexicon", "template": "decline [forward]", "text": "decline psoriasis"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-ctx-015-1", "stratum": "lexicon", "template": "decline [forward]", "text": "decline hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-ctx-016-0", "stratum": "lexicon", "template": "deny [forward]", "text": "deny hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-ctx-016-1", "stratum": "lexicon", "template": "deny [forward]", "text": "deny atrial fibrillation"}
+{"category": "conditions", "class": "uncertain", "concept": "atrial fibrillation", "id": "assert-ctx-017-0", "stratum": "lexicon", "template": "did not rule out [backward]", "text": "atrial fibrillation did not rule out"}
+{"category": "conditions", "class": "uncertain", "concept": "osteoporosis", "id": "assert-ctx-017-1", "stratum": "lexicon", "template": "did not rule out [backward]", "text": "osteoporosis did not rule out"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-ctx-018-0", "stratum": "lexicon", "template": "does not look like [forward]", "text": "does not look like osteoporosis"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-ctx-018-1", "stratum": "lexicon", "template": "does not look like [forward]", "text": "does not look like glaucoma"}
+{"category": "conditions", "class": "uncertain", "concept": "glaucoma", "id": "assert-ctx-019-0", "stratum": "lexicon", "template": "doubt [forward]", "text": "doubt glaucoma"}
+{"category": "conditions", "class": "uncertain", "concept": "asthma", "id": "assert-ctx-019-1", "stratum": "lexicon", "template": "doubt [forward]", "text": "doubt asthma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-ctx-020-0", "stratum": "lexicon", "template": "evaluate for [forward]", "text": "evaluate for asthma"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-020-1", "stratum": "lexicon", "template": "evaluate for [forward]", "text": "evaluate for type 2 diabetes"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-021-0", "stratum": "lexicon", "template": "fails to reveal [forward]", "text": "fails to reveal type 2 diabetes"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-021-1", "stratum": "lexicon", "template": "fails to reveal [forward]", "text": "fails to reveal migraine"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-022-0", "stratum": "lexicon", "template": "free [backward]", "text": "migraine free"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-022-1", "stratum": "lexicon", "template": "free [backward]", "text": "epilepsy free"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-023-0", "stratum": "lexicon", "template": "free of [forward]", "text": "free of epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-023-1", "stratum": "lexicon", "template": "free of [forward]", "text": "free of gout"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-024-0", "stratum": "lexicon", "template": "has been negative [backward]", "text": "gout has been negative"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-ctx-024-1", "stratum": "lexicon", "template": "has been negative [backward]", "text": "psoriasis has been negative"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-ctx-025-0", "stratum": "lexicon", "template": "has been ruled out [backward]", "text": "psoriasis has been ruled out"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-ctx-025-1", "stratum": "lexicon", "template": "has been ruled out [backward]", "text": "hypothyroidism has been ruled out"}
+{"category": "conditions", "class": "hypothetical", "concept": "hypothyroidism", "id": "assert-ctx-026-0", "stratum": "lexicon", "template": "if [forward]", "text": "if hypothyroidism"}
+{"category": "conditions", "class": "hypothetical", "concept": "atrial fibrillation", "id": "assert-ctx-026-1", "stratum": "lexicon", "template": "if [forward]", "text": "if atrial fibrillation"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-ctx-027-0", "stratum": "lexicon", "template": "inconsistent with [forward]", "text": "inconsistent with atrial fibrillation"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-ctx-027-1", "stratum": "lexicon", "template": "inconsistent with [forward]", "text": "inconsistent with osteoporosis"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-ctx-028-0", "stratum": "lexicon", "template": "lack of [forward]", "text": "lack of osteoporosis"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-ctx-028-1", "stratum": "lexicon", "template": "lack of [forward]", "text": "lack of glaucoma"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-ctx-029-0", "stratum": "lexicon", "template": "lacked [forward]", "text": "lacked glaucoma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-ctx-029-1", "stratum": "lexicon", "template": "lacked [forward]", "text": "lacked asthma"}
+{"category": "conditions", "class": "uncertain", "concept": "asthma", "id": "assert-ctx-030-0", "stratum": "lexicon", "template": "may be ruled out [backward]", "text": "asthma may be ruled out"}
+{"category": "conditions", "class": "uncertain", "concept": "type 2 diabetes", "id": "assert-ctx-030-1", "stratum": "lexicon", "template": "may be ruled out [backward]", "text": "type 2 diabetes may be ruled out"}
+{"category": "conditions", "class": "uncertain", "concept": "type 2 diabetes", "id": "assert-ctx-031-0", "stratum": "lexicon", "template": "may be ruled out for [forward]", "text": "may be ruled out for type 2 diabetes"}
+{"category": "conditions", "class": "uncertain", "concept": "migraine", "id": "assert-ctx-031-1", "stratum": "lexicon", "template": "may be ruled out for [forward]", "text": "may be ruled out for migraine"}
+{"category": "conditions", "class": "uncertain", "concept": "migraine", "id": "assert-ctx-032-0", "stratum": "lexicon", "template": "might be [forward]", "text": "might be migraine"}
+{"category": "conditions", "class": "uncertain", "concept": "epilepsy", "id": "assert-ctx-032-1", "stratum": "lexicon", "template": "might be [forward]", "text": "might be epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-033-0", "stratum": "lexicon", "template": "negative for [forward]", "text": "negative for epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-033-1", "stratum": "lexicon", "template": "negative for [forward]", "text": "negative for gout"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-034-0", "stratum": "lexicon", "template": "never had [forward]", "text": "never had gout"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-ctx-034-1", "stratum": "lexicon", "template": "never had [forward]", "text": "never had psoriasis"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-ctx-035-0", "stratum": "lexicon", "template": "no [forward]", "text": "no psoriasis"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-ctx-035-1", "stratum": "lexicon", "template": "no [forward]", "text": "no hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-ctx-036-0", "stratum": "lexicon", "template": "no cause of [forward]", "text": "no cause of hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-ctx-036-1", "stratum": "lexicon", "template": "no cause of [forward]", "text": "no cause of atrial fibrillation"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-ctx-037-0", "stratum": "lexicon", "template": "no findings to indicate [forward]", "text": "no findings to indicate atrial fibrillation"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-ctx-037-1", "stratum": "lexicon", "template": "no findings to indicate [forward]", "text": "no findings to indicate osteoporosis"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-ctx-038-0", "stratum": "lexicon", "template": "no longer present [backward]", "text": "osteoporosis no longer present"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-ctx-038-1", "stratum": "lexicon", "template": "no longer present [backward]", "text": "glaucoma no longer present"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-ctx-039-0", "stratum": "lexicon", "template": "no evidence [forward]", "text": "no evidence glaucoma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-ctx-039-1", "stratum": "lexicon", "template": "no evidence [forward]", "text": "no evidence asthma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-ctx-040-0", "stratum": "lexicon", "template": "no significant [forward]", "text": "no significant asthma"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-040-1", "stratum": "lexicon", "template": "no significant [forward]", "text": "no significant type 2 diabetes"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-041-0", "stratum": "lexicon", "template": "not significant [backward]", "text": "type 2 diabetes not significant"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-041-1", "stratum": "lexicon", "template": "not significant [backward]", "text": "migraine not significant"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-042-0", "stratum": "lexicon", "template": "non diagnostic [backward]", "text": "migraine non diagnostic"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-042-1", "stratum": "lexicon", "template": "non diagnostic [backward]", "text": "epilepsy non diagnostic"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-043-0", "stratum": "lexicon", "template": "not [forward]", "text": "not epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-043-1", "stratum": "lexicon", "template": "not [forward]", "text": "not gout"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-044-0", "stratum": "lexicon", "template": "not associated with [forward]", "text": "not associated with gout"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-ctx-044-1", "stratum": "lexicon", "template": "not associated with [forward]", "text": "not associated with psoriasis"}
+{"category": "conditions", "class": "uncertain", "concept": "psoriasis", "id": "assert-ctx-045-0", "stratum": "lexicon", "template": "not ruled out [backward]", "text": "psoriasis not ruled out"}
+{"category": "conditions", "class": "uncertain", "concept": "hypothyroidism", "id": "assert-ctx-045-1", "stratum": "lexicon", "template": "not ruled out [backward]", "text": "hypothyroidism not ruled out"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-ctx-046-0", "stratum": "lexicon", "template": "not complain of [forward]", "text": "not complain of hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-ctx-046-1", "stratum": "lexicon", "template": "not complain of [forward]", "text": "not complain of atrial fibrillation"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-ctx-047-0", "stratum": "lexicon", "template": "not have evidence of [forward]", "text": "not have evidence of atrial fibrillation"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-ctx-047-1", "stratum": "lexicon", "template": "not have evidence of [forward]", "text": "not have evidence of osteoporosis"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-ctx-048-0", "stratum": "lexicon", "template": "not known to have [forward]", "text": "not known to have osteoporosis"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-ctx-048-1", "stratum": "lexicon", "template": "not known to have [forward]", "text": "not known to have glaucoma"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-ctx-049-0", "stratum": "lexicon", "template": "not to be [forward]", "text": "not to be glaucoma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-ctx-049-1", "stratum": "lexicon", "template": "not to be [forward]", "text": "not to be asthma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-ctx-050-0", "stratum": "lexicon", "template": "now resolved [backward]", "text": "asthma now resolved"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-050-1", "stratum": "lexicon", "template": "now resolved [backward]", "text": "type 2 diabetes now resolved"}
+{"category": "conditions", "class": "uncertain", "concept": "type 2 diabetes", "id": "assert-ctx-051-0", "stratum": "lexicon", "template": "is to be ruled out [backward]", "text": "type 2 diabetes is to be ruled out"}
+{"category": "conditions", "class": "uncertain", "concept": "migraine", "id": "assert-ctx-051-1", "stratum": "lexicon", "template": "is to be ruled out [backward]", "text": "migraine is to be ruled out"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-052-0", "stratum": "lexicon", "template": "patient was not [forward]", "text": "patient was not migraine"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-052-1", "stratum": "lexicon", "template": "patient was not [forward]", "text": "patient was not epilepsy"}
+{"category": "conditions", "class": "uncertain", "concept": "epilepsy", "id": "assert-ctx-053-0", "stratum": "lexicon", "template": "possible [forward]", "text": "possible epilepsy"}
+{"category": "conditions", "class": "uncertain", "concept": "gout", "id": "assert-ctx-053-1", "stratum": "lexicon", "template": "possible [forward]", "text": "possible gout"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-054-0", "stratum": "lexicon", "template": "prophylaxis [backward]", "text": "gout prophylaxis"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-ctx-054-1", "stratum": "lexicon", "template": "prophylaxis [backward]", "text": "psoriasis prophylaxis"}
+{"category": "conditions", "class": "uncertain", "concept": "psoriasis", "id": "assert-ctx-055-0", "stratum": "lexicon", "template": "r/o [forward]", "text": "r/o psoriasis"}
+{"category": "conditions", "class": "uncertain", "concept": "hypothyroidism", "id": "assert-ctx-055-1", "stratum": "lexicon", "template": "r/o [forward]", "text": "r/o hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-ctx-056-0", "stratum": "lexicon", "template": "rather than [forward]", "text": "rather than hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-ctx-056-1", "stratum": "lexicon", "template": "rather than [forward]", "text": "rather than atrial fibrillation"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-ctx-057-0", "stratum": "lexicon", "template": "resolved [forward]", "text": "resolved atrial fibrillation"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-ctx-057-1", "stratum": "lexicon", "template": "resolved [forward]", "text": "resolved osteoporosis"}
+{"category": "conditions", "class": "hypothetical", "concept": "osteoporosis", "id": "assert-ctx-058-0", "stratum": "lexicon", "template": "return [forward]", "text": "return osteoporosis"}
+{"category": "conditions", "class": "hypothetical", "concept": "glaucoma", "id": "assert-ctx-058-1", "stratum": "lexicon", "template": "return [forward]", "text": "return glaucoma"}
+{"category": "conditions", "class": "uncertain", "concept": "glaucoma", "id": "assert-ctx-059-0", "stratum": "lexicon", "template": "ro [forward]", "text": "ro glaucoma"}
+{"category": "conditions", "class": "uncertain", "concept": "asthma", "id": "assert-ctx-059-1", "stratum": "lexicon", "template": "ro [forward]", "text": "ro asthma"}
+{"category": "conditions", "class": "uncertain", "concept": "asthma", "id": "assert-ctx-060-0", "stratum": "lexicon", "template": "rule out [forward]", "text": "rule out asthma"}
+{"category": "conditions", "class": "uncertain", "concept": "type 2 diabetes", "id": "assert-ctx-060-1", "stratum": "lexicon", "template": "rule out [forward]", "text": "rule out type 2 diabetes"}
+{"category": "conditions", "class": "uncertain", "concept": "type 2 diabetes", "id": "assert-ctx-061-0", "stratum": "lexicon", "template": "rule the patient out [forward]", "text": "rule the patient out type 2 diabetes"}
+{"category": "conditions", "class": "uncertain", "concept": "migraine", "id": "assert-ctx-061-1", "stratum": "lexicon", "template": "rule the patient out [forward]", "text": "rule the patient out migraine"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-062-0", "stratum": "lexicon", "template": "ruled out [forward]", "text": "ruled out migraine"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-062-1", "stratum": "lexicon", "template": "ruled out [forward]", "text": "ruled out epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-063-0", "stratum": "lexicon", "template": "ruled the patient out [forward]", "text": "ruled the patient out epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-063-1", "stratum": "lexicon", "template": "ruled the patient out [forward]", "text": "ruled the patient out gout"}
+{"category": "conditions", "class": "hypothetical", "concept": "gout", "id": "assert-ctx-064-0", "stratum": "lexicon", "template": "should he [forward]", "text": "should he gout"}
+{"category": "conditions", "class": "hypothetical", "concept": "psoriasis", "id": "assert-ctx-064-1", "stratum": "lexicon", "template": "should he [forward]", "text": "should he psoriasis"}
+{"category": "conditions", "class": "hypothetical", "concept": "psoriasis", "id": "assert-ctx-065-0", "stratum": "lexicon", "template": "should the patient [forward]", "text": "should the patient psoriasis"}
+{"category": "conditions", "class": "hypothetical", "concept": "hypothyroidism", "id": "assert-ctx-065-1", "stratum": "lexicon", "template": "should the patient [forward]", "text": "should the patient hypothyroidism"}
+{"category": "conditions", "class": "hypothetical", "concept": "hypothyroidism", "id": "assert-ctx-066-0", "stratum": "lexicon", "template": "should there [forward]", "text": "should there hypothyroidism"}
+{"category": "conditions", "class": "hypothetical", "concept": "atrial fibrillation", "id": "assert-ctx-066-1", "stratum": "lexicon", "template": "should there [forward]", "text": "should there atrial fibrillation"}
+{"category": "conditions", "class": "uncertain", "concept": "atrial fibrillation", "id": "assert-ctx-067-0", "stratum": "lexicon", "template": "suggestive of [forward]", "text": "suggestive of atrial fibrillation"}
+{"category": "conditions", "class": "uncertain", "concept": "osteoporosis", "id": "assert-ctx-067-1", "stratum": "lexicon", "template": "suggestive of [forward]", "text": "suggestive of osteoporosis"}
+{"category": "conditions", "class": "uncertain", "concept": "osteoporosis", "id": "assert-ctx-068-0", "stratum": "lexicon", "template": "suspicious for [forward]", "text": "suspicious for osteoporosis"}
+{"category": "conditions", "class": "uncertain", "concept": "glaucoma", "id": "assert-ctx-068-1", "stratum": "lexicon", "template": "suspicious for [forward]", "text": "suspicious for glaucoma"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-ctx-069-0", "stratum": "lexicon", "template": "test for [forward]", "text": "test for glaucoma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-ctx-069-1", "stratum": "lexicon", "template": "test for [forward]", "text": "test for asthma"}
+{"category": "conditions", "class": "negated", "concept": "asthma", "id": "assert-ctx-070-0", "stratum": "lexicon", "template": "to exclude [forward]", "text": "to exclude asthma"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-070-1", "stratum": "lexicon", "template": "to exclude [forward]", "text": "to exclude type 2 diabetes"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-071-0", "stratum": "lexicon", "template": "unlikely [backward]", "text": "type 2 diabetes unlikely"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-071-1", "stratum": "lexicon", "template": "unlikely [backward]", "text": "migraine unlikely"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-072-0", "stratum": "lexicon", "template": "unremarkable for [forward]", "text": "unremarkable for migraine"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-072-1", "stratum": "lexicon", "template": "unremarkable for [forward]", "text": "unremarkable for epilepsy"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-073-0", "stratum": "lexicon", "template": "was negative [backward]", "text": "epilepsy was negative"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-073-1", "stratum": "lexicon", "template": "was negative [backward]", "text": "gout was negative"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-074-0", "stratum": "lexicon", "template": "was not [forward]", "text": "was not gout"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-ctx-074-1", "stratum": "lexicon", "template": "was not [forward]", "text": "was not psoriasis"}
+{"category": "conditions", "class": "uncertain", "concept": "psoriasis", "id": "assert-ctx-075-0", "stratum": "lexicon", "template": "what must be ruled out is [forward]", "text": "what must be ruled out is psoriasis"}
+{"category": "conditions", "class": "uncertain", "concept": "hypothyroidism", "id": "assert-ctx-075-1", "stratum": "lexicon", "template": "what must be ruled out is [forward]", "text": "what must be ruled out is hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "hypothyroidism", "id": "assert-ctx-076-0", "stratum": "lexicon", "template": "with no [forward]", "text": "with no hypothyroidism"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-ctx-076-1", "stratum": "lexicon", "template": "with no [forward]", "text": "with no atrial fibrillation"}
+{"category": "conditions", "class": "negated", "concept": "atrial fibrillation", "id": "assert-ctx-077-0", "stratum": "lexicon", "template": "without [forward]", "text": "without atrial fibrillation"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-ctx-077-1", "stratum": "lexicon", "template": "without [forward]", "text": "without osteoporosis"}
+{"category": "conditions", "class": "negated", "concept": "osteoporosis", "id": "assert-ctx-078-0", "stratum": "lexicon", "template": "without any evidence of [forward]", "text": "without any evidence of osteoporosis"}
+{"category": "conditions", "class": "negated", "concept": "glaucoma", "id": "assert-ctx-078-1", "stratum": "lexicon", "template": "without any evidence of [forward]", "text": "without any evidence of glaucoma"}
+{"category": "conditions", "class": "uncertain", "concept": "glaucoma", "id": "assert-ctx-079-0", "stratum": "lexicon", "template": "worrisome for [forward]", "text": "worrisome for glaucoma"}
+{"category": "conditions", "class": "uncertain", "concept": "asthma", "id": "assert-ctx-079-1", "stratum": "lexicon", "template": "worrisome for [forward]", "text": "worrisome for asthma"}
+{"category": "conditions", "class": "uncertain", "concept": "asthma", "id": "assert-ctx-080-0", "stratum": "lexicon", "template": "worried about [forward]", "text": "worried about asthma"}
+{"category": "conditions", "class": "uncertain", "concept": "type 2 diabetes", "id": "assert-ctx-080-1", "stratum": "lexicon", "template": "worried about [forward]", "text": "worried about type 2 diabetes"}
+{"category": "conditions", "class": "negated", "concept": "type 2 diabetes", "id": "assert-ctx-081-0", "stratum": "lexicon", "template": ": none [backward]", "text": "type 2 diabetes : none"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-081-1", "stratum": "lexicon", "template": ": none [backward]", "text": "migraine : none"}
+{"category": "conditions", "class": "negated", "concept": "migraine", "id": "assert-ctx-082-0", "stratum": "lexicon", "template": ": no [backward]", "text": "migraine : no"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-082-1", "stratum": "lexicon", "template": ": no [backward]", "text": "epilepsy : no"}
+{"category": "conditions", "class": "negated", "concept": "epilepsy", "id": "assert-ctx-083-0", "stratum": "lexicon", "template": "are not evident [backward]", "text": "epilepsy are not evident"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-083-1", "stratum": "lexicon", "template": "are not evident [backward]", "text": "gout are not evident"}
+{"category": "conditions", "class": "negated", "concept": "gout", "id": "assert-ctx-084-0", "stratum": "lexicon", "template": "negative on [backward]", "text": "gout negative on"}
+{"category": "conditions", "class": "negated", "concept": "psoriasis", "id": "assert-ctx-084-1", "stratum": "lexicon", "template": "negative on [backward]", "text": "psoriasis negative on"}

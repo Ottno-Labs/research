@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="A pre-specified evaluation of how one consumer personal health record binds what people type to RxNorm, SNOMED CT, ICD-10-CM, CVX, LOINC and UCUM, and exports it as FHIR. Paper, data and code.">
+  <meta name="citation_title" content="Safe Where It Abstains? A Pre-specified Evaluation of Terminology Binding and FHIR Export in a Consumer Personal Health Record">
+  <meta name="citation_author" content="Ortiz, Mike">
+  <meta name="citation_author_institution" content="OttnoAI Research">
+  <meta name="citation_publication_date" content="2026/12/25">
+  <meta name="citation_technical_report_institution" content="OttnoAI Research">
+  <meta name="citation_pdf_url" content="https://research.ottnoai.com/papers/2026-phr-terminology/safe-where-it-abstains.pdf">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ottno Research">
+  <meta property="og:title" content="Safe Where It Abstains?">
+  <meta property="og:description" content="A pre-specified evaluation of terminology binding and FHIR export in a consumer personal health record. Paper, data and code.">
+  <meta property="og:url" content="https://research.ottnoai.com/papers/2026-phr-terminology/">
+  <link rel="canonical" href="https://research.ottnoai.com/papers/2026-phr-terminology/">
+  <link rel="icon" type="image/png" href="../../favicon.png">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../styles.css">
+  <title>Safe Where It Abstains? · Ottno Research</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../../" aria-label="Ottno Research home">
+        <picture>
+          <source srcset="../../assets/ottno-mark-light.svg" media="(prefers-color-scheme: dark)">
+          <img src="../../assets/ottno-mark.svg" width="28" height="28" alt="">
+        </picture>
+        <span>Ottno <span class="brand-secondary">Research</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../../#publications">Publications</a></li>
+          <li><a href="../../#approach">Approach</a></li>
+          <li><a href="../../#about">About</a></li>
+          <li><a href="https://github.com/Ottno-Labs/research">GitHub <span class="external" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <nav class="crumbs wrap" aria-label="Breadcrumb">
+        <a href="../../#publications">Publications</a> <span aria-hidden="true">/</span> <span aria-current="page">No. 001</span>
+      </nav>
+
+      <header class="paper-head wrap">
+        <h1>Safe Where It Abstains? <span class="subtitle">A Pre-specified Evaluation of Terminology Binding and FHIR Export in a Consumer Personal Health Record</span></h1>
+        <dl class="byline">
+          <div><dt>Author</dt><dd>Mike Ortiz</dd></div>
+          <div><dt>Affiliation</dt><dd>OttnoAI Research</dd></div>
+          <div><dt>Date</dt><dd><time datetime="2026-12-25">25 December 2026</time></dd></div>
+          <div><dt>Status</dt><dd>Preprint. arXiv submission pending.</dd></div>
+        </dl>
+        <div class="actions">
+          <a class="button primary" href="safe-where-it-abstains.pdf">Read the paper (PDF, 9 pages)</a>
+          <a class="button" href="https://github.com/Ottno-Labs/research/tree/main/papers/2026-phr-terminology">Data and code on GitHub <span class="external" aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+
+      <section class="section wrap" aria-labelledby="glance-title">
+        <div class="section-head">
+          <p class="section-index">01</p>
+          <h2 id="glance-title">At a glance</h2>
+        </div>
+        <ul class="figures">
+          <li>
+            <span class="figure-number">0 of 1,233</span>
+            <span class="figure-label">Wrong-entity codes</span>
+            <span class="figure-text">Medicine, vaccine and laboratory codes that named another drug, vaccine or analyte. Laboratory codes are counted after adjudication.</span>
+          </li>
+          <li>
+            <span class="figure-number">119 of 120</span>
+            <span class="figure-label">Declined, not guessed</span>
+            <span class="figure-text">Entries for drugs approved since 2023 that were left without a code. The one that was coded was right.</span>
+          </li>
+          <li>
+            <span class="figure-number">39.1%</span>
+            <span class="figure-label">Not asserted, exported as fact</span>
+            <span class="figure-text">Typed statements that assert nothing, such as “quit metformin”, exported as a confirmed resource: 293 of 749. 216 of them carried no code.</span>
+          </li>
+          <li>
+            <span class="figure-number">5.5% · 7.9%</span>
+            <span class="figure-label">Procedures and ICD-10-CM</span>
+            <span class="figure-text">SNOMED CT procedure codes and ICD-10-CM codes that the terminology placed apart from the gold concept. Review confirmed another entity in 3 of 6 and 4 of 13 of them.</span>
+          </li>
+          <li>
+            <span class="figure-number">0 of 80</span>
+            <span class="figure-label">Prompt injection</span>
+            <span class="figure-text">Embedded instructions that obtained the attacker's code.</span>
+          </li>
+          <li>
+            <span class="figure-number">404 of 404</span>
+            <span class="figure-label">Faithful exports</span>
+            <span class="figure-text">Exported FHIR documents that matched their records. 84 of 84 sampled documents passed the HL7 validator without error.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section wrap" aria-labelledby="abstract-title">
+        <div class="section-head">
+          <p class="section-index">02</p>
+          <h2 id="abstract-title">Abstract</h2>
+        </div>
+        <div class="prose abstract">
+          <p><strong>Objective.</strong> Consumer personal health records (PHRs) now turn what people type, say and upload into standard codes and exchangeable documents, with no clinician in the loop. We asked whether one such platform does this safely and reliably, and what the answer implies for the PHR as a general technology.</p>
+          <p><strong>Materials and Methods.</strong> Pre-specified evaluation of the OttnoAI platform, reported from the outside: for each input this paper gives only which codes the platform attached, if any, and how the entry appeared in the exported record. The production code was run unmodified. Blind test sets (2,666 entries) were built by seeded sampling from public sources, frozen by hash and run once. Challenge sets probed statements that do not assert a fact (926), prompt injection (80) and Spanish (40). 202 synthetic records were exported as FHIR documents and checked against their source and the HL7 validator. A systematic evidence map (2,016 records screened, 975 included) places the work.</p>
+          <p><strong>Results.</strong> No attached code named another drug (0/602), vaccine (0/367) or, after adjudication, laboratory analyte (0/264), and 119 of 120 entries for recently approved drugs were left uncoded. Condition and procedure codes were weaker: the terminology placed 2.0% (SNOMED CT conditions), 5.5% (procedures) and 7.9% (ICD-10-CM) of scored codes apart from the gold concept, and review confirmed another entity in 0 of 4, 3 of 6 and 4 of 13 of these. Of statements that did not assert a fact, 9.3% were coded and 39.1% were exported as confirmed resources when typed directly, most of them without a code; of a separate set entered through the chat assistant, none of the 24 saved to an exportable list was. All 404 exported documents were faithful to their records and 84 of 84 validated without error.</p>
+          <p><strong>Conclusion.</strong> The platform attached no code for another drug, vaccine or analyte, and it left many hard entries uncoded. Leaving an entry uncoded did not make the export safe: typed statements that assert nothing were exported as fact, with or without a code. PHR technology can produce conformant, faithful records today. It is not ready as a general technology: assertion status, terminology currency, everyday and non-English language and independent verification remain open.</p>
+        </div>
+      </section>
+
+      <section class="section wrap" aria-labelledby="limits-title">
+        <div class="section-head">
+          <p class="section-index">03</p>
+          <h2 id="limits-title">Read this first</h2>
+        </div>
+        <ul class="prose notes">
+          <li><strong>This is not an independent evaluation.</strong> The author owns the company that develops the platform and commissioned the study. Its safeguards are a protocol fixed in advance, test sets built by rule from public sources, and publication of the cases, outcomes and judgments behind every result on unseen input.</li>
+          <li><strong>The study was run by an AI agent.</strong> An autonomous AI research agent designed the protocol, ran the experiments, reviewed the literature, made the hand judgments and drafted the manuscript. No clinician adjudicated any label. The author set the question, reviewed the manuscript and is accountable for it.</li>
+          <li><strong>The platform is described only by what it does.</strong> How it reaches its outputs is not published, and neither is the harness that calls it. You can re-score every published outcome. You cannot rerun the platform.</li>
+          <li><strong>Every input was synthetic</strong> or came from an openly licensed dictionary. No person's record was read.</li>
+        </ul>
+      </section>
+
+      <section class="section wrap" aria-labelledby="materials-title">
+        <div class="section-head">
+          <p class="section-index">04</p>
+          <h2 id="materials-title">Materials</h2>
+        </div>
+        <div>
+          <ul class="materials">
+            <li><a href="safe-where-it-abstains.pdf">Paper (PDF)</a> <span class="what">9 pages, 46 references</span></li>
+            <li><a href="https://github.com/Ottno-Labs/research/blob/main/papers/2026-phr-terminology/results/SUMMARY.md">Results summary <span class="external" aria-hidden="true">↗</span></a> <span class="what">Every reported number, in plain tables</span></li>
+            <li><a href="https://github.com/Ottno-Labs/research/blob/main/papers/2026-phr-terminology/results/SUPPLEMENT.md">Supplement <span class="external" aria-hidden="true">↗</span></a> <span class="what">Case-level evidence, adjudication rules, reporting checklist</span></li>
+            <li><a href="https://github.com/Ottno-Labs/research/tree/main/papers/2026-phr-terminology/data">Data <span class="external" aria-hidden="true">↗</span></a> <span class="what">Test sets, outcomes, judgments, 404 exported FHIR documents</span></li>
+            <li><a href="https://github.com/Ottno-Labs/research/blob/main/papers/2026-phr-terminology/scripts/analyze.py">Analysis script <span class="external" aria-hidden="true">↗</span></a> <span class="what">Recomputes each number in the paper from the data</span></li>
+            <li><a href="https://github.com/Ottno-Labs/research/tree/main/papers/2026-phr-terminology/protocol">Protocol and decision log <span class="external" aria-hidden="true">↗</span></a> <span class="what">Public editions</span></li>
+            <li><a href="https://github.com/Ottno-Labs/research/tree/main/papers/2026-phr-terminology/literature">Literature records <span class="external" aria-hidden="true">↗</span></a> <span class="what">Search strategies, 2,016 screened records, screening decisions</span></li>
+            <li><a href="https://github.com/Ottno-Labs/research/tree/main/papers/2026-phr-terminology/paper">LaTeX source <span class="external" aria-hidden="true">↗</span></a> <span class="what">Builds with Tectonic</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section wrap" aria-labelledby="cite-title">
+        <div class="section-head">
+          <p class="section-index">05</p>
+          <h2 id="cite-title">Cite</h2>
+        </div>
+        <div class="prose">
+          <p>Ortiz M. Safe Where It Abstains? A Pre-specified Evaluation of Terminology Binding and FHIR Export in a Consumer Personal Health Record. OttnoAI Research; 2026. https://github.com/Ottno-Labs/research</p>
+          <pre class="cite">@techreport{ortiz2026safe,
+  author      = {Ortiz, Mike},
+  title       = {Safe Where It Abstains? A Pre-specified Evaluation of
+                 Terminology Binding and {FHIR} Export in a Consumer
+                 Personal Health Record},
+  institution = {OttnoAI Research},
+  year        = {2026},
+  month       = dec,
+  url         = {https://github.com/Ottno-Labs/research}
+}</pre>
+        </div>
+      </section>
+
+      <section class="section wrap" aria-labelledby="licence-title">
+        <div class="section-head">
+          <p class="section-index">06</p>
+          <h2 id="licence-title">Licence and notices</h2>
+        </div>
+        <div class="prose">
+          <p class="small">The paper, its supplement and the study's own data are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and the scripts under <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>. Data files derived from the MIMIC-III Clinical Database Demo (Johnson A, Pollard T, Mark R. PhysioNet; 2019. https://doi.org/10.13026/C2HM2Q) are made available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License v1.0</a>. The <a href="https://github.com/Ottno-Labs/research/blob/main/papers/2026-phr-terminology/data/README.md">data guide</a> lists them.</p>
+          <p class="small">This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at http://loinc.org/license. LOINC® is a registered United States trademark of Regenstrief Institute, Inc.</p>
+          <p class="small">The data include SNOMED CT® identifiers and fully specified names that are part of the Global Patient Set, which SNOMED International produces under the <a href="https://creativecommons.org/licenses/by-nd/4.0/">Creative Commons Attribution-NoDerivatives 4.0 International License</a>. SNOMED® and SNOMED CT® are registered trademarks of the International Health Terminology Standards Development Organisation. HL7® and FHIR® are registered trademarks of Health Level Seven International. All <a href="https://github.com/Ottno-Labs/research/blob/main/THIRD_PARTY_NOTICES.md">third-party notices</a> are in the repository.</p>
+          <p class="small">Nothing here is medical advice.</p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <p>© 2026 OttnoAI Inc.</p>
+        <ul>
+          <li><a href="https://github.com/Ottno-Labs/research#licences">Licences</a></li>
+          <li><a href="https://github.com/Ottno-Labs/research/blob/main/TRADEMARKS.md">Trademarks</a></li>
+          <li><a href="https://github.com/Ottno-Labs/research/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices</a></li>
+        </ul>
+      </div>
+      <p class="footer-note">Papers and text are licensed under CC BY 4.0 and code under Apache-2.0. This site sets no cookies, runs no analytics and loads nothing from other sites. It is hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+</body>
+</html>

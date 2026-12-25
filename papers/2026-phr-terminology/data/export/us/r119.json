@@ -1,0 +1,257 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:7c9bed33-513e-5c55-bc0d-928db089171d"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:1207ddad-26de-50b4-a3f1-f453739d5e55",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "1207ddad-26de-50b4-a3f1-f453739d5e55",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:f34d3227-cb8d-5bd9-8d0a-1c4876d1ec3d"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:f34d3227-cb8d-5bd9-8d0a-1c4876d1ec3d"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:d28e3ca0-8b3a-5bf2-af9c-bc4bfb277815"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump (implanted date: 1996-07-02)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4dd9eb8a-e704-5ebe-a014-fba610b525b5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f34d3227-cb8d-5bd9-8d0a-1c4876d1ec3d",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "f34d3227-cb8d-5bd9-8d0a-1c4876d1ec3d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person119 Synthetic</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:f34d3227-cb8d-5bd9-8d0a-1c4876d1ec3d"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person119 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "male",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:719c4091-6fc3-514a-bf92-e8d6967189ca",
+   "resource": {
+    "resourceType": "Device",
+    "id": "719c4091-6fc3-514a-bf92-e8d6967189ca",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:f34d3227-cb8d-5bd9-8d0a-1c4876d1ec3d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4dd9eb8a-e704-5ebe-a014-fba610b525b5",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "4dd9eb8a-e704-5ebe-a014-fba610b525b5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump (implanted date: 1996-07-02)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:f34d3227-cb8d-5bd9-8d0a-1c4876d1ec3d"
+    },
+    "timingDateTime": "1996-07-02",
+    "device": {
+     "reference": "urn:uuid:719c4091-6fc3-514a-bf92-e8d6967189ca"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d28e3ca0-8b3a-5bf2-af9c-bc4bfb277815",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "d28e3ca0-8b3a-5bf2-af9c-bc4bfb277815",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

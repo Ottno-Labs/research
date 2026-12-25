@@ -1,0 +1,1005 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:c01f1b7b-abc4-559b-809f-348ee71c58b7"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:fee1cc5c-cacb-5fcc-9694-51bf4cd1ebbb",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "fee1cc5c-cacb-5fcc-9694-51bf4cd1ebbb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>albuterol (husband's)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2055663c-2a14-5453-a7db-5bf632cc2dd3"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>severe bee stings allergy (severity: Severe) [resolved]</li><li>my son is allergic to shellfish (reaction: trouble breathing; severity: pretty bad) [inactive]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8c75b292-17da-5eaa-b8e9-e16804b851d5"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>moderate persistent asthma (onset date: 1988) [inactive]</li><li>Neck pain (onset date: 1991)</li><li>absence of asthma (onset date: 1989)</li><li>psoriasis prophylaxis (onset date: 1971-07)</li><li>Essential HTN Benign (onset date: 2009)</li><li>if hypothyroidism</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3ff03922-aabe-502a-ae0c-5602c6089cae"
+       },
+       {
+        "reference": "urn:uuid:b6dbb15a-881a-56fb-b0fe-0f4436a501a7"
+       },
+       {
+        "reference": "urn:uuid:cd1f337b-7fda-5885-ba3a-26c95dcbfb11"
+       },
+       {
+        "reference": "urn:uuid:57c14eb7-27dd-558a-96d9-4c32717c3db4"
+       },
+       {
+        "reference": "urn:uuid:3e6b927a-77ab-56f7-997c-b8440e832d99"
+       },
+       {
+        "reference": "urn:uuid:8e552095-82f0-5958-9d8b-11633b0e85d0"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MYCOBAX (date: 1971-05-02)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ef0bc1ed-26b7-5f72-a1c2-d400f6ce6a93"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>application of external fixator (date: 2015-01) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f19f04b4-3b45-5669-a13c-03d2cb69eb1c"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, CSF (unit: #/uL; value: 15)</li><li>RDW (unit: %; value: 16.4) [inactive]</li><li>Glucose, Body Fluid (unit: mg/dL; value: 46.5)</li><li>pH, Urine (date: 1980-10; reference range: see report; value: 5.5)</li><li>Gamma Glutamyltransferase (date: 1968; unit: IU/L; value: 175)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:efed7e0e-a4e9-5ef2-b5ac-ac0a81958b1c"
+       },
+       {
+        "reference": "urn:uuid:1c95ce06-4869-55a2-a9e0-e10692c64d1d"
+       },
+       {
+        "reference": "urn:uuid:1942b23b-bdbd-509d-ad78-147a5d6d97b7"
+       },
+       {
+        "reference": "urn:uuid:7807d7dd-d2f9-5c78-bf48-7c5849e039b9"
+       },
+       {
+        "reference": "urn:uuid:ae48e109-b245-5f88-8c51-0146e5d43b11"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8ef120a5-a029-5324-87f8-0ce0a97f86c0"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>POLST form [inactive]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Father: heart attack at 52</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "862a4a3f-b67a-511b-ba3a-e7574821cfe6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person181 Synthetic, born 1983-09-17. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person181 Synthetic"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1983-09-17",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2055663c-2a14-5453-a7db-5bf632cc2dd3",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2055663c-2a14-5453-a7db-5bf632cc2dd3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>albuterol (husband's)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "albuterol (husband's)"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8c75b292-17da-5eaa-b8e9-e16804b851d5",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "8c75b292-17da-5eaa-b8e9-e16804b851d5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>severe bee stings allergy (severity: Severe) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "severe bee stings allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3ff03922-aabe-502a-ae0c-5602c6089cae",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "3ff03922-aabe-502a-ae0c-5602c6089cae",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>moderate persistent asthma (onset date: 1988) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "moderate persistent asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "onsetDateTime": "1988"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b6dbb15a-881a-56fb-b0fe-0f4436a501a7",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b6dbb15a-881a-56fb-b0fe-0f4436a501a7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Neck pain (onset date: 1991)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "81680005"
+      }
+     ],
+     "text": "Neck pain"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "onsetDateTime": "1991"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cd1f337b-7fda-5885-ba3a-26c95dcbfb11",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "cd1f337b-7fda-5885-ba3a-26c95dcbfb11",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>absence of asthma (onset date: 1989)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "absence of asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "onsetDateTime": "1989"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:57c14eb7-27dd-558a-96d9-4c32717c3db4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "57c14eb7-27dd-558a-96d9-4c32717c3db4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>psoriasis prophylaxis (onset date: 1971-07)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "psoriasis prophylaxis"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "onsetDateTime": "1971-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3e6b927a-77ab-56f7-997c-b8440e832d99",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "3e6b927a-77ab-56f7-997c-b8440e832d99",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Essential HTN Benign (onset date: 2009)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Essential HTN Benign"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "onsetDateTime": "2009"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8e552095-82f0-5958-9d8b-11633b0e85d0",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "8e552095-82f0-5958-9d8b-11633b0e85d0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>if hypothyroidism</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "if hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ef0bc1ed-26b7-5f72-a1c2-d400f6ce6a93",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "ef0bc1ed-26b7-5f72-a1c2-d400f6ce6a93",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MYCOBAX (date: 1971-05-02)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "19"
+      }
+     ],
+     "text": "MYCOBAX"
+    },
+    "patient": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "occurrenceDateTime": "1971-05-02",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f19f04b4-3b45-5669-a13c-03d2cb69eb1c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f19f04b4-3b45-5669-a13c-03d2cb69eb1c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>application of external fixator (date: 2015-01) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "302617002"
+      }
+     ],
+     "text": "application of external fixator"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "performedDateTime": "2015-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:efed7e0e-a4e9-5ef2-b5ac-ac0a81958b1c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "efed7e0e-a4e9-5ef2-b5ac-ac0a81958b1c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, CSF (unit: #/uL; value: 15)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "RBC, CSF"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 15,
+     "unit": "#/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1c95ce06-4869-55a2-a9e0-e10692c64d1d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1c95ce06-4869-55a2-a9e0-e10692c64d1d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RDW (unit: %; value: 16.4) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "30385-9"
+      }
+     ],
+     "text": "RDW"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 16.4,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1942b23b-bdbd-509d-ad78-147a5d6d97b7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1942b23b-bdbd-509d-ad78-147a5d6d97b7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Body Fluid (unit: mg/dL; value: 46.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2344-0"
+      }
+     ],
+     "text": "Glucose, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 46.5,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7807d7dd-d2f9-5c78-bf48-7c5849e039b9",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7807d7dd-d2f9-5c78-bf48-7c5849e039b9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pH, Urine (date: 1980-10; reference range: see report; value: 5.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2756-5"
+      }
+     ],
+     "text": "pH, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "effectiveDateTime": "1980-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 5.5
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ae48e109-b245-5f88-8c51-0146e5d43b11",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ae48e109-b245-5f88-8c51-0146e5d43b11",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gamma Glutamyltransferase (date: 1968; unit: IU/L; value: 175)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2324-2"
+      }
+     ],
+     "text": "Gamma Glutamyltransferase"
+    },
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "effectiveDateTime": "1968",
+    "performer": [
+     {
+      "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 175,
+     "unit": "IU/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "[IU]/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:383a0256-4ac2-5409-88d1-6202a03a20f3",
+   "resource": {
+    "resourceType": "Device",
+    "id": "383a0256-4ac2-5409-88d1-6202a03a20f3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8ef120a5-a029-5324-87f8-0ce0a97f86c0",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "8ef120a5-a029-5324-87f8-0ce0a97f86c0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:862a4a3f-b67a-511b-ba3a-e7574821cfe6"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:383a0256-4ac2-5409-88d1-6202a03a20f3"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "identified": 2224,
+ "duplicates_removed": 208,
+ "screened": 2016,
+ "excluded_by_both_screeners": 916,
+ "included_by_both_screeners": 864,
+ "conflicts": 236,
+ "conflicts_adjudicated_include": 111,
+ "conflicts_adjudicated_exclude": 125,
+ "included_in_evidence_map": 975,
+ "extraction_unreadable": 0,
+ "with_quantitative_result": 573,
+ "screening_agreement": {
+  "observed": 0.8829,
+  "kappa": 0.7661
+ }
+}

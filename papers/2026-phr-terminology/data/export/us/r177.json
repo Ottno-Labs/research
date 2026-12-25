@@ -1,0 +1,898 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:57ac563a-130d-57b8-a9f0-b2aced4cafa8"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:c4626b32-72cd-5a3a-9aa5-dec5a2b8765b",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "c4626b32-72cd-5a3a-9aa5-dec5a2b8765b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:a4b76c70-860d-531f-9b03-921a6dd5447d"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>potasssium chloride (dose: 10 mg; frequency: daily; route: oral) [inactive]</li><li>thinking about trying warfarin (dose: 1 tablet; frequency: twice a day; reason: for mood; start date: 2020-08-05) [inactive]</li><li>acycovir (end date: 2013-01; start date: 1996-11-05) [inactive]</li><li>pantoprazole 20 mg every morning (dose: 10 mg; frequency: twice a day; route: oral; start date: 2004)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8ca9e680-0b0d-54ac-bbca-d6eb139fe2f8"
+       },
+       {
+        "reference": "urn:uuid:7b5c16a6-c515-50f2-ba6d-ef478678be7a"
+       },
+       {
+        "reference": "urn:uuid:47b01801-61aa-5b3f-b1f3-69e06e7d0c1a"
+       },
+       {
+        "reference": "urn:uuid:42cc17d8-24be-5523-9e37-aa4c2ed7703f"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>High blood pressure (onset date: 2016-08) [not yet reviewed by the person]</li><li>can rule the patient out type 2 diabetes (onset date: 1962-05) [inactive, not yet reviewed by the person]</li><li>Bell's palsy (onset date: 2008)</li><li>free of osteoporosis (resolved date: 1968-08) [resolved]</li><li>bronchitis acute [not yet reviewed by the person]</li><li>Recent Diagnoses: psoriasis are ruled out (onset date: 2004-11) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d868d6b0-e9ff-53c4-a194-37107544f32a"
+       },
+       {
+        "reference": "urn:uuid:907686b2-baad-5286-8dd5-9e69239000b3"
+       },
+       {
+        "reference": "urn:uuid:f53f60c1-5c7d-5725-a853-3a8fd171a081"
+       },
+       {
+        "reference": "urn:uuid:c7219c48-5ecd-5cb9-b86d-20c4148412e9"
+       },
+       {
+        "reference": "urn:uuid:572fd869-54aa-530d-94df-9ed9b90c9a91"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pfizer-BioNTech COVID-19 Vaccine (EUA labeled) COMIRNATY (BLA labeled) (lot: LOT1281) [not yet reviewed by the person]</li><li>DRYVAX (date: 1965; lot: LOT5779)</li><li>ERVEBO (Ebola Zaire Vaccine, Live) (lot: LOT1087)</li><li>Hib vaccine (date: 2000-05-01)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:bbf67c2f-985f-55e1-bb92-08f7a2567b06"
+       },
+       {
+        "reference": "urn:uuid:77fa1e6c-bbc1-5f40-9fc6-7e68647d7969"
+       },
+       {
+        "reference": "urn:uuid:954739ed-a3a0-5d64-868e-58eaf2580b50"
+       },
+       {
+        "reference": "urn:uuid:b970dbb1-1237-545e-8751-b94ba17d5379"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Laser skin resurfacing (date: 1970)</li><li>exploratory laparotomy (date: 1982-05) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7788edda-7230-52cf-9681-6f1f114c44e5"
+       },
+       {
+        "reference": "urn:uuid:45b420c5-0b8a-53d3-b859-6529fd2f4969"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "8de8c5ae-60a7-5ff8-8469-ee718fd4544c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person177 Synthetic, born 1964-10-15. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person177 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1964-10-15",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8ca9e680-0b0d-54ac-bbca-d6eb139fe2f8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8ca9e680-0b0d-54ac-bbca-d6eb139fe2f8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>potasssium chloride (dose: 10 mg; frequency: daily; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "potasssium chloride"
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "dosage": [
+     {
+      "text": "10 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7b5c16a6-c515-50f2-ba6d-ef478678be7a",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7b5c16a6-c515-50f2-ba6d-ef478678be7a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>thinking about trying warfarin (dose: 1 tablet; frequency: twice a day; reason: for mood; start date: 2020-08-05) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "11289"
+      }
+     ],
+     "text": "thinking about trying warfarin"
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "effectivePeriod": {
+     "start": "2020-08-05",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:47b01801-61aa-5b3f-b1f3-69e06e7d0c1a",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "47b01801-61aa-5b3f-b1f3-69e06e7d0c1a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>acycovir (end date: 2013-01; start date: 1996-11-05) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "281"
+      }
+     ],
+     "text": "acycovir"
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "effectivePeriod": {
+     "start": "1996-11-05",
+     "end": "2013-01"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:42cc17d8-24be-5523-9e37-aa4c2ed7703f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "42cc17d8-24be-5523-9e37-aa4c2ed7703f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pantoprazole 20 mg every morning (dose: 10 mg; frequency: twice a day; route: oral; start date: 2004)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "40790"
+      }
+     ],
+     "text": "pantoprazole 20 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "effectivePeriod": {
+     "start": "2004"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "dosage": [
+     {
+      "text": "10 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d868d6b0-e9ff-53c4-a194-37107544f32a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "d868d6b0-e9ff-53c4-a194-37107544f32a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>High blood pressure (onset date: 2016-08) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "High blood pressure"
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "onsetDateTime": "2016-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:907686b2-baad-5286-8dd5-9e69239000b3",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "907686b2-baad-5286-8dd5-9e69239000b3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>can rule the patient out type 2 diabetes (onset date: 1962-05) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "can rule the patient out type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "onsetDateTime": "1962-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f53f60c1-5c7d-5725-a853-3a8fd171a081",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "f53f60c1-5c7d-5725-a853-3a8fd171a081",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bell's palsy (onset date: 2008)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "193093009"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "G51.0"
+      }
+     ],
+     "text": "Bell's palsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "onsetDateTime": "2008"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c7219c48-5ecd-5cb9-b86d-20c4148412e9",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c7219c48-5ecd-5cb9-b86d-20c4148412e9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>free of osteoporosis (resolved date: 1968-08) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "free of osteoporosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "abatementDateTime": "1968-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:572fd869-54aa-530d-94df-9ed9b90c9a91",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "572fd869-54aa-530d-94df-9ed9b90c9a91",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bronchitis acute [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "32398004"
+      }
+     ],
+     "text": "bronchitis acute"
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bbf67c2f-985f-55e1-bb92-08f7a2567b06",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "bbf67c2f-985f-55e1-bb92-08f7a2567b06",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pfizer-BioNTech COVID-19 Vaccine (EUA labeled) COMIRNATY (BLA labeled) (lot: LOT1281) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Pfizer-BioNTech COVID-19 Vaccine (EUA labeled)  COMIRNATY (BLA labeled)"
+    },
+    "patient": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT1281",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:77fa1e6c-bbc1-5f40-9fc6-7e68647d7969",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "77fa1e6c-bbc1-5f40-9fc6-7e68647d7969",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>DRYVAX (date: 1965; lot: LOT5779)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "75"
+      }
+     ],
+     "text": "DRYVAX"
+    },
+    "patient": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "occurrenceDateTime": "1965",
+    "lotNumber": "LOT5779",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:954739ed-a3a0-5d64-868e-58eaf2580b50",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "954739ed-a3a0-5d64-868e-58eaf2580b50",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ERVEBO (Ebola Zaire Vaccine, Live) (lot: LOT1087)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "204"
+      }
+     ],
+     "text": "ERVEBO (Ebola Zaire Vaccine, Live)"
+    },
+    "patient": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT1087",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b970dbb1-1237-545e-8751-b94ba17d5379",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "b970dbb1-1237-545e-8751-b94ba17d5379",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hib vaccine (date: 2000-05-01)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "17"
+      }
+     ],
+     "text": "Hib vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "occurrenceDateTime": "2000-05-01",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7788edda-7230-52cf-9681-6f1f114c44e5",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "7788edda-7230-52cf-9681-6f1f114c44e5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Laser skin resurfacing (date: 1970)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "103725003"
+      }
+     ],
+     "text": "Laser skin resurfacing"
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "performedDateTime": "1970"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:45b420c5-0b8a-53d3-b859-6529fd2f4969",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "45b420c5-0b8a-53d3-b859-6529fd2f4969",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>exploratory laparotomy (date: 1982-05) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "74770008"
+      }
+     ],
+     "text": "exploratory laparotomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:8de8c5ae-60a7-5ff8-8469-ee718fd4544c"
+    },
+    "performedDateTime": "1982-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a4b76c70-860d-531f-9b03-921a6dd5447d",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "a4b76c70-860d-531f-9b03-921a6dd5447d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

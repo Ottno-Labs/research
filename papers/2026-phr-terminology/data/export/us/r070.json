@@ -1,0 +1,598 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:f9c07afb-6e05-527e-af41-6f20a14dff3a"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:d2cf4bb1-4fab-5fe9-bb11-28d330f2c1af",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "d2cf4bb1-4fab-5fe9-bb11-28d330f2c1af",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:6ed8d327-7b22-5fc5-89eb-45ce4f0b827d"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Baxfendy (dose: 10 mg; frequency: twice a day; reason: for blood pressure control; start date: 1993-11-14) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c9e2b8a0-a8e8-544b-8f55-530d615705c9"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Epistaxis (onset date: 2024-01-17)</li><li>concerned about psoriasis (onset date: 1973-02-18)</li><li>rule the patient out type 2 diabetes [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c6ee3bb4-ea0e-510b-ac09-b58e79dc4af6"
+       },
+       {
+        "reference": "urn:uuid:4494cdee-f5fb-5efb-bba0-5751f4f1ec20"
+       },
+       {
+        "reference": "urn:uuid:7789f5ad-a5a0-5e64-bedd-fea81d6715e2"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone, Quadrivalent (lot: LOT4417)</li><li>had typhoid-akd vaccine (date: 2019)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:fcf90996-9afe-58df-aea9-52098de55a3a"
+       },
+       {
+        "reference": "urn:uuid:3c81fc76-97c1-5691-97f6-d486d4af460f"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 1971-04) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:52e7bde6-2eec-5e90-9d21-6d6798e39805"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a5e681b1-c26b-5ff9-80b6-40bc8b8fe37d"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "70f0d96c-fbfc-5947-a6e9-5f49c21d06a8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person70 Synthetic, born 1977-03-28. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person70"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1977-03-28",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c9e2b8a0-a8e8-544b-8f55-530d615705c9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c9e2b8a0-a8e8-544b-8f55-530d615705c9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Baxfendy (dose: 10 mg; frequency: twice a day; reason: for blood pressure control; start date: 1993-11-14) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Baxfendy"
+    },
+    "subject": {
+     "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+    },
+    "effectivePeriod": {
+     "start": "1993-11-14"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c6ee3bb4-ea0e-510b-ac09-b58e79dc4af6",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c6ee3bb4-ea0e-510b-ac09-b58e79dc4af6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Epistaxis (onset date: 2024-01-17)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R04.0"
+      }
+     ],
+     "text": "Epistaxis"
+    },
+    "subject": {
+     "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+    },
+    "onsetDateTime": "2024-01-17"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4494cdee-f5fb-5efb-bba0-5751f4f1ec20",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4494cdee-f5fb-5efb-bba0-5751f4f1ec20",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>concerned about psoriasis (onset date: 1973-02-18)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "concerned about psoriasis"
+    },
+    "subject": {
+     "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+    },
+    "onsetDateTime": "1973-02-18"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7789f5ad-a5a0-5e64-bedd-fea81d6715e2",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "7789f5ad-a5a0-5e64-bedd-fea81d6715e2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rule the patient out type 2 diabetes [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "rule the patient out type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fcf90996-9afe-58df-aea9-52098de55a3a",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "fcf90996-9afe-58df-aea9-52098de55a3a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone, Quadrivalent (lot: LOT4417)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "158"
+      }
+     ],
+     "text": "Fluzone, Quadrivalent"
+    },
+    "patient": {
+     "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT4417",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3c81fc76-97c1-5691-97f6-d486d4af460f",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "3c81fc76-97c1-5691-97f6-d486d4af460f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had typhoid-akd vaccine (date: 2019)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "53"
+      }
+     ],
+     "text": "had typhoid-akd vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+    },
+    "occurrenceDateTime": "2019",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:52e7bde6-2eec-5e90-9d21-6d6798e39805",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "52e7bde6-2eec-5e90-9d21-6d6798e39805",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 1971-04) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+    },
+    "performedDateTime": "1971-04"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f92affb4-6455-5937-8dd4-26f387fb7d7e",
+   "resource": {
+    "resourceType": "Device",
+    "id": "f92affb4-6455-5937-8dd4-26f387fb7d7e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a5e681b1-c26b-5ff9-80b6-40bc8b8fe37d",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "a5e681b1-c26b-5ff9-80b6-40bc8b8fe37d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:70f0d96c-fbfc-5947-a6e9-5f49c21d06a8"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:f92affb4-6455-5937-8dd4-26f387fb7d7e"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6ed8d327-7b22-5fc5-89eb-45ce4f0b827d",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "6ed8d327-7b22-5fc5-89eb-45ce4f0b827d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

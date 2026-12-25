@@ -1,0 +1,1019 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:46a0e7a1-fdf7-5beb-b467-bd02ff571881"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:5c5f7634-51d7-501e-9d15-e9c75310c9b1",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "5c5f7634-51d7-501e-9d15-e9c75310c9b1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fruquintinib (end date: 1975; reason: for nerve pain relief) [inactive]</li><li>amlodipine/benazepril every morning (dose: 2 puffs; frequency: daily; start date: 1970-04) [not yet reviewed by the person]</li><li>methylprednisolone 100 mg twice a day (end date: 2016; reason: for mood) [inactive]</li><li>cephhalexin (dose: 2 puffs; frequency: twice a day; route: oral) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7a76f043-9390-52fb-9636-09778fbd2004"
+       },
+       {
+        "reference": "urn:uuid:9d7bd26c-a279-502e-b67c-cea37f0f66bf"
+       },
+       {
+        "reference": "urn:uuid:6ec806bd-06fd-5231-b40d-b61cb0c51b2c"
+       },
+       {
+        "reference": "urn:uuid:64d5c23d-9a7c-5c99-bd6b-45c28eb28321"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>stepfather has type 2 diabetes</li><li>postoperative wound infection (onset date: 2026-11)</li><li>Genital warts (onset date: 2006-01)</li><li>migraine free [not yet reviewed by the person]</li><li>Insomnia</li><li>Tuberculosis skin test (PPD) reactive [inactive]</li><li>cocaine addiction (onset date: 1997-03) [resolved]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ed90a29d-9fb4-5f3a-a9a0-5a613f281906"
+       },
+       {
+        "reference": "urn:uuid:41e73933-0c7e-57d1-b99a-d6a695560ba4"
+       },
+       {
+        "reference": "urn:uuid:6b963f0f-9942-59ea-82ae-47d34fb85e1a"
+       },
+       {
+        "reference": "urn:uuid:f06b4f22-8918-5c6a-a491-2238e410428b"
+       },
+       {
+        "reference": "urn:uuid:fa2e1991-f232-5cc9-878b-663e800b6e55"
+       },
+       {
+        "reference": "urn:uuid:c04a81a8-8cd8-5775-8141-ab9c4b28749c"
+       },
+       {
+        "reference": "urn:uuid:5f2ed2b7-e1be-5690-baa3-bd445568f3f1"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TETRAMUNE (date: 1995-04; lot: LOT9425)</li><li>Fluzone, Quadrivalent [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:27919a2d-839e-57b5-ab06-120b54f1030e"
+       },
+       {
+        "reference": "urn:uuid:5580be31-c96e-5586-8251-96bec6018568"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cholecystectomy, no complications</li><li>tonsillectomy (date: 2002-11)</li><li>decided against cesarean section (facility: Synthetic General Hospital)</li><li>Colonoscopy (date: 1993-06)</li><li>PSA blood test</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2415013d-f25a-5126-87b1-c9729e7ed01f"
+       },
+       {
+        "reference": "urn:uuid:7e4867af-1638-5e52-8d62-b4ccf7d894f7"
+       },
+       {
+        "reference": "urn:uuid:f094e6d9-7e30-527d-8a05-fc144fbce345"
+       },
+       {
+        "reference": "urn:uuid:8d77aae9-4467-50ba-a8f9-afdf26aa1a16"
+       },
+       {
+        "reference": "urn:uuid:286642c5-d9b8-584b-9f90-8c3fc38043a7"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: A-</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Health care proxy on file</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chest pain observation [inactive]</li><li>Broken hip [inactive]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person84 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person84 Synthetic"
+     }
+    ],
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7a76f043-9390-52fb-9636-09778fbd2004",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7a76f043-9390-52fb-9636-09778fbd2004",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fruquintinib (end date: 1975; reason: for nerve pain relief) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "fruquintinib"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "effectivePeriod": {
+     "end": "1975"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9d7bd26c-a279-502e-b67c-cea37f0f66bf",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9d7bd26c-a279-502e-b67c-cea37f0f66bf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amlodipine/benazepril every morning (dose: 2 puffs; frequency: daily; start date: 1970-04) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "214223"
+      }
+     ],
+     "text": "amlodipine/benazepril every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "effectivePeriod": {
+     "start": "1970-04"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6ec806bd-06fd-5231-b40d-b61cb0c51b2c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "6ec806bd-06fd-5231-b40d-b61cb0c51b2c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>methylprednisolone 100 mg twice a day (end date: 2016; reason: for mood) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6902"
+      }
+     ],
+     "text": "methylprednisolone 100 mg twice a day"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "effectivePeriod": {
+     "end": "2016"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:64d5c23d-9a7c-5c99-bd6b-45c28eb28321",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "64d5c23d-9a7c-5c99-bd6b-45c28eb28321",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cephhalexin (dose: 2 puffs; frequency: twice a day; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2231"
+      }
+     ],
+     "text": "cephhalexin"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ed90a29d-9fb4-5f3a-a9a0-5a613f281906",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ed90a29d-9fb4-5f3a-a9a0-5a613f281906",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>stepfather has type 2 diabetes</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "stepfather has type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:41e73933-0c7e-57d1-b99a-d6a695560ba4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "41e73933-0c7e-57d1-b99a-d6a695560ba4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>postoperative wound infection (onset date: 2026-11)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "58126003"
+      }
+     ],
+     "text": "postoperative wound infection"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "onsetDateTime": "2026-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6b963f0f-9942-59ea-82ae-47d34fb85e1a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "6b963f0f-9942-59ea-82ae-47d34fb85e1a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Genital warts (onset date: 2006-01)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "266113007"
+      }
+     ],
+     "text": "Genital warts"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "onsetDateTime": "2006-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f06b4f22-8918-5c6a-a491-2238e410428b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "f06b4f22-8918-5c6a-a491-2238e410428b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>migraine free [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "migraine free"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fa2e1991-f232-5cc9-878b-663e800b6e55",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "fa2e1991-f232-5cc9-878b-663e800b6e55",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insomnia</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "193462001"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "G47.00"
+      }
+     ],
+     "text": "Insomnia"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c04a81a8-8cd8-5775-8141-ab9c4b28749c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c04a81a8-8cd8-5775-8141-ab9c4b28749c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tuberculosis skin test (PPD) reactive [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Tuberculosis skin test (PPD) reactive"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5f2ed2b7-e1be-5690-baa3-bd445568f3f1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "5f2ed2b7-e1be-5690-baa3-bd445568f3f1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cocaine addiction (onset date: 1997-03) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "31956009"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "F14.20"
+      }
+     ],
+     "text": "cocaine addiction"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "onsetDateTime": "1997-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:27919a2d-839e-57b5-ab06-120b54f1030e",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "27919a2d-839e-57b5-ab06-120b54f1030e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TETRAMUNE (date: 1995-04; lot: LOT9425)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "22"
+      }
+     ],
+     "text": "TETRAMUNE"
+    },
+    "patient": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "occurrenceDateTime": "1995-04",
+    "lotNumber": "LOT9425",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5580be31-c96e-5586-8251-96bec6018568",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "5580be31-c96e-5586-8251-96bec6018568",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone, Quadrivalent [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "158"
+      }
+     ],
+     "text": "Fluzone, Quadrivalent"
+    },
+    "patient": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2415013d-f25a-5126-87b1-c9729e7ed01f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "2415013d-f25a-5126-87b1-c9729e7ed01f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cholecystectomy, no complications</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "cholecystectomy, no complications"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7e4867af-1638-5e52-8d62-b4ccf7d894f7",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "7e4867af-1638-5e52-8d62-b4ccf7d894f7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tonsillectomy (date: 2002-11)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "173422009"
+      }
+     ],
+     "text": "tonsillectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "performedDateTime": "2002-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f094e6d9-7e30-527d-8a05-fc144fbce345",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f094e6d9-7e30-527d-8a05-fc144fbce345",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>decided against cesarean section (facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "decided against cesarean section"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8d77aae9-4467-50ba-a8f9-afdf26aa1a16",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "8d77aae9-4467-50ba-a8f9-afdf26aa1a16",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1993-06)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "performedDateTime": "1993-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:286642c5-d9b8-584b-9f90-8c3fc38043a7",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "286642c5-d9b8-584b-9f90-8c3fc38043a7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ba7361b-0c9a-51d6-8ed9-ffcc7f209d99"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

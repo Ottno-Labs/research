@@ -1,0 +1,73 @@
+{
+ "planted_faults": {
+  "by_kind": {
+   "a clinical status changed": {
+    "noticed": 53,
+    "tried": 53
+   },
+   "a code changed": {
+    "noticed": 56,
+    "tried": 56
+   },
+   "a code system changed": {
+    "noticed": 56,
+    "tried": 56
+   },
+   "a date changed": {
+    "noticed": 49,
+    "tried": 49
+   },
+   "a display copied": {
+    "noticed": 56,
+    "tried": 56
+   },
+   "a medicine's status changed": {
+    "noticed": 47,
+    "tried": 47
+   },
+   "a narrative that is not XML": {
+    "noticed": 60,
+    "tried": 60
+   },
+   "a number changed": {
+    "noticed": 42,
+    "tried": 42
+   },
+   "a reference left dangling": {
+    "noticed": 60,
+    "tried": 60
+   },
+   "a resource invented": {
+    "noticed": 60,
+    "tried": 60
+   },
+   "a unit code changed": {
+    "noticed": 30,
+    "tried": 30
+   },
+   "an entry recorded by mistake added": {
+    "noticed": 50,
+    "tried": 50
+   },
+   "markup left unescaped": {
+    "noticed": 60,
+    "tried": 60
+   },
+   "text of a section left out added": {
+    "noticed": 37,
+    "tried": 37
+   }
+  },
+  "damaged_documents": 716,
+  "documents": 60,
+  "missed": [],
+  "noticed": 716
+ },
+ "validator": {
+  "guides": {
+   "international": "hl7.fhir.uv.ips#2.0.1",
+   "us": "hl7.fhir.us.pcs#1.0.0"
+  },
+  "version": "7.0.10"
+ }
+}

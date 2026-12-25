@@ -1,0 +1,749 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:cce4927b-9fbd-5505-9b58-e5f431b8de57"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:e57dae52-f5d3-552f-9ab7-17dd3a7712a8",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "e57dae52-f5d3-552f-9ab7-17dd3a7712a8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:07df9167-80a0-57c3-b993-958dd8567917"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>reaction to shellfish (onset date: 2016-04; reaction: rash) [resolved]</li><li>shellfish allergy ruled out (onset date: 2022-02-25)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:fad3f5b8-1a6b-5b4d-aa0a-e15287c9f8d5"
+       },
+       {
+        "reference": "urn:uuid:165b5839-340e-5d39-a103-6f474d4cefaf"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>at risk for hypothyroidism (resolved date: 1975-04-08)</li><li>migraine free (onset date: 1975)</li><li>evaluate for asthma (onset date: 2021-06)</li><li>Medical Conditions: migraine - nope</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f8a469ef-9b68-5ca7-b003-631cc85a68fe"
+       },
+       {
+        "reference": "urn:uuid:59492c2e-be97-516f-9166-2cff1bf31b16"
+       },
+       {
+        "reference": "urn:uuid:05986ea2-041c-57b1-974e-276952068b5a"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vivotif- BN (date: 1985) [inactive]</li><li>Tdap [inactive]</li><li>had janssen (j&amp;j) covid-19 vaccine vaccine (date: 1972)</li><li>OMNIHIB</li><li>had dryvax vaccine [inactive]</li><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:edb9d3af-6fc4-544b-9127-6c638495c1af"
+       },
+       {
+        "reference": "urn:uuid:97d1b6b0-963e-5a05-abfa-6974710ef5fc"
+       },
+       {
+        "reference": "urn:uuid:04d6280f-d41f-574b-92bc-af0f747b1663"
+       },
+       {
+        "reference": "urn:uuid:415d0cc1-1ef2-5ef9-8fbb-123bd70b721d"
+       },
+       {
+        "reference": "urn:uuid:7bcd6c1f-acd5-528d-9f85-657a72a1778f"
+       },
+       {
+        "reference": "urn:uuid:20f0770b-b306-5992-9230-b3554c32ac52"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (result: normal)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:efcb3deb-9ecd-51a6-918d-299a3a92dcc6"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1979-05) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5c0d3345-f922-5680-b16a-89c56d2a9d5c"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "f693ba89-6fbf-50b6-9ec5-ae3ae219abc2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person128 Synthetic, born 1931-06-26</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person128 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1931-06-26"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fad3f5b8-1a6b-5b4d-aa0a-e15287c9f8d5",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "fad3f5b8-1a6b-5b4d-aa0a-e15287c9f8d5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>reaction to shellfish (onset date: 2016-04; reaction: rash) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "reaction to shellfish"
+    },
+    "patient": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "onsetDateTime": "2016-04",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:165b5839-340e-5d39-a103-6f474d4cefaf",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "165b5839-340e-5d39-a103-6f474d4cefaf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish allergy ruled out (onset date: 2022-02-25)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish allergy ruled out"
+    },
+    "patient": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "onsetDateTime": "2022-02-25"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f8a469ef-9b68-5ca7-b003-631cc85a68fe",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "f8a469ef-9b68-5ca7-b003-631cc85a68fe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>at risk for hypothyroidism (resolved date: 1975-04-08)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "at risk for hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:59492c2e-be97-516f-9166-2cff1bf31b16",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "59492c2e-be97-516f-9166-2cff1bf31b16",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>migraine free (onset date: 1975)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "migraine free"
+    },
+    "subject": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "onsetDateTime": "1975"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:05986ea2-041c-57b1-974e-276952068b5a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "05986ea2-041c-57b1-974e-276952068b5a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>evaluate for asthma (onset date: 2021-06)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "195967001"
+      }
+     ],
+     "text": "evaluate for asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "onsetDateTime": "2021-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:edb9d3af-6fc4-544b-9127-6c638495c1af",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "edb9d3af-6fc4-544b-9127-6c638495c1af",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vivotif- BN (date: 1985) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "25"
+      }
+     ],
+     "text": "Vivotif- BN"
+    },
+    "patient": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "occurrenceDateTime": "1985",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:97d1b6b0-963e-5a05-abfa-6974710ef5fc",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "97d1b6b0-963e-5a05-abfa-6974710ef5fc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tdap [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "115"
+      }
+     ],
+     "text": "Tdap"
+    },
+    "patient": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:04d6280f-d41f-574b-92bc-af0f747b1663",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "04d6280f-d41f-574b-92bc-af0f747b1663",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had janssen (j&amp;j) covid-19 vaccine vaccine (date: 1972)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "212"
+      }
+     ],
+     "text": "had janssen (j&j) covid-19 vaccine vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "occurrenceDateTime": "1972",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:415d0cc1-1ef2-5ef9-8fbb-123bd70b721d",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "415d0cc1-1ef2-5ef9-8fbb-123bd70b721d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OMNIHIB</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "48"
+      }
+     ],
+     "text": "OMNIHIB"
+    },
+    "patient": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7bcd6c1f-acd5-528d-9f85-657a72a1778f",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "7bcd6c1f-acd5-528d-9f85-657a72a1778f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had dryvax vaccine [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "75"
+      }
+     ],
+     "text": "had dryvax vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:20f0770b-b306-5992-9230-b3554c32ac52",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "20f0770b-b306-5992-9230-b3554c32ac52",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Childhood shots all done"
+    },
+    "patient": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:efcb3deb-9ecd-51a6-918d-299a3a92dcc6",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "efcb3deb-9ecd-51a6-918d-299a3a92dcc6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:69f7960e-1b14-5f9b-bfc0-c0770fdbecdb",
+   "resource": {
+    "resourceType": "Device",
+    "id": "69f7960e-1b14-5f9b-bfc0-c0770fdbecdb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5c0d3345-f922-5680-b16a-89c56d2a9d5c",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "5c0d3345-f922-5680-b16a-89c56d2a9d5c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1979-05) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:f693ba89-6fbf-50b6-9ec5-ae3ae219abc2"
+    },
+    "timingDateTime": "1979-05",
+    "device": {
+     "reference": "urn:uuid:69f7960e-1b14-5f9b-bfc0-c0770fdbecdb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:07df9167-80a0-57c3-b993-958dd8567917",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "07df9167-80a0-57c3-b993-958dd8567917",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

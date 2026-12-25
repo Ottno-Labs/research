@@ -1,0 +1,15 @@
+{
+ "records": 2016,
+ "screened_by_both": 2016,
+ "cells_R1/R2": {
+  "include/include": 864,
+  "exclude/exclude": 916,
+  "include/exclude": 159,
+  "exclude/include": 77
+ },
+ "observed_agreement": 0.8829,
+ "cohens_kappa": 0.7661,
+ "both_include": 864,
+ "conflicts": 236,
+ "both_exclude": 916
+}

@@ -1,0 +1,1141 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:e36d7660-e6ba-5278-adb0-63932eacf013"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:72c1089a-dbd4-54a4-97ad-8271a838bb6f",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "72c1089a-dbd4-54a4-97ad-8271a838bb6f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lyvispah every day (start date: 1986)</li><li>prednisolone 1 mg every morning (dose: 2 puffs; frequency: twice a day)</li><li>nitroglycerin 0.3 mg every morning (dose: 5 mg; frequency: daily; start date: 1966-11)</li><li>starting omeprazole after my next visit (dose: 1 tablet; frequency: twice a day)</li><li>starting lisinopril after my next visit (start date: 1969-06) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:df0b4e4d-2d14-5b03-8bd3-a7000fb4ded4"
+       },
+       {
+        "reference": "urn:uuid:2e529f02-fbe5-520c-a44a-fbb646c44553"
+       },
+       {
+        "reference": "urn:uuid:95261082-262f-51ae-a199-89f6d9291bf5"
+       },
+       {
+        "reference": "urn:uuid:1916ee99-5d76-568d-a2f2-864431ba8b20"
+       },
+       {
+        "reference": "urn:uuid:5e4f1a13-45a1-5d67-9080-4e1849a1a92b"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings allergy, no reaction since 2010 (reaction: swelling)</li><li>shellfish intolerance (reaction: hives; severity: Severe) [inactive]</li><li>outgrew latex allergy (onset date: 2002-11-13; reaction: hives; severity: Moderate) [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:cf19bb19-4814-5417-8543-76b8eb915272"
+       },
+       {
+        "reference": "urn:uuid:e830f949-ec3b-5146-9e11-3b694b0dd5bc"
+       },
+       {
+        "reference": "urn:uuid:87230e89-b49c-591b-b052-d8286945d473"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible epilepsy (onset date: 1985-06-27)</li><li>Hip or thigh injury (onset date: 2007-03-12)</li><li>my twin has asthma (onset date: 1967-03-19) [resolved]</li><li>Pleural effusion (resolved date: 2006-09-14) [not yet reviewed by the person]</li><li>Medical Conditions: not known to have glaucoma (onset date: 1997-04-07)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3ccb2e06-516c-5f56-b3b0-227dceac3ff0"
+       },
+       {
+        "reference": "urn:uuid:de46cc28-3ac4-5760-b5c5-dbebf7dea93a"
+       },
+       {
+        "reference": "urn:uuid:462570bd-3860-5921-91ba-f4203b432c46"
+       },
+       {
+        "reference": "urn:uuid:81784040-ce35-598d-9534-2b788e26b73c"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had fluad vaccine [not yet reviewed by the person]</li><li>had dryvax vaccine (date: 2020-02-04) [inactive, not yet reviewed by the person]</li><li>had td, adsorbed vaccine (date: 2006)</li><li>had gardasil vaccine (date: 1969-06; lot: LOT8091)</li><li>overdue for flu shot (date: 2000-03-08)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:90b4e6d4-1e7c-578d-82f7-0c5ecdd5efa2"
+       },
+       {
+        "reference": "urn:uuid:416e29da-e13c-53a5-9695-3be93c77178b"
+       },
+       {
+        "reference": "urn:uuid:3cdbbeaa-8c6d-5b68-a71e-a0f7a7dd7b1b"
+       },
+       {
+        "reference": "urn:uuid:229415ef-295c-59a6-8f8c-41569ae43a83"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Duodenal repair (date: 1989; facility: Synthetic General Hospital)</li><li>Low-dose chest CT (date: 1975-04; result: normal) [inactive]</li><li>Colonoscopy</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d34713ed-a541-5e5a-8e79-f409b5a42619"
+       },
+       {
+        "reference": "urn:uuid:738095d6-56f8-57ce-9e82-3fcfd6f408c9"
+       },
+       {
+        "reference": "urn:uuid:38a89637-b70b-5560-91a2-f903d111f058"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC, Pleural (date: 2011; value: 500)</li><li>Monocytes (date: 1992; value: 4.9)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:dfd38c17-f94b-5dae-a13f-2b172d7fc8eb"
+       },
+       {
+        "reference": "urn:uuid:c475dcef-8c4d-5216-a84b-d5203c9c1d87"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood pressure at home</li><li>Morning pulse [inactive]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sister: type 1 diabetes [not yet reviewed by the person]</li><li>Grandfather: stroke</li><li>Mother: breast cancer</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Example, endocrinology</li><li>Dr. Synthetic, cardiology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "7c0d289e-86bf-5298-b89e-3ddca6b42950",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person48 Synthetic, born 2004-12-20. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person48"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "2004-12-20",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:df0b4e4d-2d14-5b03-8bd3-a7000fb4ded4",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "df0b4e4d-2d14-5b03-8bd3-a7000fb4ded4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lyvispah every day (start date: 1986)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2586590"
+      }
+     ],
+     "text": "taking lyvispah every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "effectivePeriod": {
+     "start": "1986"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2e529f02-fbe5-520c-a44a-fbb646c44553",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2e529f02-fbe5-520c-a44a-fbb646c44553",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>prednisolone 1 mg every morning (dose: 2 puffs; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "8638"
+      }
+     ],
+     "text": "prednisolone 1 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:95261082-262f-51ae-a199-89f6d9291bf5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "95261082-262f-51ae-a199-89f6d9291bf5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>nitroglycerin 0.3 mg every morning (dose: 5 mg; frequency: daily; start date: 1966-11)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "4917"
+      }
+     ],
+     "text": "nitroglycerin 0.3 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "effectivePeriod": {
+     "start": "1966-11"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1916ee99-5d76-568d-a2f2-864431ba8b20",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1916ee99-5d76-568d-a2f2-864431ba8b20",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>starting omeprazole after my next visit (dose: 1 tablet; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7646"
+      }
+     ],
+     "text": "starting omeprazole after my next visit"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5e4f1a13-45a1-5d67-9080-4e1849a1a92b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "5e4f1a13-45a1-5d67-9080-4e1849a1a92b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>starting lisinopril after my next visit (start date: 1969-06) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "29046"
+      }
+     ],
+     "text": "starting lisinopril after my next visit"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "effectivePeriod": {
+     "start": "1969-06",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cf19bb19-4814-5417-8543-76b8eb915272",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "cf19bb19-4814-5417-8543-76b8eb915272",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings allergy, no reaction since 2010 (reaction: swelling)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings allergy, no reaction since 2010"
+    },
+    "patient": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e830f949-ec3b-5146-9e11-3b694b0dd5bc",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "e830f949-ec3b-5146-9e11-3b694b0dd5bc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish intolerance (reaction: hives; severity: Severe) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish intolerance"
+    },
+    "patient": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ],
+      "severity": "severe"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:87230e89-b49c-591b-b052-d8286945d473",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "87230e89-b49c-591b-b052-d8286945d473",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>outgrew latex allergy (onset date: 2002-11-13; reaction: hives; severity: Moderate) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "outgrew latex allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "onsetDateTime": "2002-11-13",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3ccb2e06-516c-5f56-b3b0-227dceac3ff0",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "3ccb2e06-516c-5f56-b3b0-227dceac3ff0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible epilepsy (onset date: 1985-06-27)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "possible epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "onsetDateTime": "1985-06-27"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:de46cc28-3ac4-5760-b5c5-dbebf7dea93a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "de46cc28-3ac4-5760-b5c5-dbebf7dea93a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hip or thigh injury (onset date: 2007-03-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "7523003"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S79.929A"
+      }
+     ],
+     "text": "Hip or thigh injury"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "onsetDateTime": "2007-03-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:462570bd-3860-5921-91ba-f4203b432c46",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "462570bd-3860-5921-91ba-f4203b432c46",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>my twin has asthma (onset date: 1967-03-19) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "my twin has asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "onsetDateTime": "1967-03-19"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:81784040-ce35-598d-9534-2b788e26b73c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "81784040-ce35-598d-9534-2b788e26b73c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pleural effusion (resolved date: 2006-09-14) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "60046008"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "J90"
+      }
+     ],
+     "text": "Pleural effusion"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:90b4e6d4-1e7c-578d-82f7-0c5ecdd5efa2",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "90b4e6d4-1e7c-578d-82f7-0c5ecdd5efa2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had fluad vaccine [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "had fluad vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:416e29da-e13c-53a5-9695-3be93c77178b",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "416e29da-e13c-53a5-9695-3be93c77178b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had dryvax vaccine (date: 2020-02-04) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "75"
+      }
+     ],
+     "text": "had dryvax vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "occurrenceDateTime": "2020-02-04",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3cdbbeaa-8c6d-5b68-a71e-a0f7a7dd7b1b",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "3cdbbeaa-8c6d-5b68-a71e-a0f7a7dd7b1b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had td, adsorbed vaccine (date: 2006)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "had td, adsorbed vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "occurrenceDateTime": "2006",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:229415ef-295c-59a6-8f8c-41569ae43a83",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "229415ef-295c-59a6-8f8c-41569ae43a83",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had gardasil vaccine (date: 1969-06; lot: LOT8091)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "62"
+      }
+     ],
+     "text": "had gardasil vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "occurrenceDateTime": "1969-06",
+    "lotNumber": "LOT8091",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d34713ed-a541-5e5a-8e79-f409b5a42619",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "d34713ed-a541-5e5a-8e79-f409b5a42619",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Duodenal repair (date: 1989; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "275230005"
+      }
+     ],
+     "text": "Duodenal repair"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "performedDateTime": "1989",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:738095d6-56f8-57ce-9e82-3fcfd6f408c9",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "738095d6-56f8-57ce-9e82-3fcfd6f408c9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT (date: 1975-04; result: normal) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "performedDateTime": "1975-04",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:38a89637-b70b-5560-91a2-f903d111f058",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "38a89637-b70b-5560-91a2-f903d111f058",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dfd38c17-f94b-5dae-a13f-2b172d7fc8eb",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "dfd38c17-f94b-5dae-a13f-2b172d7fc8eb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC, Pleural (date: 2011; value: 500)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "WBC, Pleural"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "effectiveDateTime": "2011",
+    "performer": [
+     {
+      "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+     }
+    ],
+    "valueQuantity": {
+     "value": 500
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c475dcef-8c4d-5216-a84b-d5203c9c1d87",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c475dcef-8c4d-5216-a84b-d5203c9c1d87",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Monocytes (date: 1992; value: 4.9)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Monocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+    },
+    "effectiveDateTime": "1992",
+    "performer": [
+     {
+      "reference": "urn:uuid:7c0d289e-86bf-5298-b89e-3ddca6b42950"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.9
+    }
+   }
+  }
+ ]
+}

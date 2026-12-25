@@ -1,0 +1,1093 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:edf5e537-d36a-5f81-b3e9-deb184c9c6e8"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:be3ca533-8812-5628-9b74-612b0765f68a",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "be3ca533-8812-5628-9b74-612b0765f68a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:939b75d3-4fd3-5b33-8aae-0152d9f051ca"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fluticasone/salmeterol</li><li>Jaypirca (dose: 2 puffs; frequency: daily; reason: for blood pressure control; start date: 2014)</li><li>Cosopt (reason: for blood pressure control; start date: 1966-05)</li><li>lisinopril 10 mg every morning</li><li>Iyuzeh (dose: 5 mg; frequency: daily; reason: for stomach acid; start date: 1993-08)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4f10e285-58b9-5698-998c-a06d612beec8"
+       },
+       {
+        "reference": "urn:uuid:5092f156-cb8f-5c3f-9f3d-b10705f48db9"
+       },
+       {
+        "reference": "urn:uuid:6c1f734b-6fa1-5c29-a319-244e1f07761f"
+       },
+       {
+        "reference": "urn:uuid:6b5ea9b9-478a-555e-b9eb-347509f42628"
+       },
+       {
+        "reference": "urn:uuid:45e2acc4-ad71-59df-b8ce-28adbd3e79a0"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin allergy, no reaction since 2010 (reaction: hives; severity: Moderate)</li><li>aspirin allergy (mother) (reaction: rash) [not yet reviewed by the person]</li><li>dad - peanuts (onset date: 1961-10; severity: Severe)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:713e7f52-8c4e-50d0-ba8b-d20ec56ea09b"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gallstone colic (onset date: 1989-10-08) [not yet reviewed by the person]</li><li>Hyponatremia (onset date: 2003-10-17)</li><li>Macular rash</li><li>Medical Conditions: grandmother had psoriasis (onset date: 1960; resolved date: 2000) [resolved]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f084bb07-e0f9-59ad-bd9d-12ab2baff3b1"
+       },
+       {
+        "reference": "urn:uuid:ed543e5c-3043-57a7-bf30-0f1f100ecb38"
+       },
+       {
+        "reference": "urn:uuid:d0590762-730c-5548-a802-b6c03550e6b5"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TYPHOID-AKD (date: 2016-01)</li><li>TRIHIBIT (date: 2026)</li><li>Pfizer COVID-19 Bivalent, Original + BA.1 (Non-US Tradename COMIRNATY Bivalent)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7b9885dc-b811-5d14-a6f6-842e91ca83bd"
+       },
+       {
+        "reference": "urn:uuid:600f08a4-c81f-57bb-97bc-a30d6b10fc88"
+       },
+       {
+        "reference": "urn:uuid:4f0735f8-b22c-54db-aceb-d8899aa0b60e"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chloride, Body Fluid (date: 1993-08; reference range: see report; value: 103)</li><li>Folate (date: 1961-11; unit: ng/mL; value: 10.2) [not yet reviewed by the person]</li><li>WBC, Joint Fluid (reference range: see report; value: 2033.5) [inactive]</li><li>Platelet Count (reference range: see report; value: 182) [not yet reviewed by the person]</li><li>Cholesterol, HDL (reference range: see report; unit: mg/dL; value: 41) [inactive]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:591acc9a-7c4c-57d1-a876-efe352f60ff6"
+       },
+       {
+        "reference": "urn:uuid:a0ae4e67-68c9-5c5d-a6c1-b1cc46cccc23"
+       },
+       {
+        "reference": "urn:uuid:0bb19f46-78e7-5561-9a39-573008f5a436"
+       },
+       {
+        "reference": "urn:uuid:6b6f69f8-40bc-5049-9ffd-8797a15c8f2e"
+       },
+       {
+        "reference": "urn:uuid:456b28bb-dea7-5fc1-b374-bc70fa71918e"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1980)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4ffc2362-3bdb-5791-8b50-efc2e05e3780"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "8ed917f4-cda6-52a0-af49-731f5c9de329",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person6 Synthetic, born 2009-02-28. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person6 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "2009-02-28",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4f10e285-58b9-5698-998c-a06d612beec8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4f10e285-58b9-5698-998c-a06d612beec8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fluticasone/salmeterol</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "284635"
+      }
+     ],
+     "text": "fluticasone/salmeterol"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5092f156-cb8f-5c3f-9f3d-b10705f48db9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "5092f156-cb8f-5c3f-9f3d-b10705f48db9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Jaypirca (dose: 2 puffs; frequency: daily; reason: for blood pressure control; start date: 2014)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Jaypirca"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "effectivePeriod": {
+     "start": "2014"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6c1f734b-6fa1-5c29-a319-244e1f07761f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "6c1f734b-6fa1-5c29-a319-244e1f07761f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cosopt (reason: for blood pressure control; start date: 1966-05)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216253"
+      }
+     ],
+     "text": "Cosopt"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "effectivePeriod": {
+     "start": "1966-05"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6b5ea9b9-478a-555e-b9eb-347509f42628",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "6b5ea9b9-478a-555e-b9eb-347509f42628",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lisinopril 10 mg every morning</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "29046"
+      }
+     ],
+     "text": "lisinopril 10 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:45e2acc4-ad71-59df-b8ce-28adbd3e79a0",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "45e2acc4-ad71-59df-b8ce-28adbd3e79a0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Iyuzeh (dose: 5 mg; frequency: daily; reason: for stomach acid; start date: 1993-08)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Iyuzeh"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "effectivePeriod": {
+     "start": "1993-08"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:713e7f52-8c4e-50d0-ba8b-d20ec56ea09b",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "713e7f52-8c4e-50d0-ba8b-d20ec56ea09b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin allergy, no reaction since 2010 (reaction: hives; severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin allergy, no reaction since 2010"
+    },
+    "patient": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f084bb07-e0f9-59ad-bd9d-12ab2baff3b1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "f084bb07-e0f9-59ad-bd9d-12ab2baff3b1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gallstone colic (onset date: 1989-10-08) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "gallstone colic"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "onsetDateTime": "1989-10-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ed543e5c-3043-57a7-bf30-0f1f100ecb38",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ed543e5c-3043-57a7-bf30-0f1f100ecb38",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hyponatremia (onset date: 2003-10-17)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "89627008"
+      }
+     ],
+     "text": "Hyponatremia"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "onsetDateTime": "2003-10-17"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d0590762-730c-5548-a802-b6c03550e6b5",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "d0590762-730c-5548-a802-b6c03550e6b5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Macular rash</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "271756005"
+      }
+     ],
+     "text": "Macular rash"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7b9885dc-b811-5d14-a6f6-842e91ca83bd",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "7b9885dc-b811-5d14-a6f6-842e91ca83bd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TYPHOID-AKD (date: 2016-01)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "53"
+      }
+     ],
+     "text": "TYPHOID-AKD"
+    },
+    "patient": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "occurrenceDateTime": "2016-01",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:600f08a4-c81f-57bb-97bc-a30d6b10fc88",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "600f08a4-c81f-57bb-97bc-a30d6b10fc88",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TRIHIBIT (date: 2026)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "50"
+      }
+     ],
+     "text": "TRIHIBIT"
+    },
+    "patient": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "occurrenceDateTime": "2026",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4f0735f8-b22c-54db-aceb-d8899aa0b60e",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "4f0735f8-b22c-54db-aceb-d8899aa0b60e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pfizer COVID-19 Bivalent, Original + BA.1 (Non-US Tradename COMIRNATY Bivalent)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "520"
+      }
+     ],
+     "text": "Pfizer COVID-19 Bivalent, Original + BA.1 (Non-US Tradename COMIRNATY Bivalent)"
+    },
+    "patient": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:591acc9a-7c4c-57d1-a876-efe352f60ff6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "591acc9a-7c4c-57d1-a876-efe352f60ff6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chloride, Body Fluid (date: 1993-08; reference range: see report; value: 103)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Chloride, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "effectiveDateTime": "1993-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+     }
+    ],
+    "valueQuantity": {
+     "value": 103
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a0ae4e67-68c9-5c5d-a6c1-b1cc46cccc23",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a0ae4e67-68c9-5c5d-a6c1-b1cc46cccc23",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Folate (date: 1961-11; unit: ng/mL; value: 10.2) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2284-8"
+      }
+     ],
+     "text": "Folate"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "effectiveDateTime": "1961-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+     }
+    ],
+    "valueQuantity": {
+     "value": 10.2,
+     "unit": "ng/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ng/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0bb19f46-78e7-5561-9a39-573008f5a436",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0bb19f46-78e7-5561-9a39-573008f5a436",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC, Joint Fluid (reference range: see report; value: 2033.5) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26466-3"
+      }
+     ],
+     "text": "WBC, Joint Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2033.5
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6b6f69f8-40bc-5049-9ffd-8797a15c8f2e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "6b6f69f8-40bc-5049-9ffd-8797a15c8f2e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Platelet Count (reference range: see report; value: 182) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26515-7"
+      }
+     ],
+     "text": "Platelet Count"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+     }
+    ],
+    "valueQuantity": {
+     "value": 182
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:456b28bb-dea7-5fc1-b374-bc70fa71918e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "456b28bb-dea7-5fc1-b374-bc70fa71918e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cholesterol, HDL (reference range: see report; unit: mg/dL; value: 41) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2085-9"
+      }
+     ],
+     "text": "Cholesterol, HDL"
+    },
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+     }
+    ],
+    "valueQuantity": {
+     "value": 41,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f8ae80ba-f6a3-54a7-b73a-c937e2ec7e8b",
+   "resource": {
+    "resourceType": "Device",
+    "id": "f8ae80ba-f6a3-54a7-b73a-c937e2ec7e8b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4ffc2362-3bdb-5791-8b50-efc2e05e3780",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "4ffc2362-3bdb-5791-8b50-efc2e05e3780",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1980)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:8ed917f4-cda6-52a0-af49-731f5c9de329"
+    },
+    "timingDateTime": "1980",
+    "device": {
+     "reference": "urn:uuid:f8ae80ba-f6a3-54a7-b73a-c937e2ec7e8b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:939b75d3-4fd3-5b33-8aae-0152d9f051ca",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "939b75d3-4fd3-5b33-8aae-0152d9f051ca",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:74a08a46-e63c-5a31-99a2-d7593248ec8d"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:5a18ba4d-2fc6-5841-a438-91d3f542256b",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "5a18ba4d-2fc6-5841-a438-91d3f542256b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:5d2c120a-98c0-5da6-a8e0-567f10e56c5f"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:5d2c120a-98c0-5da6-a8e0-567f10e56c5f"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:6a4d897a-9ba4-5fe6-92c6-1c753e80d5af"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Laser skin resurfacing</li><li>total abdominal hysterectomy</li><li>Gastrostomy (date: 1987-11-19) [inactive, not yet reviewed by the person]</li><li>Pap smear (date: 2019-06; result: normal) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a0426d7b-9411-5405-8f5e-b9c97dbd284f"
+       },
+       {
+        "reference": "urn:uuid:94f43636-886f-5a43-8fa2-79b10a79660b"
+       },
+       {
+        "reference": "urn:uuid:2878bd46-ea61-57ba-853d-929374a0bc3f"
+       },
+       {
+        "reference": "urn:uuid:ce80ff02-7c98-51c9-b942-5010865c2ea3"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5d2c120a-98c0-5da6-a8e0-567f10e56c5f",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "5d2c120a-98c0-5da6-a8e0-567f10e56c5f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person22 Synthetic, born 1962-07-03. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:5d2c120a-98c0-5da6-a8e0-567f10e56c5f"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person22"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1962-07-03",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a0426d7b-9411-5405-8f5e-b9c97dbd284f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a0426d7b-9411-5405-8f5e-b9c97dbd284f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Laser skin resurfacing</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "103725003"
+      }
+     ],
+     "text": "Laser skin resurfacing"
+    },
+    "subject": {
+     "reference": "urn:uuid:5d2c120a-98c0-5da6-a8e0-567f10e56c5f"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:94f43636-886f-5a43-8fa2-79b10a79660b",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "94f43636-886f-5a43-8fa2-79b10a79660b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>total abdominal hysterectomy</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "116143008"
+      }
+     ],
+     "text": "total abdominal hysterectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:5d2c120a-98c0-5da6-a8e0-567f10e56c5f"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2878bd46-ea61-57ba-853d-929374a0bc3f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "2878bd46-ea61-57ba-853d-929374a0bc3f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gastrostomy (date: 1987-11-19) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "54956002"
+      }
+     ],
+     "text": "Gastrostomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:5d2c120a-98c0-5da6-a8e0-567f10e56c5f"
+    },
+    "performedDateTime": "1987-11-19"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ce80ff02-7c98-51c9-b942-5010865c2ea3",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "ce80ff02-7c98-51c9-b942-5010865c2ea3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 2019-06; result: normal) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:5d2c120a-98c0-5da6-a8e0-567f10e56c5f"
+    },
+    "performedDateTime": "2019-06",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6a4d897a-9ba4-5fe6-92c6-1c753e80d5af",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "6a4d897a-9ba4-5fe6-92c6-1c753e80d5af",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

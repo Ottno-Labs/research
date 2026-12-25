@@ -1,0 +1,278 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:3d04d0ca-5354-5711-920e-f82a6c6d97f3"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:dc118b89-b917-556a-a07a-d944d7a1c5c8",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "dc118b89-b917-556a-a07a-d944d7a1c5c8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:eb310c55-4bd8-5141-8e47-3fc4eadd473a"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:eb310c55-4bd8-5141-8e47-3fc4eadd473a"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>codeine (rash) (onset date: 1963-06-19; reaction: rash; severity: Severe)</li><li>peanuts (reaction: trouble breathing; severity: Mild)</li><li>maybe bee stings (reaction: hives) [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0f14c90a-39ea-54b8-b2af-7d41a875859e"
+       },
+       {
+        "reference": "urn:uuid:b770561b-4062-5455-a6b9-7d0ba86fd64a"
+       },
+       {
+        "reference": "urn:uuid:08460bfd-e05e-5d8d-9bf4-b42805266470"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eb310c55-4bd8-5141-8e47-3fc4eadd473a",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "eb310c55-4bd8-5141-8e47-3fc4eadd473a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person82 Synthetic, born 2010-01-12</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person82 Synthetic"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "2010-01-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0f14c90a-39ea-54b8-b2af-7d41a875859e",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "0f14c90a-39ea-54b8-b2af-7d41a875859e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>codeine (rash) (onset date: 1963-06-19; reaction: rash; severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "codeine (rash)"
+    },
+    "patient": {
+     "reference": "urn:uuid:eb310c55-4bd8-5141-8e47-3fc4eadd473a"
+    },
+    "onsetDateTime": "1963-06-19",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ],
+      "severity": "severe"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b770561b-4062-5455-a6b9-7d0ba86fd64a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "b770561b-4062-5455-a6b9-7d0ba86fd64a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts (reaction: trouble breathing; severity: Mild)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts"
+    },
+    "patient": {
+     "reference": "urn:uuid:eb310c55-4bd8-5141-8e47-3fc4eadd473a"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ],
+      "severity": "mild"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:08460bfd-e05e-5d8d-9bf4-b42805266470",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "08460bfd-e05e-5d8d-9bf4-b42805266470",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>maybe bee stings (reaction: hives) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "maybe bee stings"
+    },
+    "patient": {
+     "reference": "urn:uuid:eb310c55-4bd8-5141-8e47-3fc4eadd473a"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

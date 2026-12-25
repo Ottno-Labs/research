@@ -1,0 +1,818 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:986b4d01-1f13-56be-8811-e3f30f905815"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:f2c64647-bb55-5be4-bcb2-3f648dac0d3c",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "f2c64647-bb55-5be4-bcb2-3f648dac0d3c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>atorvastatin made me very sick</li><li>taking coreg every day (dose: 5 mg; frequency: daily)</li><li>amoxicillin very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very long note</li><li>gabapentin - never started it (reason: for thyroid replacement; route: oral; start date: 2019-10)</li><li>spiromolactone (reason: for nerve pain relief)</li><li>Current Prescription Medications: refused levothyroxine (dose: 5 mg; end date: 2007; frequency: twice a day) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8dc1b8e5-9bae-50d7-be52-4366694fd53b"
+       },
+       {
+        "reference": "urn:uuid:4ba73413-8716-58d7-8592-fcfce8c7e53b"
+       },
+       {
+        "reference": "urn:uuid:366aee74-694e-5bd7-9126-cdf69c07ba87"
+       },
+       {
+        "reference": "urn:uuid:666ba40a-76c1-504b-aa5f-db4a363e816f"
+       },
+       {
+        "reference": "urn:uuid:5fc43819-9edf-5338-92e5-6e2cc870458e"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>allergic to sulfa drugs (onset date: 2006-08-21; reaction: hives; severity: Severe) [resolved]</li><li>husband can't have bee stings (reaction: rash)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d8c786c3-38b8-5bdb-ad0d-effaa7491069"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cleared of migraine after testing (resolved date: 1996) [resolved]</li><li>Nosebleed</li><li>CVA (onset date: 2005-05-02)</li><li>Radius/ulna fracture (onset date: 2008-03-19)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:67ee200a-2ff2-5604-859a-9b93d2f3ae2e"
+       },
+       {
+        "reference": "urn:uuid:02c3f34e-54f8-5f08-aca0-de102fbc9b9b"
+       },
+       {
+        "reference": "urn:uuid:38efd6c0-01cd-5d37-96c2-b9381c56d6cc"
+       },
+       {
+        "reference": "urn:uuid:8046acf4-6911-501c-bb35-d01a5879f16f"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>VIVOTIF BERNA (date: 1978-09-20; lot: LOT5860) [inactive]</li><li>Flulaval quadrivalent, preservative free (lot: LOT7054)</li><li>had tenivac vaccine (date: 1999-08-11; lot: LOT8623)</li><li>BEYFORTUS (date: 2025-11-10; lot: LOT7375) [not yet reviewed by the person]</li><li>I think I got hepatitis B vaccine (date: 2023) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a3b78960-743f-55da-b85d-e66f9eecc602"
+       },
+       {
+        "reference": "urn:uuid:2fb015fe-f291-5353-8ffa-ee2dcf0d223c"
+       },
+       {
+        "reference": "urn:uuid:73d5dc4b-6f54-53ae-9caa-fe5546f45b5a"
+       },
+       {
+        "reference": "urn:uuid:13566a8f-69b9-5b32-8854-6e79857354c4"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: O+</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Grandfather: stroke</li><li>Sister: type 1 diabetes</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "53300469-09ea-5fba-9263-51f5b5502d75",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person20 Synthetic, born 1958-06-12. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person20"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1958-06-12",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8dc1b8e5-9bae-50d7-be52-4366694fd53b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8dc1b8e5-9bae-50d7-be52-4366694fd53b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>atorvastatin made me very sick</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "83367"
+      }
+     ],
+     "text": "atorvastatin made me very sick"
+    },
+    "subject": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4ba73413-8716-58d7-8592-fcfce8c7e53b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4ba73413-8716-58d7-8592-fcfce8c7e53b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking coreg every day (dose: 5 mg; frequency: daily)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216221"
+      }
+     ],
+     "text": "taking coreg every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:366aee74-694e-5bd7-9126-cdf69c07ba87",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "366aee74-694e-5bd7-9126-cdf69c07ba87",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amoxicillin very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very long note</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "amoxicillin very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very long note"
+    },
+    "subject": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:666ba40a-76c1-504b-aa5f-db4a363e816f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "666ba40a-76c1-504b-aa5f-db4a363e816f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gabapentin - never started it (reason: for thyroid replacement; route: oral; start date: 2019-10)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "gabapentin - never started it"
+    },
+    "subject": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "effectivePeriod": {
+     "start": "2019-10"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5fc43819-9edf-5338-92e5-6e2cc870458e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "5fc43819-9edf-5338-92e5-6e2cc870458e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>spiromolactone (reason: for nerve pain relief)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "9997"
+      }
+     ],
+     "text": "spiromolactone"
+    },
+    "subject": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d8c786c3-38b8-5bdb-ad0d-effaa7491069",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "d8c786c3-38b8-5bdb-ad0d-effaa7491069",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>allergic to sulfa drugs (onset date: 2006-08-21; reaction: hives; severity: Severe) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "allergic to sulfa drugs"
+    },
+    "patient": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "onsetDateTime": "2006-08-21",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ],
+      "severity": "severe"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:67ee200a-2ff2-5604-859a-9b93d2f3ae2e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "67ee200a-2ff2-5604-859a-9b93d2f3ae2e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cleared of migraine after testing (resolved date: 1996) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "cleared of migraine after testing"
+    },
+    "subject": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "abatementDateTime": "1996"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:02c3f34e-54f8-5f08-aca0-de102fbc9b9b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "02c3f34e-54f8-5f08-aca0-de102fbc9b9b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nosebleed</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Nosebleed"
+    },
+    "subject": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:38efd6c0-01cd-5d37-96c2-b9381c56d6cc",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "38efd6c0-01cd-5d37-96c2-b9381c56d6cc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CVA (onset date: 2005-05-02)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CVA"
+    },
+    "subject": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "onsetDateTime": "2005-05-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8046acf4-6911-501c-bb35-d01a5879f16f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "8046acf4-6911-501c-bb35-d01a5879f16f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Radius/ulna fracture (onset date: 2008-03-19)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "54556006"
+      }
+     ],
+     "text": "Radius/ulna fracture"
+    },
+    "subject": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "onsetDateTime": "2008-03-19"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a3b78960-743f-55da-b85d-e66f9eecc602",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "a3b78960-743f-55da-b85d-e66f9eecc602",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>VIVOTIF BERNA (date: 1978-09-20; lot: LOT5860) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "25"
+      }
+     ],
+     "text": "VIVOTIF BERNA"
+    },
+    "patient": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "occurrenceDateTime": "1978-09-20",
+    "lotNumber": "LOT5860",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2fb015fe-f291-5353-8ffa-ee2dcf0d223c",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "2fb015fe-f291-5353-8ffa-ee2dcf0d223c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Flulaval quadrivalent, preservative free (lot: LOT7054)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "150"
+      }
+     ],
+     "text": "Flulaval quadrivalent, preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT7054",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:73d5dc4b-6f54-53ae-9caa-fe5546f45b5a",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "73d5dc4b-6f54-53ae-9caa-fe5546f45b5a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had tenivac vaccine (date: 1999-08-11; lot: LOT8623)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "113"
+      }
+     ],
+     "text": "had tenivac vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "occurrenceDateTime": "1999-08-11",
+    "lotNumber": "LOT8623",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:13566a8f-69b9-5b32-8854-6e79857354c4",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "13566a8f-69b9-5b32-8854-6e79857354c4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>BEYFORTUS (date: 2025-11-10; lot: LOT7375) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "BEYFORTUS"
+    },
+    "patient": {
+     "reference": "urn:uuid:53300469-09ea-5fba-9263-51f5b5502d75"
+    },
+    "occurrenceDateTime": "2025-11-10",
+    "lotNumber": "LOT7375",
+    "primarySource": false
+   }
+  }
+ ]
+}

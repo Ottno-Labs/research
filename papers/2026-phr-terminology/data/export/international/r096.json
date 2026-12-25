@@ -1,0 +1,548 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:2eb811e0-e1df-5df8-973c-7d4a6c2f0ae0"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:aed4d751-ad0a-569a-a434-148fed879319",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "aed4d751-ad0a-569a-a434-148fed879319",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fluoxetine (dose: 10 mg; frequency: daily; reason: for blood pressure control)</li><li>metoprolol at bedtime (reason: for blood sugar; start date: 1975)</li><li>broke out in a rash from albuterol (dose: 10 mg; frequency: twice a day)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1eb65b43-0bb7-5233-87d2-9571ba9d50f8"
+       },
+       {
+        "reference": "urn:uuid:c8a02b95-920a-540a-9031-611b6202802b"
+       },
+       {
+        "reference": "urn:uuid:08a324b3-229b-5b10-b44c-e436faab808d"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>might be allergic to shellfish (onset date: 1981-11-04; reaction: rash) [not yet reviewed by the person]</li><li>aspirin: no (reaction: rash) [inactive]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:51b814eb-4c5e-5fe9-893b-a155b2fbf704"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cesarean section (date: 1991)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:305126c8-d446-5b1a-b396-4cd3c96ea10c"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sedimentation Rate (date: 1960-08-26; unit: mm/hr; value: 74)</li><li>Bilirubin, Total, Ascites (date: 1999-10; unit: mg/dL; value: 16.1) [inactive]</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:759e5d24-b36a-54d4-a3f7-01857c08d193"
+       },
+       {
+        "reference": "urn:uuid:038ff77d-f197-5fe0-9f56-9912b324d8db"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer</li><li>Grandfather: stroke</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "7a67df28-2a3c-5cd0-85b6-a6edaecc622b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person96 Synthetic, born 1973-05-27. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person96"
+      ]
+     }
+    ],
+    "birthDate": "1973-05-27",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1eb65b43-0bb7-5233-87d2-9571ba9d50f8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1eb65b43-0bb7-5233-87d2-9571ba9d50f8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fluoxetine (dose: 10 mg; frequency: daily; reason: for blood pressure control)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "4493"
+      }
+     ],
+     "text": "fluoxetine"
+    },
+    "subject": {
+     "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c8a02b95-920a-540a-9031-611b6202802b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c8a02b95-920a-540a-9031-611b6202802b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>metoprolol at bedtime (reason: for blood sugar; start date: 1975)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6918"
+      }
+     ],
+     "text": "metoprolol at bedtime"
+    },
+    "subject": {
+     "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+    },
+    "effectivePeriod": {
+     "start": "1975"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:08a324b3-229b-5b10-b44c-e436faab808d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "08a324b3-229b-5b10-b44c-e436faab808d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>broke out in a rash from albuterol (dose: 10 mg; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "435"
+      }
+     ],
+     "text": "broke out in a rash from albuterol"
+    },
+    "subject": {
+     "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:51b814eb-4c5e-5fe9-893b-a155b2fbf704",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "51b814eb-4c5e-5fe9-893b-a155b2fbf704",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>might be allergic to shellfish (onset date: 1981-11-04; reaction: rash) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "might be allergic to shellfish"
+    },
+    "patient": {
+     "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+    },
+    "onsetDateTime": "1981-11-04",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:305126c8-d446-5b1a-b396-4cd3c96ea10c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "305126c8-d446-5b1a-b396-4cd3c96ea10c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cesarean section (date: 1991)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "11466000"
+      }
+     ],
+     "text": "Cesarean section"
+    },
+    "subject": {
+     "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+    },
+    "performedDateTime": "1991"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:759e5d24-b36a-54d4-a3f7-01857c08d193",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "759e5d24-b36a-54d4-a3f7-01857c08d193",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sedimentation Rate (date: 1960-08-26; unit: mm/hr; value: 74)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "30341-2"
+      }
+     ],
+     "text": "Sedimentation Rate"
+    },
+    "subject": {
+     "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+    },
+    "effectiveDateTime": "1960-08-26",
+    "performer": [
+     {
+      "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+     }
+    ],
+    "valueQuantity": {
+     "value": 74,
+     "unit": "mm/hr",
+     "system": "http://unitsofmeasure.org",
+     "code": "mm/h"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:038ff77d-f197-5fe0-9f56-9912b324d8db",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "038ff77d-f197-5fe0-9f56-9912b324d8db",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Total, Ascites (date: 1999-10; unit: mg/dL; value: 16.1) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bilirubin, Total, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+    },
+    "effectiveDateTime": "1999-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:7a67df28-2a3c-5cd0-85b6-a6edaecc622b"
+     }
+    ],
+    "valueQuantity": {
+     "value": 16.1,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  }
+ ]
+}

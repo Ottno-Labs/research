@@ -1,0 +1,100 @@
+{
+ "included": 975,
+ "themes": {
+  "A": 514,
+  "B": 340,
+  "C": 170,
+  "D": 223,
+  "E": 105
+ },
+ "tasks": {
+  "text_to_code": 373,
+  "other": 244,
+  "fhir_conformance_or_interoperability": 118,
+  "code_to_code_mapping": 95,
+  "structured_or_fhir_generation": 74,
+  "assertion_detection": 37,
+  "phr_or_pghd_data_quality": 27,
+  "patient_reported_list_accuracy": 7
+ },
+ "input_author": {
+  "unclear": 305,
+  "clinician_text": 296,
+  "structured_ehr_data": 115,
+  "mixed": 91,
+  "local_lab_or_system_codes": 54,
+  "literature_text": 43,
+  "patient_or_consumer_text": 41,
+  "synthetic": 30
+ },
+ "uses_llm": 343,
+ "quantitative": 573,
+ "terminologies": {
+  "FHIR": 237,
+  "SNOMED CT": 194,
+  "other": 194,
+  "UMLS": 128,
+  "ICD-10": 115,
+  "ICD-10-CM": 60,
+  "LOINC": 56,
+  "OMOP": 49,
+  "RxNorm": 41,
+  "ICD-9": 35,
+  "HPO": 22,
+  "ATC": 17,
+  "MedDRA": 16,
+  "ICD-11": 7,
+  "CVX": 2,
+  "UCUM": 2
+ },
+ "reports": {
+  "reports_abstention_or_confidence_threshold": 20,
+  "reports_run_to_run_reproducibility": 12,
+  "reports_fabricated_or_invalid_codes": 21,
+  "validates_exported_fhir_or_document": 62
+ },
+ "text_to_code_quantitative": 267,
+ "text_to_code_quantitative_patient_text": 12,
+ "headline_metric_by_method": {
+  "Language model, unconstrained": {
+   "studies": 38,
+   "median": 70.0,
+   "iqr": [
+    44.6,
+    88.2
+   ]
+  },
+  "Language model with retrieval or candidates": {
+   "studies": 48,
+   "median": 77.0,
+   "iqr": [
+    61.7,
+    86.3
+   ]
+  },
+  "Neural, before large language models": {
+   "studies": 47,
+   "median": 85.3,
+   "iqr": [
+    74.8,
+    92.5
+   ]
+  },
+  "Rules or dictionaries": {
+   "studies": 34,
+   "median": 87.7,
+   "iqr": [
+    74.8,
+    94.0
+   ]
+  }
+ },
+ "extraction_audit": {
+  "sample": 30,
+  "uses_llm_agrees": 30,
+  "patient_text_flag_agrees": 30,
+  "quantitative_flag_checkable": 8,
+  "quantitative_flag_agrees": 8,
+  "note": "Abstracts were read in part (opening and closing sentences), so the quantitative flag could be checked for 8 records only."
+ }
+}

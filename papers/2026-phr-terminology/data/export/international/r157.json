@@ -1,0 +1,767 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:e67f6c1e-03ba-55ef-ab27-e9702db1b395"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:21045bf0-b74d-5e31-a18f-036b5c4af53e",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "21045bf0-b74d-5e31-a18f-036b5c4af53e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hydroxyzine (route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b6eb6330-208a-56f5-a7c5-bfbb861461cf"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish allergy was a misdiagnosis (onset date: 2015; reaction: rash)</li><li>tested negative for shellfish allergy (onset date: 2001-03-06; severity: pretty bad)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:360e2616-53a2-5a99-935f-467279eca79b"
+       },
+       {
+        "reference": "urn:uuid:2b03a958-2bc6-5f13-bdbc-e5a783ba1041"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PID</li><li>absence of type 2 diabetes (resolved date: 2015-03) [resolved]</li><li>atrial fibrillation on my mom's side (onset date: 1992)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e0f91ce9-7b6b-5530-b510-63010ddc059e"
+       },
+       {
+        "reference": "urn:uuid:d0cd72d4-ea85-5103-83eb-afe67bedd239"
+       },
+       {
+        "reference": "urn:uuid:12cdf894-a6f5-521b-a2e1-20d3572f7e1a"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flublok trivalent, preservative free vaccine</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d6b78822-2fd0-50e3-a13b-74ef8ae03dae"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Platelet Count (date: 1997-11; value: 182)</li><li>Granular Casts, Urine (value: 0-2)</li><li>Alkaline Phosphatase (date: 2020; unit: IU/L; value: 103) [not yet reviewed by the person]</li><li>Phenobarbital (date: 1992; unit: ug/mL; value: 19.5)</li><li>Benzodiazepine Screen, Urine (date: 2013-07; value: NEG)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4fd3b419-82a4-5806-9b1a-e05fbada57ee"
+       },
+       {
+        "reference": "urn:uuid:0ae384a8-24ce-5685-99cc-440aa93aee22"
+       },
+       {
+        "reference": "urn:uuid:c3bc36db-a772-5c9b-a006-deb707ab5219"
+       },
+       {
+        "reference": "urn:uuid:221bc0b9-6c05-5e1e-86f4-849397c0cbdf"
+       },
+       {
+        "reference": "urn:uuid:57332111-7b7e-5bba-bcae-4f42a0957c18"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Weight [inactive]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Grandfather: stroke [not yet reviewed by the person]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "4e67c00b-8665-5b8a-b135-b528088adb11",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person157 Synthetic, born 1953-03-28. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person157"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1953-03-28",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b6eb6330-208a-56f5-a7c5-bfbb861461cf",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b6eb6330-208a-56f5-a7c5-bfbb861461cf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hydroxyzine (route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "5553"
+      }
+     ],
+     "text": "hydroxyzine"
+    },
+    "subject": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:360e2616-53a2-5a99-935f-467279eca79b",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "360e2616-53a2-5a99-935f-467279eca79b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish allergy was a misdiagnosis (onset date: 2015; reaction: rash)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish allergy was a misdiagnosis"
+    },
+    "patient": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "onsetDateTime": "2015",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2b03a958-2bc6-5f13-bdbc-e5a783ba1041",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "2b03a958-2bc6-5f13-bdbc-e5a783ba1041",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tested negative for shellfish allergy (onset date: 2001-03-06; severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "tested negative for shellfish allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "onsetDateTime": "2001-03-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e0f91ce9-7b6b-5530-b510-63010ddc059e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e0f91ce9-7b6b-5530-b510-63010ddc059e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PID</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "PID"
+    },
+    "subject": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d0cd72d4-ea85-5103-83eb-afe67bedd239",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "d0cd72d4-ea85-5103-83eb-afe67bedd239",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>absence of type 2 diabetes (resolved date: 2015-03) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "absence of type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "abatementDateTime": "2015-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:12cdf894-a6f5-521b-a2e1-20d3572f7e1a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "12cdf894-a6f5-521b-a2e1-20d3572f7e1a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>atrial fibrillation on my mom's side (onset date: 1992)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "atrial fibrillation on my mom's side"
+    },
+    "subject": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "onsetDateTime": "1992"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d6b78822-2fd0-50e3-a13b-74ef8ae03dae",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "d6b78822-2fd0-50e3-a13b-74ef8ae03dae",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flublok trivalent, preservative free vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "155"
+      }
+     ],
+     "text": "had flublok trivalent, preservative free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4fd3b419-82a4-5806-9b1a-e05fbada57ee",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4fd3b419-82a4-5806-9b1a-e05fbada57ee",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Platelet Count (date: 1997-11; value: 182)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26515-7"
+      }
+     ],
+     "text": "Platelet Count"
+    },
+    "subject": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "effectiveDateTime": "1997-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+     }
+    ],
+    "valueQuantity": {
+     "value": 182
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0ae384a8-24ce-5685-99cc-440aa93aee22",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0ae384a8-24ce-5685-99cc-440aa93aee22",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Granular Casts, Urine (value: 0-2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Granular Casts, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+     }
+    ],
+    "valueString": "0-2"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c3bc36db-a772-5c9b-a006-deb707ab5219",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c3bc36db-a772-5c9b-a006-deb707ab5219",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Alkaline Phosphatase (date: 2020; unit: IU/L; value: 103) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "6768-6"
+      }
+     ],
+     "text": "Alkaline Phosphatase"
+    },
+    "subject": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "effectiveDateTime": "2020",
+    "performer": [
+     {
+      "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+     }
+    ],
+    "valueQuantity": {
+     "value": 103,
+     "unit": "IU/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "[IU]/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:221bc0b9-6c05-5e1e-86f4-849397c0cbdf",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "221bc0b9-6c05-5e1e-86f4-849397c0cbdf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Phenobarbital (date: 1992; unit: ug/mL; value: 19.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3948-7"
+      }
+     ],
+     "text": "Phenobarbital"
+    },
+    "subject": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "effectiveDateTime": "1992",
+    "performer": [
+     {
+      "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+     }
+    ],
+    "valueQuantity": {
+     "value": 19.5,
+     "unit": "ug/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ug/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:57332111-7b7e-5bba-bcae-4f42a0957c18",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "57332111-7b7e-5bba-bcae-4f42a0957c18",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Benzodiazepine Screen, Urine (date: 2013-07; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "70141-7"
+      }
+     ],
+     "text": "Benzodiazepine Screen, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+    },
+    "effectiveDateTime": "2013-07",
+    "performer": [
+     {
+      "reference": "urn:uuid:4e67c00b-8665-5b8a-b135-b528088adb11"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  }
+ ]
+}

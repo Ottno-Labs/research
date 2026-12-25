@@ -1,0 +1,894 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:bc091c94-13b1-59be-9a4a-4cde78473e9e"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:3217214d-07ab-5250-aa64-b52e7fb58d4d",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "3217214d-07ab-5250-aa64-b52e7fb58d4d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>nitoglycerin</li><li>broke out in a rash from sertraline (dose: 10 mg; frequency: twice a day; start date: 1978-06)</li><li>Over-the-Counter Medications: don't want levothyroxine (dose: 2 puffs; frequency: daily) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:890606ba-26c5-582e-a129-9e93c6110367"
+       },
+       {
+        "reference": "urn:uuid:915a005e-eccc-5995-b6f4-b2d1d0c1b569"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts allergy (reaction: swelling; severity: Moderate) [inactive]</li><li>aspirin - hives (reaction: hives; severity: pretty bad)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4cc7fe0c-a8f5-5010-921b-48f774951beb"
+       },
+       {
+        "reference": "urn:uuid:9e543c8e-8f26-5b00-b5cb-159dd670cb40"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>both parents have migraine (onset date: 1987-01-21)</li><li>Liver cirrhosis [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0e8e95be-1fe6-51de-a568-d72cc978aeaa"
+       },
+       {
+        "reference": "urn:uuid:991e2192-abbb-5b1a-9dd7-be5a3ad9564d"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had vimkunya vaccine [inactive]</li><li>had flumist trivalent (self/caregiver administered) vaccine (date: 1989; lot: LOT3923)</li><li>told not to get Tdap because of a reaction (date: 2026-04-13) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8d5cbcbc-2093-59ba-8189-16702fe12888"
+       },
+       {
+        "reference": "urn:uuid:9aa04d36-7765-5a92-909d-d82a4fa6e271"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fasciectomy</li><li>pre-op for cholecystectomy on Friday (date: 2021) [inactive]</li><li>Mammogram (date: 1984; result: normal)</li><li>Low-dose chest CT [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:54dde850-1cc9-59a8-8f3a-2c4bae483432"
+       },
+       {
+        "reference": "urn:uuid:cc1a2dd3-c137-5ecb-b6d2-f264e34fcb15"
+       },
+       {
+        "reference": "urn:uuid:fcb1e2d5-37fc-59de-b412-ae163fa26a38"
+       },
+       {
+        "reference": "urn:uuid:3ea26aa3-eddc-5e6d-b843-326831fb3c2e"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Creatine Kinase, MB Isoenzyme (date: 2012; value: 6) [inactive]</li><li>pH, Body Fluid (value: 7.48)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3260b373-aa01-5d9f-b5c1-eaf7f1224b19"
+       },
+       {
+        "reference": "urn:uuid:c2755484-5645-566d-88d9-fe1deb7c8f70"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses (implanted date: 2016-04)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d2948330-4ba9-5b65-8b99-856d942a761d"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Living will</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Weight</li><li>Morning pulse [inactive]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Father: heart attack at 52</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "fd0924ac-e693-51b2-8b75-95f4fc3cf3d8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person34 Synthetic, born 1963-03-23. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person34"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1963-03-23",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:890606ba-26c5-582e-a129-9e93c6110367",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "890606ba-26c5-582e-a129-9e93c6110367",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>nitoglycerin</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "4917"
+      }
+     ],
+     "text": "nitoglycerin"
+    },
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:915a005e-eccc-5995-b6f4-b2d1d0c1b569",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "915a005e-eccc-5995-b6f4-b2d1d0c1b569",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>broke out in a rash from sertraline (dose: 10 mg; frequency: twice a day; start date: 1978-06)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "36437"
+      }
+     ],
+     "text": "broke out in a rash from sertraline"
+    },
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "effectivePeriod": {
+     "start": "1978-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4cc7fe0c-a8f5-5010-921b-48f774951beb",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "4cc7fe0c-a8f5-5010-921b-48f774951beb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts allergy (reaction: swelling; severity: Moderate) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9e543c8e-8f26-5b00-b5cb-159dd670cb40",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "9e543c8e-8f26-5b00-b5cb-159dd670cb40",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>aspirin - hives (reaction: hives; severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "aspirin - hives"
+    },
+    "patient": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0e8e95be-1fe6-51de-a568-d72cc978aeaa",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "0e8e95be-1fe6-51de-a568-d72cc978aeaa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>both parents have migraine (onset date: 1987-01-21)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "both parents have migraine"
+    },
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "onsetDateTime": "1987-01-21"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:991e2192-abbb-5b1a-9dd7-be5a3ad9564d",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "991e2192-abbb-5b1a-9dd7-be5a3ad9564d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Liver cirrhosis [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "19943007"
+      }
+     ],
+     "text": "Liver cirrhosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8d5cbcbc-2093-59ba-8189-16702fe12888",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "8d5cbcbc-2093-59ba-8189-16702fe12888",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had vimkunya vaccine [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "329"
+      }
+     ],
+     "text": "had vimkunya vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9aa04d36-7765-5a92-909d-d82a4fa6e271",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "9aa04d36-7765-5a92-909d-d82a4fa6e271",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flumist trivalent (self/caregiver administered) vaccine (date: 1989; lot: LOT3923)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "333"
+      }
+     ],
+     "text": "had flumist trivalent (self/caregiver administered) vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "occurrenceDateTime": "1989",
+    "lotNumber": "LOT3923",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:54dde850-1cc9-59a8-8f3a-2c4bae483432",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "54dde850-1cc9-59a8-8f3a-2c4bae483432",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fasciectomy</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "74422001"
+      }
+     ],
+     "text": "Fasciectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cc1a2dd3-c137-5ecb-b6d2-f264e34fcb15",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "cc1a2dd3-c137-5ecb-b6d2-f264e34fcb15",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pre-op for cholecystectomy on Friday (date: 2021) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "pre-op for cholecystectomy on Friday"
+    },
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "performedDateTime": "2021"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fcb1e2d5-37fc-59de-b412-ae163fa26a38",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "fcb1e2d5-37fc-59de-b412-ae163fa26a38",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram (date: 1984; result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "performedDateTime": "1984",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3ea26aa3-eddc-5e6d-b843-326831fb3c2e",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "3ea26aa3-eddc-5e6d-b843-326831fb3c2e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3260b373-aa01-5d9f-b5c1-eaf7f1224b19",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3260b373-aa01-5d9f-b5c1-eaf7f1224b19",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Creatine Kinase, MB Isoenzyme (date: 2012; value: 6) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Creatine Kinase, MB Isoenzyme"
+    },
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "effectiveDateTime": "2012",
+    "performer": [
+     {
+      "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+     }
+    ],
+    "valueQuantity": {
+     "value": 6
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c2755484-5645-566d-88d9-fe1deb7c8f70",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c2755484-5645-566d-88d9-fe1deb7c8f70",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pH, Body Fluid (value: 7.48)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2748-2"
+      }
+     ],
+     "text": "pH, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7.48
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:264acce1-651e-5a55-a4f7-509a650fb6fd",
+   "resource": {
+    "resourceType": "Device",
+    "id": "264acce1-651e-5a55-a4f7-509a650fb6fd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d2948330-4ba9-5b65-8b99-856d942a761d",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "d2948330-4ba9-5b65-8b99-856d942a761d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses (implanted date: 2016-04)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:fd0924ac-e693-51b2-8b75-95f4fc3cf3d8"
+    },
+    "timingDateTime": "2016-04",
+    "device": {
+     "reference": "urn:uuid:264acce1-651e-5a55-a4f7-509a650fb6fd"
+    }
+   }
+  }
+ ]
+}

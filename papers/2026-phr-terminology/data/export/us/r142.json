@@ -1,0 +1,795 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:a939b9ed-0a3b-53db-b64d-80572a92d151"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:8b71ef56-e357-5b0b-aff4-ceebbfc6a771",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "8b71ef56-e357-5b0b-aff4-ceebbfc6a771",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:1d912760-538c-52c4-99d0-6fd7b2a50c5d"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings - not severe (onset date: 1962-01; reaction: swelling)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5c8e6b89-a5b9-57b1-b29d-d2c17895fa5f"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fetal abdominal wall defect (onset date: 1968-04-20)</li><li>anxious (resolved date: 2002) [resolved]</li><li>Throat pain (onset date: 2011-12)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:df48e4c0-5393-53a4-ad0e-dd777df5dae5"
+       },
+       {
+        "reference": "urn:uuid:ac897a6a-2583-5f5d-a798-f20be95a2707"
+       },
+       {
+        "reference": "urn:uuid:0b3a574e-53a7-5ea6-84e8-600ad578d42d"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>VIVOTIF BERNA (date: 1975-09-23)</li><li>Fluzone trivalent, with preservative (date: 2000-07-09) [inactive]</li><li>ACEL-IMUNE (lot: LOT6740)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a99c65eb-c7c9-53d3-90a5-fd6fe2a569aa"
+       },
+       {
+        "reference": "urn:uuid:45036bdf-4b64-5904-b24b-5393aa096f22"
+       },
+       {
+        "reference": "urn:uuid:facc26a5-57b4-5b82-a4e9-670c41740dbc"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nissen fundoplication (date: 1975-11)</li><li>Penile prosthesis (date: 1968)</li><li>Colonoscopy (date: 1984-06-10) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:34222e4a-c6f7-5deb-94a0-e4af7ce0597a"
+       },
+       {
+        "reference": "urn:uuid:e389bee1-91d2-5f09-a119-8894d07a6c75"
+       },
+       {
+        "reference": "urn:uuid:0620e331-c52c-5d1c-905a-838f23581306"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Triglycerides, Pleural (date: 1998-11; unit: mg/dL; value: 60)</li><li>Lymphs, CSF (date: 1970-05; reference range: see report; value: 68)</li><li>Hemoglobin (reference range: see report; value: 10)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:89de0694-f205-5c99-987d-6b8ed20685b7"
+       },
+       {
+        "reference": "urn:uuid:1fa002f0-4410-558b-aa43-55ee1072c895"
+       },
+       {
+        "reference": "urn:uuid:1db5830f-8b45-5cd0-9933-d6b7d403d1a6"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "7e116040-ad84-5ae5-828f-142bb22031d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person142 Synthetic, born 2009-03-15. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person142"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "2009-03-15",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5c8e6b89-a5b9-57b1-b29d-d2c17895fa5f",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "5c8e6b89-a5b9-57b1-b29d-d2c17895fa5f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings - not severe (onset date: 1962-01; reaction: swelling)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings - not severe"
+    },
+    "patient": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "onsetDateTime": "1962-01",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:df48e4c0-5393-53a4-ad0e-dd777df5dae5",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "df48e4c0-5393-53a4-ad0e-dd777df5dae5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fetal abdominal wall defect (onset date: 1968-04-20)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "O35.DXX0"
+      }
+     ],
+     "text": "Fetal abdominal wall defect"
+    },
+    "subject": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "onsetDateTime": "1968-04-20"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ac897a6a-2583-5f5d-a798-f20be95a2707",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ac897a6a-2583-5f5d-a798-f20be95a2707",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>anxious (resolved date: 2002) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "48694002"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "F41.9"
+      }
+     ],
+     "text": "anxious"
+    },
+    "subject": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "abatementDateTime": "2002"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0b3a574e-53a7-5ea6-84e8-600ad578d42d",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "0b3a574e-53a7-5ea6-84e8-600ad578d42d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Throat pain (onset date: 2011-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "162397003"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R07.0"
+      }
+     ],
+     "text": "Throat pain"
+    },
+    "subject": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "onsetDateTime": "2011-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a99c65eb-c7c9-53d3-90a5-fd6fe2a569aa",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "a99c65eb-c7c9-53d3-90a5-fd6fe2a569aa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>VIVOTIF BERNA (date: 1975-09-23)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "25"
+      }
+     ],
+     "text": "VIVOTIF BERNA"
+    },
+    "patient": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "occurrenceDateTime": "1975-09-23",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:45036bdf-4b64-5904-b24b-5393aa096f22",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "45036bdf-4b64-5904-b24b-5393aa096f22",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone trivalent, with preservative (date: 2000-07-09) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "141"
+      }
+     ],
+     "text": "Fluzone trivalent, with preservative"
+    },
+    "patient": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "occurrenceDateTime": "2000-07-09",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:facc26a5-57b4-5b82-a4e9-670c41740dbc",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "facc26a5-57b4-5b82-a4e9-670c41740dbc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ACEL-IMUNE (lot: LOT6740)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "20"
+      }
+     ],
+     "text": "ACEL-IMUNE"
+    },
+    "patient": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT6740",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:34222e4a-c6f7-5deb-94a0-e4af7ce0597a",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "34222e4a-c6f7-5deb-94a0-e4af7ce0597a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nissen fundoplication (date: 1975-11)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "359887003"
+      }
+     ],
+     "text": "Nissen fundoplication"
+    },
+    "subject": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "performedDateTime": "1975-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e389bee1-91d2-5f09-a119-8894d07a6c75",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "e389bee1-91d2-5f09-a119-8894d07a6c75",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Penile prosthesis (date: 1968)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "47411002"
+      }
+     ],
+     "text": "Penile prosthesis"
+    },
+    "subject": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "performedDateTime": "1968"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0620e331-c52c-5d1c-905a-838f23581306",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "0620e331-c52c-5d1c-905a-838f23581306",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1984-06-10) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "performedDateTime": "1984-06-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:89de0694-f205-5c99-987d-6b8ed20685b7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "89de0694-f205-5c99-987d-6b8ed20685b7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Triglycerides, Pleural (date: 1998-11; unit: mg/dL; value: 60)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Triglycerides, Pleural"
+    },
+    "subject": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "effectiveDateTime": "1998-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 60,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1fa002f0-4410-558b-aa43-55ee1072c895",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1fa002f0-4410-558b-aa43-55ee1072c895",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lymphs, CSF (date: 1970-05; reference range: see report; value: 68)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Lymphs, CSF"
+    },
+    "subject": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "effectiveDateTime": "1970-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 68
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1db5830f-8b45-5cd0-9933-d6b7d403d1a6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1db5830f-8b45-5cd0-9933-d6b7d403d1a6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hemoglobin (reference range: see report; value: 10)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Hemoglobin"
+    },
+    "subject": {
+     "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:7e116040-ad84-5ae5-828f-142bb22031d6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 10
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1d912760-538c-52c4-99d0-6fd7b2a50c5d",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "1d912760-538c-52c4-99d0-6fd7b2a50c5d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

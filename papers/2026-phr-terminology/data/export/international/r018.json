@@ -1,0 +1,377 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:4b80bea5-dafa-5a77-8250-f3e7c43c6699"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:897e1472-1f31-5c19-9ec0-99957f5ecf8f",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "897e1472-1f31-5c19-9ec0-99957f5ecf8f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:2d966eb3-f429-5e2f-b810-3c13f67f4571"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:2d966eb3-f429-5e2f-b810-3c13f67f4571"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TETANUS TOXOID (GENERIC) (date: 2011)</li><li>had trihibit vaccine (date: 1968-03-10; lot: LOT5379)</li><li>VAXCHORA (date: 2009-06) [inactive]</li><li>hep B shot (date: 2000-04-21)</li><li>Shingrix recommended [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:09db1df6-c0ae-58bd-a28f-b32aa4c31a06"
+       },
+       {
+        "reference": "urn:uuid:26baad8d-7f16-59f2-8f46-bfc63b7ad6fd"
+       },
+       {
+        "reference": "urn:uuid:9fa29564-1473-56af-9597-e96b3462a1e5"
+       },
+       {
+        "reference": "urn:uuid:69c3a541-5489-57b7-8e9c-d4e533d7c1a8"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Basophilic Stippling (date: 1982-08; value: OCCASIONAL)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:25b67be5-aef3-57f6-9873-0e186ae7cd1e"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2d966eb3-f429-5e2f-b810-3c13f67f4571",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "2d966eb3-f429-5e2f-b810-3c13f67f4571",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person18 Synthetic</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person18"
+      ]
+     }
+    ],
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:09db1df6-c0ae-58bd-a28f-b32aa4c31a06",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "09db1df6-c0ae-58bd-a28f-b32aa4c31a06",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TETANUS TOXOID (GENERIC) (date: 2011)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "35"
+      }
+     ],
+     "text": "TETANUS TOXOID (GENERIC)"
+    },
+    "patient": {
+     "reference": "urn:uuid:2d966eb3-f429-5e2f-b810-3c13f67f4571"
+    },
+    "occurrenceDateTime": "2011",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:26baad8d-7f16-59f2-8f46-bfc63b7ad6fd",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "26baad8d-7f16-59f2-8f46-bfc63b7ad6fd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had trihibit vaccine (date: 1968-03-10; lot: LOT5379)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "50"
+      }
+     ],
+     "text": "had trihibit vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:2d966eb3-f429-5e2f-b810-3c13f67f4571"
+    },
+    "occurrenceDateTime": "1968-03-10",
+    "lotNumber": "LOT5379",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9fa29564-1473-56af-9597-e96b3462a1e5",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "9fa29564-1473-56af-9597-e96b3462a1e5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>VAXCHORA (date: 2009-06) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "174"
+      }
+     ],
+     "text": "VAXCHORA"
+    },
+    "patient": {
+     "reference": "urn:uuid:2d966eb3-f429-5e2f-b810-3c13f67f4571"
+    },
+    "occurrenceDateTime": "2009-06",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:69c3a541-5489-57b7-8e9c-d4e533d7c1a8",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "69c3a541-5489-57b7-8e9c-d4e533d7c1a8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hep B shot (date: 2000-04-21)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "45"
+      }
+     ],
+     "text": "hep B shot"
+    },
+    "patient": {
+     "reference": "urn:uuid:2d966eb3-f429-5e2f-b810-3c13f67f4571"
+    },
+    "occurrenceDateTime": "2000-04-21",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:25b67be5-aef3-57f6-9873-0e186ae7cd1e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "25b67be5-aef3-57f6-9873-0e186ae7cd1e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Basophilic Stippling (date: 1982-08; value: OCCASIONAL)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "104798-4"
+      }
+     ],
+     "text": "Basophilic Stippling"
+    },
+    "subject": {
+     "reference": "urn:uuid:2d966eb3-f429-5e2f-b810-3c13f67f4571"
+    },
+    "effectiveDateTime": "1982-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:2d966eb3-f429-5e2f-b810-3c13f67f4571"
+     }
+    ],
+    "valueString": "OCCASIONAL"
+   }
+  }
+ ]
+}

@@ -1,0 +1,949 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:024167ce-ca2e-589e-b3e1-b6f97580bfcc"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:bcdf5fd3-236e-5c32-b21a-14708e5191ca",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "bcdf5fd3-236e-5c32-b21a-14708e5191ca",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:210ad125-86b4-5415-9072-110acda24d19"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>montelukast 10 mg every morning (dose: 2 puffs; frequency: daily; reason: for nerve pain relief; route: oral)</li><li>omeprazole - d/c'd</li><li>baby aspirin each morning [not yet reviewed by the person]</li><li>fish oil capsule [not yet reviewed by the person]</li><li>losartan (dose: 2 puffs; frequency: daily; route: oral)</li><li>celecoxib 100 mg twice a day (route: oral) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3a0d7684-9237-52b5-9856-fe19fa73d90e"
+       },
+       {
+        "reference": "urn:uuid:b5ebb7f5-241c-58f3-948a-2a1e336defe9"
+       },
+       {
+        "reference": "urn:uuid:9bead1a1-b5a2-553f-958c-9d9cdca08db1"
+       },
+       {
+        "reference": "urn:uuid:9099a60a-a85c-5bd4-bf1e-20b7eaa72df5"
+       },
+       {
+        "reference": "urn:uuid:720bc89c-ca6c-5e36-8df5-93e46ee7f778"
+       },
+       {
+        "reference": "urn:uuid:6bf15f0c-9446-5ecf-8ceb-fdc2ed399f96"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>doctor says it isn't asthma [not yet reviewed by the person]</li><li>Ear infection</li><li>can rule out glaucoma</li><li>malignant essential hypertension (onset date: 2022-07)</li><li>abcess</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:dd89beac-b467-5a9d-9435-687353c390f0"
+       },
+       {
+        "reference": "urn:uuid:3d999a6b-59ab-5e23-b308-7654d685a794"
+       },
+       {
+        "reference": "urn:uuid:b314f33e-1a9d-5152-b793-8b4027c3285c"
+       },
+       {
+        "reference": "urn:uuid:ea33a985-0e44-57fb-8712-e282d56a901b"
+       },
+       {
+        "reference": "urn:uuid:9e180300-6f2f-5552-8961-5c16aae702c1"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cardiopulmonary resuscitation (CPR) (facility: Synthetic General Hospital) [not yet reviewed by the person]</li><li>appendectomy</li><li>PSA blood test (date: 2012)</li><li>Pap smear</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f8dce1e1-a8f8-5e9a-8195-133cfe2286c0"
+       },
+       {
+        "reference": "urn:uuid:1badb6eb-ffb3-52e1-8255-ff08e80d08fd"
+       },
+       {
+        "reference": "urn:uuid:68f1851f-3ce4-511e-a672-84398b04eda0"
+       },
+       {
+        "reference": "urn:uuid:f5a251d9-5897-5e89-8d94-baaf5db7a125"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 2011-03)</li><li>Insulin pump (implanted date: 2002) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:dc1e97f1-51ec-54e7-b4b5-0f556e473e2c"
+       },
+       {
+        "reference": "urn:uuid:c56d1a68-50e0-5403-8d5a-3f981d682d1f"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "e7699f13-818b-5975-885a-48a3287416f0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person148 Synthetic, born 1990-02-15</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person148"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1990-02-15"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3a0d7684-9237-52b5-9856-fe19fa73d90e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "3a0d7684-9237-52b5-9856-fe19fa73d90e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>montelukast 10 mg every morning (dose: 2 puffs; frequency: daily; reason: for nerve pain relief; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "88249"
+      }
+     ],
+     "text": "montelukast 10 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b5ebb7f5-241c-58f3-948a-2a1e336defe9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b5ebb7f5-241c-58f3-948a-2a1e336defe9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>omeprazole - d/c'd</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7646"
+      }
+     ],
+     "text": "omeprazole - d/c'd"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9bead1a1-b5a2-553f-958c-9d9cdca08db1",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9bead1a1-b5a2-553f-958c-9d9cdca08db1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>baby aspirin each morning [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "baby aspirin each morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9099a60a-a85c-5bd4-bf1e-20b7eaa72df5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9099a60a-a85c-5bd4-bf1e-20b7eaa72df5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fish oil capsule [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "fish oil capsule"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:720bc89c-ca6c-5e36-8df5-93e46ee7f778",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "720bc89c-ca6c-5e36-8df5-93e46ee7f778",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>losartan (dose: 2 puffs; frequency: daily; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "52175"
+      }
+     ],
+     "text": "losartan"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6bf15f0c-9446-5ecf-8ceb-fdc2ed399f96",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "6bf15f0c-9446-5ecf-8ceb-fdc2ed399f96",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>celecoxib 100 mg twice a day (route: oral) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "140587"
+      }
+     ],
+     "text": "celecoxib 100 mg twice a day"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dd89beac-b467-5a9d-9435-687353c390f0",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "dd89beac-b467-5a9d-9435-687353c390f0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>doctor says it isn't asthma [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "doctor says it isn't asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3d999a6b-59ab-5e23-b308-7654d685a794",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "3d999a6b-59ab-5e23-b308-7654d685a794",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ear infection</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "129127001"
+      }
+     ],
+     "text": "Ear infection"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b314f33e-1a9d-5152-b793-8b4027c3285c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b314f33e-1a9d-5152-b793-8b4027c3285c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>can rule out glaucoma</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "can rule out glaucoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ea33a985-0e44-57fb-8712-e282d56a901b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ea33a985-0e44-57fb-8712-e282d56a901b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>malignant essential hypertension (onset date: 2022-07)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "78975002"
+      }
+     ],
+     "text": "malignant essential hypertension"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "onsetDateTime": "2022-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9e180300-6f2f-5552-8961-5c16aae702c1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9e180300-6f2f-5552-8961-5c16aae702c1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>abcess</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "abcess"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f8dce1e1-a8f8-5e9a-8195-133cfe2286c0",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f8dce1e1-a8f8-5e9a-8195-133cfe2286c0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cardiopulmonary resuscitation (CPR) (facility: Synthetic General Hospital) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Cardiopulmonary resuscitation (CPR)"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1badb6eb-ffb3-52e1-8255-ff08e80d08fd",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "1badb6eb-ffb3-52e1-8255-ff08e80d08fd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>appendectomy</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "80146002"
+      }
+     ],
+     "text": "appendectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:68f1851f-3ce4-511e-a672-84398b04eda0",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "68f1851f-3ce4-511e-a672-84398b04eda0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test (date: 2012)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "performedDateTime": "2012"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f5a251d9-5897-5e89-8d94-baaf5db7a125",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f5a251d9-5897-5e89-8d94-baaf5db7a125",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:44730eab-e057-518c-b9ce-fb94d49c7a06",
+   "resource": {
+    "resourceType": "Device",
+    "id": "44730eab-e057-518c-b9ce-fb94d49c7a06",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dc1e97f1-51ec-54e7-b4b5-0f556e473e2c",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "dc1e97f1-51ec-54e7-b4b5-0f556e473e2c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 2011-03)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "timingDateTime": "2011-03",
+    "device": {
+     "reference": "urn:uuid:44730eab-e057-518c-b9ce-fb94d49c7a06"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f3890cfc-f72e-5ae0-9118-96efe8c24ed1",
+   "resource": {
+    "resourceType": "Device",
+    "id": "f3890cfc-f72e-5ae0-9118-96efe8c24ed1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c56d1a68-50e0-5403-8d5a-3f981d682d1f",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "c56d1a68-50e0-5403-8d5a-3f981d682d1f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump (implanted date: 2002) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:e7699f13-818b-5975-885a-48a3287416f0"
+    },
+    "timingDateTime": "2002",
+    "device": {
+     "reference": "urn:uuid:f3890cfc-f72e-5ae0-9118-96efe8c24ed1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:210ad125-86b4-5415-9072-110acda24d19",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "210ad125-86b4-5415-9072-110acda24d19",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

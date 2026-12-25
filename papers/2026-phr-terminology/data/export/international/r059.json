@@ -1,0 +1,843 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:bcea85ff-c9d6-5b57-b5f7-d98882e324fa"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:981c6955-3683-5416-99f3-6eb416981908",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "981c6955-3683-5416-99f3-6eb416981908",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>famotidine (reason: for stomach acid)</li><li>digoxin (dose: 5 mg; frequency: daily; reason: for nerve pain relief) [inactive]</li><li>Enulose (dose: 1 tablet; frequency: twice a day; start date: 2023)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e1a24054-9af4-5b89-be9d-56d7f9fc8f4f"
+       },
+       {
+        "reference": "urn:uuid:3abc3082-ca8f-50d0-ae52-d9a49a4abf5e"
+       },
+       {
+        "reference": "urn:uuid:d9c5164f-1491-580d-ab68-23b89416596b"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>they think it's glaucoma (onset date: 1963; resolved date: 2023-11-28) [resolved]</li><li>platelets low (onset date: 2005-02-21)</li><li>dislocated shoulder [not yet reviewed by the person]</li><li>absence of asthma</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:17e8c1bc-6375-510e-82b1-85a579464e3a"
+       },
+       {
+        "reference": "urn:uuid:8381b651-af53-5329-8131-e274b226e5a2"
+       },
+       {
+        "reference": "urn:uuid:da7569fb-3b27-5d6c-aa25-be2f56a13536"
+       },
+       {
+        "reference": "urn:uuid:f02317ad-cd01-51e7-b246-d5af1fe37831"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>silicone breast implant</li><li>Back surgery [not yet reviewed by the person]</li><li>Ophthalmologic surgery</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:80ad70fa-aeed-5e77-9471-d495c5c34950"
+       },
+       {
+        "reference": "urn:uuid:1132c3ce-a2a1-593d-a12c-2b7ba3a279fd"
+       },
+       {
+        "reference": "urn:uuid:5e5bacd4-c610-5982-9df5-be7257515a8f"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein/Creatinine Ratio, Urine (date: 1993-08-13; value: 0.6) [inactive]</li><li>CD3, Body Fluid (date: 2013; reference range: see report; value: D)</li><li>Lymphocytes, Pleural Fluid (value: 10) [inactive]</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:96a58e17-07ae-573e-a94c-5b75d5447da3"
+       },
+       {
+        "reference": "urn:uuid:f8f4ff25-eefb-5445-aa01-aa37f57d3b9b"
+       },
+       {
+        "reference": "urn:uuid:39aaf01a-fb05-5ff9-8aad-63950553a806"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood pressure at home</li><li>Weight [inactive]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "d33d39a1-a78b-5d40-b6be-beb621fef24a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person59 Synthetic, born 1957-10-08. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person59"
+      ]
+     }
+    ],
+    "birthDate": "1957-10-08",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e1a24054-9af4-5b89-be9d-56d7f9fc8f4f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "e1a24054-9af4-5b89-be9d-56d7f9fc8f4f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>famotidine (reason: for stomach acid)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "4278"
+      }
+     ],
+     "text": "famotidine"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3abc3082-ca8f-50d0-ae52-d9a49a4abf5e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "3abc3082-ca8f-50d0-ae52-d9a49a4abf5e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>digoxin (dose: 5 mg; frequency: daily; reason: for nerve pain relief) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "3407"
+      }
+     ],
+     "text": "digoxin"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d9c5164f-1491-580d-ab68-23b89416596b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d9c5164f-1491-580d-ab68-23b89416596b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Enulose (dose: 1 tablet; frequency: twice a day; start date: 2023)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216928"
+      }
+     ],
+     "text": "Enulose"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "effectivePeriod": {
+     "start": "2023"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:17e8c1bc-6375-510e-82b1-85a579464e3a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "17e8c1bc-6375-510e-82b1-85a579464e3a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>they think it's glaucoma (onset date: 1963; resolved date: 2023-11-28) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "they think it's glaucoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "onsetDateTime": "1963",
+    "abatementDateTime": "2023-11-28"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8381b651-af53-5329-8131-e274b226e5a2",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "8381b651-af53-5329-8131-e274b226e5a2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>platelets low (onset date: 2005-02-21)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "platelets low"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "onsetDateTime": "2005-02-21"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:da7569fb-3b27-5d6c-aa25-be2f56a13536",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "da7569fb-3b27-5d6c-aa25-be2f56a13536",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dislocated shoulder [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "417076003"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S43.086A"
+      }
+     ],
+     "text": "dislocated shoulder"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f02317ad-cd01-51e7-b246-d5af1fe37831",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "f02317ad-cd01-51e7-b246-d5af1fe37831",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>absence of asthma</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "absence of asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:80ad70fa-aeed-5e77-9471-d495c5c34950",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "80ad70fa-aeed-5e77-9471-d495c5c34950",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>silicone breast implant</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "766749008"
+      }
+     ],
+     "text": "silicone breast implant"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1132c3ce-a2a1-593d-a12c-2b7ba3a279fd",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "1132c3ce-a2a1-593d-a12c-2b7ba3a279fd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Back surgery [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "129152004"
+      }
+     ],
+     "text": "Back surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5e5bacd4-c610-5982-9df5-be7257515a8f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "5e5bacd4-c610-5982-9df5-be7257515a8f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ophthalmologic surgery</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "44426009"
+      }
+     ],
+     "text": "Ophthalmologic surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:96a58e17-07ae-573e-a94c-5b75d5447da3",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "96a58e17-07ae-573e-a94c-5b75d5447da3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein/Creatinine Ratio, Urine (date: 1993-08-13; value: 0.6) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Protein/Creatinine Ratio, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "effectiveDateTime": "1993-08-13",
+    "performer": [
+     {
+      "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.6
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f8f4ff25-eefb-5445-aa01-aa37f57d3b9b",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f8f4ff25-eefb-5445-aa01-aa37f57d3b9b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD3, Body Fluid (date: 2013; reference range: see report; value: D)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD3, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "effectiveDateTime": "2013",
+    "performer": [
+     {
+      "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+     }
+    ],
+    "valueString": "D",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:39aaf01a-fb05-5ff9-8aad-63950553a806",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "39aaf01a-fb05-5ff9-8aad-63950553a806",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lymphocytes, Pleural Fluid (value: 10) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Lymphocytes, Pleural Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d33d39a1-a78b-5d40-b6be-beb621fef24a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 10
+    }
+   }
+  }
+ ]
+}

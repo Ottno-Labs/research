@@ -1,0 +1,590 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:4a101ee2-e758-559e-84d8-8e737306b280"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:da5766ed-6613-57ec-a6fd-f49df481f406",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "da5766ed-6613-57ec-a6fd-f49df481f406",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:f53bb920-f957-5375-894b-f7de1850bfb0"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>doctor wants me to start levothyroxine (start date: 1986-12) [inactive]</li><li>hydrochlorothiazide/valsartan (dose: 5 mg; frequency: daily; start date: 2022-06) [inactive]</li><li>atorvastatin causes swelling (dose: 2 puffs; frequency: twice a day; route: oral; start date: 1991-09)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2b417707-5311-5858-ad34-c9d8621a2da8"
+       },
+       {
+        "reference": "urn:uuid:b935ae8c-238f-502c-8fc7-6a18dfee2b39"
+       },
+       {
+        "reference": "urn:uuid:28da15ff-4727-53ad-852b-9e828516fc20"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>can't have sulfa drugs (onset date: 1972; severity: pretty bad)</li><li>shellfish allergy was a misdiagnosis (severity: Severe)</li><li>no peanuts allergy (onset date: 1981-12; severity: pretty bad)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:785d0f21-b5ee-5f35-8ce4-a08e13f3bba7"
+       },
+       {
+        "reference": "urn:uuid:b0dcb817-aa81-56da-914b-651830a226d8"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>anxious (onset date: 1989) [inactive]</li><li>Recent Diagnoses: not associated with gout (onset date: 1970-12)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:88395d93-49d7-5a6f-b32f-ef21bc320ada"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Esophageal surgery (date: 1963-01; facility: Synthetic General Hospital)</li><li>Skin check by dermatology [inactive]</li><li>Pap smear (date: 2002)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:fd8bbab7-bce9-5fd4-9dc9-9ed060a63a50"
+       },
+       {
+        "reference": "urn:uuid:8cea0af5-31c1-5f52-af68-c7652aef59bb"
+       },
+       {
+        "reference": "urn:uuid:6bbadddb-3aee-5af2-8802-4b5efb5591d6"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: A-</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "8c8862bb-f878-50f5-8002-d63dc5ca40ba",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person25 Synthetic, born 1956-06-15. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person25 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1956-06-15",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2b417707-5311-5858-ad34-c9d8621a2da8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2b417707-5311-5858-ad34-c9d8621a2da8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>doctor wants me to start levothyroxine (start date: 1986-12) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10582"
+      }
+     ],
+     "text": "doctor wants me to start levothyroxine"
+    },
+    "subject": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    },
+    "effectivePeriod": {
+     "start": "1986-12",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b935ae8c-238f-502c-8fc7-6a18dfee2b39",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b935ae8c-238f-502c-8fc7-6a18dfee2b39",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hydrochlorothiazide/valsartan (dose: 5 mg; frequency: daily; start date: 2022-06) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "214626"
+      }
+     ],
+     "text": "hydrochlorothiazide/valsartan"
+    },
+    "subject": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    },
+    "effectivePeriod": {
+     "start": "2022-06",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:28da15ff-4727-53ad-852b-9e828516fc20",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "28da15ff-4727-53ad-852b-9e828516fc20",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>atorvastatin causes swelling (dose: 2 puffs; frequency: twice a day; route: oral; start date: 1991-09)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "83367"
+      }
+     ],
+     "text": "atorvastatin causes swelling"
+    },
+    "subject": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    },
+    "effectivePeriod": {
+     "start": "1991-09"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:785d0f21-b5ee-5f35-8ce4-a08e13f3bba7",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "785d0f21-b5ee-5f35-8ce4-a08e13f3bba7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>can't have sulfa drugs (onset date: 1972; severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "can't have sulfa drugs"
+    },
+    "patient": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    },
+    "onsetDateTime": "1972"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b0dcb817-aa81-56da-914b-651830a226d8",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "b0dcb817-aa81-56da-914b-651830a226d8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish allergy was a misdiagnosis (severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish allergy was a misdiagnosis"
+    },
+    "patient": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:88395d93-49d7-5a6f-b32f-ef21bc320ada",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "88395d93-49d7-5a6f-b32f-ef21bc320ada",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>anxious (onset date: 1989) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "48694002"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "F41.9"
+      }
+     ],
+     "text": "anxious"
+    },
+    "subject": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    },
+    "onsetDateTime": "1989"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fd8bbab7-bce9-5fd4-9dc9-9ed060a63a50",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "fd8bbab7-bce9-5fd4-9dc9-9ed060a63a50",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Esophageal surgery (date: 1963-01; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "48114000"
+      }
+     ],
+     "text": "Esophageal surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    },
+    "performedDateTime": "1963-01",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8cea0af5-31c1-5f52-af68-c7652aef59bb",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "8cea0af5-31c1-5f52-af68-c7652aef59bb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6bbadddb-3aee-5af2-8802-4b5efb5591d6",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "6bbadddb-3aee-5af2-8802-4b5efb5591d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 2002)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:8c8862bb-f878-50f5-8002-d63dc5ca40ba"
+    },
+    "performedDateTime": "2002"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f53bb920-f957-5375-894b-f7de1850bfb0",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "f53bb920-f957-5375-894b-f7de1850bfb0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

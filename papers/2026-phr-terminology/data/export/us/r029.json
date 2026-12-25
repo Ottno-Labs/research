@@ -1,0 +1,408 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:9cd78a14-d91e-58c4-8e44-1428f9c616f5"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:459d9aea-cc62-54a4-9264-d74d5eaaa07d",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "459d9aea-cc62-54a4-9264-d74d5eaaa07d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:7a6a7294-17ac-5a76-9967-998569b00261"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Attruby (dose: 5 mg; frequency: daily) [not yet reviewed by the person]</li><li>vadadustat (start date: 2014-07)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:20cc8367-b55c-5a90-88e4-48f3e8310e58"
+       },
+       {
+        "reference": "urn:uuid:d4820df7-2db1-533d-9f36-b48fb8dfe012"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hyaluronic acid injection (date: 2005; facility: Synthetic General Hospital) [not yet reviewed by the person]</li><li>Angiography (date: 1976) [inactive]</li><li>Mammogram (date: 1983) [not yet reviewed by the person]</li><li>PSA blood test (date: 2019)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a7704fe9-f2f4-5a26-be50-64227b5824c9"
+       },
+       {
+        "reference": "urn:uuid:a6ba7572-8e87-56e0-a18c-f5e9cf3cf5b4"
+       },
+       {
+        "reference": "urn:uuid:63a56f2d-4d0e-5be7-bca6-40c4a0644864"
+       },
+       {
+        "reference": "urn:uuid:3fd0169a-9721-5807-997a-20757d136413"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: A-</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "a454e95c-0e9f-5e16-af7f-d359873f2210",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person29 Synthetic, born 1946-09-27</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person29"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1946-09-27"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:20cc8367-b55c-5a90-88e4-48f3e8310e58",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "20cc8367-b55c-5a90-88e4-48f3e8310e58",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Attruby (dose: 5 mg; frequency: daily) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Attruby"
+    },
+    "subject": {
+     "reference": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d4820df7-2db1-533d-9f36-b48fb8dfe012",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d4820df7-2db1-533d-9f36-b48fb8dfe012",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>vadadustat (start date: 2014-07)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "vadadustat"
+    },
+    "subject": {
+     "reference": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210"
+    },
+    "effectivePeriod": {
+     "start": "2014-07"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a7704fe9-f2f4-5a26-be50-64227b5824c9",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a7704fe9-f2f4-5a26-be50-64227b5824c9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hyaluronic acid injection (date: 2005; facility: Synthetic General Hospital) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Hyaluronic acid injection"
+    },
+    "subject": {
+     "reference": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210"
+    },
+    "performedDateTime": "2005",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a6ba7572-8e87-56e0-a18c-f5e9cf3cf5b4",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a6ba7572-8e87-56e0-a18c-f5e9cf3cf5b4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Angiography (date: 1976) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "77343006"
+      }
+     ],
+     "text": "Angiography"
+    },
+    "subject": {
+     "reference": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210"
+    },
+    "performedDateTime": "1976"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:63a56f2d-4d0e-5be7-bca6-40c4a0644864",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "63a56f2d-4d0e-5be7-bca6-40c4a0644864",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram (date: 1983) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210"
+    },
+    "performedDateTime": "1983"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3fd0169a-9721-5807-997a-20757d136413",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "3fd0169a-9721-5807-997a-20757d136413",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test (date: 2019)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:a454e95c-0e9f-5e16-af7f-d359873f2210"
+    },
+    "performedDateTime": "2019"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7a6a7294-17ac-5a76-9967-998569b00261",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "7a6a7294-17ac-5a76-9967-998569b00261",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

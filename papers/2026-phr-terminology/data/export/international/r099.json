@@ -1,0 +1,531 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:e5cd8d95-7c67-56ea-91e5-487aad7206ee"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:511d89a1-53ea-599f-ac15-c803897f5ed8",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "511d89a1-53ea-599f-ac15-c803897f5ed8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish: anaphylaxis (onset date: 2002-12)</li><li>I can take bee stings without problems</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:add75ea1-e11e-5d9e-b485-8ff316ac5f4e"
+       },
+       {
+        "reference": "urn:uuid:500e306c-eabc-582d-a9fc-ef80dd044c30"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ROTARIX (date: 2023; lot: LOT6122)</li><li>hepatitis B vaccine (daughter) (date: 2011; lot: LOT4861)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7ff95828-51d6-55e7-b083-b6dbfdd193cc"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Enucleation [not yet reviewed by the person]</li><li>therapeutic paracentesis (date: 1968-07)</li><li>Low-dose chest CT (date: 1993; result: normal)</li><li>Colonoscopy (date: 1965-10)</li><li>Surgical History: mother had appendectomy (date: 2000)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0782dca7-65f3-560c-9507-c978d339a23a"
+       },
+       {
+        "reference": "urn:uuid:7927dc4f-7bf6-53df-8cc6-9a64fb620ab1"
+       },
+       {
+        "reference": "urn:uuid:02f71f83-3736-5ea0-a227-aeceb090d806"
+       },
+       {
+        "reference": "urn:uuid:119b84fa-a125-5099-9118-0bf47b69d852"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li><li>Pacemaker</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:100df299-a918-5d7c-8273-fbfee68adf04"
+       },
+       {
+        "reference": "urn:uuid:2b48256b-408f-5545-9b6d-6197eaafa58d"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "be9cacbc-72a7-5f47-b9f3-78479245446f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person99 Synthetic, born 1960-03-11</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person99 Synthetic"
+     }
+    ],
+    "birthDate": "1960-03-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:add75ea1-e11e-5d9e-b485-8ff316ac5f4e",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "add75ea1-e11e-5d9e-b485-8ff316ac5f4e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish: anaphylaxis (onset date: 2002-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish: anaphylaxis"
+    },
+    "patient": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    },
+    "onsetDateTime": "2002-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:500e306c-eabc-582d-a9fc-ef80dd044c30",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "500e306c-eabc-582d-a9fc-ef80dd044c30",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take bee stings without problems</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "I can take bee stings without problems"
+    },
+    "patient": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7ff95828-51d6-55e7-b083-b6dbfdd193cc",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "7ff95828-51d6-55e7-b083-b6dbfdd193cc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ROTARIX (date: 2023; lot: LOT6122)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "119"
+      }
+     ],
+     "text": "ROTARIX"
+    },
+    "patient": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    },
+    "occurrenceDateTime": "2023",
+    "lotNumber": "LOT6122",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0782dca7-65f3-560c-9507-c978d339a23a",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "0782dca7-65f3-560c-9507-c978d339a23a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Enucleation [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "39250009"
+      }
+     ],
+     "text": "Enucleation"
+    },
+    "subject": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7927dc4f-7bf6-53df-8cc6-9a64fb620ab1",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "7927dc4f-7bf6-53df-8cc6-9a64fb620ab1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>therapeutic paracentesis (date: 1968-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "therapeutic paracentesis"
+    },
+    "subject": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    },
+    "performedDateTime": "1968-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:02f71f83-3736-5ea0-a227-aeceb090d806",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "02f71f83-3736-5ea0-a227-aeceb090d806",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT (date: 1993; result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    },
+    "performedDateTime": "1993",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:119b84fa-a125-5099-9118-0bf47b69d852",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "119b84fa-a125-5099-9118-0bf47b69d852",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1965-10)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    },
+    "performedDateTime": "1965-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bfdca90b-d9af-534e-a8ec-0634d73c26d2",
+   "resource": {
+    "resourceType": "Device",
+    "id": "bfdca90b-d9af-534e-a8ec-0634d73c26d2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:100df299-a918-5d7c-8273-fbfee68adf04",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "100df299-a918-5d7c-8273-fbfee68adf04",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:bfdca90b-d9af-534e-a8ec-0634d73c26d2"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:29fe18c1-747e-56b1-bf3e-528d9d5974ed",
+   "resource": {
+    "resourceType": "Device",
+    "id": "29fe18c1-747e-56b1-bf3e-528d9d5974ed",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2b48256b-408f-5545-9b6d-6197eaafa58d",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "2b48256b-408f-5545-9b6d-6197eaafa58d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:be9cacbc-72a7-5f47-b9f3-78479245446f"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:29fe18c1-747e-56b1-bf3e-528d9d5974ed"
+    }
+   }
+  }
+ ]
+}

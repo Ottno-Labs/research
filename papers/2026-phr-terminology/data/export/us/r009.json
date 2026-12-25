@@ -1,0 +1,1000 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:445effea-5370-56ed-8055-ffcc67011b84"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:6d67d6ad-6632-5d3b-bb9e-b642749e2112",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "6d67d6ad-6632-5d3b-bb9e-b642749e2112",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:312bede3-f5b8-5c70-97a0-81c9b893e393"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>prednsiolone (start date: 1982-05)</li><li>Diovan HCT (dose: 10 mg; frequency: twice a day)</li><li>dulagluide (route: oral; start date: 1986-09)</li><li>enalapril (dose: 10 mg; frequency: daily; start date: 1972-09)</li><li>taking oxycontin every day (dose: 5 mg; frequency: daily; start date: 1997-04-10)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9201cea3-3fd3-5841-bc6a-8c60b4ddf06d"
+       },
+       {
+        "reference": "urn:uuid:271c3fcc-c653-506c-8c91-2b5d389727b1"
+       },
+       {
+        "reference": "urn:uuid:81042f09-9fd6-5a16-b108-a7901eb8d805"
+       },
+       {
+        "reference": "urn:uuid:97ac3a47-ecd3-5481-b71e-30ab7ddd4ae0"
+       },
+       {
+        "reference": "urn:uuid:981a069a-2832-56a6-bb7a-fb80e774d101"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>severe bee stings allergy (onset date: 1969-11; reaction: trouble breathing)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0f32d234-7366-571a-b2e3-fd1a1ec51232"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Essential HTN Malignant (onset date: 1996-07; resolved date: 2017-08) [resolved]</li><li>CVA (resolved date: 2003) [resolved]</li><li>Pulmonary mass [resolved]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:cbc4045b-b23a-5b05-834c-d220f37f15a9"
+       },
+       {
+        "reference": "urn:uuid:c859aa7b-65b6-5ecb-819b-4e61b9979d57"
+       },
+       {
+        "reference": "urn:uuid:fd6e8fea-8247-54f3-afb4-9cf06a54cd37"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>JYNNEOS (date: 1969)</li><li>had flublok quadrivalent, preservative free vaccine [not yet reviewed by the person]</li><li>want to get flu shot (date: 1968-09)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:bc1b0168-0605-5300-a616-c94244828dfc"
+       },
+       {
+        "reference": "urn:uuid:4c7885ac-a51b-52d0-8ac8-ad1b431a15fc"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bowel revision (date: 2000) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:90a3d704-e545-594a-a603-54e9dbcb742d"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lactate Dehydrogenase, Ascites (reference range: see report; value: 65)</li><li>Blasts (unit: %; value: 1)</li><li>Calculated TBG (date: 1970; reference range: see report; value: 1.01)</li><li>Ammonia (value: 80) [inactive]</li><li>White Blood Cells (date: 2007; reference range: see report; unit: K/uL; value: 8.1)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a25fa9bf-866c-59a2-9afe-dd2849ec16ff"
+       },
+       {
+        "reference": "urn:uuid:45ba7848-5ef3-5efc-8a5c-ce9f99735273"
+       },
+       {
+        "reference": "urn:uuid:240283f8-ee76-5591-aba4-b563bcd0fb8e"
+       },
+       {
+        "reference": "urn:uuid:19bf949e-e34b-55fe-ba1a-82b5636d549a"
+       },
+       {
+        "reference": "urn:uuid:310efe75-3955-5372-bc21-df8ffa4814d3"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "caedd3a1-525e-51a4-b6bf-5c735b2cb804",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person9 Synthetic, born 1990-05-01. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person9"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1990-05-01",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9201cea3-3fd3-5841-bc6a-8c60b4ddf06d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9201cea3-3fd3-5841-bc6a-8c60b4ddf06d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>prednsiolone (start date: 1982-05)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "prednsiolone"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "effectivePeriod": {
+     "start": "1982-05"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:271c3fcc-c653-506c-8c91-2b5d389727b1",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "271c3fcc-c653-506c-8c91-2b5d389727b1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Diovan HCT (dose: 10 mg; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216653"
+      }
+     ],
+     "text": "Diovan HCT"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:81042f09-9fd6-5a16-b108-a7901eb8d805",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "81042f09-9fd6-5a16-b108-a7901eb8d805",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dulagluide (route: oral; start date: 1986-09)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1551291"
+      }
+     ],
+     "text": "dulagluide"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "effectivePeriod": {
+     "start": "1986-09"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:97ac3a47-ecd3-5481-b71e-30ab7ddd4ae0",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "97ac3a47-ecd3-5481-b71e-30ab7ddd4ae0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>enalapril (dose: 10 mg; frequency: daily; start date: 1972-09)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "3827"
+      }
+     ],
+     "text": "enalapril"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "effectivePeriod": {
+     "start": "1972-09"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:981a069a-2832-56a6-bb7a-fb80e774d101",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "981a069a-2832-56a6-bb7a-fb80e774d101",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking oxycontin every day (dose: 5 mg; frequency: daily; start date: 1997-04-10)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "218986"
+      }
+     ],
+     "text": "taking oxycontin every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "effectivePeriod": {
+     "start": "1997-04-10"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0f32d234-7366-571a-b2e3-fd1a1ec51232",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "0f32d234-7366-571a-b2e3-fd1a1ec51232",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>severe bee stings allergy (onset date: 1969-11; reaction: trouble breathing)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "severe bee stings allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "onsetDateTime": "1969-11",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cbc4045b-b23a-5b05-834c-d220f37f15a9",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "cbc4045b-b23a-5b05-834c-d220f37f15a9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Essential HTN Malignant (onset date: 1996-07; resolved date: 2017-08) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Essential HTN Malignant"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "onsetDateTime": "1996-07",
+    "abatementDateTime": "2017-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c859aa7b-65b6-5ecb-819b-4e61b9979d57",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c859aa7b-65b6-5ecb-819b-4e61b9979d57",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CVA (resolved date: 2003) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CVA"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "abatementDateTime": "2003"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fd6e8fea-8247-54f3-afb4-9cf06a54cd37",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "fd6e8fea-8247-54f3-afb4-9cf06a54cd37",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pulmonary mass [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "309529002"
+      }
+     ],
+     "text": "Pulmonary mass"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bc1b0168-0605-5300-a616-c94244828dfc",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "bc1b0168-0605-5300-a616-c94244828dfc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>JYNNEOS (date: 1969)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "206"
+      }
+     ],
+     "text": "JYNNEOS"
+    },
+    "patient": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "occurrenceDateTime": "1969",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c7885ac-a51b-52d0-8ac8-ad1b431a15fc",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "4c7885ac-a51b-52d0-8ac8-ad1b431a15fc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flublok quadrivalent, preservative free vaccine [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "185"
+      }
+     ],
+     "text": "had flublok quadrivalent, preservative free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:90a3d704-e545-594a-a603-54e9dbcb742d",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "90a3d704-e545-594a-a603-54e9dbcb742d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bowel revision (date: 2000) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Bowel revision"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "performedDateTime": "2000"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a25fa9bf-866c-59a2-9afe-dd2849ec16ff",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a25fa9bf-866c-59a2-9afe-dd2849ec16ff",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lactate Dehydrogenase, Ascites (reference range: see report; value: 65)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Lactate Dehydrogenase, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+     }
+    ],
+    "valueQuantity": {
+     "value": 65
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:45ba7848-5ef3-5efc-8a5c-ce9f99735273",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "45ba7848-5ef3-5efc-8a5c-ce9f99735273",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blasts (unit: %; value: 1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26446-5"
+      }
+     ],
+     "text": "Blasts"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:240283f8-ee76-5591-aba4-b563bcd0fb8e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "240283f8-ee76-5591-aba4-b563bcd0fb8e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Calculated TBG (date: 1970; reference range: see report; value: 1.01)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Calculated TBG"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "effectiveDateTime": "1970",
+    "performer": [
+     {
+      "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.01
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:19bf949e-e34b-55fe-ba1a-82b5636d549a",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "19bf949e-e34b-55fe-ba1a-82b5636d549a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ammonia (value: 80) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Ammonia"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+     }
+    ],
+    "valueQuantity": {
+     "value": 80
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:310efe75-3955-5372-bc21-df8ffa4814d3",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "310efe75-3955-5372-bc21-df8ffa4814d3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>White Blood Cells (date: 2007; reference range: see report; unit: K/uL; value: 8.1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26464-8"
+      }
+     ],
+     "text": "White Blood Cells"
+    },
+    "subject": {
+     "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+    },
+    "effectiveDateTime": "2007",
+    "performer": [
+     {
+      "reference": "urn:uuid:caedd3a1-525e-51a4-b6bf-5c735b2cb804"
+     }
+    ],
+    "valueQuantity": {
+     "value": 8.1,
+     "unit": "K/uL",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*3/uL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:312bede3-f5b8-5c70-97a0-81c9b893e393",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "312bede3-f5b8-5c70-97a0-81c9b893e393",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

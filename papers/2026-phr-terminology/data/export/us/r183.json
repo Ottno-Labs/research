@@ -1,0 +1,759 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:2d87ff4b-cce3-5db3-9191-a17f6625233d"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:f89c990a-da72-5ab7-a465-f22a1a955a04",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "f89c990a-da72-5ab7-a465-f22a1a955a04",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:a63b169a-cbca-559a-b95e-13312b3ad5e0"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glumetza (dose: 10 mg; frequency: daily; reason: for mood; route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9e2c4f8f-89cc-5fd1-a0ee-9fc3c654925e"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not allergic to latex</li><li>peanuts is fine for me (onset date: 2015-10-07)</li><li>dad - peanuts [resolved]</li><li>husband can't have sulfa drugs</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:87afb2ce-c5d6-5d34-8e9b-e8d52ac4eb5a"
+       },
+       {
+        "reference": "urn:uuid:583a8832-c958-53e4-9823-fb0a1d1006d1"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>epilepsy are not evident</li><li>Headache</li><li>triglycerides high (onset date: 2018) [resolved]</li><li>Hepatitis (onset date: 2020) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c4c8cb93-cba2-57b9-bbf4-561d6ee92e42"
+       },
+       {
+        "reference": "urn:uuid:9e4c3bbc-3228-5d69-942a-7aaef87d5d24"
+       },
+       {
+        "reference": "urn:uuid:a31117dd-b701-5571-b82b-390d1effb681"
+       },
+       {
+        "reference": "urn:uuid:cd6b48c1-bb40-518b-90ac-bb7b1421318c"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>covid-19 booster (lot: LOT8354) [not yet reviewed by the person]</li><li>had fluad quadrivalent vaccine (date: 2015)</li><li>had flucelvax quadrivalent, preservative free vaccine [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b0878baa-55fe-55eb-90cc-314e39a011fd"
+       },
+       {
+        "reference": "urn:uuid:92898374-2e07-54c9-af93-a03eb0de682e"
+       },
+       {
+        "reference": "urn:uuid:9b5e93d4-2261-5ced-83b3-81d29ca0df84"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:25e4bfac-2ccd-57e5-a1d5-8958323d8e16"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1969-11-24)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d4fbf459-1b38-595a-b9f3-e062e14281df"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "a4a316f2-f7a7-5c2b-af26-5af82db2837f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person183 Synthetic, born 1983-03-14. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person183"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1983-03-14",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9e2c4f8f-89cc-5fd1-a0ee-9fc3c654925e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9e2c4f8f-89cc-5fd1-a0ee-9fc3c654925e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glumetza (dose: 10 mg; frequency: daily; reason: for mood; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "645109"
+      }
+     ],
+     "text": "Glumetza"
+    },
+    "subject": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:87afb2ce-c5d6-5d34-8e9b-e8d52ac4eb5a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "87afb2ce-c5d6-5d34-8e9b-e8d52ac4eb5a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not allergic to latex</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "not allergic to latex"
+    },
+    "patient": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:583a8832-c958-53e4-9823-fb0a1d1006d1",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "583a8832-c958-53e4-9823-fb0a1d1006d1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts is fine for me (onset date: 2015-10-07)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts is fine for me"
+    },
+    "patient": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    },
+    "onsetDateTime": "2015-10-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c4c8cb93-cba2-57b9-bbf4-561d6ee92e42",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c4c8cb93-cba2-57b9-bbf4-561d6ee92e42",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>epilepsy are not evident</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "epilepsy are not evident"
+    },
+    "subject": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9e4c3bbc-3228-5d69-942a-7aaef87d5d24",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9e4c3bbc-3228-5d69-942a-7aaef87d5d24",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Headache</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "25064002"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R51.9"
+      }
+     ],
+     "text": "Headache"
+    },
+    "subject": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a31117dd-b701-5571-b82b-390d1effb681",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "a31117dd-b701-5571-b82b-390d1effb681",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>triglycerides high (onset date: 2018) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "triglycerides high"
+    },
+    "subject": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    },
+    "onsetDateTime": "2018"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cd6b48c1-bb40-518b-90ac-bb7b1421318c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "cd6b48c1-bb40-518b-90ac-bb7b1421318c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hepatitis (onset date: 2020) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Hepatitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    },
+    "onsetDateTime": "2020"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b0878baa-55fe-55eb-90cc-314e39a011fd",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "b0878baa-55fe-55eb-90cc-314e39a011fd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>covid-19 booster (lot: LOT8354) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "covid-19 booster"
+    },
+    "patient": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT8354",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:92898374-2e07-54c9-af93-a03eb0de682e",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "92898374-2e07-54c9-af93-a03eb0de682e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had fluad quadrivalent vaccine (date: 2015)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "205"
+      }
+     ],
+     "text": "had fluad quadrivalent vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    },
+    "occurrenceDateTime": "2015",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9b5e93d4-2261-5ced-83b3-81d29ca0df84",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "9b5e93d4-2261-5ced-83b3-81d29ca0df84",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flucelvax quadrivalent, preservative free vaccine [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "171"
+      }
+     ],
+     "text": "had flucelvax quadrivalent, preservative free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:25e4bfac-2ccd-57e5-a1d5-8958323d8e16",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "25e4bfac-2ccd-57e5-a1d5-8958323d8e16",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:de61a059-7e2e-5c23-8a11-1257dcb48aa7",
+   "resource": {
+    "resourceType": "Device",
+    "id": "de61a059-7e2e-5c23-8a11-1257dcb48aa7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d4fbf459-1b38-595a-b9f3-e062e14281df",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "d4fbf459-1b38-595a-b9f3-e062e14281df",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1969-11-24)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:a4a316f2-f7a7-5c2b-af26-5af82db2837f"
+    },
+    "timingDateTime": "1969-11-24",
+    "device": {
+     "reference": "urn:uuid:de61a059-7e2e-5c23-8a11-1257dcb48aa7"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a63b169a-cbca-559a-b95e-13312b3ad5e0",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "a63b169a-cbca-559a-b95e-13312b3ad5e0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

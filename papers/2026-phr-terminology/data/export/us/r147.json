@@ -1,0 +1,570 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:30c25398-dd46-5346-b204-b4d0e05fc6ba"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:bfded949-644b-52dd-af3b-719f0d923214",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "bfded949-644b-52dd-af3b-719f0d923214",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:50579c79-03cf-503c-aaca-e51a75fd6d96"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Diovan (dose: 2 puffs; frequency: twice a day; start date: 1986)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e37a12fc-7a98-5fea-af24-7ef3b8bdf540"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings allergy since childhood (onset date: 2003-08-21; reaction: swelling)</li><li>husband can't have sulfa drugs (reaction: trouble breathing; severity: Moderate)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c723ea0b-9316-57ae-a042-f6c59fa6852e"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Head &amp; neck cancer (onset date: 1977-12-02)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4d1800de-b572-545d-a3c1-cae45c742c99"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Laser eye surgery (date: 1989-02-04) [inactive]</li><li>Colonoscopy (date: 1987-04-17)</li><li>Surgical History: maybe tonsillectomy? not sure what they did (date: 1978-09)</li><li>Surgical History: dad's cholecystectomy in 2010 (date: 2010)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ca45289c-58ca-5f64-a4e0-80544511934c"
+       },
+       {
+        "reference": "urn:uuid:8d7ed04a-db36-5e6a-8e61-5b33f80f5fd4"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Absolute CD4 Count (date: 1976-12; unit: #/uL; value: 525)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ac64d428-5a16-50cf-b4f9-e2f71b316246"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li><li>Pacemaker (implanted date: 1978-12)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a7af7449-66c4-50e6-a968-0a7a18eb8c95"
+       },
+       {
+        "reference": "urn:uuid:7ed703aa-3375-523d-a461-5f653cda7d70"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "413cd4f3-bcc1-5582-a8a6-2fc504e90d67",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person147 Synthetic, born 1939-05-28. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person147"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1939-05-28",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e37a12fc-7a98-5fea-af24-7ef3b8bdf540",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "e37a12fc-7a98-5fea-af24-7ef3b8bdf540",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Diovan (dose: 2 puffs; frequency: twice a day; start date: 1986)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216652"
+      }
+     ],
+     "text": "Diovan"
+    },
+    "subject": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    },
+    "effectivePeriod": {
+     "start": "1986"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c723ea0b-9316-57ae-a042-f6c59fa6852e",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "c723ea0b-9316-57ae-a042-f6c59fa6852e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings allergy since childhood (onset date: 2003-08-21; reaction: swelling)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings allergy since childhood"
+    },
+    "patient": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    },
+    "onsetDateTime": "2003-08-21",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d1800de-b572-545d-a3c1-cae45c742c99",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4d1800de-b572-545d-a3c1-cae45c742c99",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Head &amp; neck cancer (onset date: 1977-12-02)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Head & neck cancer"
+    },
+    "subject": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    },
+    "onsetDateTime": "1977-12-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ca45289c-58ca-5f64-a4e0-80544511934c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "ca45289c-58ca-5f64-a4e0-80544511934c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Laser eye surgery (date: 1989-02-04) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "608849003"
+      }
+     ],
+     "text": "Laser eye surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    },
+    "performedDateTime": "1989-02-04"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8d7ed04a-db36-5e6a-8e61-5b33f80f5fd4",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "8d7ed04a-db36-5e6a-8e61-5b33f80f5fd4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1987-04-17)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    },
+    "performedDateTime": "1987-04-17"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ac64d428-5a16-50cf-b4f9-e2f71b316246",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ac64d428-5a16-50cf-b4f9-e2f71b316246",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Absolute CD4 Count (date: 1976-12; unit: #/uL; value: 525)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Absolute CD4 Count"
+    },
+    "subject": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    },
+    "effectiveDateTime": "1976-12",
+    "performer": [
+     {
+      "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+     }
+    ],
+    "valueQuantity": {
+     "value": 525,
+     "unit": "#/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:95fab6a8-b2f4-5ffa-ae3b-968728d2f66d",
+   "resource": {
+    "resourceType": "Device",
+    "id": "95fab6a8-b2f4-5ffa-ae3b-968728d2f66d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a7af7449-66c4-50e6-a968-0a7a18eb8c95",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "a7af7449-66c4-50e6-a968-0a7a18eb8c95",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:95fab6a8-b2f4-5ffa-ae3b-968728d2f66d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ea62895e-efe3-5843-a7dd-76ea77e3d0a5",
+   "resource": {
+    "resourceType": "Device",
+    "id": "ea62895e-efe3-5843-a7dd-76ea77e3d0a5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7ed703aa-3375-523d-a461-5f653cda7d70",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "7ed703aa-3375-523d-a461-5f653cda7d70",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1978-12)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:413cd4f3-bcc1-5582-a8a6-2fc504e90d67"
+    },
+    "timingDateTime": "1978-12",
+    "device": {
+     "reference": "urn:uuid:ea62895e-efe3-5843-a7dd-76ea77e3d0a5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:50579c79-03cf-503c-aaca-e51a75fd6d96",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "50579c79-03cf-503c-aaca-e51a75fd6d96",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:fc16d4b7-71ed-5aa3-8512-5e914ffd4781"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:72e64d7a-2f6b-5ad1-b592-6d27a8883831",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "72e64d7a-2f6b-5ad1-b592-6d27a8883831",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:38ebb021-288b-5120-be5e-5c140d5b0f0a"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tested negative for aspirin allergy (severity: Moderate) [inactive]</li><li>peanuts causes swelling (reaction: trouble breathing; severity: Mild)</li><li>husband can't have sulfa drugs (reaction: hives) [inactive]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a9ba5b98-68b0-5be2-afd4-ef3e40c39b24"
+       },
+       {
+        "reference": "urn:uuid:3800d2c9-2eb7-58f4-b1bd-5388713b0d20"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>worrisome for glaucoma (onset date: 1989-02)</li><li>Alzheimer's disease (onset date: 1972-10-13)</li><li>Atopic dermatitis (onset date: 1979-12-17)</li><li>rule the patient out type 2 diabetes (onset date: 2001-12-19) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a190981e-a73e-536b-ac25-52bcbbe1fecf"
+       },
+       {
+        "reference": "urn:uuid:a0867a8d-fb23-57c5-b614-4f4ba68a4b98"
+       },
+       {
+        "reference": "urn:uuid:308a7792-2cf8-5d21-a99c-4c63854c3b20"
+       },
+       {
+        "reference": "urn:uuid:dcdd03e8-7ce4-5896-8abd-a044e8ab18be"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cochlear implant</li><li>Low-dose chest CT (date: 2002-12-01) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a6050790-8ec4-57c4-bd34-ff2d8e6b50a5"
+       },
+       {
+        "reference": "urn:uuid:23f69459-ada3-52b3-a418-d2e35df67b13"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PT (date: 1985; value: 15.5) [inactive]</li><li>Bands (date: 1988-02; value: 0)</li><li>Atypical Lymphocytes (date: 2004-12-22; value: 0) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ac243f75-df7d-5963-97f0-1f9f97931d85"
+       },
+       {
+        "reference": "urn:uuid:dbc45246-12f4-5276-94f1-44cd5a6739b4"
+       },
+       {
+        "reference": "urn:uuid:64422380-5bf3-5abe-a0f3-294426a29b91"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "88ef53f1-94e8-5c5a-8121-3280e0a174bc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person116 Synthetic, born 1958-04-08</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person116 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1958-04-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a9ba5b98-68b0-5be2-afd4-ef3e40c39b24",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "a9ba5b98-68b0-5be2-afd4-ef3e40c39b24",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tested negative for aspirin allergy (severity: Moderate) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "code": {
+     "text": "tested negative for aspirin allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3800d2c9-2eb7-58f4-b1bd-5388713b0d20",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "3800d2c9-2eb7-58f4-b1bd-5388713b0d20",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts causes swelling (reaction: trouble breathing; severity: Mild)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts causes swelling"
+    },
+    "patient": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ],
+      "severity": "mild"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a190981e-a73e-536b-ac25-52bcbbe1fecf",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "a190981e-a73e-536b-ac25-52bcbbe1fecf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>worrisome for glaucoma (onset date: 1989-02)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "worrisome for glaucoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    },
+    "onsetDateTime": "1989-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a0867a8d-fb23-57c5-b614-4f4ba68a4b98",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "a0867a8d-fb23-57c5-b614-4f4ba68a4b98",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Alzheimer's disease (onset date: 1972-10-13)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "26929004"
+      }
+     ],
+     "text": "Alzheimer's disease"
+    },
+    "subject": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    },
+    "onsetDateTime": "1972-10-13"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:308a7792-2cf8-5d21-a99c-4c63854c3b20",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "308a7792-2cf8-5d21-a99c-4c63854c3b20",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Atopic dermatitis (onset date: 1979-12-17)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "24079001"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "L20"
+      }
+     ],
+     "text": "Atopic dermatitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    },
+    "onsetDateTime": "1979-12-17"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dcdd03e8-7ce4-5896-8abd-a044e8ab18be",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "dcdd03e8-7ce4-5896-8abd-a044e8ab18be",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rule the patient out type 2 diabetes (onset date: 2001-12-19) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "rule the patient out type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    },
+    "onsetDateTime": "2001-12-19"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a6050790-8ec4-57c4-bd34-ff2d8e6b50a5",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a6050790-8ec4-57c4-bd34-ff2d8e6b50a5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cochlear implant</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "44218004"
+      }
+     ],
+     "text": "Cochlear implant"
+    },
+    "subject": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:23f69459-ada3-52b3-a418-d2e35df67b13",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "23f69459-ada3-52b3-a418-d2e35df67b13",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT (date: 2002-12-01) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    },
+    "performedDateTime": "2002-12-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ac243f75-df7d-5963-97f0-1f9f97931d85",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ac243f75-df7d-5963-97f0-1f9f97931d85",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PT (date: 1985; value: 15.5) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "PT"
+    },
+    "subject": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    },
+    "effectiveDateTime": "1985",
+    "performer": [
+     {
+      "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+     }
+    ],
+    "valueQuantity": {
+     "value": 15.5
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dbc45246-12f4-5276-94f1-44cd5a6739b4",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "dbc45246-12f4-5276-94f1-44cd5a6739b4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bands (date: 1988-02; value: 0)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bands"
+    },
+    "subject": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    },
+    "effectiveDateTime": "1988-02",
+    "performer": [
+     {
+      "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:64422380-5bf3-5abe-a0f3-294426a29b91",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "64422380-5bf3-5abe-a0f3-294426a29b91",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Atypical Lymphocytes (date: 2004-12-22; value: 0) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Atypical Lymphocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+    },
+    "effectiveDateTime": "2004-12-22",
+    "performer": [
+     {
+      "reference": "urn:uuid:88ef53f1-94e8-5c5a-8121-3280e0a174bc"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:38ebb021-288b-5120-be5e-5c140d5b0f0a",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "38ebb021-288b-5120-be5e-5c140d5b0f0a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

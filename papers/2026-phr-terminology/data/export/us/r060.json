@@ -1,0 +1,419 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:e6d56ad5-51b2-52a9-80dd-a38350fc9989"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:5a1fb8fc-4281-52e1-af8f-48caff609d8b",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "5a1fb8fc-4281-52e1-af8f-48caff609d8b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:90d8bc51-54a8-5c3d-a7d4-592d316321ef"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:90d8bc51-54a8-5c3d-a7d4-592d316321ef"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:ecfa37cd-d0fe-5139-80b2-2fa16acc594f"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Jaw pain (onset date: 2020)</li><li>Clavicle fracture</li><li>Ankle Fx (onset date: 1989-04)</li><li>Excessive sleepiness (onset date: 1983)</li><li>ruled the patient out epilepsy (onset date: 1979-05-07)</li><li>Medical Conditions: no cause of hypothyroidism (onset date: 1960) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:97012dd6-7874-53cd-92db-093f07b08504"
+       },
+       {
+        "reference": "urn:uuid:25c34d55-c2b5-5e66-a876-2f4be5592af1"
+       },
+       {
+        "reference": "urn:uuid:820aaa60-a465-5376-a05b-15499ea6e61b"
+       },
+       {
+        "reference": "urn:uuid:7dcdd634-66ba-5759-9d87-12f78dc85600"
+       },
+       {
+        "reference": "urn:uuid:6305192e-6019-5fed-9873-ac07ff403545"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:90d8bc51-54a8-5c3d-a7d4-592d316321ef",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "90d8bc51-54a8-5c3d-a7d4-592d316321ef",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person60 Synthetic, born 1994-02-09</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:90d8bc51-54a8-5c3d-a7d4-592d316321ef"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person60"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1994-02-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:97012dd6-7874-53cd-92db-093f07b08504",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "97012dd6-7874-53cd-92db-093f07b08504",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Jaw pain (onset date: 2020)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "274667000"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R68.84"
+      }
+     ],
+     "text": "Jaw pain"
+    },
+    "subject": {
+     "reference": "urn:uuid:90d8bc51-54a8-5c3d-a7d4-592d316321ef"
+    },
+    "onsetDateTime": "2020"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:25c34d55-c2b5-5e66-a876-2f4be5592af1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "25c34d55-c2b5-5e66-a876-2f4be5592af1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Clavicle fracture</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "58150001"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S42.009A"
+      }
+     ],
+     "text": "Clavicle fracture"
+    },
+    "subject": {
+     "reference": "urn:uuid:90d8bc51-54a8-5c3d-a7d4-592d316321ef"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:820aaa60-a465-5376-a05b-15499ea6e61b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "820aaa60-a465-5376-a05b-15499ea6e61b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ankle Fx (onset date: 1989-04)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Ankle Fx"
+    },
+    "subject": {
+     "reference": "urn:uuid:90d8bc51-54a8-5c3d-a7d4-592d316321ef"
+    },
+    "onsetDateTime": "1989-04"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7dcdd634-66ba-5759-9d87-12f78dc85600",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "7dcdd634-66ba-5759-9d87-12f78dc85600",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Excessive sleepiness (onset date: 1983)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "230490003"
+      }
+     ],
+     "text": "Excessive sleepiness"
+    },
+    "subject": {
+     "reference": "urn:uuid:90d8bc51-54a8-5c3d-a7d4-592d316321ef"
+    },
+    "onsetDateTime": "1983"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6305192e-6019-5fed-9873-ac07ff403545",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "6305192e-6019-5fed-9873-ac07ff403545",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ruled the patient out epilepsy (onset date: 1979-05-07)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "ruled the patient out epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:90d8bc51-54a8-5c3d-a7d4-592d316321ef"
+    },
+    "onsetDateTime": "1979-05-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ecfa37cd-d0fe-5139-80b2-2fa16acc594f",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "ecfa37cd-d0fe-5139-80b2-2fa16acc594f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

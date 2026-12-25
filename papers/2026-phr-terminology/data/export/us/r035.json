@@ -1,0 +1,827 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:35d8e357-67c6-5ff5-a6d6-b5ff058c369a"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:c3c1ce3a-9557-5db7-ab11-8e22dceb1155",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "c3c1ce3a-9557-5db7-ab11-8e22dceb1155",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:0a4aa835-457d-58c2-830a-0bf441e1c51d"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>quetiapine 100 mg every morning (dose: 10 mg; frequency: twice a day; reason: for blood pressure control; start date: 2008-08)</li><li>naroxen (dose: 10 mg; frequency: twice a day; reason: for mood; route: oral) [not yet reviewed by the person]</li><li>momelotinib (reason: for nerve pain relief; start date: 2017) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8fecd074-ab47-535f-951e-2da5f34d5e4f"
+       },
+       {
+        "reference": "urn:uuid:796d2da2-5ea5-55ad-9641-0cec3f6c61f5"
+       },
+       {
+        "reference": "urn:uuid:af7db2a4-9d43-5a24-a04e-d71ab7a83ed5"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latex allergy (reaction: hives)</li><li>I can take penicillin without problems (severity: Moderate)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1f9ce991-7dfb-5725-8e61-7f432600042b"
+       },
+       {
+        "reference": "urn:uuid:2e3322a3-c0b0-5be3-9470-4ae1382f9294"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>nummular eczema</li><li>FH: epilepsy (onset date: 2009-04)</li><li>metformin 500 mg</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:85b6de41-19e0-5a16-8888-73155a439567"
+       },
+       {
+        "reference": "urn:uuid:d9fb4206-4be8-5bd0-bdc3-f66472689160"
+       },
+       {
+        "reference": "urn:uuid:2ec153d4-58a9-5cc5-bb49-50b24a8f4a8e"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Arexvy (date: 1983-10)</li><li>TETANUS TOXOID (GENERIC) [inactive]</li><li>not sure if I had Tdap (date: 2024-05; lot: LOT5257)</li><li>HPV vaccine - never (date: 1996; lot: LOT3476) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:21329253-2727-5e67-9c2a-d9f2e2a49a32"
+       },
+       {
+        "reference": "urn:uuid:71500062-f258-5173-9a0e-631541e7f3e3"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PCI (date: 2004)</li><li>Mammogram (date: 2026; result: normal)</li><li>Low-dose chest CT (date: 1977-06-28)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9c6c4538-95a9-5dac-bd31-b1f587077450"
+       },
+       {
+        "reference": "urn:uuid:e81ade19-b14b-5829-b6d1-960378ad64f1"
+       },
+       {
+        "reference": "urn:uuid:40db4fb5-d981-5603-8b44-f7e6b7b5de56"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: O+</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e3675134-7d12-5fba-9ab8-c210f35c8013"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "1a9d8283-cb16-5182-905c-ab27cb4adaae",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person35 Synthetic, born 1991-05-07. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person35"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1991-05-07",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8fecd074-ab47-535f-951e-2da5f34d5e4f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8fecd074-ab47-535f-951e-2da5f34d5e4f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>quetiapine 100 mg every morning (dose: 10 mg; frequency: twice a day; reason: for blood pressure control; start date: 2008-08)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "51272"
+      }
+     ],
+     "text": "quetiapine 100 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "effectivePeriod": {
+     "start": "2008-08"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:796d2da2-5ea5-55ad-9641-0cec3f6c61f5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "796d2da2-5ea5-55ad-9641-0cec3f6c61f5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>naroxen (dose: 10 mg; frequency: twice a day; reason: for mood; route: oral) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7258"
+      }
+     ],
+     "text": "naroxen"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:af7db2a4-9d43-5a24-a04e-d71ab7a83ed5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "af7db2a4-9d43-5a24-a04e-d71ab7a83ed5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>momelotinib (reason: for nerve pain relief; start date: 2017) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "momelotinib"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "effectivePeriod": {
+     "start": "2017",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1f9ce991-7dfb-5725-8e61-7f432600042b",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "1f9ce991-7dfb-5725-8e61-7f432600042b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latex allergy (reaction: hives)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "latex allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2e3322a3-c0b0-5be3-9470-4ae1382f9294",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "2e3322a3-c0b0-5be3-9470-4ae1382f9294",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take penicillin without problems (severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "I can take penicillin without problems"
+    },
+    "patient": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:85b6de41-19e0-5a16-8888-73155a439567",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "85b6de41-19e0-5a16-8888-73155a439567",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>nummular eczema</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "81418003"
+      }
+     ],
+     "text": "nummular eczema"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d9fb4206-4be8-5bd0-bdc3-f66472689160",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "d9fb4206-4be8-5bd0-bdc3-f66472689160",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FH: epilepsy (onset date: 2009-04)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "FH: epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "onsetDateTime": "2009-04"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2ec153d4-58a9-5cc5-bb49-50b24a8f4a8e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "2ec153d4-58a9-5cc5-bb49-50b24a8f4a8e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>metformin 500 mg</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "metformin 500 mg"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:21329253-2727-5e67-9c2a-d9f2e2a49a32",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "21329253-2727-5e67-9c2a-d9f2e2a49a32",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Arexvy (date: 1983-10)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "303"
+      }
+     ],
+     "text": "Arexvy"
+    },
+    "patient": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "occurrenceDateTime": "1983-10",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:71500062-f258-5173-9a0e-631541e7f3e3",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "71500062-f258-5173-9a0e-631541e7f3e3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TETANUS TOXOID (GENERIC) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "35"
+      }
+     ],
+     "text": "TETANUS TOXOID (GENERIC)"
+    },
+    "patient": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9c6c4538-95a9-5dac-bd31-b1f587077450",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "9c6c4538-95a9-5dac-bd31-b1f587077450",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PCI (date: 2004)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PCI"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "performedDateTime": "2004"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e81ade19-b14b-5829-b6d1-960378ad64f1",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "e81ade19-b14b-5829-b6d1-960378ad64f1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram (date: 2026; result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "performedDateTime": "2026",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:40db4fb5-d981-5603-8b44-f7e6b7b5de56",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "40db4fb5-d981-5603-8b44-f7e6b7b5de56",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT (date: 1977-06-28)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "performedDateTime": "1977-06-28"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1623bb57-6859-5e8c-a708-8d048b3f869e",
+   "resource": {
+    "resourceType": "Device",
+    "id": "1623bb57-6859-5e8c-a708-8d048b3f869e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e3675134-7d12-5fba-9ab8-c210f35c8013",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "e3675134-7d12-5fba-9ab8-c210f35c8013",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:1a9d8283-cb16-5182-905c-ab27cb4adaae"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:1623bb57-6859-5e8c-a708-8d048b3f869e"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0a4aa835-457d-58c2-830a-0bf441e1c51d",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "0a4aa835-457d-58c2-830a-0bf441e1c51d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "search_date": "2026-12-25",
+ "pubmed": {
+  "Q1_mapping_accuracy": {
+   "hits": 543,
+   "retrieved": 543
+  },
+  "Q2_llm_coding": {
+   "hits": 360,
+   "retrieved": 360
+  },
+  "Q3_phr_quality": {
+   "hits": 382,
+   "retrieved": 382
+  },
+  "Q4_fhir_summary": {
+   "hits": 425,
+   "retrieved": 425
+  },
+  "Q5_assertion_and_patient_lists": {
+   "hits": 142,
+   "retrieved": 142
+  }
+ },
+ "europepmc": {
+  "E1_preprints_llm_coding": {
+   "hits": 102,
+   "retrieved": 102
+  },
+  "E2_preprints_phr_fhir": {
+   "hits": 89,
+   "retrieved": 89
+  }
+ },
+ "arxiv": {
+  "A1_llm_medical_coding": {
+   "hits": 162,
+   "retrieved": 162
+  },
+  "A2_entity_linking_terminology": {
+   "hits": 28,
+   "retrieved": 28
+  }
+ },
+ "retrieved_total": 2224,
+ "after_deduplication": 2016,
+ "duplicates_removed": 208,
+ "no_abstract": 15
+}

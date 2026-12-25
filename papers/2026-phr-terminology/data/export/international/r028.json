@@ -1,0 +1,1507 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:f8897115-babd-5923-a67f-8f18aebb5d7a"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:80581893-abb6-5bbe-a593-4463b1c05ebc",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "80581893-abb6-5bbe-a593-4463b1c05ebc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levofolxacin</li><li>Zycubo (dose: 2 puffs; frequency: daily; route: oral)</li><li>topiramate 100 mg as needed (dose: 5 mg; frequency: twice a day)</li><li>taking fosamax every day (start date: 1989)</li><li>motixafortide (route: oral; start date: 2012)</li><li>thinking about trying warfarin (reason: for thyroid replacement; start date: 1998-03-23) [inactive]</li><li>vitamin D \ud83d\udc8a 2000 IU</li><li>ezetimibe (dose: 5 mg; frequency: twice a day; route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:64b07461-12cb-5fe1-9f26-ac61bbf19871"
+       },
+       {
+        "reference": "urn:uuid:42c9a8f0-ae07-5dd7-8e64-1b65228143ee"
+       },
+       {
+        "reference": "urn:uuid:f3af0e32-fc19-5f68-864a-93419de72218"
+       },
+       {
+        "reference": "urn:uuid:a986065f-2fab-591d-bc31-9c18aa43ca7d"
+       },
+       {
+        "reference": "urn:uuid:f2e70968-3485-5107-84e9-d66542e13db8"
+       },
+       {
+        "reference": "urn:uuid:13256bbb-1c1d-54b1-8778-6adbe43866a5"
+       },
+       {
+        "reference": "urn:uuid:79b8750a-0915-5796-bf6f-7391549a07ee"
+       },
+       {
+        "reference": "urn:uuid:6b2c3de9-ef39-53a5-b61b-d240f36552e0"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not allergic to latex (reaction: trouble breathing)</li><li>I can take codeine without problems (onset date: 1971; reaction: swelling; severity: pretty bad) [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b40b3324-d3fc-51fb-8d42-c82a5f523a7f"
+       },
+       {
+        "reference": "urn:uuid:8a222197-3ce8-5153-a5f7-74ec7a9a064b"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thyroid nodule</li><li>Impetigo (onset date: 1986-12-13)</li><li>mass neck (onset date: 1989-06-20)</li><li>screening for glaucoma next month</li><li>low platelets (onset date: 2025-12)</li><li>lacked glaucoma (onset date: 2026-12-05; resolved date: 1994-02) [not yet reviewed by the person]</li><li>Medical Conditions: I don't have psoriasis [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e1c951ef-2bdf-56c5-9c8f-30796526eff4"
+       },
+       {
+        "reference": "urn:uuid:bdec9fb6-c397-54a9-9135-c5e1f008a5ce"
+       },
+       {
+        "reference": "urn:uuid:8d3e1631-b1e5-537c-a4e3-b2961dc6e8bc"
+       },
+       {
+        "reference": "urn:uuid:1388f8f3-4b66-5d5c-893d-e943cb8ce5f7"
+       },
+       {
+        "reference": "urn:uuid:9751a460-0ab9-58b3-8a56-2725a32ed98e"
+       },
+       {
+        "reference": "urn:uuid:dfa123c7-0774-551c-9b08-54fbb005bfc3"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had novel influenza-h1n1-09, preservative-free vaccine (date: 1989) [inactive]</li><li>had biavax ii vaccine (date: 2022-08)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:79484981-2c04-5f04-8349-0db994e1cc52"
+       },
+       {
+        "reference": "urn:uuid:8186c953-44e5-5734-ac32-2d9a8fbcad07"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ENDOSCOPIC RETROGRADE CHOLANGIO PANCREATROGRAM (date: 2022; facility: Synthetic General Hospital)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9a44b15b-a6a9-5116-8398-1cb4cd4f181d"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chloride (unit: mEq/L; value: 104)</li><li>Bilirubin, Urine (value: NEG)</li><li>Sodium, Body Fluid (value: 109) [inactive]</li><li>Protein, Total (date: 1995; reference range: see report; value: 6.1)</li><li>Nitrite, Urine (date: 2013-09-14; value: NEG) [inactive]</li><li>MacroOvalocytes (date: 2008-01; value: OCCASIONAL)</li><li>pH, Urine (date: 2019; unit: units; value: 5.5)</li><li>Urine Color (date: 2004-01-04; value: Yellow)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:baa629c3-c549-57f5-8404-5d5fd8c06d6d"
+       },
+       {
+        "reference": "urn:uuid:831d523c-8fb3-540c-8feb-b1158bb15f73"
+       },
+       {
+        "reference": "urn:uuid:d30a67eb-0bbe-5b48-ab3f-2fb644cfe49c"
+       },
+       {
+        "reference": "urn:uuid:52146ccf-f1d4-5b8d-b481-201581a7e8cd"
+       },
+       {
+        "reference": "urn:uuid:c7a2bcd3-54de-50c5-9e82-2da0cbb1ecb2"
+       },
+       {
+        "reference": "urn:uuid:156bb192-f658-5980-9bfd-d581ce9ba9bb"
+       },
+       {
+        "reference": "urn:uuid:a6ec7a07-1c94-5315-ab37-1b44b5340a64"
+       },
+       {
+        "reference": "urn:uuid:cb4b55be-0dd9-5cff-acb2-7c1b6bcf0e74"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Weight [inactive]</li><li>Blood pressure at home</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chest pain observation</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Grandfather: stroke [not yet reviewed by the person]</li><li>Mother: breast cancer</li><li>Father: heart attack at 52 [inactive]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "d59ac97a-b170-5390-bda4-13d23a2f766b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person28 Synthetic, born 1977-09-12. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person28"
+      ]
+     }
+    ],
+    "birthDate": "1977-09-12",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:64b07461-12cb-5fe1-9f26-ac61bbf19871",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "64b07461-12cb-5fe1-9f26-ac61bbf19871",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levofolxacin</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "82122"
+      }
+     ],
+     "text": "levofolxacin"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:42c9a8f0-ae07-5dd7-8e64-1b65228143ee",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "42c9a8f0-ae07-5dd7-8e64-1b65228143ee",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Zycubo (dose: 2 puffs; frequency: daily; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Zycubo"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f3af0e32-fc19-5f68-864a-93419de72218",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f3af0e32-fc19-5f68-864a-93419de72218",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>topiramate 100 mg as needed (dose: 5 mg; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "38404"
+      }
+     ],
+     "text": "topiramate 100 mg as needed"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a986065f-2fab-591d-bc31-9c18aa43ca7d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a986065f-2fab-591d-bc31-9c18aa43ca7d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking fosamax every day (start date: 1989)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "114265"
+      }
+     ],
+     "text": "taking fosamax every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "effectivePeriod": {
+     "start": "1989"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f2e70968-3485-5107-84e9-d66542e13db8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f2e70968-3485-5107-84e9-d66542e13db8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>motixafortide (route: oral; start date: 2012)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "motixafortide"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "effectivePeriod": {
+     "start": "2012"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:13256bbb-1c1d-54b1-8778-6adbe43866a5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "13256bbb-1c1d-54b1-8778-6adbe43866a5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>thinking about trying warfarin (reason: for thyroid replacement; start date: 1998-03-23) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "11289"
+      }
+     ],
+     "text": "thinking about trying warfarin"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "effectivePeriod": {
+     "start": "1998-03-23",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:79b8750a-0915-5796-bf6f-7391549a07ee",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "79b8750a-0915-5796-bf6f-7391549a07ee",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>vitamin D \ud83d\udc8a 2000 IU</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "vitamin D \ud83d\udc8a 2000 IU"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6b2c3de9-ef39-53a5-b61b-d240f36552e0",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "6b2c3de9-ef39-53a5-b61b-d240f36552e0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ezetimibe (dose: 5 mg; frequency: twice a day; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "341248"
+      }
+     ],
+     "text": "ezetimibe"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b40b3324-d3fc-51fb-8d42-c82a5f523a7f",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "b40b3324-d3fc-51fb-8d42-c82a5f523a7f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not allergic to latex (reaction: trouble breathing)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "not allergic to latex"
+    },
+    "patient": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8a222197-3ce8-5153-a5f7-74ec7a9a064b",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "8a222197-3ce8-5153-a5f7-74ec7a9a064b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take codeine without problems (onset date: 1971; reaction: swelling; severity: pretty bad) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "I can take codeine without problems"
+    },
+    "patient": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "onsetDateTime": "1971",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e1c951ef-2bdf-56c5-9c8f-30796526eff4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e1c951ef-2bdf-56c5-9c8f-30796526eff4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thyroid nodule</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "237495005"
+      }
+     ],
+     "text": "Thyroid nodule"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bdec9fb6-c397-54a9-9135-c5e1f008a5ce",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "bdec9fb6-c397-54a9-9135-c5e1f008a5ce",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Impetigo (onset date: 1986-12-13)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "48277006"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "L01.00"
+      }
+     ],
+     "text": "Impetigo"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "onsetDateTime": "1986-12-13"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8d3e1631-b1e5-537c-a4e3-b2961dc6e8bc",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "8d3e1631-b1e5-537c-a4e3-b2961dc6e8bc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mass neck (onset date: 1989-06-20)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "299703001"
+      }
+     ],
+     "text": "mass neck"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "onsetDateTime": "1989-06-20"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1388f8f3-4b66-5d5c-893d-e943cb8ce5f7",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "1388f8f3-4b66-5d5c-893d-e943cb8ce5f7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>screening for glaucoma next month</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "screening for glaucoma next month"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9751a460-0ab9-58b3-8a56-2725a32ed98e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9751a460-0ab9-58b3-8a56-2725a32ed98e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>low platelets (onset date: 2025-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "low platelets"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "onsetDateTime": "2025-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dfa123c7-0774-551c-9b08-54fbb005bfc3",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "dfa123c7-0774-551c-9b08-54fbb005bfc3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lacked glaucoma (onset date: 2026-12-05; resolved date: 1994-02) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "lacked glaucoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "onsetDateTime": "2026-12-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:79484981-2c04-5f04-8349-0db994e1cc52",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "79484981-2c04-5f04-8349-0db994e1cc52",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had novel influenza-h1n1-09, preservative-free vaccine (date: 1989) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "126"
+      }
+     ],
+     "text": "had novel influenza-h1n1-09, preservative-free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "occurrenceDateTime": "1989",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8186c953-44e5-5734-ac32-2d9a8fbcad07",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "8186c953-44e5-5734-ac32-2d9a8fbcad07",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had biavax ii vaccine (date: 2022-08)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "38"
+      }
+     ],
+     "text": "had biavax ii vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "occurrenceDateTime": "2022-08",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9a44b15b-a6a9-5116-8398-1cb4cd4f181d",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "9a44b15b-a6a9-5116-8398-1cb4cd4f181d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ENDOSCOPIC RETROGRADE CHOLANGIO PANCREATROGRAM (date: 2022; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "174651007"
+      }
+     ],
+     "text": "ENDOSCOPIC RETROGRADE CHOLANGIO PANCREATROGRAM"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "performedDateTime": "2022",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:baa629c3-c549-57f5-8404-5d5fd8c06d6d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "baa629c3-c549-57f5-8404-5d5fd8c06d6d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chloride (unit: mEq/L; value: 104)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2075-0"
+      }
+     ],
+     "text": "Chloride"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+     }
+    ],
+    "valueQuantity": {
+     "value": 104,
+     "unit": "mEq/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "meq/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:831d523c-8fb3-540c-8feb-b1158bb15f73",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "831d523c-8fb3-540c-8feb-b1158bb15f73",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Urine (value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bilirubin, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d30a67eb-0bbe-5b48-ab3f-2fb644cfe49c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d30a67eb-0bbe-5b48-ab3f-2fb644cfe49c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sodium, Body Fluid (value: 109) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Sodium, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+     }
+    ],
+    "valueQuantity": {
+     "value": 109
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:52146ccf-f1d4-5b8d-b481-201581a7e8cd",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "52146ccf-f1d4-5b8d-b481-201581a7e8cd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein, Total (date: 1995; reference range: see report; value: 6.1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2885-2"
+      }
+     ],
+     "text": "Protein, Total"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "effectiveDateTime": "1995",
+    "performer": [
+     {
+      "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+     }
+    ],
+    "valueQuantity": {
+     "value": 6.1
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c7a2bcd3-54de-50c5-9e82-2da0cbb1ecb2",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c7a2bcd3-54de-50c5-9e82-2da0cbb1ecb2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nitrite, Urine (date: 2013-09-14; value: NEG) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "32710-6"
+      }
+     ],
+     "text": "Nitrite, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "effectiveDateTime": "2013-09-14",
+    "performer": [
+     {
+      "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:156bb192-f658-5980-9bfd-d581ce9ba9bb",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "156bb192-f658-5980-9bfd-d581ce9ba9bb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MacroOvalocytes (date: 2008-01; value: OCCASIONAL)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "MacroOvalocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "effectiveDateTime": "2008-01",
+    "performer": [
+     {
+      "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+     }
+    ],
+    "valueString": "OCCASIONAL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a6ec7a07-1c94-5315-ab37-1b44b5340a64",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a6ec7a07-1c94-5315-ab37-1b44b5340a64",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pH, Urine (date: 2019; unit: units; value: 5.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "pH, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "effectiveDateTime": "2019",
+    "performer": [
+     {
+      "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+     }
+    ],
+    "valueQuantity": {
+     "value": 5.5,
+     "unit": "units"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cb4b55be-0dd9-5cff-acb2-7c1b6bcf0e74",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "cb4b55be-0dd9-5cff-acb2-7c1b6bcf0e74",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urine Color (date: 2004-01-04; value: Yellow)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "5778-6"
+      }
+     ],
+     "text": "Urine Color"
+    },
+    "subject": {
+     "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+    },
+    "effectiveDateTime": "2004-01-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:d59ac97a-b170-5390-bda4-13d23a2f766b"
+     }
+    ],
+    "valueString": "Yellow"
+   }
+  }
+ ]
+}

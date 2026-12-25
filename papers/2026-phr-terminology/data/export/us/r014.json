@@ -1,0 +1,984 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:41a9588a-1d41-52cc-bfde-8ed3b2fcb62b"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:85066117-43e7-5939-a939-552d16b6306b",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "85066117-43e7-5939-a939-552d16b6306b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:1974fdd5-6efa-517d-81dd-8f9e1d543526"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>clonazeapm (reason: for blood sugar; start date: 1977-10-14)</li><li>broke out in a rash from warfarin (dose: 5 mg; frequency: daily; reason: for stomach acid; route: oral) [inactive]</li><li>omeprazole 10 mg once daily [inactive, not yet reviewed by the person]</li><li>went off levothyroxine in June (dose: 2 puffs; frequency: daily; reason: for cholesterol management)</li><li>lisinopril \u202e10 mg\u202c daily</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f9b8ff8c-3447-599b-b080-9009353dea72"
+       },
+       {
+        "reference": "urn:uuid:0b131c31-1467-51c3-b59c-a24b3299bb99"
+       },
+       {
+        "reference": "urn:uuid:80a5cf5e-c19b-5296-93ab-167a2a26bfd0"
+       },
+       {
+        "reference": "urn:uuid:769fad95-23d6-5fec-8d83-ab6b1fc453f3"
+       },
+       {
+        "reference": "urn:uuid:41d29f51-c6da-56b6-9f75-79f5a978f813"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tolerates bee stings fine (reaction: hives)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8c2ed989-1886-500d-8811-3b9535ed208a"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Deep vein thrombosis [inactive]</li><li>Carious teeth (onset date: 1995-11; resolved date: 2012-07) [resolved]</li><li>Medical Conditions: dad: gout [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:84bc02b5-7ec0-54fd-b86b-ae6788fba42b"
+       },
+       {
+        "reference": "urn:uuid:cd8d985a-d61d-5e41-be17-22ff312bdcd7"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC Count (date: 2011-06-09; value: 3.1)</li><li>Calcium, Total (date: 1961-07-16; value: 8.4)</li><li>Glyco A (date: 1970-02-10; value: DONE) [inactive]</li><li>Folate (date: 1974; unit: ng/mL; value: 10.2) [inactive]</li><li>CD11c, Bone Marrow (date: 2003-04; reference range: see report; value: DONE) [inactive]</li><li>CD34 (reference range: see report; value: DONE) [inactive, not yet reviewed by the person]</li><li>Anisocytosis (value: 1+)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3276cca8-768d-5ef3-b6b6-bedba13b2b43"
+       },
+       {
+        "reference": "urn:uuid:e092b0d7-f9a5-52f7-a660-80fd8521e47d"
+       },
+       {
+        "reference": "urn:uuid:c4cc18dd-ae0e-574f-b7f7-0419679d0800"
+       },
+       {
+        "reference": "urn:uuid:3a273d98-a24c-53c0-b008-c1507788f750"
+       },
+       {
+        "reference": "urn:uuid:58a8f8c4-2b0e-5881-8215-5edfd143f686"
+       },
+       {
+        "reference": "urn:uuid:a4902344-161c-5aa9-9df9-2742b0b8797e"
+       },
+       {
+        "reference": "urn:uuid:d5bbcaf9-7c7a-5b69-aeff-b74bf4f5ec73"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 2009) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ad4e5c86-b35b-5342-872c-00f40f6f94b3"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "f30c1137-aedf-5c47-b811-27398f253601",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person14 Synthetic, born 1983-10-21. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person14"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1983-10-21",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f9b8ff8c-3447-599b-b080-9009353dea72",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f9b8ff8c-3447-599b-b080-9009353dea72",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>clonazeapm (reason: for blood sugar; start date: 1977-10-14)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2598"
+      }
+     ],
+     "text": "clonazeapm"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "effectivePeriod": {
+     "start": "1977-10-14"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0b131c31-1467-51c3-b59c-a24b3299bb99",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0b131c31-1467-51c3-b59c-a24b3299bb99",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>broke out in a rash from warfarin (dose: 5 mg; frequency: daily; reason: for stomach acid; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "11289"
+      }
+     ],
+     "text": "broke out in a rash from warfarin"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:80a5cf5e-c19b-5296-93ab-167a2a26bfd0",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "80a5cf5e-c19b-5296-93ab-167a2a26bfd0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>omeprazole 10 mg once daily [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7646"
+      }
+     ],
+     "text": "omeprazole 10 mg once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:769fad95-23d6-5fec-8d83-ab6b1fc453f3",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "769fad95-23d6-5fec-8d83-ab6b1fc453f3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>went off levothyroxine in June (dose: 2 puffs; frequency: daily; reason: for cholesterol management)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10582"
+      }
+     ],
+     "text": "went off levothyroxine in June"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:41d29f51-c6da-56b6-9f75-79f5a978f813",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "41d29f51-c6da-56b6-9f75-79f5a978f813",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lisinopril \u202e10 mg\u202c daily</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "lisinopril \u202e10 mg\u202c daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8c2ed989-1886-500d-8811-3b9535ed208a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "8c2ed989-1886-500d-8811-3b9535ed208a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tolerates bee stings fine (reaction: hives)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "tolerates bee stings fine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:84bc02b5-7ec0-54fd-b86b-ae6788fba42b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "84bc02b5-7ec0-54fd-b86b-ae6788fba42b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Deep vein thrombosis [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "128053003"
+      }
+     ],
+     "text": "Deep vein thrombosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cd8d985a-d61d-5e41-be17-22ff312bdcd7",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "cd8d985a-d61d-5e41-be17-22ff312bdcd7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Carious teeth (onset date: 1995-11; resolved date: 2012-07) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "80967001"
+      }
+     ],
+     "text": "Carious teeth"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "onsetDateTime": "1995-11",
+    "abatementDateTime": "2012-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3276cca8-768d-5ef3-b6b6-bedba13b2b43",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3276cca8-768d-5ef3-b6b6-bedba13b2b43",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC Count (date: 2011-06-09; value: 3.1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26464-8"
+      }
+     ],
+     "text": "WBC Count"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "effectiveDateTime": "2011-06-09",
+    "performer": [
+     {
+      "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3.1
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e092b0d7-f9a5-52f7-a660-80fd8521e47d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e092b0d7-f9a5-52f7-a660-80fd8521e47d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Calcium, Total (date: 1961-07-16; value: 8.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Calcium, Total"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "effectiveDateTime": "1961-07-16",
+    "performer": [
+     {
+      "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+     }
+    ],
+    "valueQuantity": {
+     "value": 8.4
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c4cc18dd-ae0e-574f-b7f7-0419679d0800",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c4cc18dd-ae0e-574f-b7f7-0419679d0800",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glyco A (date: 1970-02-10; value: DONE) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glyco A"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "effectiveDateTime": "1970-02-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3a273d98-a24c-53c0-b008-c1507788f750",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3a273d98-a24c-53c0-b008-c1507788f750",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Folate (date: 1974; unit: ng/mL; value: 10.2) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2284-8"
+      }
+     ],
+     "text": "Folate"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "effectiveDateTime": "1974",
+    "performer": [
+     {
+      "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+     }
+    ],
+    "valueQuantity": {
+     "value": 10.2,
+     "unit": "ng/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ng/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:58a8f8c4-2b0e-5881-8215-5edfd143f686",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "58a8f8c4-2b0e-5881-8215-5edfd143f686",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD11c, Bone Marrow (date: 2003-04; reference range: see report; value: DONE) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD11c, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "effectiveDateTime": "2003-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a4902344-161c-5aa9-9df9-2742b0b8797e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a4902344-161c-5aa9-9df9-2742b0b8797e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD34 (reference range: see report; value: DONE) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD34"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d5bbcaf9-7c7a-5b69-aeff-b74bf4f5ec73",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d5bbcaf9-7c7a-5b69-aeff-b74bf4f5ec73",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anisocytosis (value: 1+)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "38892-6"
+      }
+     ],
+     "text": "Anisocytosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+     }
+    ],
+    "valueString": "1+"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:edfc4aa9-5b78-54dc-9d32-a0db47095b27",
+   "resource": {
+    "resourceType": "Device",
+    "id": "edfc4aa9-5b78-54dc-9d32-a0db47095b27",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ad4e5c86-b35b-5342-872c-00f40f6f94b3",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "ad4e5c86-b35b-5342-872c-00f40f6f94b3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 2009) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:f30c1137-aedf-5c47-b811-27398f253601"
+    },
+    "timingDateTime": "2009",
+    "device": {
+     "reference": "urn:uuid:edfc4aa9-5b78-54dc-9d32-a0db47095b27"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1974fdd5-6efa-517d-81dd-8f9e1d543526",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "1974fdd5-6efa-517d-81dd-8f9e1d543526",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

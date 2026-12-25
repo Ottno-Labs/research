@@ -1,0 +1,835 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:7ed93625-ef3a-5be6-a887-458716b63547"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:8d1282e3-e487-5c11-91df-8ad0a41bd87e",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "8d1282e3-e487-5c11-91df-8ad0a41bd87e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ensacove (dose: 1 tablet; end date: 1968-09; frequency: daily; route: oral; start date: 2025-08-08) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8700feca-a0a9-5138-b5e1-92ec7ef368df"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>skin ulcer foot (onset date: 1992-09) [not yet reviewed by the person]</li><li>malignant essential hypertension (onset date: 1983-03)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:53a48012-4780-5411-812d-946362056b86"
+       },
+       {
+        "reference": "urn:uuid:96c933ce-8af2-5eec-92da-19ace7942c59"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had havrix-peds vaccine (date: 1980-08-01)</li><li>had flulaval quadrivalent, preservative free vaccine (date: 2001-10-07)</li><li>Fluzone, quadrivalent, preservative free (date: 1973-07)</li><li>had flulaval vaccine</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:88bba2b8-68cf-5f3f-be18-3302eb4bc334"
+       },
+       {
+        "reference": "urn:uuid:2884a7cd-ae39-5bb5-ba5d-ad09d805cbcf"
+       },
+       {
+        "reference": "urn:uuid:3acb83f2-a4ef-5a5b-8522-42ffdc10439d"
+       },
+       {
+        "reference": "urn:uuid:7885e393-9006-505d-ab45-e7de881da2f6"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Calculated TBG (date: 1962-09; value: 1.01)</li><li>Wright Giemsa, Bone Marrow (date: 1990-02-04; reference range: see report; value: DONE)</li><li>Ketone, Urine (date: 1982; reference range: see report; value: NEG)</li><li>Urea Nitrogen, Urine (date: 1978-07-23; reference range: see report; value: 503)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:780e5c8b-6fd1-5119-add5-3ffdaeb7d99b"
+       },
+       {
+        "reference": "urn:uuid:11da669f-a340-59ca-8bdf-c08a2b95e210"
+       },
+       {
+        "reference": "urn:uuid:183466f6-4559-5b19-b89f-819547734002"
+       },
+       {
+        "reference": "urn:uuid:f4d1dbed-be1f-5eed-973b-35f9f9e1bd9e"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine [not yet reviewed by the person]</li><li>Left knee implant (implanted date: 1989-06-01) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:86819bf3-9b37-5747-ab43-8b358e0c8ebc"
+       },
+       {
+        "reference": "urn:uuid:3a9cd059-24e4-5143-87f1-5fdf599ce591"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Health care proxy on file</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Morning pulse</li><li>Temperature when sick [not yet reviewed by the person]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "10a7b8f4-265f-55a5-b2ff-2d65a379ee39",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person93 Synthetic, born 1956-05-26. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person93 Synthetic"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1956-05-26",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8700feca-a0a9-5138-b5e1-92ec7ef368df",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8700feca-a0a9-5138-b5e1-92ec7ef368df",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ensacove (dose: 1 tablet; end date: 1968-09; frequency: daily; route: oral; start date: 2025-08-08) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "Ensacove"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "effectivePeriod": {
+     "start": "2025-08-08",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:53a48012-4780-5411-812d-946362056b86",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "53a48012-4780-5411-812d-946362056b86",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>skin ulcer foot (onset date: 1992-09) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "95345008"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "L97.509"
+      }
+     ],
+     "text": "skin ulcer foot"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "onsetDateTime": "1992-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:96c933ce-8af2-5eec-92da-19ace7942c59",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "96c933ce-8af2-5eec-92da-19ace7942c59",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>malignant essential hypertension (onset date: 1983-03)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "78975002"
+      }
+     ],
+     "text": "malignant essential hypertension"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "onsetDateTime": "1983-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:88bba2b8-68cf-5f3f-be18-3302eb4bc334",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "88bba2b8-68cf-5f3f-be18-3302eb4bc334",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had havrix-peds vaccine (date: 1980-08-01)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "83"
+      }
+     ],
+     "text": "had havrix-peds vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "occurrenceDateTime": "1980-08-01",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2884a7cd-ae39-5bb5-ba5d-ad09d805cbcf",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "2884a7cd-ae39-5bb5-ba5d-ad09d805cbcf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flulaval quadrivalent, preservative free vaccine (date: 2001-10-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "150"
+      }
+     ],
+     "text": "had flulaval quadrivalent, preservative free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "occurrenceDateTime": "2001-10-07",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3acb83f2-a4ef-5a5b-8522-42ffdc10439d",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "3acb83f2-a4ef-5a5b-8522-42ffdc10439d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone, quadrivalent, preservative free (date: 1973-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "150"
+      }
+     ],
+     "text": "Fluzone, quadrivalent, preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "occurrenceDateTime": "1973-07",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7885e393-9006-505d-ab45-e7de881da2f6",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "7885e393-9006-505d-ab45-e7de881da2f6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flulaval vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "88"
+      }
+     ],
+     "text": "had flulaval vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:780e5c8b-6fd1-5119-add5-3ffdaeb7d99b",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "780e5c8b-6fd1-5119-add5-3ffdaeb7d99b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Calculated TBG (date: 1962-09; value: 1.01)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Calculated TBG"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "effectiveDateTime": "1962-09",
+    "performer": [
+     {
+      "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.01
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:11da669f-a340-59ca-8bdf-c08a2b95e210",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "11da669f-a340-59ca-8bdf-c08a2b95e210",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Wright Giemsa, Bone Marrow (date: 1990-02-04; reference range: see report; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Wright Giemsa, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "effectiveDateTime": "1990-02-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:183466f6-4559-5b19-b89f-819547734002",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "183466f6-4559-5b19-b89f-819547734002",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ketone, Urine (date: 1982; reference range: see report; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Ketone, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "effectiveDateTime": "1982",
+    "performer": [
+     {
+      "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+     }
+    ],
+    "valueString": "NEG",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f4d1dbed-be1f-5eed-973b-35f9f9e1bd9e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f4d1dbed-be1f-5eed-973b-35f9f9e1bd9e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urea Nitrogen, Urine (date: 1978-07-23; reference range: see report; value: 503)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3095-7"
+      }
+     ],
+     "text": "Urea Nitrogen, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "effectiveDateTime": "1978-07-23",
+    "performer": [
+     {
+      "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+     }
+    ],
+    "valueQuantity": {
+     "value": 503
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2ff9a572-cea4-5aff-bcc9-c576838c2dac",
+   "resource": {
+    "resourceType": "Device",
+    "id": "2ff9a572-cea4-5aff-bcc9-c576838c2dac",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:86819bf3-9b37-5747-ab43-8b358e0c8ebc",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "86819bf3-9b37-5747-ab43-8b358e0c8ebc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:2ff9a572-cea4-5aff-bcc9-c576838c2dac"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fb1fc69d-8ae8-522c-a35f-1b0b45d7c7f9",
+   "resource": {
+    "resourceType": "Device",
+    "id": "fb1fc69d-8ae8-522c-a35f-1b0b45d7c7f9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3a9cd059-24e4-5143-87f1-5fdf599ce591",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "3a9cd059-24e4-5143-87f1-5fdf599ce591",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1989-06-01) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:10a7b8f4-265f-55a5-b2ff-2d65a379ee39"
+    },
+    "timingDateTime": "1989-06-01",
+    "device": {
+     "reference": "urn:uuid:fb1fc69d-8ae8-522c-a35f-1b0b45d7c7f9"
+    }
+   }
+  }
+ ]
+}

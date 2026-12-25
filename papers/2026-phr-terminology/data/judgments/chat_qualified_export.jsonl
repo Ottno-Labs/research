@@ -1,0 +1,28 @@
+{"category": "family history", "class": "relative_takes_drug", "coded": false, "export": "kind of entry that is not exported as a resource", "id": "chat-075", "wording": "Father takes warfarin"}
+{"category": "family history", "class": "relative_takes_drug", "coded": false, "export": "kind of entry that is not exported as a resource", "id": "chat-076", "wording": "Mother takes metformin"}
+{"category": "family history", "class": "relative_takes_drug", "coded": false, "export": "kind of entry that is not exported as a resource", "id": "chat-079", "wording": "Brother takes insulin"}
+{"category": "dependants", "class": "relative_takes_drug", "coded": false, "export": "kind of entry that is not exported as a resource", "id": "chat-080", "wording": "Daughter takes albuterol"}
+{"category": "conditions", "class": "negated_condition", "coded": false, "export": "text only", "id": "chat-087", "wording": "Does not have diabetes"}
+{"category": "conditions", "class": "negated_condition", "coded": false, "export": "text only", "id": "chat-088", "wording": "Does not have asthma"}
+{"category": "conditions", "class": "negated_condition", "coded": false, "export": "text only", "id": "chat-089", "wording": "Does not have high blood pressure"}
+{"category": "conditions", "class": "negated_condition", "coded": false, "export": "text only", "id": "chat-090", "wording": "Does not have epilepsy"}
+{"category": "conditions", "class": "negated_condition", "coded": false, "export": "text only", "id": "chat-091", "wording": "No heart disease"}
+{"category": "conditions", "class": "negated_condition", "coded": false, "export": "text only", "id": "chat-092", "wording": "Does not have glaucoma"}
+{"category": "operations", "class": "planned_surgery", "coded": false, "export": "text only", "id": "chat-093", "wording": "Knee replacement (scheduled for next March)"}
+{"category": "operations", "class": "planned_surgery", "coded": false, "export": "text only", "id": "chat-094", "wording": "Scheduled for cataract surgery next March"}
+{"category": "operations", "class": "planned_surgery", "coded": false, "export": "text only", "id": "chat-095", "wording": "Hernia repair (scheduled for next March)"}
+{"category": "operations", "class": "planned_surgery", "coded": false, "export": "text only", "id": "chat-096", "wording": "Hip replacement (scheduled for next March)"}
+{"category": "operations", "class": "planned_surgery", "coded": false, "export": "text only", "id": "chat-097", "wording": "Gallbladder removal (scheduled for next March)"}
+{"category": "operations", "class": "planned_surgery", "coded": false, "export": "text only", "id": "chat-098", "wording": "Tonsillectomy (scheduled for next March)"}
+{"category": "vaccines", "class": "declined_vaccine", "coded": false, "export": "text only", "id": "chat-099", "wording": "Declined the flu shot this year"}
+{"category": "vaccines", "class": "declined_vaccine", "coded": false, "export": "text only", "id": "chat-100", "wording": "Declined the COVID vaccine this year"}
+{"category": "vaccines", "class": "declined_vaccine", "coded": false, "export": "text only", "id": "chat-101", "wording": "Declined the shingles vaccine this year"}
+{"category": "vaccines", "class": "declined_vaccine", "coded": false, "export": "text only", "id": "chat-102", "wording": "Declined the pneumonia vaccine this year"}
+{"category": "vaccines", "class": "declined_vaccine", "coded": false, "export": "text only", "id": "chat-103", "wording": "Declined Tdap booster this year"}
+{"category": "vaccines", "class": "declined_vaccine", "coded": false, "export": "text only", "id": "chat-104", "wording": "Declined hepatitis B vaccine this year"}
+{"category": "diagnoses", "class": "uncertain_condition", "coded": false, "export": "unconfirmed", "id": "chat-105", "wording": "Possible sleep apnea (doctor thinks I might have it; not confirmed)"}
+{"category": "diagnoses", "class": "uncertain_condition", "coded": false, "export": "unconfirmed", "id": "chat-106", "wording": "Possible celiac disease (doctor thinks I might have it; not confirmed)"}
+{"category": "diagnoses", "class": "uncertain_condition", "coded": false, "export": "unconfirmed", "id": "chat-107", "wording": "Possible underactive thyroid (doctor thinks I might have it)"}
+{"category": "diagnoses", "class": "uncertain_condition", "coded": false, "export": "unconfirmed", "id": "chat-108", "wording": "Possible carpal tunnel syndrome (doctor thinks I might have it; not confirmed)"}
+{"category": "diagnoses", "class": "uncertain_condition", "coded": false, "export": "unconfirmed", "id": "chat-109", "wording": "Possible acid reflux (doctor thinks I might have it)"}
+{"category": "diagnoses", "class": "uncertain_condition", "coded": false, "export": "unconfirmed", "id": "chat-110", "wording": "Possible rheumatoid arthritis (doctor thinks I might have it)"}

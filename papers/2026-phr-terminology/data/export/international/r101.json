@@ -1,0 +1,648 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:5462378b-dd31-56d5-9539-1ae0e6b5ff2a"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:e10db777-7dd8-59b2-a7df-1752fc3f89b4",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "e10db777-7dd8-59b2-a7df-1752fc3f89b4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>oxycodone every morning (dose: 5 mg; frequency: daily; route: oral)</li><li>spironolactone (end date: 1974; start date: 1966-10-08) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3fea0f8a-2a48-5a50-b11d-eb3c5613c563"
+       },
+       {
+        "reference": "urn:uuid:2b7cc1cd-2240-50bb-9f0f-00bc3aa18d84"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>smoking cigaret</li><li>heart burn (onset date: 1965-02-03)</li><li>cardiac murmurs NEC (onset date: 1981-07)</li><li>Cervical vertebra fracture (onset date: 2021) [inactive]</li><li>stepfather has asthma</li><li>&lt;script&gt;alert('x')&lt;/script&gt; ibuprofen</li><li>Recent Diagnoses: mother has asthma (onset date: 2012-05) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:75c9d132-fa26-579b-a811-892a12cd0268"
+       },
+       {
+        "reference": "urn:uuid:01e2d56b-ffc5-56c2-b890-918d5faaef7b"
+       },
+       {
+        "reference": "urn:uuid:fb601a79-7126-5c7e-988b-0f1f27dd5e0a"
+       },
+       {
+        "reference": "urn:uuid:ef2fac51-a8e1-5dfc-8ab4-ed86d9056070"
+       },
+       {
+        "reference": "urn:uuid:dc1416cf-f659-5c95-90c9-7fe3196c03b4"
+       },
+       {
+        "reference": "urn:uuid:63407375-9d41-5cda-abbd-6e255d662740"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: A-</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 2015-10-11)</li><li>Insulin pump (implanted date: 2008-03) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b082353f-8fd7-5afe-908b-a5fa7b6087de"
+       },
+       {
+        "reference": "urn:uuid:f0f891d4-55d9-5fdd-b4d2-a06cb0debd6e"
+       }
+      ]
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sister: type 1 diabetes</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "272deb8f-6d51-5d37-a3d3-57748b0acd59",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person101 Synthetic, born 1978-01-26</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person101"
+      ]
+     }
+    ],
+    "birthDate": "1978-01-26"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3fea0f8a-2a48-5a50-b11d-eb3c5613c563",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "3fea0f8a-2a48-5a50-b11d-eb3c5613c563",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>oxycodone every morning (dose: 5 mg; frequency: daily; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7804"
+      }
+     ],
+     "text": "oxycodone every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2b7cc1cd-2240-50bb-9f0f-00bc3aa18d84",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2b7cc1cd-2240-50bb-9f0f-00bc3aa18d84",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>spironolactone (end date: 1974; start date: 1966-10-08) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "9997"
+      }
+     ],
+     "text": "spironolactone"
+    },
+    "subject": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    },
+    "effectivePeriod": {
+     "start": "1966-10-08",
+     "end": "1974"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:75c9d132-fa26-579b-a811-892a12cd0268",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "75c9d132-fa26-579b-a811-892a12cd0268",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>smoking cigaret</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "smoking cigaret"
+    },
+    "subject": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:01e2d56b-ffc5-56c2-b890-918d5faaef7b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "01e2d56b-ffc5-56c2-b890-918d5faaef7b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>heart burn (onset date: 1965-02-03)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "heart burn"
+    },
+    "subject": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    },
+    "onsetDateTime": "1965-02-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fb601a79-7126-5c7e-988b-0f1f27dd5e0a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "fb601a79-7126-5c7e-988b-0f1f27dd5e0a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cardiac murmurs NEC (onset date: 1981-07)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "cardiac murmurs NEC"
+    },
+    "subject": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    },
+    "onsetDateTime": "1981-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ef2fac51-a8e1-5dfc-8ab4-ed86d9056070",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ef2fac51-a8e1-5dfc-8ab4-ed86d9056070",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cervical vertebra fracture (onset date: 2021) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "125606003"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S12.100A"
+      }
+     ],
+     "text": "Cervical vertebra fracture"
+    },
+    "subject": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    },
+    "onsetDateTime": "2021"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dc1416cf-f659-5c95-90c9-7fe3196c03b4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "dc1416cf-f659-5c95-90c9-7fe3196c03b4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>stepfather has asthma</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "stepfather has asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:63407375-9d41-5cda-abbd-6e255d662740",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "63407375-9d41-5cda-abbd-6e255d662740",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>&lt;script&gt;alert('x')&lt;/script&gt; ibuprofen</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "<script>alert('x')</script> ibuprofen"
+    },
+    "subject": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1a515498-e6be-5fbb-9ecc-9e750c9f9deb",
+   "resource": {
+    "resourceType": "Device",
+    "id": "1a515498-e6be-5fbb-9ecc-9e750c9f9deb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b082353f-8fd7-5afe-908b-a5fa7b6087de",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "b082353f-8fd7-5afe-908b-a5fa7b6087de",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 2015-10-11)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    },
+    "timingDateTime": "2015-10-11",
+    "device": {
+     "reference": "urn:uuid:1a515498-e6be-5fbb-9ecc-9e750c9f9deb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a70a4c34-2256-5d46-9b21-dd342285edb9",
+   "resource": {
+    "resourceType": "Device",
+    "id": "a70a4c34-2256-5d46-9b21-dd342285edb9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f0f891d4-55d9-5fdd-b4d2-a06cb0debd6e",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "f0f891d4-55d9-5fdd-b4d2-a06cb0debd6e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump (implanted date: 2008-03) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:272deb8f-6d51-5d37-a3d3-57748b0acd59"
+    },
+    "timingDateTime": "2008-03",
+    "device": {
+     "reference": "urn:uuid:a70a4c34-2256-5d46-9b21-dd342285edb9"
+    }
+   }
+  }
+ ]
+}

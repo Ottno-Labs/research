@@ -1,0 +1,730 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:36eaedd0-aabd-51fc-bc63-c33eed079f96"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:615a13c4-c8db-5be3-9a93-898a2f878304",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "615a13c4-c8db-5be3-9a93-898a2f878304",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>donepezil once daily (dose: 5 mg; frequency: daily; route: oral; start date: 2016-10)</li><li>pirtobrutinib (reason: for blood pressure control; start date: 2003-03)</li><li>taking zoloft every day (dose: 2 puffs; end date: 1996-10; frequency: daily; start date: 2014-08-12) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:479ff351-1783-5412-92f6-b9c2e5651139"
+       },
+       {
+        "reference": "urn:uuid:608fbcf4-e61c-527f-b112-08a72b6316e7"
+       },
+       {
+        "reference": "urn:uuid:4c8d6c33-c578-5797-8f2b-02dea0375274"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts - throat closes up</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:622f3483-ead1-54f6-ae21-e33341547c39"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>zero history of hypothyroidism</li><li>incisional hernia (onset date: 1989-01; resolved date: 2023-10) [inactive]</li><li>possible osteoporosis (onset date: 1986-03; resolved date: 2008-01) [resolved]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b8b41df9-0b44-5d53-bfca-bccabf2de5b0"
+       },
+       {
+        "reference": "urn:uuid:eecc11c5-45ac-5df7-85a1-57289cd86e43"
+       },
+       {
+        "reference": "urn:uuid:45567964-9f37-5194-ada6-f61a03deaf07"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone, quadrivalent, preservative free (date: 1984-02; lot: LOT4242)</li><li>had adenovirus types 4 and 7 vaccine</li><li>Gardasil 9 (date: 1962-08) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:33278429-097f-5a4f-96d8-d58608721ad9"
+       },
+       {
+        "reference": "urn:uuid:8280254c-bcf3-50e5-a369-a4b915094734"
+       },
+       {
+        "reference": "urn:uuid:a25f8c15-c1da-55f6-8951-a981dc3e5d06"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sympathectomy (date: 1970)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:58da491c-38d0-5dfb-9841-aa645316346c"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: A-</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Health care proxy on file [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood pressure at home [inactive]</li><li>Weight</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Father: heart attack at 52</li><li>Mother: breast cancer</li><li>Sister: type 1 diabetes</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist [inactive]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "903cd304-5609-5d34-a933-7280f321a1bf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person152 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person152"
+      ]
+     }
+    ],
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:479ff351-1783-5412-92f6-b9c2e5651139",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "479ff351-1783-5412-92f6-b9c2e5651139",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>donepezil once daily (dose: 5 mg; frequency: daily; route: oral; start date: 2016-10)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "135447"
+      }
+     ],
+     "text": "donepezil once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "effectivePeriod": {
+     "start": "2016-10"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:608fbcf4-e61c-527f-b112-08a72b6316e7",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "608fbcf4-e61c-527f-b112-08a72b6316e7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pirtobrutinib (reason: for blood pressure control; start date: 2003-03)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "pirtobrutinib"
+    },
+    "subject": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "effectivePeriod": {
+     "start": "2003-03"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c8d6c33-c578-5797-8f2b-02dea0375274",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4c8d6c33-c578-5797-8f2b-02dea0375274",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking zoloft every day (dose: 2 puffs; end date: 1996-10; frequency: daily; start date: 2014-08-12) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "82728"
+      }
+     ],
+     "text": "taking zoloft every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "effectivePeriod": {
+     "start": "2014-08-12",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:622f3483-ead1-54f6-ae21-e33341547c39",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "622f3483-ead1-54f6-ae21-e33341547c39",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts - throat closes up</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts - throat closes up"
+    },
+    "patient": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b8b41df9-0b44-5d53-bfca-bccabf2de5b0",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b8b41df9-0b44-5d53-bfca-bccabf2de5b0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>zero history of hypothyroidism</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "zero history of hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eecc11c5-45ac-5df7-85a1-57289cd86e43",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "eecc11c5-45ac-5df7-85a1-57289cd86e43",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>incisional hernia (onset date: 1989-01; resolved date: 2023-10) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "236037000"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "K43.2"
+      }
+     ],
+     "text": "incisional hernia"
+    },
+    "subject": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "onsetDateTime": "1989-01",
+    "abatementDateTime": "2023-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:45567964-9f37-5194-ada6-f61a03deaf07",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "45567964-9f37-5194-ada6-f61a03deaf07",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible osteoporosis (onset date: 1986-03; resolved date: 2008-01) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "possible osteoporosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "onsetDateTime": "1986-03",
+    "abatementDateTime": "2008-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:33278429-097f-5a4f-96d8-d58608721ad9",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "33278429-097f-5a4f-96d8-d58608721ad9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone, quadrivalent, preservative free (date: 1984-02; lot: LOT4242)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "150"
+      }
+     ],
+     "text": "Fluzone, quadrivalent, preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "occurrenceDateTime": "1984-02",
+    "lotNumber": "LOT4242",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8280254c-bcf3-50e5-a369-a4b915094734",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "8280254c-bcf3-50e5-a369-a4b915094734",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had adenovirus types 4 and 7 vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "143"
+      }
+     ],
+     "text": "had adenovirus types 4 and 7 vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a25f8c15-c1da-55f6-8951-a981dc3e5d06",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "a25f8c15-c1da-55f6-8951-a981dc3e5d06",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gardasil 9 (date: 1962-08) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "165"
+      }
+     ],
+     "text": "Gardasil 9"
+    },
+    "patient": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "occurrenceDateTime": "1962-08",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:58da491c-38d0-5dfb-9841-aa645316346c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "58da491c-38d0-5dfb-9841-aa645316346c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sympathectomy (date: 1970)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "57071006"
+      }
+     ],
+     "text": "Sympathectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:903cd304-5609-5d34-a933-7280f321a1bf"
+    },
+    "performedDateTime": "1970"
+   }
+  }
+ ]
+}

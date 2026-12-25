@@ -1,0 +1,26 @@
+You are extracting data from one abstract for an evidence map on mapping health information to standard
+terminologies and exchanging it as interoperable personal health records. Use only what the abstract states.
+Where it does not say, use null, false, or "unclear". Do not guess numbers.
+
+Answer with JSON only, with exactly these keys:
+{"study_type": one of "primary_evaluation", "method_development_with_evaluation", "systematic_review",
+               "scoping_or_narrative_review", "implementation_report", "other",
+ "task": one of "text_to_code", "code_to_code_mapping", "structured_or_fhir_generation", "assertion_detection",
+         "patient_reported_list_accuracy", "phr_or_pghd_data_quality", "fhir_conformance_or_interoperability", "other",
+ "terminologies": list drawn from "SNOMED CT", "LOINC", "RxNorm", "ICD-10", "ICD-10-CM", "ICD-9", "ICD-11", "CVX", "UCUM",
+                  "UMLS", "MedDRA", "HPO", "ATC", "OMOP", "FHIR", "other",
+ "input_author": one of "clinician_text", "patient_or_consumer_text", "local_lab_or_system_codes", "structured_ehr_data",
+                 "literature_text", "synthetic", "mixed", "unclear",
+ "method_class": list drawn from "rule_or_dictionary", "classical_ml", "neural_pre_llm", "llm_unconstrained",
+                 "llm_with_retrieval_or_candidate_list", "llm_fine_tuned", "commercial_nlp_service", "manual", "not_applicable",
+ "uses_llm": true or false,
+ "quantitative_result": true if the abstract reports at least one number for accuracy, agreement, error or conformance, else false,
+ "headline_metric": {"name": "accuracy", "f1", "precision", "recall", "agreement", "kappa", "error_rate" or "other",
+                     "value_percent": number from 0 to 100 or null, "of_what": "at most 20 words"} or null,
+ "sample_size": "at most 12 words" or null,
+ "reports_fabricated_or_invalid_codes": true or false,
+ "reports_abstention_or_confidence_threshold": true or false,
+ "reports_run_to_run_reproducibility": true or false,
+ "validates_exported_fhir_or_document": true or false,
+ "language_of_input": "English", "other", "multilingual" or "unclear",
+ "key_finding": "at most 35 words, in plain words"}

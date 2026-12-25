@@ -1,0 +1,952 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:f2235382-78c7-5813-9e2d-e6de61e0ab73"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:6b5f92a4-72cf-5b2d-a6d3-299cbc3c4dcf",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "6b5f92a4-72cf-5b2d-a6d3-299cbc3c4dcf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:8519456f-ff6b-5d6b-b7f3-f09b4f0c8388"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>anastrzole (dose: 10 mg; frequency: twice a day; reason: for nerve pain relief; route: oral; start date: 1991-03)</li><li>taking nexium every day</li><li>levocetirizine (end date: 2007-04; start date: 2000-02) [inactive, not yet reviewed by the person]</li><li>glimepiride 1 mg as needed (dose: 2 puffs; frequency: twice a day; reason: for thyroid replacement; start date: 2013-01-06)</li><li>taking altace every day (dose: 1 tablet; frequency: daily; reason: for blood sugar)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1fb3a954-46e8-559f-952d-f75a2a625576"
+       },
+       {
+        "reference": "urn:uuid:8204556d-ff12-5bdf-91ea-b17834718e7d"
+       },
+       {
+        "reference": "urn:uuid:a5c0547d-fe1a-54f9-8b43-b8ea3876ce09"
+       },
+       {
+        "reference": "urn:uuid:dc0e206f-9198-56a4-90ff-90713d2a11b9"
+       },
+       {
+        "reference": "urn:uuid:a86cc7ff-8465-5ca8-b65e-22dc763db424"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>reaction to peanuts (severity: Severe)</li><li>aspirin 81 mg ]]&gt; &amp; &lt;b&gt;bold&lt;/b&gt;</li><li>husband can't have penicillin (severity: Mild)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1f9afb22-2431-5a37-aa68-a7e4faa186d5"
+       },
+       {
+        "reference": "urn:uuid:75818e59-d0a0-5309-b73f-fa32aa37d164"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nephrectomy (kidney removal) (facility: Synthetic General Hospital) [not yet reviewed by the person]</li><li>avulsion of eye (date: 2021)</li><li>LP shunt (date: 1988-11-04)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a3ae6a3c-99b4-5d37-b9a0-e9ee969331ef"
+       },
+       {
+        "reference": "urn:uuid:6435a6a0-f965-50ae-81fe-c45569bedd97"
+       },
+       {
+        "reference": "urn:uuid:befa079d-4496-5252-ba8d-cc2dfe60581a"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Polys, Body Fluid (date: 2001; unit: %; value: 71.5) [inactive]</li><li>Metamyelocytes (reference range: see report; unit: %; value: 0) [inactive]</li><li>RBC, Ascites (value: 495)</li><li>Macrocytes (value: NORMAL) [inactive]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:af3bb8d2-5b42-5c6b-8d50-05d179ee2582"
+       },
+       {
+        "reference": "urn:uuid:914d3d7d-140d-50b3-a9b8-6fe7dccc166c"
+       },
+       {
+        "reference": "urn:uuid:6af5fa91-a96e-50ab-98bf-c512ea45f889"
+       },
+       {
+        "reference": "urn:uuid:70fafae0-3d7e-5828-9b79-73e833fe8133"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses (implanted date: 2013-06-26)</li><li>Insulin pump (implanted date: 2001)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3e5aea91-6e8b-5155-ac1f-50c8d28f3510"
+       },
+       {
+        "reference": "urn:uuid:b054c61a-8dbc-5b39-ab54-faeb4ed0dc3c"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "6930d106-ac98-511a-a8c4-84e3d9613578",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person194 Synthetic, born 1955-06-24. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person194"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1955-06-24",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1fb3a954-46e8-559f-952d-f75a2a625576",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1fb3a954-46e8-559f-952d-f75a2a625576",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>anastrzole (dose: 10 mg; frequency: twice a day; reason: for nerve pain relief; route: oral; start date: 1991-03)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "84857"
+      }
+     ],
+     "text": "anastrzole"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "effectivePeriod": {
+     "start": "1991-03"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8204556d-ff12-5bdf-91ea-b17834718e7d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8204556d-ff12-5bdf-91ea-b17834718e7d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking nexium every day</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "284799"
+      }
+     ],
+     "text": "taking nexium every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a5c0547d-fe1a-54f9-8b43-b8ea3876ce09",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a5c0547d-fe1a-54f9-8b43-b8ea3876ce09",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levocetirizine (end date: 2007-04; start date: 2000-02) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "356887"
+      }
+     ],
+     "text": "levocetirizine"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "effectivePeriod": {
+     "start": "2000-02",
+     "end": "2007-04"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dc0e206f-9198-56a4-90ff-90713d2a11b9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "dc0e206f-9198-56a4-90ff-90713d2a11b9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>glimepiride 1 mg as needed (dose: 2 puffs; frequency: twice a day; reason: for thyroid replacement; start date: 2013-01-06)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "25789"
+      }
+     ],
+     "text": "glimepiride 1 mg as needed"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "effectivePeriod": {
+     "start": "2013-01-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a86cc7ff-8465-5ca8-b65e-22dc763db424",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a86cc7ff-8465-5ca8-b65e-22dc763db424",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking altace every day (dose: 1 tablet; frequency: daily; reason: for blood sugar)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "262418"
+      }
+     ],
+     "text": "taking altace every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1f9afb22-2431-5a37-aa68-a7e4faa186d5",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "1f9afb22-2431-5a37-aa68-a7e4faa186d5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>reaction to peanuts (severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "reaction to peanuts"
+    },
+    "patient": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:75818e59-d0a0-5309-b73f-fa32aa37d164",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "75818e59-d0a0-5309-b73f-fa32aa37d164",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>aspirin 81 mg ]]&gt; &amp; &lt;b&gt;bold&lt;/b&gt;</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "aspirin 81 mg ]]> & <b>bold</b>"
+    },
+    "patient": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a3ae6a3c-99b4-5d37-b9a0-e9ee969331ef",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a3ae6a3c-99b4-5d37-b9a0-e9ee969331ef",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nephrectomy (kidney removal) (facility: Synthetic General Hospital) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Nephrectomy (kidney removal)"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6435a6a0-f965-50ae-81fe-c45569bedd97",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "6435a6a0-f965-50ae-81fe-c45569bedd97",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>avulsion of eye (date: 2021)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "avulsion of eye"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "performedDateTime": "2021"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:befa079d-4496-5252-ba8d-cc2dfe60581a",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "befa079d-4496-5252-ba8d-cc2dfe60581a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>LP shunt (date: 1988-11-04)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "LP shunt"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "performedDateTime": "1988-11-04"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:af3bb8d2-5b42-5c6b-8d50-05d179ee2582",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "af3bb8d2-5b42-5c6b-8d50-05d179ee2582",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Polys, Body Fluid (date: 2001; unit: %; value: 71.5) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26513-2"
+      }
+     ],
+     "text": "Polys, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "effectiveDateTime": "2001",
+    "performer": [
+     {
+      "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+     }
+    ],
+    "valueQuantity": {
+     "value": 71.5,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:914d3d7d-140d-50b3-a9b8-6fe7dccc166c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "914d3d7d-140d-50b3-a9b8-6fe7dccc166c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Metamyelocytes (reference range: see report; unit: %; value: 0) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "28541-1"
+      }
+     ],
+     "text": "Metamyelocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6af5fa91-a96e-50ab-98bf-c512ea45f889",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "6af5fa91-a96e-50ab-98bf-c512ea45f889",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, Ascites (value: 495)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "RBC, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+     }
+    ],
+    "valueQuantity": {
+     "value": 495
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:70fafae0-3d7e-5828-9b79-73e833fe8133",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "70fafae0-3d7e-5828-9b79-73e833fe8133",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Macrocytes (value: NORMAL) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "30424-6"
+      }
+     ],
+     "text": "Macrocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+     }
+    ],
+    "valueString": "NORMAL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d9ffcf64-bc39-5e46-a04d-7b292bc3732f",
+   "resource": {
+    "resourceType": "Device",
+    "id": "d9ffcf64-bc39-5e46-a04d-7b292bc3732f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3e5aea91-6e8b-5155-ac1f-50c8d28f3510",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "3e5aea91-6e8b-5155-ac1f-50c8d28f3510",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses (implanted date: 2013-06-26)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "timingDateTime": "2013-06-26",
+    "device": {
+     "reference": "urn:uuid:d9ffcf64-bc39-5e46-a04d-7b292bc3732f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:753e41ee-4224-58b4-8ac9-af3307e63a25",
+   "resource": {
+    "resourceType": "Device",
+    "id": "753e41ee-4224-58b4-8ac9-af3307e63a25",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b054c61a-8dbc-5b39-ab54-faeb4ed0dc3c",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "b054c61a-8dbc-5b39-ab54-faeb4ed0dc3c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump (implanted date: 2001)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:6930d106-ac98-511a-a8c4-84e3d9613578"
+    },
+    "timingDateTime": "2001",
+    "device": {
+     "reference": "urn:uuid:753e41ee-4224-58b4-8ac9-af3307e63a25"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8519456f-ff6b-5d6b-b7f3-f09b4f0c8388",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "8519456f-ff6b-5d6b-b7f3-f09b4f0c8388",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

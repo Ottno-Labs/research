@@ -1,0 +1,886 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:1f3a308b-ea02-5175-ad06-a4886615c984"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:30bf7808-9c31-53a9-a889-b23c8b6b5bfb",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "30bf7808-9c31-53a9-a889-b23c8b6b5bfb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>citakopram (dose: 2 puffs; frequency: daily; reason: for blood sugar; start date: 2025-07-07)</li><li>Myrbetriq (dose: 10 mg; frequency: daily; reason: for nerve pain relief; route: oral; start date: 2023-12-28)</li><li>Altace (route: oral) [not yet reviewed by the person]</li><li>rosuvastatin (dose: 5 mg; frequency: daily) [inactive]</li><li>finished my course of metformin (dose: 1 tablet; end date: 1990; frequency: daily; reason: for thyroid replacement; start date: 1985-05) [inactive]</li><li>Duvyzat (dose: 2 puffs; frequency: twice a day; route: oral; start date: 2005)</li><li>Current Prescription Medications: sertraline: no (end date: 1989; reason: for blood sugar; start date: 1960-06-12) [inactive]</li><li>Over-the-Counter Medications: don't want amlodipine (dose: 5 mg; frequency: twice a day; route: oral; start date: 1995-09)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ed4de200-44d8-5c89-915d-358349fa525d"
+       },
+       {
+        "reference": "urn:uuid:4fc51342-6dc8-513f-859b-58e505384c1a"
+       },
+       {
+        "reference": "urn:uuid:a830360d-ff33-53e0-8aca-28a3ccf8ca62"
+       },
+       {
+        "reference": "urn:uuid:2859866a-d523-5dd6-bb5f-f93b8c42ed4d"
+       },
+       {
+        "reference": "urn:uuid:2305a466-61d2-5513-9c70-1c494a1a838a"
+       },
+       {
+        "reference": "urn:uuid:c70eaaed-4dfb-5087-9152-96f5c84f655e"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I have hypothyroidism (onset date: 1997-08) [inactive]</li><li>Radius/ulna fracture [resolved]</li><li>long-standing osteoporosis (resolved date: 1980-11-19) [resolved]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:98a06d09-d0f8-5fef-a4de-581ef7cc953a"
+       },
+       {
+        "reference": "urn:uuid:4aa431fb-63bc-556e-b2b2-69fcd0b9fc9b"
+       },
+       {
+        "reference": "urn:uuid:872d9030-1b55-58b3-bd37-adc82bf14079"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had typhim vi vaccine (date: 2017)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c40b70c4-613b-5753-ada6-b6d994a48408"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PE Tubes (date: 1980) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:98db05eb-cf9d-584d-9908-104aa9e91be5"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Total Protein, Urine (date: 1981; reference range: see report; value: 77)</li><li>Glucose, Urine (date: 1966; value: NEG)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b4d40b0d-23aa-5834-9754-7f58a9546b5e"
+       },
+       {
+        "reference": "urn:uuid:ad926b3c-35c2-559a-a743-ded684138824"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 1982-07-01)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a44c20c8-052e-5c44-9ddd-c3709c579e8f"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>POLST form</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Temperature when sick [inactive]</li><li>Morning pulse</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "67358a08-8aa4-516f-8463-3488bc9be94e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person146 Synthetic, born 1972-09-07. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person146"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1972-09-07",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ed4de200-44d8-5c89-915d-358349fa525d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ed4de200-44d8-5c89-915d-358349fa525d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>citakopram (dose: 2 puffs; frequency: daily; reason: for blood sugar; start date: 2025-07-07)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "citakopram"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "effectivePeriod": {
+     "start": "2025-07-07"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4fc51342-6dc8-513f-859b-58e505384c1a",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4fc51342-6dc8-513f-859b-58e505384c1a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Myrbetriq (dose: 10 mg; frequency: daily; reason: for nerve pain relief; route: oral; start date: 2023-12-28)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1300792"
+      }
+     ],
+     "text": "Myrbetriq"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "effectivePeriod": {
+     "start": "2023-12-28"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a830360d-ff33-53e0-8aca-28a3ccf8ca62",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a830360d-ff33-53e0-8aca-28a3ccf8ca62",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Altace (route: oral) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "262418"
+      }
+     ],
+     "text": "Altace"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2859866a-d523-5dd6-bb5f-f93b8c42ed4d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2859866a-d523-5dd6-bb5f-f93b8c42ed4d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rosuvastatin (dose: 5 mg; frequency: daily) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "301542"
+      }
+     ],
+     "text": "rosuvastatin"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2305a466-61d2-5513-9c70-1c494a1a838a",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2305a466-61d2-5513-9c70-1c494a1a838a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>finished my course of metformin (dose: 1 tablet; end date: 1990; frequency: daily; reason: for thyroid replacement; start date: 1985-05) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6809"
+      }
+     ],
+     "text": "finished my course of metformin"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "effectivePeriod": {
+     "start": "1985-05",
+     "end": "1990"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c70eaaed-4dfb-5087-9152-96f5c84f655e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c70eaaed-4dfb-5087-9152-96f5c84f655e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Duvyzat (dose: 2 puffs; frequency: twice a day; route: oral; start date: 2005)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Duvyzat"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "effectivePeriod": {
+     "start": "2005"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:98a06d09-d0f8-5fef-a4de-581ef7cc953a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "98a06d09-d0f8-5fef-a4de-581ef7cc953a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I have hypothyroidism (onset date: 1997-08) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "40930008"
+      }
+     ],
+     "text": "I have hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "onsetDateTime": "1997-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4aa431fb-63bc-556e-b2b2-69fcd0b9fc9b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4aa431fb-63bc-556e-b2b2-69fcd0b9fc9b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Radius/ulna fracture [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "54556006"
+      }
+     ],
+     "text": "Radius/ulna fracture"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:872d9030-1b55-58b3-bd37-adc82bf14079",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "872d9030-1b55-58b3-bd37-adc82bf14079",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>long-standing osteoporosis (resolved date: 1980-11-19) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "long-standing osteoporosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "abatementDateTime": "1980-11-19"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c40b70c4-613b-5753-ada6-b6d994a48408",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c40b70c4-613b-5753-ada6-b6d994a48408",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had typhim vi vaccine (date: 2017)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "101"
+      }
+     ],
+     "text": "had typhim vi vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "occurrenceDateTime": "2017",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:98db05eb-cf9d-584d-9908-104aa9e91be5",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "98db05eb-cf9d-584d-9908-104aa9e91be5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PE Tubes (date: 1980) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PE Tubes"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "performedDateTime": "1980"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b4d40b0d-23aa-5834-9754-7f58a9546b5e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b4d40b0d-23aa-5834-9754-7f58a9546b5e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Total Protein, Urine (date: 1981; reference range: see report; value: 77)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Total Protein, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "effectiveDateTime": "1981",
+    "performer": [
+     {
+      "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 77
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ad926b3c-35c2-559a-a743-ded684138824",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ad926b3c-35c2-559a-a743-ded684138824",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Urine (date: 1966; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glucose, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "effectiveDateTime": "1966",
+    "performer": [
+     {
+      "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3f4f52a5-d425-527e-a3c4-084572c20c31",
+   "resource": {
+    "resourceType": "Device",
+    "id": "3f4f52a5-d425-527e-a3c4-084572c20c31",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a44c20c8-052e-5c44-9ddd-c3709c579e8f",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "a44c20c8-052e-5c44-9ddd-c3709c579e8f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 1982-07-01)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:67358a08-8aa4-516f-8463-3488bc9be94e"
+    },
+    "timingDateTime": "1982-07-01",
+    "device": {
+     "reference": "urn:uuid:3f4f52a5-d425-527e-a3c4-084572c20c31"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,601 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:df4f2732-a3cc-56c5-bf99-1eb7249f0d0a"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:a711487c-bc3a-5e4d-b79c-cbdbf1d815fe",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "a711487c-bc3a-5e4d-b79c-cbdbf1d815fe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking diovan hct every day (start date: 2008-12-25)</li><li>Synthroid [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:39edd7b4-230b-56ff-abb1-067eca480783"
+       },
+       {
+        "reference": "urn:uuid:1a1fa6e1-0cc5-5ba0-a4bd-f7171ff61d02"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing loss (onset date: 1979-06; resolved date: 1971) [not yet reviewed by the person]</li><li>Erythema multiforme</li><li>r/o psoriasis (onset date: 1982-10) [inactive]</li><li>Recent Diagnoses: no psoriasis [inactive]</li><li>Medical Conditions: glaucoma (father)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:86cf5731-836b-5a95-8ad4-b92727f721cd"
+       },
+       {
+        "reference": "urn:uuid:3654ff1f-5077-5a2a-9398-bdc6e5ddf751"
+       },
+       {
+        "reference": "urn:uuid:765842b5-45fd-52b6-b7bf-aeee84ca1796"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had vaxchora vaccine (date: 1985)</li><li>influenza vaccine (date: 2025-05-19; lot: LOT7647)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:91921983-ee4a-5126-831d-431179117516"
+       },
+       {
+        "reference": "urn:uuid:3f86f343-664a-56d1-84f1-5601a5dc8060"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 2001-08)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a454b95d-5547-59fe-8f3f-fbfa5686300c"
+       }
+      ]
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer [inactive]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology [inactive]</li><li>Physical therapist</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "30932120-af47-564d-b935-6cf05c9c06c1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person106 Synthetic, born 1942-02-14. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person106"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1942-02-14",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:39edd7b4-230b-56ff-abb1-067eca480783",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "39edd7b4-230b-56ff-abb1-067eca480783",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking diovan hct every day (start date: 2008-12-25)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216653"
+      }
+     ],
+     "text": "taking diovan hct every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    },
+    "effectivePeriod": {
+     "start": "2008-12-25"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1a1fa6e1-0cc5-5ba0-a4bd-f7171ff61d02",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1a1fa6e1-0cc5-5ba0-a4bd-f7171ff61d02",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Synthroid [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "224920"
+      }
+     ],
+     "text": "Synthroid"
+    },
+    "subject": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:86cf5731-836b-5a95-8ad4-b92727f721cd",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "86cf5731-836b-5a95-8ad4-b92727f721cd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing loss (onset date: 1979-06; resolved date: 1971) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "15188001"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "H91.90"
+      }
+     ],
+     "text": "Hearing loss"
+    },
+    "subject": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    },
+    "onsetDateTime": "1979-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3654ff1f-5077-5a2a-9398-bdc6e5ddf751",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "3654ff1f-5077-5a2a-9398-bdc6e5ddf751",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Erythema multiforme</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "36715001"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "L51.9"
+      }
+     ],
+     "text": "Erythema multiforme"
+    },
+    "subject": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:765842b5-45fd-52b6-b7bf-aeee84ca1796",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "765842b5-45fd-52b6-b7bf-aeee84ca1796",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>r/o psoriasis (onset date: 1982-10) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "r/o psoriasis"
+    },
+    "subject": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    },
+    "onsetDateTime": "1982-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:91921983-ee4a-5126-831d-431179117516",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "91921983-ee4a-5126-831d-431179117516",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had vaxchora vaccine (date: 1985)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "174"
+      }
+     ],
+     "text": "had vaxchora vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    },
+    "occurrenceDateTime": "1985",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3f86f343-664a-56d1-84f1-5601a5dc8060",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "3f86f343-664a-56d1-84f1-5601a5dc8060",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>influenza vaccine (date: 2025-05-19; lot: LOT7647)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "88"
+      }
+     ],
+     "text": "influenza vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    },
+    "occurrenceDateTime": "2025-05-19",
+    "lotNumber": "LOT7647",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6ea38a28-5694-5ac5-9cd3-6573a9a43a3d",
+   "resource": {
+    "resourceType": "Device",
+    "id": "6ea38a28-5694-5ac5-9cd3-6573a9a43a3d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a454b95d-5547-59fe-8f3f-fbfa5686300c",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "a454b95d-5547-59fe-8f3f-fbfa5686300c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 2001-08)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:30932120-af47-564d-b935-6cf05c9c06c1"
+    },
+    "timingDateTime": "2001-08",
+    "device": {
+     "reference": "urn:uuid:6ea38a28-5694-5ac5-9cd3-6573a9a43a3d"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1124 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:399a8525-4fd9-52c3-af67-d016ee28a164"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:746d9991-03f5-50f1-991a-55acf7793a83",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "746d9991-03f5-50f1-991a-55acf7793a83",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dulaglutide every morning (dose: 5 mg; frequency: twice a day)</li><li>ritlecitinib (dose: 5 mg; frequency: twice a day) [inactive]</li><li>clonidine twice a day (route: oral)</li><li>Current Prescription Medications: declined lisinopril (start date: 1970-09-04)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:170de494-f20a-5d4f-b500-e5d72fbb8255"
+       },
+       {
+        "reference": "urn:uuid:8c7c4e37-cba1-538b-a1e6-899dc8821b68"
+       },
+       {
+        "reference": "urn:uuid:459326b2-5134-5c08-8dc4-69593d7c8abd"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>my son is allergic to aspirin (reaction: swelling)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pleuritic pain [not yet reviewed by the person]</li><li>Essential HTN Malignant (onset date: 1981; resolved date: 1994) [inactive]</li><li>r/o hypothyroidism</li><li>maybe osteoporosis (onset date: 2018)</li><li>seborrheic keratosis (onset date: 2020-08) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6b865e39-501a-5e17-87d1-97b2cbaa3799"
+       },
+       {
+        "reference": "urn:uuid:12b8de80-251f-555c-b264-76e4eea44c5c"
+       },
+       {
+        "reference": "urn:uuid:8773c580-8bb2-541c-96af-4328419283f4"
+       },
+       {
+        "reference": "urn:uuid:893e579c-3c67-5af4-a023-f5114860d6e4"
+       },
+       {
+        "reference": "urn:uuid:7224b8bc-267d-58b7-93a6-b30e79afb377"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Covifenz (date: 1965-10)</li><li>polio vaccine</li><li>had pfizer covid-19 bivalent, original + ba.1 (non-us tradename comirnaty bivalent) vaccine [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:bac1537e-cd21-573f-9ef4-38e926233378"
+       },
+       {
+        "reference": "urn:uuid:9f37a080-ea14-5d2f-adfe-4b4306545883"
+       },
+       {
+        "reference": "urn:uuid:4abcb4bf-79e2-514d-acb0-45d986102521"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CEA (date: 1971-08-22)</li><li>Surgical History: upcoming cholecystectomy (date: 1965-09-28)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:39fe0654-c1ad-591b-b7e1-92efa761500b"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Eosinophils, Pleural Fluid (date: 1960-03-05; reference range: see report; unit: %; value: 1) [not yet reviewed by the person]</li><li>Factor XIII (date: 2005-11; value: NORMAL)</li><li>Immunoglobulin M (date: 2024; reference range: see report; value: 29)</li><li>Protein, Total (date: 2017; value: 6.1) [inactive]</li><li>Magnesium (date: 1970-02-01; unit: mg/dL; value: 2)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1fcfa376-d00c-5d93-b040-c51493440cbf"
+       },
+       {
+        "reference": "urn:uuid:f421559a-d8b4-5ec0-8e69-ed7bd3e498ef"
+       },
+       {
+        "reference": "urn:uuid:e93a5f2a-48e2-5e6c-a603-5e87bca74673"
+       },
+       {
+        "reference": "urn:uuid:9932ac20-bdec-59bc-9eeb-893a2d5a7b49"
+       },
+       {
+        "reference": "urn:uuid:6b28b9fb-780f-5951-83d2-f78a254ae6d4"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e9c252d1-9903-583f-a6b3-56c376fb1366"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Temperature when sick</li><li>Weight</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology [inactive]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:985d90af-579f-5303-8215-2975c845440a",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "985d90af-579f-5303-8215-2975c845440a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person131 Synthetic, born 2000-04-24. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person131 Synthetic"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "2000-04-24",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:170de494-f20a-5d4f-b500-e5d72fbb8255",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "170de494-f20a-5d4f-b500-e5d72fbb8255",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dulaglutide every morning (dose: 5 mg; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1551291"
+      }
+     ],
+     "text": "dulaglutide every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8c7c4e37-cba1-538b-a1e6-899dc8821b68",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8c7c4e37-cba1-538b-a1e6-899dc8821b68",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ritlecitinib (dose: 5 mg; frequency: twice a day) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "ritlecitinib"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:459326b2-5134-5c08-8dc4-69593d7c8abd",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "459326b2-5134-5c08-8dc4-69593d7c8abd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>clonidine twice a day (route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2599"
+      }
+     ],
+     "text": "clonidine twice a day"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6b865e39-501a-5e17-87d1-97b2cbaa3799",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "6b865e39-501a-5e17-87d1-97b2cbaa3799",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pleuritic pain [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "2237002"
+      }
+     ],
+     "text": "Pleuritic pain"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:12b8de80-251f-555c-b264-76e4eea44c5c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "12b8de80-251f-555c-b264-76e4eea44c5c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Essential HTN Malignant (onset date: 1981; resolved date: 1994) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Essential HTN Malignant"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "onsetDateTime": "1981",
+    "abatementDateTime": "1994"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8773c580-8bb2-541c-96af-4328419283f4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "8773c580-8bb2-541c-96af-4328419283f4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>r/o hypothyroidism</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "r/o hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:893e579c-3c67-5af4-a023-f5114860d6e4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "893e579c-3c67-5af4-a023-f5114860d6e4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>maybe osteoporosis (onset date: 2018)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "maybe osteoporosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "onsetDateTime": "2018"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7224b8bc-267d-58b7-93a6-b30e79afb377",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "7224b8bc-267d-58b7-93a6-b30e79afb377",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>seborrheic keratosis (onset date: 2020-08) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "394726009"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "L82"
+      }
+     ],
+     "text": "seborrheic keratosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "onsetDateTime": "2020-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bac1537e-cd21-573f-9ef4-38e926233378",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "bac1537e-cd21-573f-9ef4-38e926233378",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Covifenz (date: 1965-10)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "512"
+      }
+     ],
+     "text": "Covifenz"
+    },
+    "patient": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "occurrenceDateTime": "1965-10",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9f37a080-ea14-5d2f-adfe-4b4306545883",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "9f37a080-ea14-5d2f-adfe-4b4306545883",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>polio vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "89"
+      }
+     ],
+     "text": "polio vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4abcb4bf-79e2-514d-acb0-45d986102521",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "4abcb4bf-79e2-514d-acb0-45d986102521",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had pfizer covid-19 bivalent, original + ba.1 (non-us tradename comirnaty bivalent) vaccine [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "520"
+      }
+     ],
+     "text": "had pfizer covid-19 bivalent, original + ba.1 (non-us tradename comirnaty bivalent) vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:39fe0654-c1ad-591b-b7e1-92efa761500b",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "39fe0654-c1ad-591b-b7e1-92efa761500b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CEA (date: 1971-08-22)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "CEA"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "performedDateTime": "1971-08-22"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1fcfa376-d00c-5d93-b040-c51493440cbf",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1fcfa376-d00c-5d93-b040-c51493440cbf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Eosinophils, Pleural Fluid (date: 1960-03-05; reference range: see report; unit: %; value: 1) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26452-3"
+      }
+     ],
+     "text": "Eosinophils, Pleural Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "effectiveDateTime": "1960-03-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f421559a-d8b4-5ec0-8e69-ed7bd3e498ef",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f421559a-d8b4-5ec0-8e69-ed7bd3e498ef",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Factor XIII (date: 2005-11; value: NORMAL)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Factor XIII"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "effectiveDateTime": "2005-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+     }
+    ],
+    "valueString": "NORMAL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e93a5f2a-48e2-5e6c-a603-5e87bca74673",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e93a5f2a-48e2-5e6c-a603-5e87bca74673",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Immunoglobulin M (date: 2024; reference range: see report; value: 29)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2472-9"
+      }
+     ],
+     "text": "Immunoglobulin M"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "effectiveDateTime": "2024",
+    "performer": [
+     {
+      "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 29
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9932ac20-bdec-59bc-9eeb-893a2d5a7b49",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "9932ac20-bdec-59bc-9eeb-893a2d5a7b49",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein, Total (date: 2017; value: 6.1) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2885-2"
+      }
+     ],
+     "text": "Protein, Total"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "effectiveDateTime": "2017",
+    "performer": [
+     {
+      "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 6.1
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6b28b9fb-780f-5951-83d2-f78a254ae6d4",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "6b28b9fb-780f-5951-83d2-f78a254ae6d4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Magnesium (date: 1970-02-01; unit: mg/dL; value: 2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "19123-9"
+      }
+     ],
+     "text": "Magnesium"
+    },
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "effectiveDateTime": "1970-02-01",
+    "performer": [
+     {
+      "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d124f778-9339-507c-9ad6-b54c0651029a",
+   "resource": {
+    "resourceType": "Device",
+    "id": "d124f778-9339-507c-9ad6-b54c0651029a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e9c252d1-9903-583f-a6b3-56c376fb1366",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "e9c252d1-9903-583f-a6b3-56c376fb1366",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:985d90af-579f-5303-8215-2975c845440a"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:d124f778-9339-507c-9ad6-b54c0651029a"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1323 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:cf610091-9e8e-5aaf-8ea4-b084b5696748"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:9414e5c6-8ac4-57c6-92fd-1409b02c6de3",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "9414e5c6-8ac4-57c6-92fd-1409b02c6de3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amitriptlyine (dose: 5 mg; end date: 1990; frequency: daily) [inactive]</li><li>cyclobenzaprine (start date: 1980-04)</li><li>Horizant (reason: for nerve pain relief; start date: 2017)</li><li>hydrochlorothiazide/triamterene (start date: 2011-10-20) [inactive, not yet reviewed by the person]</li><li>taking remeron every day (dose: 1 tablet; frequency: twice a day; start date: 1989) [not yet reviewed by the person]</li><li>Depakote (start date: 1975-06)</li><li>Current Prescription Medications: declined lisinopril (reason: for blood sugar; start date: 1991)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d9ab7485-2f13-5d53-9c19-7f492e2d353e"
+       },
+       {
+        "reference": "urn:uuid:ed6cdcd0-64af-5d08-9903-731617bd1b25"
+       },
+       {
+        "reference": "urn:uuid:a68e5bad-0b46-572c-80d3-9284e0970d92"
+       },
+       {
+        "reference": "urn:uuid:d4f74187-c9e1-54cb-8d1e-4eba25e75454"
+       },
+       {
+        "reference": "urn:uuid:f4425e4b-0b82-548e-8b36-d547dfac1634"
+       },
+       {
+        "reference": "urn:uuid:809a3abe-3435-5368-8bf1-f0adde173ab5"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts causes swelling (onset date: 1972-03-16; reaction: hives)</li><li>reaction to shellfish (reaction: swelling)</li><li>sulfa drugs is fine for me (reaction: hives)</li><li>my sister has a sulfa drugs allergy (reaction: hives; severity: Mild) [resolved]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:54878255-795b-5878-9c51-f92a67c1eb2d"
+       },
+       {
+        "reference": "urn:uuid:409ba728-df6a-5d54-999c-7e3c1352a9fe"
+       },
+       {
+        "reference": "urn:uuid:042040c3-97a6-59b0-bc80-802aaf5539e4"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ro glaucoma (onset date: 1966-11)</li><li>Prostatitis (onset date: 1998-08)</li><li>hypothyroidism (mild)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ea9c24ff-da5c-581c-81f0-e7c18c9b9a8f"
+       },
+       {
+        "reference": "urn:uuid:dabdcd76-1dd8-5236-94c4-f6c920ddfc53"
+       },
+       {
+        "reference": "urn:uuid:233c72c8-0150-51a2-8ef9-37497141b7e8"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had imovax id vaccine</li><li>had menomune vaccine (date: 2026-11) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1d59f255-a586-57fb-87a3-c1b1e3b6a1df"
+       },
+       {
+        "reference": "urn:uuid:1d5086cc-9569-5cc6-82d6-ad9d4bc40270"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>D&amp;C</li><li>Head &amp; neck surgery (date: 1991-07)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2a2cc751-8e31-5ebe-9b58-a262c18835ed"
+       },
+       {
+        "reference": "urn:uuid:a173fa39-9f73-51f0-b47c-56f20041732d"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Ascites (date: 1987; reference range: see report; value: 119.5)</li><li>Amylase/Creatinine Ratio, Urine (date: 2009-10; reference range: see report; unit: Ratio; value: 0) [inactive]</li><li>Protein, Urine (unit: mg/dL; value: NEG)</li><li>Nucleated Red Cells (date: 2006-05-08; reference range: see report; unit: %; value: 2) [inactive]</li><li>Phosphate (value: 3.4)</li><li>Transferrin (date: 1991-10-12; reference range: see report; unit: mg/dL; value: 166)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:19f20455-fceb-5e4d-8e9c-6c66785057f9"
+       },
+       {
+        "reference": "urn:uuid:10f5540f-a908-52a6-8996-07d885c9ec6d"
+       },
+       {
+        "reference": "urn:uuid:a4d1e952-d572-54b9-9b25-8777d41046af"
+       },
+       {
+        "reference": "urn:uuid:4098fbae-0184-589a-9096-e4d25af45694"
+       },
+       {
+        "reference": "urn:uuid:5c1c1990-904f-5261-b266-0a08fdbc4dda"
+       },
+       {
+        "reference": "urn:uuid:88981638-a3b5-5db0-bb13-d814540bd065"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:aba423f9-6875-5d40-9783-76f24cd7b4c5"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Health care proxy on file [inactive]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Broken hip [inactive]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer</li><li>Sister: type 1 diabetes</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Example, endocrinology</li><li>Dr. Synthetic, cardiology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "f6db31c4-1e3d-5959-a5d8-72db951dbf46",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person58 Synthetic, born 2007-06-21. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person58 Synthetic"
+     }
+    ],
+    "birthDate": "2007-06-21",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d9ab7485-2f13-5d53-9c19-7f492e2d353e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d9ab7485-2f13-5d53-9c19-7f492e2d353e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amitriptlyine (dose: 5 mg; end date: 1990; frequency: daily) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "704"
+      }
+     ],
+     "text": "amitriptlyine"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "effectivePeriod": {
+     "end": "1990"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ed6cdcd0-64af-5d08-9903-731617bd1b25",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ed6cdcd0-64af-5d08-9903-731617bd1b25",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cyclobenzaprine (start date: 1980-04)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "21949"
+      }
+     ],
+     "text": "cyclobenzaprine"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "effectivePeriod": {
+     "start": "1980-04"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a68e5bad-0b46-572c-80d3-9284e0970d92",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a68e5bad-0b46-572c-80d3-9284e0970d92",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Horizant (reason: for nerve pain relief; start date: 2017)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1095698"
+      }
+     ],
+     "text": "Horizant"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "effectivePeriod": {
+     "start": "2017"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d4f74187-c9e1-54cb-8d1e-4eba25e75454",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d4f74187-c9e1-54cb-8d1e-4eba25e75454",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hydrochlorothiazide/triamterene (start date: 2011-10-20) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "258337"
+      }
+     ],
+     "text": "hydrochlorothiazide/triamterene"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "effectivePeriod": {
+     "start": "2011-10-20",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f4425e4b-0b82-548e-8b36-d547dfac1634",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f4425e4b-0b82-548e-8b36-d547dfac1634",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking remeron every day (dose: 1 tablet; frequency: twice a day; start date: 1989) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "134774"
+      }
+     ],
+     "text": "taking remeron every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "effectivePeriod": {
+     "start": "1989"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:809a3abe-3435-5368-8bf1-f0adde173ab5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "809a3abe-3435-5368-8bf1-f0adde173ab5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Depakote (start date: 1975-06)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216459"
+      }
+     ],
+     "text": "Depakote"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "effectivePeriod": {
+     "start": "1975-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:54878255-795b-5878-9c51-f92a67c1eb2d",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "54878255-795b-5878-9c51-f92a67c1eb2d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts causes swelling (onset date: 1972-03-16; reaction: hives)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts causes swelling"
+    },
+    "patient": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "onsetDateTime": "1972-03-16",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:409ba728-df6a-5d54-999c-7e3c1352a9fe",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "409ba728-df6a-5d54-999c-7e3c1352a9fe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>reaction to shellfish (reaction: swelling)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "reaction to shellfish"
+    },
+    "patient": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:042040c3-97a6-59b0-bc80-802aaf5539e4",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "042040c3-97a6-59b0-bc80-802aaf5539e4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs is fine for me (reaction: hives)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "sulfa drugs is fine for me"
+    },
+    "patient": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ea9c24ff-da5c-581c-81f0-e7c18c9b9a8f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ea9c24ff-da5c-581c-81f0-e7c18c9b9a8f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ro glaucoma (onset date: 1966-11)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "ro glaucoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "onsetDateTime": "1966-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dabdcd76-1dd8-5236-94c4-f6c920ddfc53",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "dabdcd76-1dd8-5236-94c4-f6c920ddfc53",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Prostatitis (onset date: 1998-08)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "9713002"
+      }
+     ],
+     "text": "Prostatitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "onsetDateTime": "1998-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:233c72c8-0150-51a2-8ef9-37497141b7e8",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "233c72c8-0150-51a2-8ef9-37497141b7e8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hypothyroidism (mild)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "40930008"
+      }
+     ],
+     "text": "hypothyroidism (mild)"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1d59f255-a586-57fb-87a3-c1b1e3b6a1df",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "1d59f255-a586-57fb-87a3-c1b1e3b6a1df",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had imovax id vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "40"
+      }
+     ],
+     "text": "had imovax id vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1d5086cc-9569-5cc6-82d6-ad9d4bc40270",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "1d5086cc-9569-5cc6-82d6-ad9d4bc40270",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had menomune vaccine (date: 2026-11) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "32"
+      }
+     ],
+     "text": "had menomune vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "occurrenceDateTime": "2026-11",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2a2cc751-8e31-5ebe-9b58-a262c18835ed",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "2a2cc751-8e31-5ebe-9b58-a262c18835ed",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>D&amp;C</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "D&C"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a173fa39-9f73-51f0-b47c-56f20041732d",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a173fa39-9f73-51f0-b47c-56f20041732d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Head &amp; neck surgery (date: 1991-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "373385008"
+      }
+     ],
+     "text": "Head & neck surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "performedDateTime": "1991-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:19f20455-fceb-5e4d-8e9c-6c66785057f9",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "19f20455-fceb-5e4d-8e9c-6c66785057f9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Ascites (date: 1987; reference range: see report; value: 119.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glucose, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "effectiveDateTime": "1987",
+    "performer": [
+     {
+      "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+     }
+    ],
+    "valueQuantity": {
+     "value": 119.5
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:10f5540f-a908-52a6-8996-07d885c9ec6d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "10f5540f-a908-52a6-8996-07d885c9ec6d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Amylase/Creatinine Ratio, Urine (date: 2009-10; reference range: see report; unit: Ratio; value: 0) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Amylase/Creatinine Ratio, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "effectiveDateTime": "2009-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0,
+     "unit": "Ratio",
+     "system": "http://unitsofmeasure.org",
+     "code": "{ratio}"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a4d1e952-d572-54b9-9b25-8777d41046af",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a4d1e952-d572-54b9-9b25-8777d41046af",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein, Urine (unit: mg/dL; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Protein, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+     }
+    ],
+    "valueString": "NEG mg/dL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4098fbae-0184-589a-9096-e4d25af45694",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4098fbae-0184-589a-9096-e4d25af45694",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nucleated Red Cells (date: 2006-05-08; reference range: see report; unit: %; value: 2) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Nucleated Red Cells"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "effectiveDateTime": "2006-05-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5c1c1990-904f-5261-b266-0a08fdbc4dda",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5c1c1990-904f-5261-b266-0a08fdbc4dda",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Phosphate (value: 3.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Phosphate"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3.4
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:88981638-a3b5-5db0-bb13-d814540bd065",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "88981638-a3b5-5db0-bb13-d814540bd065",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Transferrin (date: 1991-10-12; reference range: see report; unit: mg/dL; value: 166)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3034-6"
+      }
+     ],
+     "text": "Transferrin"
+    },
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "effectiveDateTime": "1991-10-12",
+    "performer": [
+     {
+      "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+     }
+    ],
+    "valueQuantity": {
+     "value": 166,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0fb08762-2079-524f-acd9-a3c33e6fd903",
+   "resource": {
+    "resourceType": "Device",
+    "id": "0fb08762-2079-524f-acd9-a3c33e6fd903",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aba423f9-6875-5d40-9783-76f24cd7b4c5",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "aba423f9-6875-5d40-9783-76f24cd7b4c5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:f6db31c4-1e3d-5959-a5d8-72db951dbf46"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:0fb08762-2079-524f-acd9-a3c33e6fd903"
+    }
+   }
+  }
+ ]
+}

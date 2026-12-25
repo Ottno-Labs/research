@@ -1,0 +1,380 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:8cf9b10c-624d-54b0-898e-50f26508e216"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:2b559ab2-121f-5e3c-b1e5-4e43f0129925",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "2b559ab2-121f-5e3c-b1e5-4e43f0129925",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:9a730516-ebba-533d-835c-b75f13e6a8ac"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking farxiga every day</li><li>aspirin 81 mg ]]&gt; &amp; &lt;b&gt;bold&lt;/b&gt;</li><li>Over-the-Counter Medications: came off omeprazole (route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9ca2ffb8-9e25-55f8-9da0-7fd2b6bcc162"
+       },
+       {
+        "reference": "urn:uuid:401d739f-1bf6-5303-9bcc-089d7986a10c"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Promyelocytes (date: 1964; value: 1) [inactive]</li><li>CD64 (date: 2012-04; value: DONE)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:290818d6-98b4-5994-8be8-ae14054a0245"
+       },
+       {
+        "reference": "urn:uuid:f3c433f5-04eb-5827-8e1b-32e7a6002383"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "c38caa4f-91b3-541f-bcae-4708b2d2c459",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person19 Synthetic, born 1957-02-09. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person19 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1957-02-09",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9ca2ffb8-9e25-55f8-9da0-7fd2b6bcc162",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9ca2ffb8-9e25-55f8-9da0-7fd2b6bcc162",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking farxiga every day</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1486972"
+      }
+     ],
+     "text": "taking farxiga every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:401d739f-1bf6-5303-9bcc-089d7986a10c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "401d739f-1bf6-5303-9bcc-089d7986a10c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>aspirin 81 mg ]]&gt; &amp; &lt;b&gt;bold&lt;/b&gt;</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "aspirin 81 mg ]]> & <b>bold</b>"
+    },
+    "subject": {
+     "reference": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:290818d6-98b4-5994-8be8-ae14054a0245",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "290818d6-98b4-5994-8be8-ae14054a0245",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Promyelocytes (date: 1964; value: 1) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Promyelocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459"
+    },
+    "effectiveDateTime": "1964",
+    "performer": [
+     {
+      "reference": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f3c433f5-04eb-5827-8e1b-32e7a6002383",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f3c433f5-04eb-5827-8e1b-32e7a6002383",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD64 (date: 2012-04; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD64"
+    },
+    "subject": {
+     "reference": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459"
+    },
+    "effectiveDateTime": "2012-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:c38caa4f-91b3-541f-bcae-4708b2d2c459"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9a730516-ebba-533d-835c-b75f13e6a8ac",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "9a730516-ebba-533d-835c-b75f13e6a8ac",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

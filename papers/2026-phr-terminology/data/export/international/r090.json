@@ -1,0 +1,699 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:d7f1d9f3-45c6-565c-9253-819f4a74d2f2"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:ee1599c5-0633-55bf-ae29-d6c9b74e0c17",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "ee1599c5-0633-55bf-ae29-d6c9b74e0c17",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lamictal (dose: 2 puffs; frequency: daily; reason: for cholesterol management; route: oral) [not yet reviewed by the person]</li><li>Nystop (dose: 10 mg; frequency: daily; route: oral)</li><li>semaglutide 1.5 mg at bedtime (dose: 2 puffs; frequency: twice a day; reason: for mood; route: oral) [inactive]</li><li>spironolactone (dose: 5 mg; frequency: daily) [not yet reviewed by the person]</li><li>famotiine (dose: 5 mg; frequency: twice a day; reason: for cholesterol management; start date: 1983-11-24)</li><li>mupircoin (dose: 1 tablet; end date: 1973-09-21; frequency: twice a day; route: oral) [inactive]</li><li>taking vasotec every day (dose: 1 tablet; frequency: twice a day; reason: for nerve pain relief; start date: 2011-04-06)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3ec366b0-21a8-570c-9e8a-44c8b3172cb0"
+       },
+       {
+        "reference": "urn:uuid:a29807fc-e10e-5858-8b43-2eaadd6f2839"
+       },
+       {
+        "reference": "urn:uuid:3bf455a1-c6f5-5706-ba22-98b8c6cf113e"
+       },
+       {
+        "reference": "urn:uuid:41cb2e36-461c-5218-8cd7-c7f74aa187d8"
+       },
+       {
+        "reference": "urn:uuid:ccb0e21a-5f40-5b11-95e9-18f9fe4e6a5b"
+       },
+       {
+        "reference": "urn:uuid:06a8e038-61fa-5884-936f-96e011588e9c"
+       },
+       {
+        "reference": "urn:uuid:29e1f6c4-a4fc-5707-9dac-6e6cda257916"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bunion [inactive]</li><li>atrial fibrillation on my mom's side (onset date: 2005) [inactive]</li><li>being tested for type 2 diabetes (onset date: 1970-06-06; resolved date: 2020-10) [resolved]</li><li>rather than atrial fibrillation</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8b282224-4d1b-5412-b5c5-4037e1a30479"
+       },
+       {
+        "reference": "urn:uuid:6f2551c2-907a-51a4-903c-5c1d28f39a75"
+       },
+       {
+        "reference": "urn:uuid:733fa917-ca2f-5f1c-a994-ce4f632aaa2b"
+       },
+       {
+        "reference": "urn:uuid:6e5a280f-8a2a-5e44-bf55-20820ca2c33a"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: O+</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li><li>Dr. Example, endocrinology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "3ced92c2-0384-5db5-95cf-a52263daa96c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person90 Synthetic</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person90"
+      ]
+     }
+    ],
+    "gender": "male",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3ec366b0-21a8-570c-9e8a-44c8b3172cb0",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "3ec366b0-21a8-570c-9e8a-44c8b3172cb0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lamictal (dose: 2 puffs; frequency: daily; reason: for cholesterol management; route: oral) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "196502"
+      }
+     ],
+     "text": "Lamictal"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a29807fc-e10e-5858-8b43-2eaadd6f2839",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a29807fc-e10e-5858-8b43-2eaadd6f2839",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nystop (dose: 10 mg; frequency: daily; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "218830"
+      }
+     ],
+     "text": "Nystop"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "dosage": [
+     {
+      "text": "10 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3bf455a1-c6f5-5706-ba22-98b8c6cf113e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "3bf455a1-c6f5-5706-ba22-98b8c6cf113e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>semaglutide 1.5 mg at bedtime (dose: 2 puffs; frequency: twice a day; reason: for mood; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1991302"
+      }
+     ],
+     "text": "semaglutide 1.5 mg at bedtime"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:41cb2e36-461c-5218-8cd7-c7f74aa187d8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "41cb2e36-461c-5218-8cd7-c7f74aa187d8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>spironolactone (dose: 5 mg; frequency: daily) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "9997"
+      }
+     ],
+     "text": "spironolactone"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ccb0e21a-5f40-5b11-95e9-18f9fe4e6a5b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ccb0e21a-5f40-5b11-95e9-18f9fe4e6a5b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>famotiine (dose: 5 mg; frequency: twice a day; reason: for cholesterol management; start date: 1983-11-24)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "4278"
+      }
+     ],
+     "text": "famotiine"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "effectivePeriod": {
+     "start": "1983-11-24"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:06a8e038-61fa-5884-936f-96e011588e9c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "06a8e038-61fa-5884-936f-96e011588e9c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mupircoin (dose: 1 tablet; end date: 1973-09-21; frequency: twice a day; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "mupircoin"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "effectivePeriod": {
+     "end": "1973-09-21"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:29e1f6c4-a4fc-5707-9dac-6e6cda257916",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "29e1f6c4-a4fc-5707-9dac-6e6cda257916",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking vasotec every day (dose: 1 tablet; frequency: twice a day; reason: for nerve pain relief; start date: 2011-04-06)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "224921"
+      }
+     ],
+     "text": "taking vasotec every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "effectivePeriod": {
+     "start": "2011-04-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8b282224-4d1b-5412-b5c5-4037e1a30479",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "8b282224-4d1b-5412-b5c5-4037e1a30479",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bunion [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bunion"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6f2551c2-907a-51a4-903c-5c1d28f39a75",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "6f2551c2-907a-51a4-903c-5c1d28f39a75",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>atrial fibrillation on my mom's side (onset date: 2005) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "atrial fibrillation on my mom's side"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "onsetDateTime": "2005"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:733fa917-ca2f-5f1c-a994-ce4f632aaa2b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "733fa917-ca2f-5f1c-a994-ce4f632aaa2b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>being tested for type 2 diabetes (onset date: 1970-06-06; resolved date: 2020-10) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "44054006"
+      }
+     ],
+     "text": "being tested for type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    },
+    "onsetDateTime": "1970-06-06",
+    "abatementDateTime": "2020-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6e5a280f-8a2a-5e44-bf55-20820ca2c33a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "6e5a280f-8a2a-5e44-bf55-20820ca2c33a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rather than atrial fibrillation</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "rather than atrial fibrillation"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ced92c2-0384-5db5-95cf-a52263daa96c"
+    }
+   }
+  }
+ ]
+}

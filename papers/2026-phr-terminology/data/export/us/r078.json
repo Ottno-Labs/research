@@ -1,0 +1,874 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:b49e6fbc-c1cd-57eb-899a-0d0c17d3b81a"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:4a9f11f0-e559-53ae-ada5-2af9a37885ce",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "4a9f11f0-e559-53ae-ada5-2af9a37885ce",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:e38b9511-3566-501e-a1fd-60d376fd357a"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin (onset date: 1982-04) [resolved]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:85520383-af8a-55ba-acee-e7d35c019c70"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gastroenteritis (onset date: 1963-10-08)</li><li>possible hypothyroidism (onset date: 1995) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:52e21491-8d1c-5fe5-a9ac-39ecf9db6b06"
+       },
+       {
+        "reference": "urn:uuid:c385b326-558f-5b1d-97fd-66d6af57b47d"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Janssen (J&amp;J) COVID-19 Vaccine (date: 1983-01) [inactive]</li><li>had flucelvax quadrivalent, with preservative vaccine</li><li>Novel influenza-H1N1-09 (date: 1983-10-18)</li><li>yellow fever vaccine (date: 1980)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a4685138-f48e-58c0-a9a6-a213cb57482d"
+       },
+       {
+        "reference": "urn:uuid:ab430774-4776-59d9-9678-038199bae6a1"
+       },
+       {
+        "reference": "urn:uuid:2d420b54-b43e-582c-9297-85b2dd74440a"
+       },
+       {
+        "reference": "urn:uuid:f6d761fd-6dd3-575b-bd9a-f8a23a36c464"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test (date: 1991)</li><li>Surgical History: scheduled for appendectomy (date: 2012; facility: Synthetic General Hospital)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f7c2ba52-fba5-50bd-a776-eb6db928fb9f"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lymphocytes, Joint Fluid (value: 23.5) [not yet reviewed by the person]</li><li>RDW (date: 1976-07; reference range: see report; unit: %; value: 16.4) [inactive]</li><li>Immunoglobulin G (date: 1978-11; value: 3344)</li><li>Bilirubin, Indirect (reference range: see report; unit: mg/dL; value: 1.45)</li><li>Anti-Nuclear Antibody, Titer (date: 1995-05; value: 1:40)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:aa4bcabc-6989-5de5-840b-8741e7bf2c88"
+       },
+       {
+        "reference": "urn:uuid:5dd0bfdc-02c5-5787-8709-95c76437ada7"
+       },
+       {
+        "reference": "urn:uuid:7ac6d96f-7860-5e1b-9a2a-9ac0e8fc8510"
+       },
+       {
+        "reference": "urn:uuid:ea8ae9fa-0f9f-50fa-94c1-9d69a637fe1d"
+       },
+       {
+        "reference": "urn:uuid:2179cd31-78ae-5ea2-8afe-279edec670b4"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 2004) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6479b8a8-aa0c-57df-85d4-2bca5ebb0ef6"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person78 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person78"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:85520383-af8a-55ba-acee-e7d35c019c70",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "85520383-af8a-55ba-acee-e7d35c019c70",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin (onset date: 1982-04) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin"
+    },
+    "patient": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "onsetDateTime": "1982-04"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:52e21491-8d1c-5fe5-a9ac-39ecf9db6b06",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "52e21491-8d1c-5fe5-a9ac-39ecf9db6b06",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gastroenteritis (onset date: 1963-10-08)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Gastroenteritis"
+    },
+    "subject": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "onsetDateTime": "1963-10-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c385b326-558f-5b1d-97fd-66d6af57b47d",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c385b326-558f-5b1d-97fd-66d6af57b47d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible hypothyroidism (onset date: 1995) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "possible hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "onsetDateTime": "1995"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a4685138-f48e-58c0-a9a6-a213cb57482d",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "a4685138-f48e-58c0-a9a6-a213cb57482d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Janssen (J&amp;J) COVID-19 Vaccine (date: 1983-01) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "212"
+      }
+     ],
+     "text": "Janssen (J&J) COVID-19 Vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "occurrenceDateTime": "1983-01",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ab430774-4776-59d9-9678-038199bae6a1",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "ab430774-4776-59d9-9678-038199bae6a1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flucelvax quadrivalent, with preservative vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "186"
+      }
+     ],
+     "text": "had flucelvax quadrivalent, with preservative vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2d420b54-b43e-582c-9297-85b2dd74440a",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "2d420b54-b43e-582c-9297-85b2dd74440a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Novel influenza-H1N1-09 (date: 1983-10-18)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "128"
+      }
+     ],
+     "text": "Novel influenza-H1N1-09"
+    },
+    "patient": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "occurrenceDateTime": "1983-10-18",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f6d761fd-6dd3-575b-bd9a-f8a23a36c464",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "f6d761fd-6dd3-575b-bd9a-f8a23a36c464",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>yellow fever vaccine (date: 1980)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "184"
+      }
+     ],
+     "text": "yellow fever vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "occurrenceDateTime": "1980",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f7c2ba52-fba5-50bd-a776-eb6db928fb9f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f7c2ba52-fba5-50bd-a776-eb6db928fb9f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test (date: 1991)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "performedDateTime": "1991"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aa4bcabc-6989-5de5-840b-8741e7bf2c88",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "aa4bcabc-6989-5de5-840b-8741e7bf2c88",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lymphocytes, Joint Fluid (value: 23.5) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Lymphocytes, Joint Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 23.5
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5dd0bfdc-02c5-5787-8709-95c76437ada7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5dd0bfdc-02c5-5787-8709-95c76437ada7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RDW (date: 1976-07; reference range: see report; unit: %; value: 16.4) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "30385-9"
+      }
+     ],
+     "text": "RDW"
+    },
+    "subject": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "effectiveDateTime": "1976-07",
+    "performer": [
+     {
+      "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 16.4,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7ac6d96f-7860-5e1b-9a2a-9ac0e8fc8510",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7ac6d96f-7860-5e1b-9a2a-9ac0e8fc8510",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Immunoglobulin G (date: 1978-11; value: 3344)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Immunoglobulin G"
+    },
+    "subject": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "effectiveDateTime": "1978-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3344
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ea8ae9fa-0f9f-50fa-94c1-9d69a637fe1d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ea8ae9fa-0f9f-50fa-94c1-9d69a637fe1d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Indirect (reference range: see report; unit: mg/dL; value: 1.45)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1971-1"
+      }
+     ],
+     "text": "Bilirubin, Indirect"
+    },
+    "subject": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.45,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2179cd31-78ae-5ea2-8afe-279edec670b4",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2179cd31-78ae-5ea2-8afe-279edec670b4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anti-Nuclear Antibody, Titer (date: 1995-05; value: 1:40)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Anti-Nuclear Antibody, Titer"
+    },
+    "subject": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "effectiveDateTime": "1995-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+     }
+    ],
+    "valueString": "1:40"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a10ece09-6c3b-57b9-b661-46f6b9ac9de8",
+   "resource": {
+    "resourceType": "Device",
+    "id": "a10ece09-6c3b-57b9-b661-46f6b9ac9de8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6479b8a8-aa0c-57df-85d4-2bca5ebb0ef6",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "6479b8a8-aa0c-57df-85d4-2bca5ebb0ef6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 2004) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:ebb3d6fe-7756-515f-aaf4-b1980fbbb0e6"
+    },
+    "timingDateTime": "2004",
+    "device": {
+     "reference": "urn:uuid:a10ece09-6c3b-57b9-b661-46f6b9ac9de8"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e38b9511-3566-501e-a1fd-60d376fd357a",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "e38b9511-3566-501e-a1fd-60d376fd357a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

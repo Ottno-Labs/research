@@ -1,0 +1,517 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:944a9a74-3e8b-5688-bd8b-691ee64a9824"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:c0dff58b-1e22-51d1-9753-f8c299c79171",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "c0dff58b-1e22-51d1-9753-f8c299c79171",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lorazepam 0.5 mg every morning (dose: 1 tablet; frequency: daily) [not yet reviewed by the person]</li><li>Current Prescription Medications: can't tolerate lisinopril</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9611cd28-c64f-5ff2-af58-1468771bc09f"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FLUZONE-PRESERVATIVE FREE (date: 2008-07)</li><li>had menomune vaccine [not yet reviewed by the person]</li><li>flu shot at the pharmacy (date: 2025-02) [inactive]</li><li>had penmenvy vaccine (date: 2013-12) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:962145c0-b96c-589a-ac09-bcc1f74cc2c7"
+       },
+       {
+        "reference": "urn:uuid:d7fe1ca5-2df2-548b-a33b-6cdbeefdb34a"
+       },
+       {
+        "reference": "urn:uuid:f066773c-2ad0-56ee-9297-16f232a3a5d1"
+       },
+       {
+        "reference": "urn:uuid:add1a497-1c0c-57a6-acf3-7ead045bca14"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD117 (date: 2018-09-03; value: DONE)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0e26c392-ea45-571d-a1a3-349965546b3f"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7315a9a3-d26d-5ab9-826f-653be1af1b12"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Temperature when sick</li><li>Morning pulse [inactive, not yet reviewed by the person]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "345a30d7-a34c-571b-8156-10b0eafb64a4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person120 Synthetic, born 1960-02-21. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person120"
+      ]
+     }
+    ],
+    "birthDate": "1960-02-21",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9611cd28-c64f-5ff2-af58-1468771bc09f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9611cd28-c64f-5ff2-af58-1468771bc09f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lorazepam 0.5 mg every morning (dose: 1 tablet; frequency: daily) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6470"
+      }
+     ],
+     "text": "lorazepam 0.5 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:962145c0-b96c-589a-ac09-bcc1f74cc2c7",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "962145c0-b96c-589a-ac09-bcc1f74cc2c7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FLUZONE-PRESERVATIVE FREE (date: 2008-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "140"
+      }
+     ],
+     "text": "FLUZONE-PRESERVATIVE FREE"
+    },
+    "patient": {
+     "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+    },
+    "occurrenceDateTime": "2008-07",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d7fe1ca5-2df2-548b-a33b-6cdbeefdb34a",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "d7fe1ca5-2df2-548b-a33b-6cdbeefdb34a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had menomune vaccine [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "32"
+      }
+     ],
+     "text": "had menomune vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f066773c-2ad0-56ee-9297-16f232a3a5d1",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "f066773c-2ad0-56ee-9297-16f232a3a5d1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>flu shot at the pharmacy (date: 2025-02) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "88"
+      }
+     ],
+     "text": "flu shot at the pharmacy"
+    },
+    "patient": {
+     "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+    },
+    "occurrenceDateTime": "2025-02",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:add1a497-1c0c-57a6-acf3-7ead045bca14",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "add1a497-1c0c-57a6-acf3-7ead045bca14",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had penmenvy vaccine (date: 2013-12) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "328"
+      }
+     ],
+     "text": "had penmenvy vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+    },
+    "occurrenceDateTime": "2013-12",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0e26c392-ea45-571d-a1a3-349965546b3f",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0e26c392-ea45-571d-a1a3-349965546b3f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD117 (date: 2018-09-03; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD117"
+    },
+    "subject": {
+     "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+    },
+    "effectiveDateTime": "2018-09-03",
+    "performer": [
+     {
+      "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7085f49d-ec8b-5937-97b3-042b70166827",
+   "resource": {
+    "resourceType": "Device",
+    "id": "7085f49d-ec8b-5937-97b3-042b70166827",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7315a9a3-d26d-5ab9-826f-653be1af1b12",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "7315a9a3-d26d-5ab9-826f-653be1af1b12",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:345a30d7-a34c-571b-8156-10b0eafb64a4"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:7085f49d-ec8b-5937-97b3-042b70166827"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+You are screening one bibliographic record for a systematic review in biomedical and health informatics.
+
+REVIEW QUESTION
+How accurately and safely can statements a person makes about their own health (typed text, documents, device data)
+be mapped to standard terminologies and exchanged as an interoperable personal health record?
+
+INCLUDE the record if it is a primary study, a technical evaluation, or a systematic or scoping review that
+reports empirical evidence (published 2015 or later) on at least one of these themes:
+A. Accuracy or validity of AUTOMATED mapping of free text, local terms or local codes to a standard clinical
+   terminology (SNOMED CT, LOINC, RxNorm, ICD-10 or ICD-10-CM, CVX, UCUM, UMLS), by any method.
+B. Large language models used for clinical coding, concept normalization, entity linking, or generation of
+   structured or FHIR data: accuracy, fabricated codes, reproducibility, or ways to constrain them.
+C. Personal health records, patient portals as records, or patient-generated health data: data quality,
+   accuracy of what patients enter, use of standards or terminologies, interoperability, or patient safety.
+D. FHIR patient summaries (including the International Patient Summary) or FHIR exports: conformance,
+   validation, terminology binding, semantic interoperability, or data quality.
+E. Detection of assertion status in clinical or patient text (negation, uncertainty, family history,
+   hypothetical), or agreement of patient-reported medication, allergy, problem or immunization lists with
+   a reference source.
+
+EXCLUDE the record if any of these holds:
+X1. Not about health terminologies, personal health records or health data interoperability.
+X2. No empirical evaluation and not a review (opinion, editorial, protocol only, announcement).
+X3. A terminology is used only to define a cohort or outcome (for example an epidemiology study that uses
+    ICD-10 codes), not studied as the object of mapping.
+X4. Genomic, molecular, imaging-only or basic-science ontology work with no bearing on patient records.
+X5. Personal health record or portal adoption, usability, attitudes or engagement only, with no outcome on
+    data quality, standards, interoperability or safety.
+X6. Not in English, or not a research report.
+
+GRADE an included record: 2 if it reports quantitative accuracy or conformance results that bear directly on
+the review question; 1 if it is relevant context without such results.
+
+Two reviewers screened this record independently and disagreed. Their decisions and notes are below. Decide
+the record on the criteria above, not by siding with either reviewer. When the abstract leaves real doubt whether
+the record meets an inclusion theme, include it.
+
+Answer with JSON only, on one line:
+{"decision": "include" or "exclude", "themes": [letters A-E, empty when excluded], "grade": 0, 1 or 2,
+ "reason": "X1".."X6" when excluded else "", "note": "at most 15 words"}

@@ -1,0 +1,417 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:772f116c-d86c-597c-84eb-1589891fdfba"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:bff3143d-11f2-53c6-b3ce-4b98ed70768f",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "bff3143d-11f2-53c6-b3ce-4b98ed70768f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bb25bfb2-8da2-544e-9e68-1f02385f40be"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:bb25bfb2-8da2-544e-9e68-1f02385f40be"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:e6ce8164-93c3-5949-81b8-0fdd3a80d347"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>granulomatous colitis (resolved date: 2008-06-14)</li><li>FH: migraine (onset date: 2021-10) [inactive]</li><li>cramp in leg (onset date: 2005-11-17)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c16f029f-62bd-50eb-97a6-5d70e73b5555"
+       },
+       {
+        "reference": "urn:uuid:7441d48a-5350-54a2-b057-19a567dbe08c"
+       },
+       {
+        "reference": "urn:uuid:530f758a-7eab-5813-82bf-3962f7952b19"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Afluria trivalent, with preservative (date: 1978) [inactive]</li><li>had nuvaxovid vaccine (date: 1963-02-23)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:318a7982-3b1b-51a3-acdf-be4970b83b23"
+       },
+       {
+        "reference": "urn:uuid:d2a3a84f-c1f3-5396-9135-2856764c5c4b"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bb25bfb2-8da2-544e-9e68-1f02385f40be",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "bb25bfb2-8da2-544e-9e68-1f02385f40be",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person178 Synthetic, born 2007-06-26</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:bb25bfb2-8da2-544e-9e68-1f02385f40be"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person178 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "2007-06-26"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c16f029f-62bd-50eb-97a6-5d70e73b5555",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c16f029f-62bd-50eb-97a6-5d70e73b5555",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>granulomatous colitis (resolved date: 2008-06-14)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "granulomatous colitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:bb25bfb2-8da2-544e-9e68-1f02385f40be"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7441d48a-5350-54a2-b057-19a567dbe08c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "7441d48a-5350-54a2-b057-19a567dbe08c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FH: migraine (onset date: 2021-10) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "FH: migraine"
+    },
+    "subject": {
+     "reference": "urn:uuid:bb25bfb2-8da2-544e-9e68-1f02385f40be"
+    },
+    "onsetDateTime": "2021-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:530f758a-7eab-5813-82bf-3962f7952b19",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "530f758a-7eab-5813-82bf-3962f7952b19",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cramp in leg (onset date: 2005-11-17)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "449918009"
+      }
+     ],
+     "text": "cramp in leg"
+    },
+    "subject": {
+     "reference": "urn:uuid:bb25bfb2-8da2-544e-9e68-1f02385f40be"
+    },
+    "onsetDateTime": "2005-11-17"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:318a7982-3b1b-51a3-acdf-be4970b83b23",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "318a7982-3b1b-51a3-acdf-be4970b83b23",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Afluria trivalent, with preservative (date: 1978) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "141"
+      }
+     ],
+     "text": "Afluria trivalent, with preservative"
+    },
+    "patient": {
+     "reference": "urn:uuid:bb25bfb2-8da2-544e-9e68-1f02385f40be"
+    },
+    "occurrenceDateTime": "1978",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d2a3a84f-c1f3-5396-9135-2856764c5c4b",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "d2a3a84f-c1f3-5396-9135-2856764c5c4b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had nuvaxovid vaccine (date: 1963-02-23)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "had nuvaxovid vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:bb25bfb2-8da2-544e-9e68-1f02385f40be"
+    },
+    "occurrenceDateTime": "1963-02-23",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e6ce8164-93c3-5949-81b8-0fdd3a80d347",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "e6ce8164-93c3-5949-81b8-0fdd3a80d347",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

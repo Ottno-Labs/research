@@ -1,0 +1,614 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:40b42fad-997c-59a5-828b-305b6d2b4dab"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:672d2e2f-cb90-5dce-8175-6ee7851c9ac3",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "672d2e2f-cb90-5dce-8175-6ee7851c9ac3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levothyroxine 50 mcg every morning</li><li>Over-the-Counter Medications: levothyroxine intolerance (dose: 10 mg; frequency: twice a day; route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:04d219b3-89c9-5754-b3c5-bc51984fdf02"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts (severity: Severe) [resolved]</li><li>shellfish: anaphylaxis</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:938627fa-c516-5f6b-8864-fe5d14a1fda3"
+       },
+       {
+        "reference": "urn:uuid:701a5944-6f73-57a3-a4d9-eb6b4f0dc68c"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Head &amp; Neck CA (onset date: 2019-11-25)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:178e5c4c-6ca7-51c3-94e9-32c39e70b23d"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>postpartum tubal ligation (date: 1975-11)</li><li>BIOPSY BREAST</li><li>Low-dose chest CT (date: 1977-09-16)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3b0cd56a-befa-59f7-9f22-1752a8a7eb3d"
+       },
+       {
+        "reference": "urn:uuid:8a011d09-ffe5-554d-884d-2b5c1cbf7e63"
+       },
+       {
+        "reference": "urn:uuid:60126aba-e613-5b36-a624-c449b69d070c"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mesothelial Cells, Pleural Fluid (reference range: see report; unit: %; value: 3)</li><li>Phenytoin, Free (date: 2010-02; reference range: see report; unit: ug/mL; value: 1.7) [inactive]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:52683af2-e6d7-5367-9fa3-9f1d92082753"
+       },
+       {
+        "reference": "urn:uuid:0c9c6f88-7460-5ed5-a9e4-3ea6be1a2349"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Father: heart attack at 52</li><li>Grandfather: stroke [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist [inactive]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "e1ff6ded-22a8-5e4a-bdac-6a70421147a5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person100 Synthetic, born 1996-06-07. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person100"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1996-06-07",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:04d219b3-89c9-5754-b3c5-bc51984fdf02",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "04d219b3-89c9-5754-b3c5-bc51984fdf02",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levothyroxine 50 mcg every morning</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "levothyroxine\t50 mcg\r\nevery morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:938627fa-c516-5f6b-8864-fe5d14a1fda3",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "938627fa-c516-5f6b-8864-fe5d14a1fda3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts (severity: Severe) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts"
+    },
+    "patient": {
+     "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:701a5944-6f73-57a3-a4d9-eb6b4f0dc68c",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "701a5944-6f73-57a3-a4d9-eb6b4f0dc68c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish: anaphylaxis</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish: anaphylaxis"
+    },
+    "patient": {
+     "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:178e5c4c-6ca7-51c3-94e9-32c39e70b23d",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "178e5c4c-6ca7-51c3-94e9-32c39e70b23d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Head &amp; Neck CA (onset date: 2019-11-25)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Head & Neck CA"
+    },
+    "subject": {
+     "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+    },
+    "onsetDateTime": "2019-11-25"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3b0cd56a-befa-59f7-9f22-1752a8a7eb3d",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "3b0cd56a-befa-59f7-9f22-1752a8a7eb3d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>postpartum tubal ligation (date: 1975-11)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "10516001"
+      }
+     ],
+     "text": "postpartum tubal ligation"
+    },
+    "subject": {
+     "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+    },
+    "performedDateTime": "1975-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8a011d09-ffe5-554d-884d-2b5c1cbf7e63",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "8a011d09-ffe5-554d-884d-2b5c1cbf7e63",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>BIOPSY BREAST</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "122548005"
+      }
+     ],
+     "text": "BIOPSY BREAST"
+    },
+    "subject": {
+     "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:60126aba-e613-5b36-a624-c449b69d070c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "60126aba-e613-5b36-a624-c449b69d070c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT (date: 1977-09-16)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+    },
+    "performedDateTime": "1977-09-16"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:52683af2-e6d7-5367-9fa3-9f1d92082753",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "52683af2-e6d7-5367-9fa3-9f1d92082753",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mesothelial Cells, Pleural Fluid (reference range: see report; unit: %; value: 3)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "28544-5"
+      }
+     ],
+     "text": "Mesothelial Cells, Pleural Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0c9c6f88-7460-5ed5-a9e4-3ea6be1a2349",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0c9c6f88-7460-5ed5-a9e4-3ea6be1a2349",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Phenytoin, Free (date: 2010-02; reference range: see report; unit: ug/mL; value: 1.7) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3969-3"
+      }
+     ],
+     "text": "Phenytoin, Free"
+    },
+    "subject": {
+     "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+    },
+    "effectiveDateTime": "2010-02",
+    "performer": [
+     {
+      "reference": "urn:uuid:e1ff6ded-22a8-5e4a-bdac-6a70421147a5"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.7,
+     "unit": "ug/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ug/mL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  }
+ ]
+}

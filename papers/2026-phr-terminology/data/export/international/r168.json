@@ -1,0 +1,848 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:3428fc81-4cf2-59fd-9f5a-bd23ffdfd779"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:9442fe56-fd1f-5169-8137-0f531f8ee202",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "9442fe56-fd1f-5169-8137-0f531f8ee202",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking zoloft every day (dose: 1 tablet; frequency: daily)</li><li>midoodrine (end date: 1985-01; reason: for mood; start date: 2003-07) [inactive]</li><li>buspirone [not yet reviewed by the person]</li><li>Utebzi (dose: 2 puffs; frequency: twice a day; reason: for mood)</li><li>taking licart every day (end date: 1991-02; start date: 1988) [inactive]</li><li>warfarin &lt;!-- comment --&gt; 5 mg</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:58412d5c-278c-5fd1-937b-d209096fdf81"
+       },
+       {
+        "reference": "urn:uuid:0ce09792-ad7c-534b-b76b-45526ccdf298"
+       },
+       {
+        "reference": "urn:uuid:b3f67a59-3f11-5881-a7a1-48f84a031995"
+       },
+       {
+        "reference": "urn:uuid:a698ecaa-deaf-5419-b3e2-3c74224f3d09"
+       },
+       {
+        "reference": "urn:uuid:d00c62fc-77e0-5001-9616-af0d07231a83"
+       },
+       {
+        "reference": "urn:uuid:eacfd548-8b8f-5c4f-8dea-3100b39bdb77"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>my sister has a sulfa drugs allergy [resolved]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>long-term ear infection</li><li>they checked and it's not epilepsy (onset date: 1978-09-14)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ca49f490-4eeb-5662-bcfe-ad3b2a71f431"
+       },
+       {
+        "reference": "urn:uuid:622cd349-6db2-5544-8379-d3c2aa5c62f7"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had novel influenza-h1n1-09 vaccine (date: 1968-01-12)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6d044b81-7763-5f24-b9ba-d2c616af88e8"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cholecystectomy in 2012 (date: 1962)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:aa818843-6157-57d5-887d-382d0c72e67d"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD4, Bone Marrow (value: DONE) [not yet reviewed by the person]</li><li>Gentamicin (date: 2003-03-20; unit: ug/mL; value: 2.15)</li><li>pH, Body Fluid (date: 2001-12-10; value: 7.48)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:001de465-c175-53c4-a77c-d3074fc8e9bd"
+       },
+       {
+        "reference": "urn:uuid:b2ce0911-6487-52da-974b-831de27eeb77"
+       },
+       {
+        "reference": "urn:uuid:f8c7fcde-57fd-5aba-a9aa-daaf66f16ac2"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Health care proxy on file [inactive]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Weight [inactive]</li><li>Temperature when sick</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chest pain observation</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Grandfather: stroke</li><li>Mother: breast cancer [inactive, not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li><li>Dr. Synthetic, cardiology [not yet reviewed by the person]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "7edcee88-a96d-51f4-a3e4-b147dc26cf51",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person168 Synthetic, born 1930-02-08. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person168"
+      ]
+     }
+    ],
+    "birthDate": "1930-02-08",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:58412d5c-278c-5fd1-937b-d209096fdf81",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "58412d5c-278c-5fd1-937b-d209096fdf81",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking zoloft every day (dose: 1 tablet; frequency: daily)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "82728"
+      }
+     ],
+     "text": "taking zoloft every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0ce09792-ad7c-534b-b76b-45526ccdf298",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0ce09792-ad7c-534b-b76b-45526ccdf298",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>midoodrine (end date: 1985-01; reason: for mood; start date: 2003-07) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6963"
+      }
+     ],
+     "text": "midoodrine"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "effectivePeriod": {
+     "start": "2003-07",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b3f67a59-3f11-5881-a7a1-48f84a031995",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b3f67a59-3f11-5881-a7a1-48f84a031995",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>buspirone [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1827"
+      }
+     ],
+     "text": "buspirone"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a698ecaa-deaf-5419-b3e2-3c74224f3d09",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a698ecaa-deaf-5419-b3e2-3c74224f3d09",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Utebzi (dose: 2 puffs; frequency: twice a day; reason: for mood)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Utebzi"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d00c62fc-77e0-5001-9616-af0d07231a83",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d00c62fc-77e0-5001-9616-af0d07231a83",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking licart every day (end date: 1991-02; start date: 1988) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2385121"
+      }
+     ],
+     "text": "taking licart every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "effectivePeriod": {
+     "start": "1988",
+     "end": "1991-02"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eacfd548-8b8f-5c4f-8dea-3100b39bdb77",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "eacfd548-8b8f-5c4f-8dea-3100b39bdb77",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>warfarin &lt;!-- comment --&gt; 5 mg</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "warfarin <!-- comment --> 5 mg"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ca49f490-4eeb-5662-bcfe-ad3b2a71f431",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ca49f490-4eeb-5662-bcfe-ad3b2a71f431",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>long-term ear infection</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "long-term ear infection"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:622cd349-6db2-5544-8379-d3c2aa5c62f7",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "622cd349-6db2-5544-8379-d3c2aa5c62f7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>they checked and it's not epilepsy (onset date: 1978-09-14)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "they checked and it's not epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "onsetDateTime": "1978-09-14"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6d044b81-7763-5f24-b9ba-d2c616af88e8",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "6d044b81-7763-5f24-b9ba-d2c616af88e8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had novel influenza-h1n1-09 vaccine (date: 1968-01-12)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "128"
+      }
+     ],
+     "text": "had novel influenza-h1n1-09 vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "occurrenceDateTime": "1968-01-12",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aa818843-6157-57d5-887d-382d0c72e67d",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "aa818843-6157-57d5-887d-382d0c72e67d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cholecystectomy in 2012 (date: 1962)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "38102005"
+      }
+     ],
+     "text": "cholecystectomy in 2012"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "performedDateTime": "1962"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:001de465-c175-53c4-a77c-d3074fc8e9bd",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "001de465-c175-53c4-a77c-d3074fc8e9bd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD4, Bone Marrow (value: DONE) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD4, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b2ce0911-6487-52da-974b-831de27eeb77",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b2ce0911-6487-52da-974b-831de27eeb77",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gentamicin (date: 2003-03-20; unit: ug/mL; value: 2.15)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Gentamicin"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "effectiveDateTime": "2003-03-20",
+    "performer": [
+     {
+      "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.15,
+     "unit": "ug/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ug/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f8c7fcde-57fd-5aba-a9aa-daaf66f16ac2",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f8c7fcde-57fd-5aba-a9aa-daaf66f16ac2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pH, Body Fluid (date: 2001-12-10; value: 7.48)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2748-2"
+      }
+     ],
+     "text": "pH, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+    },
+    "effectiveDateTime": "2001-12-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:7edcee88-a96d-51f4-a3e4-b147dc26cf51"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7.48
+    }
+   }
+  }
+ ]
+}

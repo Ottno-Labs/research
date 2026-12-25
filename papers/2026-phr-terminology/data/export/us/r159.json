@@ -1,0 +1,1204 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:adfdc839-44fe-56de-b40b-afdc1786d54a"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:0bdd4e18-6f78-5d1c-9e18-1c14c73b7145",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "0bdd4e18-6f78-5d1c-9e18-1c14c73b7145",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:4804360f-2929-5319-8bb1-c9c3fb8fe3c5"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>will start levothyroxine next month (route: oral; start date: 2018-03-21)</li><li>asked about albuterol (start date: 1980-03)</li><li>vadadustat (reason: for mood; start date: 2003-04-19)</li><li>taking vasotec every day (end date: 1969) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8eb48a08-4b5b-5707-961c-de30b83c2c73"
+       },
+       {
+        "reference": "urn:uuid:aa335dfa-b4b6-5686-bbd2-72b33407c154"
+       },
+       {
+        "reference": "urn:uuid:cc947406-dcba-5709-9617-018d824d8594"
+       },
+       {
+        "reference": "urn:uuid:f26c869c-f02d-541f-a7f1-c43bd0c7ce9f"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not sure about aspirin (reaction: hives) [resolved, not yet reviewed by the person]</li><li>no reaction to peanuts</li><li>dad - peanuts (severity: pretty bad) [resolved, not yet reviewed by the person]</li><li>husband can't have penicillin</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f534cceb-266b-5d5d-8377-89e2e78b77cb"
+       },
+       {
+        "reference": "urn:uuid:e4bda5cf-a289-59cc-8349-7247acfe7d05"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>could be epilepsy</li><li>Muscle cramps (onset date: 1985)</li><li>Goiter (onset date: 1991)</li><li>being tested for type 2 diabetes [inactive]</li><li>Claudication</li><li>my kid has migraine [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b8413192-f09c-548d-b81a-c6e05553279a"
+       },
+       {
+        "reference": "urn:uuid:31154755-e143-50a1-bd61-19db9b4d4bc8"
+       },
+       {
+        "reference": "urn:uuid:90876dfe-c5c1-5deb-80f8-577cdfa95974"
+       },
+       {
+        "reference": "urn:uuid:1f3fed6a-aa8b-50a0-a4c8-c40d58d40db1"
+       },
+       {
+        "reference": "urn:uuid:e7276e79-c667-582d-a7c0-f2291fedec11"
+       },
+       {
+        "reference": "urn:uuid:0b5b2e65-3513-54d9-821c-a81313109b0c"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (date: 1997-02; result: normal)</li><li>Surgical History: appendectomy (sister) (date: 1962-05; facility: Synthetic General Hospital)</li><li>Surgical History: hip replacement consult next week (date: 1983-07)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6955c6de-54d8-50c7-8d4e-2aca889aadf2"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD4 Cells, Percent (unit: %; value: DONE) [not yet reviewed by the person]</li><li>Bicarbonate, Urine (date: 1963; reference range: see report; value: LESS THAN 5) [inactive]</li><li>Bilirubin, Total, Ascites (date: 1960; unit: mg/dL; value: 16.1) [inactive]</li><li>Ketone, Urine (unit: mg/dL; value: NEG)</li><li>Eosinophils, Body Fluid (reference range: see report; unit: %; value: 1) [inactive]</li><li>WBC Casts, Urine (unit: #/lpf; value: 0-2)</li><li>Oxygen Saturation (date: 2018-06; unit: %; value: 96)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:94284530-0275-5f25-8c35-0ea52ebc7e37"
+       },
+       {
+        "reference": "urn:uuid:d3315d88-7500-5d09-ac5d-b4b423424209"
+       },
+       {
+        "reference": "urn:uuid:217768c2-1e7e-5339-8791-71e8285765e5"
+       },
+       {
+        "reference": "urn:uuid:246a42ff-23fe-5e0a-8b61-8e6bb8f8a5cd"
+       },
+       {
+        "reference": "urn:uuid:02f3ebd3-b831-5a3c-bc2e-8b4ff6e7ad98"
+       },
+       {
+        "reference": "urn:uuid:dfef7237-79f2-5571-b32f-611407e5113a"
+       },
+       {
+        "reference": "urn:uuid:263b7b52-9ae1-51dd-80af-cc77496dac22"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:72dbb604-44a8-5b80-829b-3c5171c71f2e"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "39f959ba-0ad9-5087-b5f7-7d3413d37a2d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person159 Synthetic, born 1953-06-01. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person159"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1953-06-01",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8eb48a08-4b5b-5707-961c-de30b83c2c73",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8eb48a08-4b5b-5707-961c-de30b83c2c73",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>will start levothyroxine next month (route: oral; start date: 2018-03-21)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10582"
+      }
+     ],
+     "text": "will start levothyroxine next month"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "effectivePeriod": {
+     "start": "2018-03-21"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aa335dfa-b4b6-5686-bbd2-72b33407c154",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "aa335dfa-b4b6-5686-bbd2-72b33407c154",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>asked about albuterol (start date: 1980-03)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "435"
+      }
+     ],
+     "text": "asked about albuterol"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "effectivePeriod": {
+     "start": "1980-03"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cc947406-dcba-5709-9617-018d824d8594",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "cc947406-dcba-5709-9617-018d824d8594",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>vadadustat (reason: for mood; start date: 2003-04-19)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "vadadustat"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "effectivePeriod": {
+     "start": "2003-04-19"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f26c869c-f02d-541f-a7f1-c43bd0c7ce9f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f26c869c-f02d-541f-a7f1-c43bd0c7ce9f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking vasotec every day (end date: 1969) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "224921"
+      }
+     ],
+     "text": "taking vasotec every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "effectivePeriod": {
+     "end": "1969"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f534cceb-266b-5d5d-8377-89e2e78b77cb",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "f534cceb-266b-5d5d-8377-89e2e78b77cb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not sure about aspirin (reaction: hives) [resolved, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "not sure about aspirin"
+    },
+    "patient": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e4bda5cf-a289-59cc-8349-7247acfe7d05",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "e4bda5cf-a289-59cc-8349-7247acfe7d05",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>no reaction to peanuts</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "no reaction to peanuts"
+    },
+    "patient": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b8413192-f09c-548d-b81a-c6e05553279a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b8413192-f09c-548d-b81a-c6e05553279a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>could be epilepsy</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "could be epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:31154755-e143-50a1-bd61-19db9b4d4bc8",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "31154755-e143-50a1-bd61-19db9b4d4bc8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Muscle cramps (onset date: 1985)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Muscle cramps"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "onsetDateTime": "1985"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:90876dfe-c5c1-5deb-80f8-577cdfa95974",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "90876dfe-c5c1-5deb-80f8-577cdfa95974",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Goiter (onset date: 1991)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Goiter"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "onsetDateTime": "1991"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1f3fed6a-aa8b-50a0-a4c8-c40d58d40db1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "1f3fed6a-aa8b-50a0-a4c8-c40d58d40db1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>being tested for type 2 diabetes [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "44054006"
+      }
+     ],
+     "text": "being tested for type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e7276e79-c667-582d-a7c0-f2291fedec11",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e7276e79-c667-582d-a7c0-f2291fedec11",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Claudication</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "63491006"
+      }
+     ],
+     "text": "Claudication"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0b5b2e65-3513-54d9-821c-a81313109b0c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "0b5b2e65-3513-54d9-821c-a81313109b0c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>my kid has migraine [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "my kid has migraine"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6955c6de-54d8-50c7-8d4e-2aca889aadf2",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "6955c6de-54d8-50c7-8d4e-2aca889aadf2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (date: 1997-02; result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "performedDateTime": "1997-02",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:94284530-0275-5f25-8c35-0ea52ebc7e37",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "94284530-0275-5f25-8c35-0ea52ebc7e37",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD4 Cells, Percent (unit: %; value: DONE) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD4 Cells, Percent"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+     }
+    ],
+    "valueString": "DONE %"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d3315d88-7500-5d09-ac5d-b4b423424209",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d3315d88-7500-5d09-ac5d-b4b423424209",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bicarbonate, Urine (date: 1963; reference range: see report; value: LESS THAN 5) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bicarbonate, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "effectiveDateTime": "1963",
+    "performer": [
+     {
+      "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+     }
+    ],
+    "valueString": "LESS THAN 5",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:217768c2-1e7e-5339-8791-71e8285765e5",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "217768c2-1e7e-5339-8791-71e8285765e5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Total, Ascites (date: 1960; unit: mg/dL; value: 16.1) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bilirubin, Total, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "effectiveDateTime": "1960",
+    "performer": [
+     {
+      "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 16.1,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:246a42ff-23fe-5e0a-8b61-8e6bb8f8a5cd",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "246a42ff-23fe-5e0a-8b61-8e6bb8f8a5cd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ketone, Urine (unit: mg/dL; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Ketone, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+     }
+    ],
+    "valueString": "NEG mg/dL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:02f3ebd3-b831-5a3c-bc2e-8b4ff6e7ad98",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "02f3ebd3-b831-5a3c-bc2e-8b4ff6e7ad98",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Eosinophils, Body Fluid (reference range: see report; unit: %; value: 1) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26452-3"
+      }
+     ],
+     "text": "Eosinophils, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dfef7237-79f2-5571-b32f-611407e5113a",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "dfef7237-79f2-5571-b32f-611407e5113a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC Casts, Urine (unit: #/lpf; value: 0-2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "WBC Casts, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+     }
+    ],
+    "valueString": "0-2 #/lpf"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:263b7b52-9ae1-51dd-80af-cc77496dac22",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "263b7b52-9ae1-51dd-80af-cc77496dac22",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Oxygen Saturation (date: 2018-06; unit: %; value: 96)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Oxygen Saturation"
+    },
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "effectiveDateTime": "2018-06",
+    "performer": [
+     {
+      "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 96,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:66a50c4a-e198-54c6-aeac-ba16c51adbc8",
+   "resource": {
+    "resourceType": "Device",
+    "id": "66a50c4a-e198-54c6-aeac-ba16c51adbc8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:72dbb604-44a8-5b80-829b-3c5171c71f2e",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "72dbb604-44a8-5b80-829b-3c5171c71f2e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:39f959ba-0ad9-5087-b5f7-7d3413d37a2d"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:66a50c4a-e198-54c6-aeac-ba16c51adbc8"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4804360f-2929-5319-8bb1-c9c3fb8fe3c5",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "4804360f-2929-5319-8bb1-c9c3fb8fe3c5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

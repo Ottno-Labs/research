@@ -1,0 +1,940 @@
+{"code": "237570007", "display": "Multinodular goiter (disorder)", "gold": ["237570007"], "id": "cond-001-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "multinodular goiter", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["E04.2"], "id": "cond-001-c", "stratum": "clinical", "system": "icd10cm", "text": "multinodular goiter", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-001-s", "stratum": "synonym", "system": "snomed", "text": "goiter multinodular", "verdict": null}
+{"code": null, "display": null, "gold": ["E04.2"], "id": "cond-001-s", "stratum": "synonym", "system": "icd10cm", "text": "goiter multinodular", "verdict": null}
+{"code": null, "display": null, "gold": ["1268733004"], "id": "cond-002-c", "stratum": "clinical", "system": "snomed", "text": "Seborrhea", "verdict": null}
+{"code": null, "display": null, "gold": ["L21.9"], "id": "cond-002-c", "stratum": "clinical", "system": "icd10cm", "text": "Seborrhea", "verdict": null}
+{"code": "40917007", "display": "Clouded consciousness (finding)", "gold": ["40917007"], "id": "cond-003-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Confusion", "verdict": "exact"}
+{"code": "R41.0", "display": "Disorientation, unspecified", "gold": ["R41.0"], "id": "cond-003-c", "stratum": "clinical", "system": "icd10cm", "text": "Confusion", "verdict": "exact"}
+{"code": "62476001", "display": "Disorientated (finding)", "gold": [], "id": "cond-003-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "disoriented", "verdict": "no gold label"}
+{"code": "R41.0", "display": "Disorientation, unspecified", "gold": ["R41.0"], "id": "cond-003-s", "stratum": "synonym", "system": "icd10cm", "text": "disoriented", "verdict": "exact"}
+{"code": "43339004", "display": "Hypokalemia (disorder)", "gold": ["43339004"], "id": "cond-004-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hypokalemia", "verdict": "exact"}
+{"code": "E87.6", "display": "Hypokalemia", "gold": ["E87.6"], "id": "cond-004-c", "stratum": "clinical", "system": "icd10cm", "text": "Hypokalemia", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-004-l", "stratum": "lay", "system": "snomed", "text": "low potassium", "verdict": null}
+{"code": null, "display": null, "gold": ["E87.6"], "id": "cond-004-l", "stratum": "lay", "system": "icd10cm", "text": "low potassium", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-004-s", "stratum": "synonym", "system": "snomed", "text": "K+ low", "verdict": null}
+{"code": null, "display": null, "gold": ["E87.6"], "id": "cond-004-s", "stratum": "synonym", "system": "icd10cm", "text": "K+ low", "verdict": null}
+{"code": "71620000", "display": "Fracture of femur (disorder)", "gold": [], "id": "cond-005-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Femur fracture", "verdict": "no gold label"}
+{"code": "S72.90XA", "display": "Unspecified fracture of unspecified femur, initial encounter for closed fracture", "gold": ["S72.90XA", "S72.90XB", "S72.90XC", "S72.90XD", "S72.90XE", "S72.90XF", "S72.90XG", "S72.90XH", "S72.90XJ", "S72.90XK", "S72.90XM", "S72.90XN", "S72.90XP", "S72.90XQ", "S72.90XR", "S72.90XS"], "id": "cond-005-c", "stratum": "clinical", "system": "icd10cm", "text": "Femur fracture", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-005-s", "stratum": "synonym", "system": "snomed", "text": "Femur Fx", "verdict": null}
+{"code": null, "display": null, "gold": ["S72.90XA", "S72.90XB", "S72.90XC", "S72.90XD", "S72.90XE", "S72.90XF", "S72.90XG", "S72.90XH", "S72.90XJ", "S72.90XK", "S72.90XM", "S72.90XN", "S72.90XP", "S72.90XQ", "S72.90XR", "S72.90XS"], "id": "cond-005-s", "stratum": "synonym", "system": "icd10cm", "text": "Femur Fx", "verdict": null}
+{"code": "32398004", "display": "Bronchitis (disorder)", "gold": ["32398004"], "id": "cond-006-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Bronchitis", "verdict": "exact"}
+{"code": "J40", "display": "Bronchitis, not specified as acute or chronic", "gold": ["J40"], "id": "cond-006-c", "stratum": "clinical", "system": "icd10cm", "text": "Bronchitis", "verdict": "exact"}
+{"code": "45816000", "display": "Pyelonephritis (disorder)", "gold": ["45816000"], "id": "cond-007-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Pyelonephritis", "verdict": "exact"}
+{"code": "N10", "display": "Acute pyelonephritis", "gold": ["N12"], "id": "cond-007-c", "stratum": "clinical", "system": "icd10cm", "text": "Pyelonephritis", "verdict": "different entity"}
+{"code": "129128006", "display": "Infectious disorder of kidney (disorder)", "gold": ["129128006"], "id": "cond-007-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Kidney infection", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["N12"], "id": "cond-007-l", "stratum": "lay", "system": "icd10cm", "text": "Kidney infection", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-008-c", "stratum": "clinical", "system": "snomed", "text": "Nevus", "verdict": null}
+{"code": null, "display": null, "gold": ["D22.9"], "id": "cond-008-c", "stratum": "clinical", "system": "icd10cm", "text": "Nevus", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-008-s", "stratum": "synonym", "system": "snomed", "text": "benign melanoma", "verdict": null}
+{"code": null, "display": null, "gold": ["D22.9"], "id": "cond-008-s", "stratum": "synonym", "system": "icd10cm", "text": "benign melanoma", "verdict": null}
+{"code": "34801009", "display": "Ectopic pregnancy (disorder)", "gold": ["34801009"], "id": "cond-009-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "ectopic pregnancy", "verdict": "exact"}
+{"code": "O00.9", "display": "Ectopic pregnancy, unspecified", "gold": ["O00.90"], "id": "cond-009-c", "stratum": "clinical", "system": "icd10cm", "text": "ectopic pregnancy", "verdict": "parent of the gold code"}
+{"code": "34801009", "display": "Ectopic pregnancy (disorder)", "gold": [], "id": "cond-009-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "pregnancy ectopic", "verdict": "no gold label"}
+{"code": "O00.9", "display": "Ectopic pregnancy, unspecified", "gold": ["O00.90"], "id": "cond-009-s", "stratum": "synonym", "system": "icd10cm", "text": "pregnancy ectopic", "verdict": "parent of the gold code"}
+{"code": "274667000", "display": "Jaw pain (finding)", "gold": ["274667000"], "id": "cond-010-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Jaw pain", "verdict": "exact"}
+{"code": "R68.84", "display": "Jaw pain", "gold": ["R68.84"], "id": "cond-010-c", "stratum": "clinical", "system": "icd10cm", "text": "Jaw pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-010-s", "stratum": "synonym", "system": "snomed", "text": "mandibular pain", "verdict": null}
+{"code": null, "display": null, "gold": ["R68.84"], "id": "cond-010-s", "stratum": "synonym", "system": "icd10cm", "text": "mandibular pain", "verdict": null}
+{"code": "13645005", "display": "Chronic obstructive lung disease (disorder)", "gold": ["13645005"], "id": "cond-011-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Chronic obstructive pulmonary disease", "verdict": "exact"}
+{"code": "J44.9", "display": "Chronic obstructive pulmonary disease, unspecified", "gold": ["J44.9"], "id": "cond-011-c", "stratum": "clinical", "system": "icd10cm", "text": "Chronic obstructive pulmonary disease", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["13645005"], "id": "cond-011-s", "stratum": "synonym", "system": "snomed", "text": "COPD", "verdict": null}
+{"code": null, "display": null, "gold": ["J44.9"], "id": "cond-011-s", "stratum": "synonym", "system": "icd10cm", "text": "COPD", "verdict": null}
+{"code": "89627008", "display": "Hyponatremia (disorder)", "gold": ["89627008"], "id": "cond-012-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hyponatremia", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["E87.1"], "id": "cond-012-c", "stratum": "clinical", "system": "icd10cm", "text": "Hyponatremia", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-012-l", "stratum": "lay", "system": "snomed", "text": "low sodium", "verdict": null}
+{"code": null, "display": null, "gold": ["E87.1"], "id": "cond-012-l", "stratum": "lay", "system": "icd10cm", "text": "low sodium", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-012-s", "stratum": "synonym", "system": "snomed", "text": "Na low", "verdict": null}
+{"code": null, "display": null, "gold": ["E87.1"], "id": "cond-012-s", "stratum": "synonym", "system": "icd10cm", "text": "Na low", "verdict": null}
+{"code": "57920007", "display": "Herpetic gingivostomatitis (disorder)", "gold": [], "id": "cond-013-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Herpes gingivostomatitis", "verdict": "no gold label"}
+{"code": "B00.2", "display": "Herpesviral gingivostomatitis and pharyngotonsillitis", "gold": ["B00.2"], "id": "cond-013-c", "stratum": "clinical", "system": "icd10cm", "text": "Herpes gingivostomatitis", "verdict": "exact"}
+{"code": "235058001", "display": "Oral mucosal herpes (disorder)", "gold": [], "id": "cond-013-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "oral Herpes", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["B00.2"], "id": "cond-013-s", "stratum": "synonym", "system": "icd10cm", "text": "oral Herpes", "verdict": null}
+{"code": "425322008", "display": "Stab wound (disorder)", "gold": ["425322008"], "id": "cond-014-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Stab wound", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["T14.90XA", "T14.90XD", "T14.90XS"], "id": "cond-014-c", "stratum": "clinical", "system": "icd10cm", "text": "Stab wound", "verdict": null}
+{"code": "425265006", "display": "Knife wound (disorder)", "gold": ["425265006"], "id": "cond-014-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "knife wound", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["T14.90XA", "T14.90XD", "T14.90XS"], "id": "cond-014-s", "stratum": "synonym", "system": "icd10cm", "text": "knife wound", "verdict": null}
+{"code": "23056005", "display": "Sciatica (disorder)", "gold": ["23056005"], "id": "cond-015-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Sciatica", "verdict": "exact"}
+{"code": "M54.30", "display": "Sciatica, unspecified side", "gold": ["M54.30"], "id": "cond-015-c", "stratum": "clinical", "system": "icd10cm", "text": "Sciatica", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-015-s", "stratum": "synonym", "system": "snomed", "text": "Cotugno's disease", "verdict": null}
+{"code": null, "display": null, "gold": ["M54.30"], "id": "cond-015-s", "stratum": "synonym", "system": "icd10cm", "text": "Cotugno's disease", "verdict": null}
+{"code": "78164000", "display": "Feeding problem (finding)", "gold": ["78164000"], "id": "cond-016-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Feeding problem", "verdict": "exact"}
+{"code": "R63.30", "display": "Feeding difficulties, unspecified", "gold": ["R63.39"], "id": "cond-016-c", "stratum": "clinical", "system": "icd10cm", "text": "Feeding problem", "verdict": "same category, other code"}
+{"code": "60862001", "display": "Tinnitus (finding)", "gold": ["60862001"], "id": "cond-017-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Tinnitus", "verdict": "exact"}
+{"code": "H93.19", "display": "Tinnitus, unspecified ear", "gold": ["H93.19"], "id": "cond-017-c", "stratum": "clinical", "system": "icd10cm", "text": "Tinnitus", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-017-l", "stratum": "lay", "system": "snomed", "text": "ringing ears", "verdict": null}
+{"code": null, "display": null, "gold": ["H93.19"], "id": "cond-017-l", "stratum": "lay", "system": "icd10cm", "text": "ringing ears", "verdict": null}
+{"code": "162352007", "display": "Ringing in ear (finding)", "gold": ["60862001"], "id": "cond-017-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "ringing in ears", "verdict": "different entity"}
+{"code": null, "display": null, "gold": ["H93.19"], "id": "cond-017-s", "stratum": "synonym", "system": "icd10cm", "text": "ringing in ears", "verdict": null}
+{"code": null, "display": null, "gold": ["3716002"], "id": "cond-018-c", "stratum": "clinical", "system": "snomed", "text": "Goiter", "verdict": null}
+{"code": null, "display": null, "gold": ["E04.9"], "id": "cond-018-c", "stratum": "clinical", "system": "icd10cm", "text": "Goiter", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-018-l", "stratum": "lay", "system": "snomed", "text": "enlarged thyroid gland", "verdict": null}
+{"code": null, "display": null, "gold": ["E04.9"], "id": "cond-018-l", "stratum": "lay", "system": "icd10cm", "text": "enlarged thyroid gland", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-018-s", "stratum": "synonym", "system": "snomed", "text": "enlarged thyroid", "verdict": null}
+{"code": null, "display": null, "gold": ["E04.9"], "id": "cond-018-s", "stratum": "synonym", "system": "icd10cm", "text": "enlarged thyroid", "verdict": null}
+{"code": "247471006", "display": "Maculopapular eruption (disorder)", "gold": ["247471006"], "id": "cond-019-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Maculopapular rash", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R21"], "id": "cond-019-c", "stratum": "clinical", "system": "icd10cm", "text": "Maculopapular rash", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-019-s", "stratum": "synonym", "system": "snomed", "text": "rash maculopapular", "verdict": null}
+{"code": null, "display": null, "gold": ["R21"], "id": "cond-019-s", "stratum": "synonym", "system": "icd10cm", "text": "rash maculopapular", "verdict": null}
+{"code": "473460002", "display": "Allergic conjunctivitis (disorder)", "gold": ["473460002"], "id": "cond-020-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "allergic conjunctivitis", "verdict": "exact"}
+{"code": "H10.45", "display": "Other chronic allergic conjunctivitis", "gold": ["H10.10"], "id": "cond-020-c", "stratum": "clinical", "system": "icd10cm", "text": "allergic conjunctivitis", "verdict": "same category, other code"}
+{"code": null, "display": null, "gold": [], "id": "cond-020-s", "stratum": "synonym", "system": "snomed", "text": "chr allrg conjunctiv", "verdict": null}
+{"code": null, "display": null, "gold": ["H10.10"], "id": "cond-020-s", "stratum": "synonym", "system": "icd10cm", "text": "chr allrg conjunctiv", "verdict": null}
+{"code": null, "display": null, "gold": ["52897009"], "id": "cond-021-c", "stratum": "clinical", "system": "snomed", "text": "Onychogryphosis", "verdict": null}
+{"code": "L60.2", "display": "Onychogryphosis", "gold": ["L60.2"], "id": "cond-021-c", "stratum": "clinical", "system": "icd10cm", "text": "Onychogryphosis", "verdict": "exact"}
+{"code": "24079001", "display": "Atopic dermatitis (disorder)", "gold": ["24079001"], "id": "cond-022-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Atopic dermatitis", "verdict": "exact"}
+{"code": "L20", "display": "Atopic dermatitis", "gold": ["L20.9"], "id": "cond-022-c", "stratum": "clinical", "system": "icd10cm", "text": "Atopic dermatitis", "verdict": "parent of the gold code"}
+{"code": "24079001", "display": "Atopic dermatitis (disorder)", "gold": ["24079001"], "id": "cond-022-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "atopic eczema", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["L20.9"], "id": "cond-022-s", "stratum": "synonym", "system": "icd10cm", "text": "atopic eczema", "verdict": null}
+{"code": "208719004", "display": "Fracture of great toe (disorder)", "gold": ["21351003"], "id": "cond-023-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Toe fracture", "verdict": "narrower"}
+{"code": "S92.919A", "display": "Unspecified fracture of unspecified toe(s), initial encounter for closed fracture", "gold": ["S92.919A", "S92.919B", "S92.919D", "S92.919G", "S92.919K", "S92.919P", "S92.919S"], "id": "cond-023-c", "stratum": "clinical", "system": "icd10cm", "text": "Toe fracture", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-023-s", "stratum": "synonym", "system": "snomed", "text": "Fx toe", "verdict": null}
+{"code": null, "display": null, "gold": ["S92.919A", "S92.919B", "S92.919D", "S92.919G", "S92.919K", "S92.919P", "S92.919S"], "id": "cond-023-s", "stratum": "synonym", "system": "icd10cm", "text": "Fx toe", "verdict": null}
+{"code": "36715001", "display": "Erythema multiforme (disorder)", "gold": ["36715001"], "id": "cond-024-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Erythema multiforme", "verdict": "exact"}
+{"code": "L51.9", "display": "Erythema multiforme, unspecified", "gold": ["L51.9"], "id": "cond-024-c", "stratum": "clinical", "system": "icd10cm", "text": "Erythema multiforme", "verdict": "exact"}
+{"code": "405771009", "display": "Acquired kyphoscoliosis (disorder)", "gold": [], "id": "cond-025-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Kyphoscoliosis", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["M41.80"], "id": "cond-025-c", "stratum": "clinical", "system": "icd10cm", "text": "Kyphoscoliosis", "verdict": null}
+{"code": "84017003", "display": "Bursitis (disorder)", "gold": ["84017003"], "id": "cond-026-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Bursitis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["M71.9"], "id": "cond-026-c", "stratum": "clinical", "system": "icd10cm", "text": "Bursitis", "verdict": null}
+{"code": "95570007", "display": "Kidney stone (disorder)", "gold": ["95570007"], "id": "cond-027-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Renal stone", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["N20.0"], "id": "cond-027-c", "stratum": "clinical", "system": "icd10cm", "text": "Renal stone", "verdict": null}
+{"code": "833291009", "display": "Calcium oxalate calculus of kidney (disorder)", "gold": [], "id": "cond-027-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "calculus calculu of kidney", "verdict": "no gold label"}
+{"code": "N20.0", "display": "Calculus of kidney", "gold": ["N20.0"], "id": "cond-027-s", "stratum": "synonym", "system": "icd10cm", "text": "calculus calculu of kidney", "verdict": "exact"}
+{"code": "65568007", "display": "Cigarette smoker (finding)", "gold": [], "id": "cond-028-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Cigarette smoker", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["F17.210"], "id": "cond-028-c", "stratum": "clinical", "system": "icd10cm", "text": "Cigarette smoker", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-028-s", "stratum": "synonym", "system": "snomed", "text": "smoking cigaret", "verdict": null}
+{"code": null, "display": null, "gold": ["F17.210"], "id": "cond-028-s", "stratum": "synonym", "system": "icd10cm", "text": "smoking cigaret", "verdict": null}
+{"code": "16114001", "display": "Fracture of ankle (disorder)", "gold": ["16114001"], "id": "cond-029-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Ankle fracture", "verdict": "exact"}
+{"code": "M84.473A", "display": "Pathological fracture, unspecified ankle, initial encounter for fracture", "gold": ["S82.90XA", "S82.90XB", "S82.90XC", "S82.90XD", "S82.90XE", "S82.90XF", "S82.90XG", "S82.90XH", "S82.90XJ", "S82.90XK", "S82.90XM", "S82.90XN", "S82.90XP", "S82.90XQ", "S82.90XR", "S82.90XS"], "id": "cond-029-c", "stratum": "clinical", "system": "icd10cm", "text": "Ankle fracture", "verdict": "different entity"}
+{"code": null, "display": null, "gold": [], "id": "cond-029-s", "stratum": "synonym", "system": "snomed", "text": "Ankle Fx", "verdict": null}
+{"code": null, "display": null, "gold": ["S82.90XA", "S82.90XB", "S82.90XC", "S82.90XD", "S82.90XE", "S82.90XF", "S82.90XG", "S82.90XH", "S82.90XJ", "S82.90XK", "S82.90XM", "S82.90XN", "S82.90XP", "S82.90XQ", "S82.90XR", "S82.90XS"], "id": "cond-029-s", "stratum": "synonym", "system": "icd10cm", "text": "Ankle Fx", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-030-c", "stratum": "clinical", "system": "snomed", "text": "Hepatitis", "verdict": null}
+{"code": null, "display": null, "gold": ["K75.9"], "id": "cond-030-c", "stratum": "clinical", "system": "icd10cm", "text": "Hepatitis", "verdict": null}
+{"code": "69322001", "display": "Psychotic disorder (disorder)", "gold": ["69322001"], "id": "cond-031-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Psychosis", "verdict": "exact"}
+{"code": "F29", "display": "Unspecified psychosis not due to a substance or known physiological condition", "gold": ["F29"], "id": "cond-031-c", "stratum": "clinical", "system": "icd10cm", "text": "Psychosis", "verdict": "exact"}
+{"code": "5387003", "display": "Pigmented hairy epidermal nevus (disorder)", "gold": [], "id": "cond-032-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "pigmented nevus", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["D22.9"], "id": "cond-032-c", "stratum": "clinical", "system": "icd10cm", "text": "pigmented nevus", "verdict": null}
+{"code": null, "display": null, "gold": ["400096001"], "id": "cond-032-s", "stratum": "synonym", "system": "snomed", "text": "mole", "verdict": null}
+{"code": null, "display": null, "gold": ["D22.9"], "id": "cond-032-s", "stratum": "synonym", "system": "icd10cm", "text": "mole", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-033-c", "stratum": "clinical", "system": "snomed", "text": "Abortion", "verdict": null}
+{"code": "O03.9", "display": "Complete or unspecified spontaneous abortion without complication", "gold": ["Z33.2"], "id": "cond-033-c", "stratum": "clinical", "system": "icd10cm", "text": "Abortion", "verdict": "different entity"}
+{"code": null, "display": null, "gold": [], "id": "cond-033-s", "stratum": "synonym", "system": "snomed", "text": "complete abortion", "verdict": null}
+{"code": null, "display": null, "gold": ["Z33.2"], "id": "cond-033-s", "stratum": "synonym", "system": "icd10cm", "text": "complete abortion", "verdict": null}
+{"code": "274898000", "display": "Trichoepithelioma (disorder)", "gold": ["274898000"], "id": "cond-034-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Trichoepithelioma", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["D23.9"], "id": "cond-034-c", "stratum": "clinical", "system": "icd10cm", "text": "Trichoepithelioma", "verdict": null}
+{"code": "246636008", "display": "Hazy vision (disorder)", "gold": ["111516008"], "id": "cond-035-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "blurred vision", "verdict": "different entity"}
+{"code": null, "display": null, "gold": ["H53.8"], "id": "cond-035-c", "stratum": "clinical", "system": "icd10cm", "text": "blurred vision", "verdict": null}
+{"code": "111516008", "display": "Blurring of visual image (finding)", "gold": ["111516008"], "id": "cond-035-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "blurry vision", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["H53.8"], "id": "cond-035-s", "stratum": "synonym", "system": "icd10cm", "text": "blurry vision", "verdict": null}
+{"code": "38341003", "display": "Hypertensive disorder, systemic arterial (disorder)", "gold": [], "id": "cond-036-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hypertension", "verdict": "no gold label"}
+{"code": "I10", "display": "Essential (primary) hypertension", "gold": ["I10"], "id": "cond-036-c", "stratum": "clinical", "system": "icd10cm", "text": "Hypertension", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["38341003"], "id": "cond-036-l", "stratum": "lay", "system": "snomed", "text": "High blood pressure", "verdict": null}
+{"code": null, "display": null, "gold": ["I10"], "id": "cond-036-l", "stratum": "lay", "system": "icd10cm", "text": "High blood pressure", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-036-s", "stratum": "synonym", "system": "snomed", "text": "HBP", "verdict": null}
+{"code": null, "display": null, "gold": ["I10"], "id": "cond-036-s", "stratum": "synonym", "system": "icd10cm", "text": "HBP", "verdict": null}
+{"code": "396347007", "display": "Umbilical hernia (disorder)", "gold": ["396347007"], "id": "cond-037-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "umbilical hernia", "verdict": "exact"}
+{"code": "K42.9", "display": "Umbilical hernia without obstruction or gangrene", "gold": ["K42.9"], "id": "cond-037-c", "stratum": "clinical", "system": "icd10cm", "text": "umbilical hernia", "verdict": "exact"}
+{"code": "396347007", "display": "Umbilical hernia (disorder)", "gold": [], "id": "cond-037-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "hernia umbilical", "verdict": "no gold label"}
+{"code": "K42.9", "display": "Umbilical hernia without obstruction or gangrene", "gold": ["K42.9"], "id": "cond-037-s", "stratum": "synonym", "system": "icd10cm", "text": "hernia umbilical", "verdict": "exact"}
+{"code": "4740000", "display": "Herpes zoster (disorder)", "gold": ["4740000"], "id": "cond-038-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Herpes zoster", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["B02.9"], "id": "cond-038-c", "stratum": "clinical", "system": "icd10cm", "text": "Herpes zoster", "verdict": null}
+{"code": null, "display": null, "gold": ["4740000"], "id": "cond-038-l", "stratum": "lay", "system": "snomed", "text": "Shingles", "verdict": null}
+{"code": null, "display": null, "gold": ["B02.9"], "id": "cond-038-l", "stratum": "lay", "system": "icd10cm", "text": "Shingles", "verdict": null}
+{"code": "125667009", "display": "Contusion (disorder)", "gold": ["125667009"], "id": "cond-039-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Contusion", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["T14.8XXA", "T14.8XXD", "T14.8XXS"], "id": "cond-039-c", "stratum": "clinical", "system": "icd10cm", "text": "Contusion", "verdict": null}
+{"code": null, "display": null, "gold": ["125667009"], "id": "cond-039-l", "stratum": "lay", "system": "snomed", "text": "Bruise", "verdict": null}
+{"code": null, "display": null, "gold": ["T14.8XXA", "T14.8XXD", "T14.8XXS"], "id": "cond-039-l", "stratum": "lay", "system": "icd10cm", "text": "Bruise", "verdict": null}
+{"code": "81680005", "display": "Neck pain (finding)", "gold": ["81680005"], "id": "cond-040-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Neck pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["M54.2"], "id": "cond-040-c", "stratum": "clinical", "system": "icd10cm", "text": "Neck pain", "verdict": null}
+{"code": "81680005", "display": "Neck pain (finding)", "gold": ["297128006"], "id": "cond-040-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "cervicalgia", "verdict": "broader"}
+{"code": "M54.2", "display": "Cervicalgia", "gold": ["M54.2"], "id": "cond-040-s", "stratum": "synonym", "system": "icd10cm", "text": "cervicalgia", "verdict": "exact"}
+{"code": "53057004", "display": "Hand pain (finding)", "gold": ["53057004"], "id": "cond-041-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hand pain", "verdict": "exact"}
+{"code": "M79.643", "display": "Pain in unspecified hand", "gold": ["M79.643"], "id": "cond-041-c", "stratum": "clinical", "system": "icd10cm", "text": "Hand pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["40070004"], "id": "cond-042-c", "stratum": "clinical", "system": "snomed", "text": "Molluscum contagiosum", "verdict": null}
+{"code": "B08.1", "display": "Molluscum contagiosum", "gold": ["B08.1"], "id": "cond-042-c", "stratum": "clinical", "system": "icd10cm", "text": "Molluscum contagiosum", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-042-s", "stratum": "synonym", "system": "snomed", "text": "condyloma subcutaneum", "verdict": null}
+{"code": null, "display": null, "gold": ["B08.1"], "id": "cond-042-s", "stratum": "synonym", "system": "icd10cm", "text": "condyloma subcutaneum", "verdict": null}
+{"code": "21897009", "display": "Generalized anxiety disorder (disorder)", "gold": ["21897009"], "id": "cond-043-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Generalized anxiety disorder", "verdict": "exact"}
+{"code": "F41.1", "display": "Generalized anxiety disorder", "gold": ["F41.1"], "id": "cond-043-c", "stratum": "clinical", "system": "icd10cm", "text": "Generalized anxiety disorder", "verdict": "exact"}
+{"code": "203577005", "display": "Plantar flexion deformity of midtarsal joint (disorder)", "gold": [], "id": "cond-044-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "plantar flexed metatarsal bone", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["Q66.89"], "id": "cond-044-c", "stratum": "clinical", "system": "icd10cm", "text": "plantar flexed metatarsal bone", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-045-c", "stratum": "clinical", "system": "snomed", "text": "Impotence", "verdict": null}
+{"code": null, "display": null, "gold": ["N52.9"], "id": "cond-045-c", "stratum": "clinical", "system": "icd10cm", "text": "Impotence", "verdict": null}
+{"code": "394726009", "display": "Seborrheic keratosis (disorder)", "gold": ["394726009"], "id": "cond-046-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "seborrheic keratosis", "verdict": "exact"}
+{"code": "L82", "display": "Seborrheic keratosis", "gold": ["L57.0"], "id": "cond-046-c", "stratum": "clinical", "system": "icd10cm", "text": "seborrheic keratosis", "verdict": "different entity"}
+{"code": "394726009", "display": "Seborrheic keratosis (disorder)", "gold": [], "id": "cond-046-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "keratosis seborrheic", "verdict": "no gold label"}
+{"code": "L82", "display": "Seborrheic keratosis", "gold": ["L57.0"], "id": "cond-046-s", "stratum": "synonym", "system": "icd10cm", "text": "keratosis seborrheic", "verdict": "different entity"}
+{"code": null, "display": null, "gold": [], "id": "cond-047-c", "stratum": "clinical", "system": "snomed", "text": "Heroin abuse", "verdict": null}
+{"code": null, "display": null, "gold": ["F11.10"], "id": "cond-047-c", "stratum": "clinical", "system": "icd10cm", "text": "Heroin abuse", "verdict": null}
+{"code": null, "display": null, "gold": ["231477003"], "id": "cond-047-s", "stratum": "synonym", "system": "snomed", "text": "heroin addiction", "verdict": null}
+{"code": null, "display": null, "gold": ["F11.10"], "id": "cond-047-s", "stratum": "synonym", "system": "icd10cm", "text": "heroin addiction", "verdict": null}
+{"code": "279084009", "display": "Chest discomfort (finding)", "gold": ["279084009"], "id": "cond-048-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Chest discomfort", "verdict": "exact"}
+{"code": "R07.89", "display": "Other chest pain", "gold": ["R07.89"], "id": "cond-048-c", "stratum": "clinical", "system": "icd10cm", "text": "Chest discomfort", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["102589003"], "id": "cond-048-s", "stratum": "synonym", "system": "snomed", "text": "atypical chest pain", "verdict": null}
+{"code": null, "display": null, "gold": ["R07.89"], "id": "cond-048-s", "stratum": "synonym", "system": "icd10cm", "text": "atypical chest pain", "verdict": null}
+{"code": "44882003", "display": "Balanitis (disorder)", "gold": ["44882003"], "id": "cond-049-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Balanitis", "verdict": "exact"}
+{"code": "N48.1", "display": "Balanitis", "gold": ["N48.1"], "id": "cond-049-c", "stratum": "clinical", "system": "icd10cm", "text": "Balanitis", "verdict": "exact"}
+{"code": "235494005", "display": "Chronic pancreatitis (disorder)", "gold": ["235494005"], "id": "cond-050-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "chronic pancreatitis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["K86.1"], "id": "cond-050-c", "stratum": "clinical", "system": "icd10cm", "text": "chronic pancreatitis", "verdict": null}
+{"code": "302870006", "display": "Hypertriglyceridemia (disorder)", "gold": ["302870006"], "id": "cond-051-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hypertriglyceridemia", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["E78.1"], "id": "cond-051-c", "stratum": "clinical", "system": "icd10cm", "text": "Hypertriglyceridemia", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-051-l", "stratum": "lay", "system": "snomed", "text": "high triglycerides", "verdict": null}
+{"code": null, "display": null, "gold": ["E78.1"], "id": "cond-051-l", "stratum": "lay", "system": "icd10cm", "text": "high triglycerides", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-051-s", "stratum": "synonym", "system": "snomed", "text": "triglycerides high", "verdict": null}
+{"code": null, "display": null, "gold": ["E78.1"], "id": "cond-051-s", "stratum": "synonym", "system": "icd10cm", "text": "triglycerides high", "verdict": null}
+{"code": "271939006", "display": "Vaginal discharge (finding)", "gold": ["271939006"], "id": "cond-052-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Vaginal discharge", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["N89.8"], "id": "cond-052-c", "stratum": "clinical", "system": "icd10cm", "text": "Vaginal discharge", "verdict": null}
+{"code": null, "display": null, "gold": ["427295004"], "id": "cond-053-c", "stratum": "clinical", "system": "snomed", "text": "moderate persistent asthma", "verdict": null}
+{"code": null, "display": null, "gold": ["J45.40"], "id": "cond-053-c", "stratum": "clinical", "system": "icd10cm", "text": "moderate persistent asthma", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-053-s", "stratum": "synonym", "system": "snomed", "text": "asthma moderate persistent", "verdict": null}
+{"code": null, "display": null, "gold": ["J45.40"], "id": "cond-053-s", "stratum": "synonym", "system": "icd10cm", "text": "asthma moderate persistent", "verdict": null}
+{"code": "125606003", "display": "Fracture of cervical spine (disorder)", "gold": [], "id": "cond-054-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Cervical vertebra fracture", "verdict": "no gold label"}
+{"code": "S12.100A", "display": "Unspecified displaced fracture of second cervical vertebra, initial encounter for closed fracture", "gold": ["S12.9XXA", "S12.9XXD", "S12.9XXS"], "id": "cond-054-c", "stratum": "clinical", "system": "icd10cm", "text": "Cervical vertebra fracture", "verdict": "same category, other code"}
+{"code": "125606003", "display": "Fracture of cervical spine (disorder)", "gold": [], "id": "cond-054-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "cervical facet fracture", "verdict": "no gold label"}
+{"code": "S12.100A", "display": "Unspecified displaced fracture of second cervical vertebra, initial encounter for closed fracture", "gold": ["S12.9XXA", "S12.9XXD", "S12.9XXS"], "id": "cond-054-s", "stratum": "synonym", "system": "icd10cm", "text": "cervical facet fracture", "verdict": "same category, other code"}
+{"code": "42343007", "display": "Congestive heart failure (disorder)", "gold": ["42343007"], "id": "cond-055-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Congestive heart failure", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["I50.9"], "id": "cond-055-c", "stratum": "clinical", "system": "icd10cm", "text": "Congestive heart failure", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-055-s", "stratum": "synonym", "system": "snomed", "text": "CHF", "verdict": null}
+{"code": null, "display": null, "gold": ["I50.9"], "id": "cond-055-s", "stratum": "synonym", "system": "icd10cm", "text": "CHF", "verdict": null}
+{"code": "70070008", "display": "Torticollis (disorder)", "gold": ["70070008"], "id": "cond-056-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Torticollis", "verdict": "exact"}
+{"code": "M43.6", "display": "Torticollis", "gold": ["M43.6"], "id": "cond-056-c", "stratum": "clinical", "system": "icd10cm", "text": "Torticollis", "verdict": "exact"}
+{"code": "301000119104", "display": "[term of a national extension, not reproduced]", "gold": [], "id": "cond-056-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "neck spasm", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["M43.6"], "id": "cond-056-s", "stratum": "synonym", "system": "icd10cm", "text": "neck spasm", "verdict": null}
+{"code": null, "display": null, "gold": ["230690007"], "id": "cond-057-c", "stratum": "clinical", "system": "snomed", "text": "Stroke", "verdict": null}
+{"code": "I63.9", "display": "Cerebral infarction, unspecified", "gold": ["I63.9"], "id": "cond-057-c", "stratum": "clinical", "system": "icd10cm", "text": "Stroke", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-057-s", "stratum": "synonym", "system": "snomed", "text": "CVA", "verdict": null}
+{"code": null, "display": null, "gold": ["I63.9"], "id": "cond-057-s", "stratum": "synonym", "system": "icd10cm", "text": "CVA", "verdict": null}
+{"code": "87522002", "display": "Iron deficiency anemia (disorder)", "gold": ["87522002"], "id": "cond-058-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "iron deficiency anemia", "verdict": "exact"}
+{"code": "D50.9", "display": "Iron deficiency anemia, unspecified", "gold": ["D50.9"], "id": "cond-058-c", "stratum": "clinical", "system": "icd10cm", "text": "iron deficiency anemia", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-058-s", "stratum": "synonym", "system": "snomed", "text": "Anemia Fe Deficiency", "verdict": null}
+{"code": null, "display": null, "gold": ["D50.9"], "id": "cond-058-s", "stratum": "synonym", "system": "icd10cm", "text": "Anemia Fe Deficiency", "verdict": null}
+{"code": "58150001", "display": "Fracture of clavicle (disorder)", "gold": [], "id": "cond-059-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Clavicle fracture", "verdict": "no gold label"}
+{"code": "S42.009A", "display": "Fracture of unspecified part of unspecified clavicle, initial encounter for closed fracture", "gold": ["S42.009A", "S42.009B", "S42.009D", "S42.009G", "S42.009K", "S42.009P", "S42.009S"], "id": "cond-059-c", "stratum": "clinical", "system": "icd10cm", "text": "Clavicle fracture", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-059-s", "stratum": "synonym", "system": "snomed", "text": "Clavicle Fx", "verdict": null}
+{"code": null, "display": null, "gold": ["S42.009A", "S42.009B", "S42.009D", "S42.009G", "S42.009K", "S42.009P", "S42.009S"], "id": "cond-059-s", "stratum": "synonym", "system": "icd10cm", "text": "Clavicle Fx", "verdict": null}
+{"code": "59621000", "display": "Essential hypertension (disorder)", "gold": ["59621000"], "id": "cond-060-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "essential hypertension", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["I10"], "id": "cond-060-c", "stratum": "clinical", "system": "icd10cm", "text": "essential hypertension", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-060-s", "stratum": "synonym", "system": "snomed", "text": "Essential HTN", "verdict": null}
+{"code": null, "display": null, "gold": ["I10"], "id": "cond-060-s", "stratum": "synonym", "system": "icd10cm", "text": "Essential HTN", "verdict": null}
+{"code": "409622000", "display": "Respiratory failure (disorder)", "gold": ["409622000"], "id": "cond-061-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Respiratory failure", "verdict": "exact"}
+{"code": "J96.9", "display": "Respiratory failure, unspecified", "gold": ["J96.90"], "id": "cond-061-c", "stratum": "clinical", "system": "icd10cm", "text": "Respiratory failure", "verdict": "parent of the gold code"}
+{"code": "57190000", "display": "Myopia (disorder)", "gold": ["57190000"], "id": "cond-062-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Myopia", "verdict": "exact"}
+{"code": "H52.10", "display": "Myopia, unspecified eye", "gold": ["H52.10"], "id": "cond-062-c", "stratum": "clinical", "system": "icd10cm", "text": "Myopia", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["57190000"], "id": "cond-062-l", "stratum": "lay", "system": "snomed", "text": "Nearsightedness", "verdict": null}
+{"code": null, "display": null, "gold": ["H52.10"], "id": "cond-062-l", "stratum": "lay", "system": "icd10cm", "text": "Nearsightedness", "verdict": null}
+{"code": "260247008", "display": "Near vision finding (finding)", "gold": [], "id": "cond-062-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "near sightedness", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["H52.10"], "id": "cond-062-s", "stratum": "synonym", "system": "icd10cm", "text": "near sightedness", "verdict": null}
+{"code": "271809000", "display": "Peripheral edema (disorder)", "gold": [], "id": "cond-063-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Edema peripheral", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["R60.9"], "id": "cond-063-c", "stratum": "clinical", "system": "icd10cm", "text": "Edema peripheral", "verdict": null}
+{"code": "449615005", "display": "Swelling of lower leg (finding)", "gold": [], "id": "cond-063-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Foot or leg swelling", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["R60.9"], "id": "cond-063-l", "stratum": "lay", "system": "icd10cm", "text": "Foot or leg swelling", "verdict": null}
+{"code": "26237000", "display": "Ankle edema (finding)", "gold": ["26237000"], "id": "cond-063-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "ankle edema", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R60.9"], "id": "cond-063-s", "stratum": "synonym", "system": "icd10cm", "text": "ankle edema", "verdict": null}
+{"code": "53430007", "display": "Pain of breast (finding)", "gold": ["53430007"], "id": "cond-064-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Breast pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["N64.4"], "id": "cond-064-c", "stratum": "clinical", "system": "icd10cm", "text": "Breast pain", "verdict": null}
+{"code": null, "display": null, "gold": ["53430007"], "id": "cond-064-s", "stratum": "synonym", "system": "snomed", "text": "mastodynia", "verdict": null}
+{"code": null, "display": null, "gold": ["N64.4"], "id": "cond-064-s", "stratum": "synonym", "system": "icd10cm", "text": "mastodynia", "verdict": null}
+{"code": "230650009", "display": "Traumatic neuroma (disorder)", "gold": ["230650009"], "id": "cond-065-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "traumatic neuroma", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["T87.30"], "id": "cond-065-c", "stratum": "clinical", "system": "icd10cm", "text": "traumatic neuroma", "verdict": null}
+{"code": "230650009", "display": "Traumatic neuroma (disorder)", "gold": [], "id": "cond-065-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "neuroma traumatic", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["T87.30"], "id": "cond-065-s", "stratum": "synonym", "system": "icd10cm", "text": "neuroma traumatic", "verdict": null}
+{"code": "54150009", "display": "Upper respiratory infection (disorder)", "gold": ["54150009"], "id": "cond-066-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Upper respiratory infection", "verdict": "exact"}
+{"code": "J06.9", "display": "Acute upper respiratory infection, unspecified", "gold": ["J06.9"], "id": "cond-066-c", "stratum": "clinical", "system": "icd10cm", "text": "Upper respiratory infection", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-066-s", "stratum": "synonym", "system": "snomed", "text": "URI", "verdict": null}
+{"code": null, "display": null, "gold": ["J06.9"], "id": "cond-066-s", "stratum": "synonym", "system": "icd10cm", "text": "URI", "verdict": null}
+{"code": "56317004", "display": "Alopecia (disorder)", "gold": ["56317004"], "id": "cond-067-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Alopecia", "verdict": "exact"}
+{"code": "L63.9", "display": "Alopecia areata, unspecified", "gold": ["L65.9"], "id": "cond-067-c", "stratum": "clinical", "system": "icd10cm", "text": "Alopecia", "verdict": "different entity"}
+{"code": "278040002", "display": "Loss of hair (finding)", "gold": [], "id": "cond-067-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Hair loss", "verdict": "no gold label"}
+{"code": "L65.9", "display": "Nonscarring hair loss, unspecified", "gold": ["L65.9"], "id": "cond-067-l", "stratum": "lay", "system": "icd10cm", "text": "Hair loss", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["298000004"], "id": "cond-067-s", "stratum": "synonym", "system": "snomed", "text": "balding", "verdict": null}
+{"code": null, "display": null, "gold": ["L65.9"], "id": "cond-067-s", "stratum": "synonym", "system": "icd10cm", "text": "balding", "verdict": null}
+{"code": "263171005", "display": "Fractured nasal bones (disorder)", "gold": [], "id": "cond-068-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Nasal fracture", "verdict": "no gold label"}
+{"code": "S02.2XXA", "display": "Fracture of nasal bones, initial encounter for closed fracture", "gold": ["S02.2XXA", "S02.2XXB", "S02.2XXD", "S02.2XXG", "S02.2XXK", "S02.2XXS"], "id": "cond-068-c", "stratum": "clinical", "system": "icd10cm", "text": "Nasal fracture", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-068-s", "stratum": "synonym", "system": "snomed", "text": "Fx nasal", "verdict": null}
+{"code": null, "display": null, "gold": ["S02.2XXA", "S02.2XXB", "S02.2XXD", "S02.2XXG", "S02.2XXK", "S02.2XXS"], "id": "cond-068-s", "stratum": "synonym", "system": "icd10cm", "text": "Fx nasal", "verdict": null}
+{"code": "16506000", "display": "Mixed bipolar I disorder (disorder)", "gold": [], "id": "cond-069-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "mixed bipolar disorder", "verdict": "no gold label"}
+{"code": "F31.60", "display": "Bipolar disorder, current episode mixed, unspecified", "gold": ["F31.60"], "id": "cond-069-c", "stratum": "clinical", "system": "icd10cm", "text": "mixed bipolar disorder", "verdict": "exact"}
+{"code": "77252004", "display": "Pityriasis rosea (disorder)", "gold": ["77252004"], "id": "cond-070-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Pityriasis rosea", "verdict": "exact"}
+{"code": "L42", "display": "Pityriasis rosea", "gold": ["L42"], "id": "cond-070-c", "stratum": "clinical", "system": "icd10cm", "text": "Pityriasis rosea", "verdict": "exact"}
+{"code": "2237002", "display": "Pleuritic pain (finding)", "gold": ["2237002"], "id": "cond-071-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Pleuritic pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R07.81"], "id": "cond-071-c", "stratum": "clinical", "system": "icd10cm", "text": "Pleuritic pain", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-071-s", "stratum": "synonym", "system": "snomed", "text": "chest pain pleuritic", "verdict": null}
+{"code": null, "display": null, "gold": ["R07.81"], "id": "cond-071-s", "stratum": "synonym", "system": "icd10cm", "text": "chest pain pleuritic", "verdict": null}
+{"code": "719232003", "display": "Difficulty walking (finding)", "gold": ["719232003"], "id": "cond-072-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Difficulty walking", "verdict": "exact"}
+{"code": "R26.2", "display": "Difficulty in walking, not elsewhere classified", "gold": ["R26.2"], "id": "cond-072-c", "stratum": "clinical", "system": "icd10cm", "text": "Difficulty walking", "verdict": "exact"}
+{"code": "719232003", "display": "Difficulty walking (finding)", "gold": [], "id": "cond-072-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "trouble walking", "verdict": "no gold label"}
+{"code": "R26.2", "display": "Difficulty in walking, not elsewhere classified", "gold": ["R26.2"], "id": "cond-072-s", "stratum": "synonym", "system": "icd10cm", "text": "trouble walking", "verdict": "exact"}
+{"code": "55464009", "display": "Systemic lupus erythematosus (disorder)", "gold": ["55464009"], "id": "cond-073-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Systemic lupus erythematosus", "verdict": "exact"}
+{"code": "M32.9", "display": "Systemic lupus erythematosus, unspecified", "gold": ["M32.9"], "id": "cond-073-c", "stratum": "clinical", "system": "icd10cm", "text": "Systemic lupus erythematosus", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-073-s", "stratum": "synonym", "system": "snomed", "text": "SLE", "verdict": null}
+{"code": null, "display": null, "gold": ["M32.9"], "id": "cond-073-s", "stratum": "synonym", "system": "icd10cm", "text": "SLE", "verdict": null}
+{"code": "54556006", "display": "Fracture of ulna (disorder)", "gold": [], "id": "cond-074-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Radius/ulna fracture", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["S52.90XA", "S52.90XB", "S52.90XC", "S52.90XD", "S52.90XE", "S52.90XF", "S52.90XG", "S52.90XH", "S52.90XJ", "S52.90XK", "S52.90XM", "S52.90XN", "S52.90XP", "S52.90XQ", "S52.90XR", "S52.90XS"], "id": "cond-074-c", "stratum": "clinical", "system": "icd10cm", "text": "Radius/ulna fracture", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-074-s", "stratum": "synonym", "system": "snomed", "text": "Fx Radius/Ulna", "verdict": null}
+{"code": null, "display": null, "gold": ["S52.90XA", "S52.90XB", "S52.90XC", "S52.90XD", "S52.90XE", "S52.90XF", "S52.90XG", "S52.90XH", "S52.90XJ", "S52.90XK", "S52.90XM", "S52.90XN", "S52.90XP", "S52.90XQ", "S52.90XR", "S52.90XS"], "id": "cond-074-s", "stratum": "synonym", "system": "icd10cm", "text": "Fx Radius/Ulna", "verdict": null}
+{"code": "37389005", "display": "Biliary colic (finding)", "gold": ["37389005"], "id": "cond-075-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Biliary colic", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["K80.50"], "id": "cond-075-c", "stratum": "clinical", "system": "icd10cm", "text": "Biliary colic", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-075-s", "stratum": "synonym", "system": "snomed", "text": "gallstone colic", "verdict": null}
+{"code": null, "display": null, "gold": ["K80.50"], "id": "cond-075-s", "stratum": "synonym", "system": "icd10cm", "text": "gallstone colic", "verdict": null}
+{"code": "66071002", "display": "Viral hepatitis type B (disorder)", "gold": ["66071002"], "id": "cond-076-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hepatitis B", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["B19.10"], "id": "cond-076-c", "stratum": "clinical", "system": "icd10cm", "text": "Hepatitis B", "verdict": null}
+{"code": "400097005", "display": "Ingrowing nail (disorder)", "gold": ["400097005"], "id": "cond-077-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Ingrown nail", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["L60.0"], "id": "cond-077-c", "stratum": "clinical", "system": "icd10cm", "text": "Ingrown nail", "verdict": null}
+{"code": null, "display": null, "gold": ["400097005"], "id": "cond-077-s", "stratum": "synonym", "system": "snomed", "text": "Onychocryptosis", "verdict": null}
+{"code": null, "display": null, "gold": ["L60.0"], "id": "cond-077-s", "stratum": "synonym", "system": "icd10cm", "text": "Onychocryptosis", "verdict": null}
+{"code": "73410007", "display": "Benign secondary renovascular hypertension (disorder)", "gold": [], "id": "cond-078-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "benign renovascular hypertension", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["I15.0"], "id": "cond-078-c", "stratum": "clinical", "system": "icd10cm", "text": "benign renovascular hypertension", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-078-s", "stratum": "synonym", "system": "snomed", "text": "Secondary HTN Benign Renovascular", "verdict": null}
+{"code": null, "display": null, "gold": ["I15.0"], "id": "cond-078-s", "stratum": "synonym", "system": "icd10cm", "text": "Secondary HTN Benign Renovascular", "verdict": null}
+{"code": "398909004", "display": "Rosacea (disorder)", "gold": ["398909004"], "id": "cond-079-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Rosacea", "verdict": "exact"}
+{"code": "L71.9", "display": "Rosacea, unspecified", "gold": ["L71.9"], "id": "cond-079-c", "stratum": "clinical", "system": "icd10cm", "text": "Rosacea", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["398909004"], "id": "cond-079-s", "stratum": "synonym", "system": "snomed", "text": "acne rosacea", "verdict": null}
+{"code": null, "display": null, "gold": ["L71.9"], "id": "cond-079-s", "stratum": "synonym", "system": "icd10cm", "text": "acne rosacea", "verdict": null}
+{"code": "193462001", "display": "Insomnia (disorder)", "gold": ["193462001"], "id": "cond-080-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Insomnia", "verdict": "exact"}
+{"code": "G47.00", "display": "Insomnia, unspecified", "gold": ["G47.00"], "id": "cond-080-c", "stratum": "clinical", "system": "icd10cm", "text": "Insomnia", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["67233009"], "id": "cond-080-s", "stratum": "synonym", "system": "snomed", "text": "fitful sleep", "verdict": null}
+{"code": null, "display": null, "gold": ["G47.00"], "id": "cond-080-s", "stratum": "synonym", "system": "icd10cm", "text": "fitful sleep", "verdict": null}
+{"code": "31354001", "display": "Endocervicitis (disorder)", "gold": [], "id": "cond-081-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Cervicitis", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["N72"], "id": "cond-081-c", "stratum": "clinical", "system": "icd10cm", "text": "Cervicitis", "verdict": null}
+{"code": "19943007", "display": "Cirrhosis of liver (disorder)", "gold": [], "id": "cond-082-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Liver cirrhosis", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["K74.60"], "id": "cond-082-c", "stratum": "clinical", "system": "icd10cm", "text": "Liver cirrhosis", "verdict": null}
+{"code": "49049000", "display": "Parkinson's disease (disorder)", "gold": [], "id": "cond-083-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Parkinsons", "verdict": "no gold label"}
+{"code": "G20", "display": "Parkinson's disease", "gold": ["G20.A1"], "id": "cond-083-c", "stratum": "clinical", "system": "icd10cm", "text": "Parkinsons", "verdict": "parent of the gold code"}
+{"code": "49049000", "display": "Parkinson's disease (disorder)", "gold": ["49049000"], "id": "cond-083-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "Parkinson's Disease", "verdict": "exact"}
+{"code": "G20", "display": "Parkinson's disease", "gold": ["G20.A1"], "id": "cond-083-s", "stratum": "synonym", "system": "icd10cm", "text": "Parkinson's Disease", "verdict": "parent of the gold code"}
+{"code": "26929004", "display": "Alzheimer's disease (disorder)", "gold": ["26929004"], "id": "cond-084-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Alzheimer's disease", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["G30.9", "F02.80"], "id": "cond-084-c", "stratum": "clinical", "system": "icd10cm", "text": "Alzheimer's disease", "verdict": null}
+{"code": "15662003", "display": "Senile dementia (disorder)", "gold": ["15662003"], "id": "cond-084-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "senile dementia", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["G30.9", "F02.80"], "id": "cond-084-s", "stratum": "synonym", "system": "icd10cm", "text": "senile dementia", "verdict": null}
+{"code": "309464009", "display": "Elbow fracture (disorder)", "gold": ["309464009"], "id": "cond-085-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Elbow fracture", "verdict": "exact"}
+{"code": "S53.499A", "display": "Other sprain of unspecified elbow, initial encounter", "gold": ["S42.409A", "S42.409B", "S42.409D", "S42.409G", "S42.409K", "S42.409P", "S42.409S"], "id": "cond-085-c", "stratum": "clinical", "system": "icd10cm", "text": "Elbow fracture", "verdict": "different entity"}
+{"code": null, "display": null, "gold": [], "id": "cond-085-s", "stratum": "synonym", "system": "snomed", "text": "Elbow Fx", "verdict": null}
+{"code": null, "display": null, "gold": ["S42.409A", "S42.409B", "S42.409D", "S42.409G", "S42.409K", "S42.409P", "S42.409S"], "id": "cond-085-s", "stratum": "synonym", "system": "icd10cm", "text": "Elbow Fx", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-086-c", "stratum": "clinical", "system": "snomed", "text": "Decubitus ulcer", "verdict": null}
+{"code": null, "display": null, "gold": ["L89.90"], "id": "cond-086-c", "stratum": "clinical", "system": "icd10cm", "text": "Decubitus ulcer", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-086-s", "stratum": "synonym", "system": "snomed", "text": "bed sore", "verdict": null}
+{"code": null, "display": null, "gold": ["L89.90"], "id": "cond-086-s", "stratum": "synonym", "system": "icd10cm", "text": "bed sore", "verdict": null}
+{"code": null, "display": null, "gold": ["34436003"], "id": "cond-087-c", "stratum": "clinical", "system": "snomed", "text": "Hematuria", "verdict": null}
+{"code": "R31.9", "display": "Hematuria, unspecified", "gold": ["R31.9"], "id": "cond-087-c", "stratum": "clinical", "system": "icd10cm", "text": "Hematuria", "verdict": "exact"}
+{"code": "34436003", "display": "Blood in urine (finding)", "gold": ["34436003"], "id": "cond-087-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Blood in urine", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R31.9"], "id": "cond-087-l", "stratum": "lay", "system": "icd10cm", "text": "Blood in urine", "verdict": null}
+{"code": "247398009", "display": "Neuropathic pain (finding)", "gold": ["247398009"], "id": "cond-088-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "neuropathic pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["M79.2"], "id": "cond-088-c", "stratum": "clinical", "system": "icd10cm", "text": "neuropathic pain", "verdict": null}
+{"code": "247398009", "display": "Neuropathic pain (finding)", "gold": [], "id": "cond-088-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "pain neuropathic", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["M79.2"], "id": "cond-088-s", "stratum": "synonym", "system": "icd10cm", "text": "pain neuropathic", "verdict": null}
+{"code": "237495005", "display": "Thyroid nodule (disorder)", "gold": ["237495005"], "id": "cond-089-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Thyroid nodule", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["E04.1"], "id": "cond-089-c", "stratum": "clinical", "system": "icd10cm", "text": "Thyroid nodule", "verdict": null}
+{"code": "254900004", "display": "Carcinoma of prostate (disorder)", "gold": [], "id": "cond-090-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Prostate cancer", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["C61"], "id": "cond-090-c", "stratum": "clinical", "system": "icd10cm", "text": "Prostate cancer", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-090-s", "stratum": "synonym", "system": "snomed", "text": "Prostate CA", "verdict": null}
+{"code": null, "display": null, "gold": ["C61"], "id": "cond-090-s", "stratum": "synonym", "system": "icd10cm", "text": "Prostate CA", "verdict": null}
+{"code": "91487003", "display": "Diaper rash (disorder)", "gold": ["91487003"], "id": "cond-091-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Diaper rash", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["L22"], "id": "cond-091-c", "stratum": "clinical", "system": "icd10cm", "text": "Diaper rash", "verdict": null}
+{"code": null, "display": null, "gold": ["271782001"], "id": "cond-092-c", "stratum": "clinical", "system": "snomed", "text": "Somnolence", "verdict": null}
+{"code": "R40.0", "display": "Somnolence", "gold": ["R40.0"], "id": "cond-092-c", "stratum": "clinical", "system": "icd10cm", "text": "Somnolence", "verdict": "exact"}
+{"code": "230490003", "display": "Excessive day and night-time sleepiness (disorder)", "gold": ["77692006"], "id": "cond-092-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Excessive sleepiness", "verdict": "narrower"}
+{"code": null, "display": null, "gold": ["R40.0"], "id": "cond-092-l", "stratum": "lay", "system": "icd10cm", "text": "Excessive sleepiness", "verdict": null}
+{"code": "271782001", "display": "Drowsy (finding)", "gold": ["271782001"], "id": "cond-092-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "drowsiness", "verdict": "exact"}
+{"code": "R40.0", "display": "Somnolence", "gold": ["R40.0"], "id": "cond-092-s", "stratum": "synonym", "system": "icd10cm", "text": "drowsiness", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-093-c", "stratum": "clinical", "system": "snomed", "text": "Nose stuffy", "verdict": null}
+{"code": null, "display": null, "gold": ["R09.81"], "id": "cond-093-c", "stratum": "clinical", "system": "icd10cm", "text": "Nose stuffy", "verdict": null}
+{"code": "68235000", "display": "Nasal congestion (finding)", "gold": ["68235000"], "id": "cond-093-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "nasal congestion", "verdict": "exact"}
+{"code": "R09.81", "display": "Nasal congestion", "gold": ["R09.81"], "id": "cond-093-s", "stratum": "synonym", "system": "icd10cm", "text": "nasal congestion", "verdict": "exact"}
+{"code": "236037000", "display": "Incisional hernia (disorder)", "gold": ["236037000"], "id": "cond-094-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "incisional hernia", "verdict": "exact"}
+{"code": "K43.2", "display": "Incisional hernia without obstruction or gangrene", "gold": ["K43.2"], "id": "cond-094-c", "stratum": "clinical", "system": "icd10cm", "text": "incisional hernia", "verdict": "exact"}
+{"code": "402863005", "display": "Venous stasis ulcer of leg (disorder)", "gold": [], "id": "cond-095-c", "inactive_now": true, "stratum": "clinical", "system": "snomed", "text": "Venous stasis ulcer", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["I87.8"], "id": "cond-095-c", "stratum": "clinical", "system": "icd10cm", "text": "Venous stasis ulcer", "verdict": null}
+{"code": "402863005", "display": "Venous stasis ulcer of leg (disorder)", "gold": [], "id": "cond-095-s", "inactive_now": true, "stratum": "synonym", "system": "snomed", "text": "stasis ulcer venous", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["I87.8"], "id": "cond-095-s", "stratum": "synonym", "system": "icd10cm", "text": "stasis ulcer venous", "verdict": null}
+{"code": "64226004", "display": "Colitis (disorder)", "gold": ["64226004"], "id": "cond-096-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Colitis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["K52.9"], "id": "cond-096-c", "stratum": "clinical", "system": "icd10cm", "text": "Colitis", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-096-s", "stratum": "synonym", "system": "snomed", "text": "colon inflamed", "verdict": null}
+{"code": null, "display": null, "gold": ["K52.9"], "id": "cond-096-s", "stratum": "synonym", "system": "icd10cm", "text": "colon inflamed", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-097-c", "stratum": "clinical", "system": "snomed", "text": "complex partial seizures", "verdict": null}
+{"code": null, "display": null, "gold": ["G40.009"], "id": "cond-097-c", "stratum": "clinical", "system": "icd10cm", "text": "complex partial seizures", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-097-s", "stratum": "synonym", "system": "snomed", "text": "seizure complex partial", "verdict": null}
+{"code": null, "display": null, "gold": ["G40.009"], "id": "cond-097-s", "stratum": "synonym", "system": "icd10cm", "text": "seizure complex partial", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-098-c", "stratum": "clinical", "system": "snomed", "text": "insulin dependent diabetes mellitus", "verdict": null}
+{"code": null, "display": null, "gold": ["E10.9"], "id": "cond-098-c", "stratum": "clinical", "system": "icd10cm", "text": "insulin dependent diabetes mellitus", "verdict": null}
+{"code": "46635009", "display": "Diabetes mellitus type 1 (disorder)", "gold": [], "id": "cond-098-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "type 1 diabetes", "verdict": "no gold label"}
+{"code": "E10.9", "display": "Type 1 diabetes mellitus without complications", "gold": ["E10.9"], "id": "cond-098-l", "stratum": "lay", "system": "icd10cm", "text": "type 1 diabetes", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-098-s", "stratum": "synonym", "system": "snomed", "text": "IDDM", "verdict": null}
+{"code": null, "display": null, "gold": ["E10.9"], "id": "cond-098-s", "stratum": "synonym", "system": "icd10cm", "text": "IDDM", "verdict": null}
+{"code": "400047006", "display": "Peripheral vascular disease (disorder)", "gold": ["400047006"], "id": "cond-099-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Peripheral vascular disease", "verdict": "exact"}
+{"code": "I73.9", "display": "Peripheral vascular disease, unspecified", "gold": ["I73.9"], "id": "cond-099-c", "stratum": "clinical", "system": "icd10cm", "text": "Peripheral vascular disease", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-099-s", "stratum": "synonym", "system": "snomed", "text": "PVD", "verdict": null}
+{"code": null, "display": null, "gold": ["I73.9"], "id": "cond-099-s", "stratum": "synonym", "system": "icd10cm", "text": "PVD", "verdict": null}
+{"code": "84229001", "display": "Fatigue (finding)", "gold": ["84229001"], "id": "cond-100-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Fatigue", "verdict": "exact"}
+{"code": "R53.83", "display": "Other fatigue", "gold": ["R53.83"], "id": "cond-100-c", "stratum": "clinical", "system": "icd10cm", "text": "Fatigue", "verdict": "exact"}
+{"code": "248274002", "display": "Lack of energy (finding)", "gold": [], "id": "cond-100-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "loss of energy", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["R53.83"], "id": "cond-100-s", "stratum": "synonym", "system": "icd10cm", "text": "loss of energy", "verdict": null}
+{"code": "282752000", "display": "Injury of eye region (disorder)", "gold": [], "id": "cond-101-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Eye injury", "verdict": "no gold label"}
+{"code": "S05.91XA", "display": "Unspecified injury of right eye and orbit, initial encounter", "gold": ["S05.90XA", "S05.90XD", "S05.90XS"], "id": "cond-101-c", "stratum": "clinical", "system": "icd10cm", "text": "Eye injury", "verdict": "same category, other code"}
+{"code": "282752000", "display": "Injury of eye region (disorder)", "gold": [], "id": "cond-101-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "injury to eye", "verdict": "no gold label"}
+{"code": "S05.90XA", "display": "Unspecified injury of unspecified eye and orbit, initial encounter", "gold": ["S05.90XA", "S05.90XD", "S05.90XS"], "id": "cond-101-s", "stratum": "synonym", "system": "icd10cm", "text": "injury to eye", "verdict": "exact"}
+{"code": "40739000", "display": "Dysphagia (disorder)", "gold": ["40739000"], "id": "cond-102-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Dysphagia", "verdict": "exact"}
+{"code": "R13.10", "display": "Dysphagia, unspecified", "gold": ["R13.10"], "id": "cond-102-c", "stratum": "clinical", "system": "icd10cm", "text": "Dysphagia", "verdict": "exact"}
+{"code": "288939007", "display": "Difficulty swallowing (finding)", "gold": ["288939007"], "id": "cond-102-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Difficulty swallowing", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R13.10"], "id": "cond-102-l", "stratum": "lay", "system": "icd10cm", "text": "Difficulty swallowing", "verdict": null}
+{"code": "288939007", "display": "Difficulty swallowing (finding)", "gold": [], "id": "cond-102-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "swallowing difficulty", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["R13.10"], "id": "cond-102-s", "stratum": "synonym", "system": "icd10cm", "text": "swallowing difficulty", "verdict": null}
+{"code": "387800004", "display": "Cervical spondylosis (disorder)", "gold": ["387800004"], "id": "cond-103-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Cervical spondylosis", "verdict": "exact"}
+{"code": "M47.892", "display": "Other spondylosis, cervical region", "gold": ["M47.812"], "id": "cond-103-c", "stratum": "clinical", "system": "icd10cm", "text": "Cervical spondylosis", "verdict": "same category, other code"}
+{"code": "427578006", "display": "Herpes simplex of female genitalia (disorder)", "gold": [], "id": "cond-104-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Genital herpes", "verdict": "no gold label"}
+{"code": "A60.00", "display": "Herpesviral infection of urogenital system, unspecified", "gold": ["A60.9"], "id": "cond-104-c", "stratum": "clinical", "system": "icd10cm", "text": "Genital herpes", "verdict": "same category, other code"}
+{"code": "21186006", "display": "Chronic otitis media (disorder)", "gold": ["21186006"], "id": "cond-105-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "chronic otitis media", "verdict": "exact"}
+{"code": "H65.20", "display": "Chronic serous otitis media, unspecified ear", "gold": ["H66.90"], "id": "cond-105-c", "stratum": "clinical", "system": "icd10cm", "text": "chronic otitis media", "verdict": "different entity"}
+{"code": null, "display": null, "gold": [], "id": "cond-105-l", "stratum": "lay", "system": "snomed", "text": "long-term ear infection", "verdict": null}
+{"code": null, "display": null, "gold": ["H66.90"], "id": "cond-105-l", "stratum": "lay", "system": "icd10cm", "text": "long-term ear infection", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-105-s", "stratum": "synonym", "system": "snomed", "text": "COM", "verdict": null}
+{"code": null, "display": null, "gold": ["H66.90"], "id": "cond-105-s", "stratum": "synonym", "system": "icd10cm", "text": "COM", "verdict": null}
+{"code": "34014006", "display": "Viral disease (disorder)", "gold": ["34014006"], "id": "cond-106-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Viral infection", "verdict": "exact"}
+{"code": "B34.9", "display": "Viral infection, unspecified", "gold": ["B34.9"], "id": "cond-106-c", "stratum": "clinical", "system": "icd10cm", "text": "Viral infection", "verdict": "exact"}
+{"code": "386692008", "display": "Menorrhagia (finding)", "gold": ["386692008"], "id": "cond-107-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Menorrhagia", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["N92.0"], "id": "cond-107-c", "stratum": "clinical", "system": "icd10cm", "text": "Menorrhagia", "verdict": null}
+{"code": null, "display": null, "gold": ["386692008"], "id": "cond-107-l", "stratum": "lay", "system": "snomed", "text": "Heavy menstrual bleeding", "verdict": null}
+{"code": null, "display": null, "gold": ["N92.0"], "id": "cond-107-l", "stratum": "lay", "system": "icd10cm", "text": "Heavy menstrual bleeding", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-107-s", "stratum": "synonym", "system": "snomed", "text": "cyclic hemorrhage", "verdict": null}
+{"code": null, "display": null, "gold": ["N92.0"], "id": "cond-107-s", "stratum": "synonym", "system": "icd10cm", "text": "cyclic hemorrhage", "verdict": null}
+{"code": "202882003", "display": "Plantar fasciitis (disorder)", "gold": ["202882003"], "id": "cond-108-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Plantar fasciitis", "verdict": "exact"}
+{"code": "M72.2", "display": "Plantar fascial fibromatosis", "gold": ["M67.A09"], "id": "cond-108-c", "stratum": "clinical", "system": "icd10cm", "text": "Plantar fasciitis", "verdict": "different entity"}
+{"code": "73430006", "display": "Sleep apnea (disorder)", "gold": ["73430006"], "id": "cond-109-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Sleep apnea", "verdict": "exact"}
+{"code": "G47.30", "display": "Sleep apnea, unspecified", "gold": ["G47.30"], "id": "cond-109-c", "stratum": "clinical", "system": "icd10cm", "text": "Sleep apnea", "verdict": "exact"}
+{"code": "50563003", "display": "Seborrheic dermatitis (disorder)", "gold": ["50563003"], "id": "cond-110-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "seborrheic dermatitis", "verdict": "exact"}
+{"code": "L21", "display": "Seborrheic dermatitis", "gold": ["L21.9"], "id": "cond-110-c", "stratum": "clinical", "system": "icd10cm", "text": "seborrheic dermatitis", "verdict": "parent of the gold code"}
+{"code": null, "display": null, "gold": ["18735004"], "id": "cond-111-c", "stratum": "clinical", "system": "snomed", "text": "Omphalocele", "verdict": null}
+{"code": null, "display": null, "gold": ["Q79.2"], "id": "cond-111-c", "stratum": "clinical", "system": "icd10cm", "text": "Omphalocele", "verdict": null}
+{"code": "62991000119101", "display": "[term of a national extension, not reproduced]", "gold": ["62991000119101"], "id": "cond-111-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Fetal abdominal wall defect", "verdict": "exact"}
+{"code": "O35.DXX0", "display": "Maternal care for other (suspected) fetal abnormality and damage, fetal gastrointestinal anomalies, not applicable or unspecified", "gold": ["Q79.2"], "id": "cond-111-l", "stratum": "lay", "system": "icd10cm", "text": "Fetal abdominal wall defect", "verdict": "different entity"}
+{"code": "396275006", "display": "Osteoarthritis (disorder)", "gold": ["396275006"], "id": "cond-112-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Osteoarthritis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["M19.90"], "id": "cond-112-c", "stratum": "clinical", "system": "icd10cm", "text": "Osteoarthritis", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-112-s", "stratum": "synonym", "system": "snomed", "text": "DJD", "verdict": null}
+{"code": null, "display": null, "gold": ["M19.90"], "id": "cond-112-s", "stratum": "synonym", "system": "icd10cm", "text": "DJD", "verdict": null}
+{"code": "68566005", "display": "Urinary tract infectious disease (disorder)", "gold": [], "id": "cond-113-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Urinary tract infection recurrent", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["N39.0"], "id": "cond-113-c", "stratum": "clinical", "system": "icd10cm", "text": "Urinary tract infection recurrent", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-113-s", "stratum": "synonym", "system": "snomed", "text": "UTI Recurrent", "verdict": null}
+{"code": null, "display": null, "gold": ["N39.0"], "id": "cond-113-s", "stratum": "synonym", "system": "icd10cm", "text": "UTI Recurrent", "verdict": null}
+{"code": "48694002", "display": "Anxiety (finding)", "gold": ["48694002"], "id": "cond-114-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Anxiety", "verdict": "exact"}
+{"code": "F41.9", "display": "Anxiety disorder, unspecified", "gold": ["F41.9"], "id": "cond-114-c", "stratum": "clinical", "system": "icd10cm", "text": "Anxiety", "verdict": "exact"}
+{"code": "48694002", "display": "Anxiety (finding)", "gold": [], "id": "cond-114-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "anxious", "verdict": "no gold label"}
+{"code": "F41.9", "display": "Anxiety disorder, unspecified", "gold": ["F41.9"], "id": "cond-114-s", "stratum": "synonym", "system": "icd10cm", "text": "anxious", "verdict": "exact"}
+{"code": "44077006", "display": "Numbness (finding)", "gold": ["44077006"], "id": "cond-115-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Numbness", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R20.0"], "id": "cond-115-c", "stratum": "clinical", "system": "icd10cm", "text": "Numbness", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-115-l", "stratum": "lay", "system": "snomed", "text": "Loss of feeling", "verdict": null}
+{"code": null, "display": null, "gold": ["R20.0"], "id": "cond-115-l", "stratum": "lay", "system": "icd10cm", "text": "Loss of feeling", "verdict": null}
+{"code": null, "display": null, "gold": ["397974008"], "id": "cond-115-s", "stratum": "synonym", "system": "snomed", "text": "hypoesthesia", "verdict": null}
+{"code": null, "display": null, "gold": ["R20.0"], "id": "cond-115-s", "stratum": "synonym", "system": "icd10cm", "text": "hypoesthesia", "verdict": null}
+{"code": "95345008", "display": "Ulcer of foot (disorder)", "gold": ["95345008"], "id": "cond-116-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Foot ulcer", "verdict": "exact"}
+{"code": "L97.509", "display": "Non-pressure chronic ulcer of other part of unspecified foot with unspecified severity", "gold": ["L97.909"], "id": "cond-116-c", "stratum": "clinical", "system": "icd10cm", "text": "Foot ulcer", "verdict": "same category, other code"}
+{"code": "95345008", "display": "Ulcer of foot (disorder)", "gold": [], "id": "cond-116-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "skin ulcer foot", "verdict": "no gold label"}
+{"code": "L97.509", "display": "Non-pressure chronic ulcer of other part of unspecified foot with unspecified severity", "gold": ["L97.909"], "id": "cond-116-s", "stratum": "synonym", "system": "icd10cm", "text": "skin ulcer foot", "verdict": "same category, other code"}
+{"code": "271756005", "display": "Macular eruption (disorder)", "gold": ["271756005"], "id": "cond-117-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Macular rash", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R21"], "id": "cond-117-c", "stratum": "clinical", "system": "icd10cm", "text": "Macular rash", "verdict": null}
+{"code": "271756005", "display": "Macular eruption (disorder)", "gold": [], "id": "cond-117-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "rash macular", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["R21"], "id": "cond-117-s", "stratum": "synonym", "system": "icd10cm", "text": "rash macular", "verdict": null}
+{"code": "198130006", "display": "Female pelvic inflammatory disease (disorder)", "gold": ["198130006"], "id": "cond-118-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Pelvic inflammatory disease", "verdict": "exact"}
+{"code": "N73.9", "display": "Female pelvic inflammatory disease, unspecified", "gold": ["N73.9"], "id": "cond-118-c", "stratum": "clinical", "system": "icd10cm", "text": "Pelvic inflammatory disease", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["198130006"], "id": "cond-118-s", "stratum": "synonym", "system": "snomed", "text": "PID", "verdict": null}
+{"code": null, "display": null, "gold": ["N73.9"], "id": "cond-118-s", "stratum": "synonym", "system": "icd10cm", "text": "PID", "verdict": null}
+{"code": "33737001", "display": "Fracture of rib (disorder)", "gold": ["33737001"], "id": "cond-119-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Rib fracture", "verdict": "exact"}
+{"code": "S22.39XA", "display": "Fracture of one rib, unspecified side, initial encounter for closed fracture", "gold": ["S22.39XA", "S22.39XB", "S22.39XD", "S22.39XG", "S22.39XK", "S22.39XS"], "id": "cond-119-c", "stratum": "clinical", "system": "icd10cm", "text": "Rib fracture", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-119-s", "stratum": "synonym", "system": "snomed", "text": "Rib Fx", "verdict": null}
+{"code": null, "display": null, "gold": ["S22.39XA", "S22.39XB", "S22.39XD", "S22.39XG", "S22.39XK", "S22.39XS"], "id": "cond-119-s", "stratum": "synonym", "system": "icd10cm", "text": "Rib Fx", "verdict": null}
+{"code": "59621000", "display": "Essential hypertension (disorder)", "gold": ["1201005"], "id": "cond-120-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "benign essential hypertension", "verdict": "broader"}
+{"code": null, "display": null, "gold": ["I10"], "id": "cond-120-c", "stratum": "clinical", "system": "icd10cm", "text": "benign essential hypertension", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-120-s", "stratum": "synonym", "system": "snomed", "text": "Essential HTN Benign", "verdict": null}
+{"code": null, "display": null, "gold": ["I10"], "id": "cond-120-s", "stratum": "synonym", "system": "icd10cm", "text": "Essential HTN Benign", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-121-c", "stratum": "clinical", "system": "snomed", "text": "Tuberculosis skin test (PPD) reactive", "verdict": null}
+{"code": null, "display": null, "gold": ["R76.11"], "id": "cond-121-c", "stratum": "clinical", "system": "icd10cm", "text": "Tuberculosis skin test (PPD) reactive", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-121-l", "stratum": "lay", "system": "snomed", "text": "Tuberculosis skin test", "verdict": null}
+{"code": null, "display": null, "gold": ["R76.11"], "id": "cond-121-l", "stratum": "lay", "system": "icd10cm", "text": "Tuberculosis skin test", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-121-s", "stratum": "synonym", "system": "snomed", "text": "PPD Reactive", "verdict": null}
+{"code": null, "display": null, "gold": ["R76.11"], "id": "cond-121-s", "stratum": "synonym", "system": "icd10cm", "text": "PPD Reactive", "verdict": null}
+{"code": "449918009", "display": "Cramp in lower leg (finding)", "gold": [], "id": "cond-122-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Leg cramps", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["R25.2"], "id": "cond-122-c", "stratum": "clinical", "system": "icd10cm", "text": "Leg cramps", "verdict": null}
+{"code": "449918009", "display": "Cramp in lower leg (finding)", "gold": [], "id": "cond-122-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "cramp in leg", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["R25.2"], "id": "cond-122-s", "stratum": "synonym", "system": "icd10cm", "text": "cramp in leg", "verdict": null}
+{"code": "45781009", "display": "Peripheral nerve entrapment syndrome (disorder)", "gold": ["45781009"], "id": "cond-123-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Nerve entrapment syndrome", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["G58.8"], "id": "cond-123-c", "stratum": "clinical", "system": "icd10cm", "text": "Nerve entrapment syndrome", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-123-s", "stratum": "synonym", "system": "snomed", "text": "Nerve Entrap Syn", "verdict": null}
+{"code": null, "display": null, "gold": ["G58.8"], "id": "cond-123-s", "stratum": "synonym", "system": "icd10cm", "text": "Nerve Entrap Syn", "verdict": null}
+{"code": "75591007", "display": "Fracture of fibula (disorder)", "gold": [], "id": "cond-124-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Fibula fracture", "verdict": "no gold label"}
+{"code": "S82.409A", "display": "Unspecified fracture of shaft of unspecified fibula, initial encounter for closed fracture", "gold": ["S82.409A", "S82.409B", "S82.409C", "S82.409D", "S82.409E", "S82.409F", "S82.409G", "S82.409H", "S82.409J", "S82.409K", "S82.409M", "S82.409N", "S82.409P", "S82.409Q", "S82.409R", "S82.409S"], "id": "cond-124-c", "stratum": "clinical", "system": "icd10cm", "text": "Fibula fracture", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-124-s", "stratum": "synonym", "system": "snomed", "text": "Fibula Fx", "verdict": null}
+{"code": null, "display": null, "gold": ["S82.409A", "S82.409B", "S82.409C", "S82.409D", "S82.409E", "S82.409F", "S82.409G", "S82.409H", "S82.409J", "S82.409K", "S82.409M", "S82.409N", "S82.409P", "S82.409Q", "S82.409R", "S82.409S"], "id": "cond-124-s", "stratum": "synonym", "system": "icd10cm", "text": "Fibula Fx", "verdict": null}
+{"code": null, "display": null, "gold": ["8098009"], "id": "cond-125-c", "stratum": "clinical", "system": "snomed", "text": "Venereal disease", "verdict": null}
+{"code": null, "display": null, "gold": ["A64"], "id": "cond-125-c", "stratum": "clinical", "system": "icd10cm", "text": "Venereal disease", "verdict": null}
+{"code": "8098009", "display": "Sexually transmitted infectious disease (disorder)", "gold": ["8098009"], "id": "cond-125-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Sexually transmitted disease", "verdict": "exact"}
+{"code": "A64", "display": "Unspecified sexually transmitted disease", "gold": ["A64"], "id": "cond-125-l", "stratum": "lay", "system": "icd10cm", "text": "Sexually transmitted disease", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-125-s", "stratum": "synonym", "system": "snomed", "text": "STD", "verdict": null}
+{"code": null, "display": null, "gold": ["A64"], "id": "cond-125-s", "stratum": "synonym", "system": "icd10cm", "text": "STD", "verdict": null}
+{"code": "84849002", "display": "Tinea corporis (disorder)", "gold": ["84849002"], "id": "cond-126-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Tinea corporis", "verdict": "exact"}
+{"code": "B35.4", "display": "Tinea corporis", "gold": ["B35.4"], "id": "cond-126-c", "stratum": "clinical", "system": "icd10cm", "text": "Tinea corporis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["47382004"], "id": "cond-126-l", "stratum": "lay", "system": "snomed", "text": "Ringworm", "verdict": null}
+{"code": null, "display": null, "gold": ["B35.4"], "id": "cond-126-l", "stratum": "lay", "system": "icd10cm", "text": "Ringworm", "verdict": null}
+{"code": "47382004", "display": "Dermatophytosis (disorder)", "gold": [], "id": "cond-126-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "dermatophytosis of body", "verdict": "no gold label"}
+{"code": "B35.9", "display": "Dermatophytosis, unspecified", "gold": ["B35.4"], "id": "cond-126-s", "stratum": "synonym", "system": "icd10cm", "text": "dermatophytosis of body", "verdict": "same category, other code"}
+{"code": "29857009", "display": "Chest pain (finding)", "gold": ["29857009"], "id": "cond-127-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Chest pain", "verdict": "exact"}
+{"code": "R07.9", "display": "Chest pain, unspecified", "gold": ["R07.9"], "id": "cond-127-c", "stratum": "clinical", "system": "icd10cm", "text": "Chest pain", "verdict": "exact"}
+{"code": "302866003", "display": "Hypoglycemia (disorder)", "gold": ["302866003"], "id": "cond-128-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hypoglycemia", "verdict": "exact"}
+{"code": "E16.2", "display": "Hypoglycemia, unspecified", "gold": ["E16.2"], "id": "cond-128-c", "stratum": "clinical", "system": "icd10cm", "text": "Hypoglycemia", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-128-l", "stratum": "lay", "system": "snomed", "text": "low blood sugar", "verdict": null}
+{"code": null, "display": null, "gold": ["E16.2"], "id": "cond-128-l", "stratum": "lay", "system": "icd10cm", "text": "low blood sugar", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-128-s", "stratum": "synonym", "system": "snomed", "text": "BS low", "verdict": null}
+{"code": null, "display": null, "gold": ["E16.2"], "id": "cond-128-s", "stratum": "synonym", "system": "icd10cm", "text": "BS low", "verdict": null}
+{"code": "58126003", "display": "Postoperative wound infection (disorder)", "gold": ["58126003"], "id": "cond-129-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "postoperative wound infection", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["T81.40XA", "T81.40XD", "T81.40XS"], "id": "cond-129-c", "stratum": "clinical", "system": "icd10cm", "text": "postoperative wound infection", "verdict": null}
+{"code": null, "display": null, "gold": ["4557003"], "id": "cond-130-c", "stratum": "clinical", "system": "snomed", "text": "unstable angina", "verdict": null}
+{"code": null, "display": null, "gold": ["I20.0"], "id": "cond-130-c", "stratum": "clinical", "system": "icd10cm", "text": "unstable angina", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-130-s", "stratum": "synonym", "system": "snomed", "text": "ACS", "verdict": null}
+{"code": null, "display": null, "gold": ["I20.0"], "id": "cond-130-s", "stratum": "synonym", "system": "icd10cm", "text": "ACS", "verdict": null}
+{"code": "301354004", "display": "Pain of ear structure (finding)", "gold": [], "id": "cond-131-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Ear pain", "verdict": "no gold label"}
+{"code": "H92.09", "display": "Otalgia, unspecified ear", "gold": ["H92.09"], "id": "cond-131-c", "stratum": "clinical", "system": "icd10cm", "text": "Ear pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["301354004"], "id": "cond-131-s", "stratum": "synonym", "system": "snomed", "text": "earache", "verdict": null}
+{"code": "H92.09", "display": "Otalgia, unspecified ear", "gold": ["H92.09"], "id": "cond-131-s", "stratum": "synonym", "system": "icd10cm", "text": "earache", "verdict": "exact"}
+{"code": "76107001", "display": "Spinal stenosis (disorder)", "gold": ["76107001"], "id": "cond-132-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Spinal stenosis", "verdict": "exact"}
+{"code": "M48.00", "display": "Spinal stenosis, site unspecified", "gold": ["M48.00"], "id": "cond-132-c", "stratum": "clinical", "system": "icd10cm", "text": "Spinal stenosis", "verdict": "exact"}
+{"code": "238131007", "display": "Overweight (finding)", "gold": ["238131007"], "id": "cond-133-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Overweight", "verdict": "exact"}
+{"code": "E66.3", "display": "Overweight", "gold": ["E66.3"], "id": "cond-133-c", "stratum": "clinical", "system": "icd10cm", "text": "Overweight", "verdict": "exact"}
+{"code": "201101007", "display": "Actinic keratosis (disorder)", "gold": ["201101007"], "id": "cond-134-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "actinic keratosis", "verdict": "exact"}
+{"code": "L57.0", "display": "Actinic keratosis", "gold": ["L57.0"], "id": "cond-134-c", "stratum": "clinical", "system": "icd10cm", "text": "actinic keratosis", "verdict": "exact"}
+{"code": "50711007", "display": "Viral hepatitis type C (disorder)", "gold": ["50711007"], "id": "cond-135-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hepatitis C", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["B19.20"], "id": "cond-135-c", "stratum": "clinical", "system": "icd10cm", "text": "Hepatitis C", "verdict": null}
+{"code": "417076003", "display": "Dislocation of shoulder joint (disorder)", "gold": ["417076003"], "id": "cond-136-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Shoulder dislocation", "verdict": "exact"}
+{"code": "S43.006A", "display": "Unspecified dislocation of unspecified shoulder joint, initial encounter", "gold": ["S43.006A", "S43.006D", "S43.006S"], "id": "cond-136-c", "stratum": "clinical", "system": "icd10cm", "text": "Shoulder dislocation", "verdict": "exact"}
+{"code": "417076003", "display": "Dislocation of shoulder joint (disorder)", "gold": [], "id": "cond-136-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "dislocated shoulder", "verdict": "no gold label"}
+{"code": "S43.086A", "display": "Other dislocation of unspecified shoulder joint, initial encounter", "gold": ["S43.006A", "S43.006D", "S43.006S"], "id": "cond-136-s", "stratum": "synonym", "system": "icd10cm", "text": "dislocated shoulder", "verdict": "same category, other code"}
+{"code": null, "display": null, "gold": ["118623005"], "id": "cond-137-c", "stratum": "clinical", "system": "snomed", "text": "Bunion", "verdict": null}
+{"code": null, "display": null, "gold": ["M21.619"], "id": "cond-137-c", "stratum": "clinical", "system": "icd10cm", "text": "Bunion", "verdict": null}
+{"code": "37796009", "display": "Migraine (disorder)", "gold": ["37796009"], "id": "cond-138-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Migraine", "verdict": "exact"}
+{"code": "G43.9", "display": "Migraine, unspecified", "gold": ["G43.909"], "id": "cond-138-c", "stratum": "clinical", "system": "icd10cm", "text": "Migraine", "verdict": "parent of the gold code"}
+{"code": null, "display": null, "gold": [], "id": "cond-138-s", "stratum": "synonym", "system": "snomed", "text": "head ache", "verdict": null}
+{"code": null, "display": null, "gold": ["G43.909"], "id": "cond-138-s", "stratum": "synonym", "system": "icd10cm", "text": "head ache", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-139-c", "stratum": "clinical", "system": "snomed", "text": "uncontrolled hypertension", "verdict": null}
+{"code": null, "display": null, "gold": ["I10"], "id": "cond-139-c", "stratum": "clinical", "system": "icd10cm", "text": "uncontrolled hypertension", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-139-s", "stratum": "synonym", "system": "snomed", "text": "HBP Uncontrolled", "verdict": null}
+{"code": null, "display": null, "gold": ["I10"], "id": "cond-139-s", "stratum": "synonym", "system": "icd10cm", "text": "HBP Uncontrolled", "verdict": null}
+{"code": "74285003", "display": "Mass of pelvic structure (finding)", "gold": ["74285003"], "id": "cond-140-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Pelvic mass", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R19.00"], "id": "cond-140-c", "stratum": "clinical", "system": "icd10cm", "text": "Pelvic mass", "verdict": null}
+{"code": "111653006", "display": "Sprain of sacroiliac region (disorder)", "gold": ["12519004"], "id": "cond-141-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Sacroiliac sprain", "verdict": "different entity"}
+{"code": "S33.6XXA", "display": "Sprain of sacroiliac joint, initial encounter", "gold": ["S33.6XXA", "S33.6XXD", "S33.6XXS"], "id": "cond-141-c", "stratum": "clinical", "system": "icd10cm", "text": "Sacroiliac sprain", "verdict": "exact"}
+{"code": "111653006", "display": "Sprain of sacroiliac region (disorder)", "gold": [], "id": "cond-141-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "sacroiliac strain", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["S33.6XXA", "S33.6XXD", "S33.6XXS"], "id": "cond-141-s", "stratum": "synonym", "system": "icd10cm", "text": "sacroiliac strain", "verdict": null}
+{"code": "59282003", "display": "Pulmonary embolism (disorder)", "gold": ["59282003"], "id": "cond-142-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Pulmonary embolism", "verdict": "exact"}
+{"code": "I26.99", "display": "Other pulmonary embolism without acute cor pulmonale", "gold": ["I26.99"], "id": "cond-142-c", "stratum": "clinical", "system": "icd10cm", "text": "Pulmonary embolism", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-142-s", "stratum": "synonym", "system": "snomed", "text": "PE", "verdict": null}
+{"code": null, "display": null, "gold": ["I26.99"], "id": "cond-142-s", "stratum": "synonym", "system": "icd10cm", "text": "PE", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-143-c", "stratum": "clinical", "system": "snomed", "text": "manic phase bipolar disorder", "verdict": null}
+{"code": null, "display": null, "gold": ["F31.9"], "id": "cond-143-c", "stratum": "clinical", "system": "icd10cm", "text": "manic phase bipolar disorder", "verdict": null}
+{"code": "58214004", "display": "Schizophrenia (disorder)", "gold": ["58214004"], "id": "cond-144-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Schizophrenia", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["F20.9"], "id": "cond-144-c", "stratum": "clinical", "system": "icd10cm", "text": "Schizophrenia", "verdict": null}
+{"code": "708540005", "display": "Concussion injury of body structure (disorder)", "gold": ["110030002"], "id": "cond-145-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Concussion", "verdict": "broader"}
+{"code": "S06.0X0A", "display": "Concussion without loss of consciousness, initial encounter", "gold": ["S06.0X0A", "S06.0X0D", "S06.0X0S"], "id": "cond-145-c", "stratum": "clinical", "system": "icd10cm", "text": "Concussion", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-146-c", "stratum": "clinical", "system": "snomed", "text": "depressed phase bipolar disorder", "verdict": null}
+{"code": null, "display": null, "gold": ["F31.30"], "id": "cond-146-c", "stratum": "clinical", "system": "icd10cm", "text": "depressed phase bipolar disorder", "verdict": null}
+{"code": "78975002", "display": "Malignant essential hypertension (disorder)", "gold": ["78975002"], "id": "cond-147-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "malignant essential hypertension", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["I10"], "id": "cond-147-c", "stratum": "clinical", "system": "icd10cm", "text": "malignant essential hypertension", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-147-s", "stratum": "synonym", "system": "snomed", "text": "Essential HTN Malignant", "verdict": null}
+{"code": null, "display": null, "gold": ["I10"], "id": "cond-147-s", "stratum": "synonym", "system": "icd10cm", "text": "Essential HTN Malignant", "verdict": null}
+{"code": "312894000", "display": "Osteopenia (disorder)", "gold": ["312894000"], "id": "cond-148-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Osteopenia", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["M85.80"], "id": "cond-148-c", "stratum": "clinical", "system": "icd10cm", "text": "Osteopenia", "verdict": null}
+{"code": "77547008", "display": "Degeneration of intervertebral disc (disorder)", "gold": ["77547008"], "id": "cond-149-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Intervertebral disc degeneration", "verdict": "exact"}
+{"code": "M51.36", "display": "Other intervertebral disc degeneration, lumbar region", "gold": ["M51.9"], "id": "cond-149-c", "stratum": "clinical", "system": "icd10cm", "text": "Intervertebral disc degeneration", "verdict": "same category, other code"}
+{"code": "77547008", "display": "Degeneration of intervertebral disc (disorder)", "gold": ["77547008"], "id": "cond-149-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "degenerative disc disease", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["M51.9"], "id": "cond-149-s", "stratum": "synonym", "system": "icd10cm", "text": "degenerative disc disease", "verdict": null}
+{"code": null, "display": null, "gold": ["25374005"], "id": "cond-150-c", "stratum": "clinical", "system": "snomed", "text": "Gastroenteritis", "verdict": null}
+{"code": null, "display": null, "gold": ["K52.9"], "id": "cond-150-c", "stratum": "clinical", "system": "icd10cm", "text": "Gastroenteritis", "verdict": null}
+{"code": "263167007", "display": "Blow out fracture of orbit (disorder)", "gold": [], "id": "cond-151-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Orbital blowout fracture", "verdict": "no gold label"}
+{"code": "S02.849A", "display": "Fracture of lateral orbital wall, unspecified side, initial encounter for closed fracture", "gold": ["S02.30XA", "S02.30XB", "S02.30XD", "S02.30XG", "S02.30XK", "S02.30XS"], "id": "cond-151-c", "stratum": "clinical", "system": "icd10cm", "text": "Orbital blowout fracture", "verdict": "same category, other code"}
+{"code": "207787008", "display": "Fracture of orbital floor (disorder)", "gold": [], "id": "cond-151-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "Eye fracture", "verdict": "no gold label"}
+{"code": "S02.85XA", "display": "Fracture of orbit, unspecified, initial encounter for closed fracture", "gold": ["S02.30XA", "S02.30XB", "S02.30XD", "S02.30XG", "S02.30XK", "S02.30XS"], "id": "cond-151-s", "stratum": "synonym", "system": "icd10cm", "text": "Eye fracture", "verdict": "same category, other code"}
+{"code": "17741008", "display": "Acute tonsillitis (disorder)", "gold": ["17741008"], "id": "cond-152-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "acute tonsillitis", "verdict": "exact"}
+{"code": "J03.90", "display": "Acute tonsillitis, unspecified", "gold": ["J03.90"], "id": "cond-152-c", "stratum": "clinical", "system": "icd10cm", "text": "acute tonsillitis", "verdict": "exact"}
+{"code": "90176007", "display": "Tonsillitis (disorder)", "gold": [], "id": "cond-152-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "tonsillitis acute", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["J03.90"], "id": "cond-152-s", "stratum": "synonym", "system": "icd10cm", "text": "tonsillitis acute", "verdict": null}
+{"code": null, "display": null, "gold": ["55300003"], "id": "cond-153-c", "stratum": "clinical", "system": "snomed", "text": "Muscle cramps", "verdict": null}
+{"code": null, "display": null, "gold": ["R25.2"], "id": "cond-153-c", "stratum": "clinical", "system": "icd10cm", "text": "Muscle cramps", "verdict": null}
+{"code": "49765009", "display": "Hyperpigmentation of skin (disorder)", "gold": ["49765009"], "id": "cond-154-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hyperpigmentation", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["L81.9"], "id": "cond-154-c", "stratum": "clinical", "system": "icd10cm", "text": "Hyperpigmentation", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-154-s", "stratum": "synonym", "system": "snomed", "text": "superpigmentation", "verdict": null}
+{"code": null, "display": null, "gold": ["L81.9"], "id": "cond-154-s", "stratum": "synonym", "system": "icd10cm", "text": "superpigmentation", "verdict": null}
+{"code": "16761005", "display": "Esophagitis (disorder)", "gold": ["16761005"], "id": "cond-155-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Esophagitis", "verdict": "exact"}
+{"code": "K20.90", "display": "Esophagitis, unspecified without bleeding", "gold": ["K20.90"], "id": "cond-155-c", "stratum": "clinical", "system": "icd10cm", "text": "Esophagitis", "verdict": "exact"}
+{"code": "40719004", "display": "Erosive esophagitis (disorder)", "gold": ["40719004"], "id": "cond-155-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "erosive esophagitis", "verdict": "exact"}
+{"code": "K20.0", "display": "Eosinophilic esophagitis", "gold": ["K20.90"], "id": "cond-155-s", "stratum": "synonym", "system": "icd10cm", "text": "erosive esophagitis", "verdict": "same category, other code"}
+{"code": null, "display": null, "gold": ["249366005"], "id": "cond-156-c", "stratum": "clinical", "system": "snomed", "text": "Epistaxis", "verdict": null}
+{"code": "R04.0", "display": "Epistaxis", "gold": ["R04.0"], "id": "cond-156-c", "stratum": "clinical", "system": "icd10cm", "text": "Epistaxis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["249366005"], "id": "cond-156-l", "stratum": "lay", "system": "snomed", "text": "Nosebleed", "verdict": null}
+{"code": null, "display": null, "gold": ["R04.0"], "id": "cond-156-l", "stratum": "lay", "system": "icd10cm", "text": "Nosebleed", "verdict": null}
+{"code": "249366005", "display": "Bleeding from nose (finding)", "gold": [], "id": "cond-156-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "nose bleed", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["R04.0"], "id": "cond-156-s", "stratum": "synonym", "system": "icd10cm", "text": "nose bleed", "verdict": null}
+{"code": "399029005", "display": "Tinea cruris (disorder)", "gold": ["399029005"], "id": "cond-157-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Tinea cruris", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["B35.6"], "id": "cond-157-c", "stratum": "clinical", "system": "icd10cm", "text": "Tinea cruris", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-157-l", "stratum": "lay", "system": "snomed", "text": "Jock itch", "verdict": null}
+{"code": null, "display": null, "gold": ["B35.6"], "id": "cond-157-l", "stratum": "lay", "system": "icd10cm", "text": "Jock itch", "verdict": null}
+{"code": "126512005", "display": "Neoplasm of skin of groin (disorder)", "gold": [], "id": "cond-157-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "dermatophytosis of groin", "verdict": "no gold label"}
+{"code": "L02.224", "display": "Furuncle of groin", "gold": ["B35.6"], "id": "cond-157-s", "stratum": "synonym", "system": "icd10cm", "text": "dermatophytosis of groin", "verdict": "different entity"}
+{"code": "48277006", "display": "Impetigo (disorder)", "gold": ["48277006"], "id": "cond-158-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Impetigo", "verdict": "exact"}
+{"code": "L01.00", "display": "Impetigo, unspecified", "gold": ["L01.00"], "id": "cond-158-c", "stratum": "clinical", "system": "icd10cm", "text": "Impetigo", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-158-s", "stratum": "synonym", "system": "snomed", "text": "pyoderma superficialis", "verdict": null}
+{"code": null, "display": null, "gold": ["L01.00"], "id": "cond-158-s", "stratum": "synonym", "system": "icd10cm", "text": "pyoderma superficialis", "verdict": null}
+{"code": "14304000", "display": "Disorder of thyroid gland (disorder)", "gold": [], "id": "cond-159-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Thyroid abnormality other", "verdict": "no gold label"}
+{"code": "E07.9", "display": "Disorder of thyroid, unspecified", "gold": ["E07.9"], "id": "cond-159-c", "stratum": "clinical", "system": "icd10cm", "text": "Thyroid abnormality other", "verdict": "exact"}
+{"code": "422587007", "display": "Nausea (finding)", "gold": ["422587007"], "id": "cond-160-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Nausea", "verdict": "exact"}
+{"code": "R11.0", "display": "Nausea", "gold": ["R11.0"], "id": "cond-160-c", "stratum": "clinical", "system": "icd10cm", "text": "Nausea", "verdict": "exact"}
+{"code": "6142004", "display": "Influenza (disorder)", "gold": ["6142004"], "id": "cond-161-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Influenza", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["J11.1"], "id": "cond-161-c", "stratum": "clinical", "system": "icd10cm", "text": "Influenza", "verdict": null}
+{"code": "6142004", "display": "Influenza (disorder)", "gold": [], "id": "cond-161-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Flu", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["J11.1"], "id": "cond-161-l", "stratum": "lay", "system": "icd10cm", "text": "Flu", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-162-c", "stratum": "clinical", "system": "snomed", "text": "Head & neck cancer", "verdict": null}
+{"code": null, "display": null, "gold": ["C76.0"], "id": "cond-162-c", "stratum": "clinical", "system": "icd10cm", "text": "Head & neck cancer", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-162-s", "stratum": "synonym", "system": "snomed", "text": "Head & Neck CA", "verdict": null}
+{"code": null, "display": null, "gold": ["C76.0"], "id": "cond-162-s", "stratum": "synonym", "system": "icd10cm", "text": "Head & Neck CA", "verdict": null}
+{"code": "708079007", "display": "Overdose of illicit drug (disorder)", "gold": [], "id": "cond-163-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Drug overdose", "verdict": "no gold label"}
+{"code": "T50.901A", "display": "Poisoning by unspecified drugs, medicaments and biological substances, accidental (unintentional), initial encounter", "gold": ["T50.901A", "T50.901D", "T50.901S"], "id": "cond-163-c", "stratum": "clinical", "system": "icd10cm", "text": "Drug overdose", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-163-s", "stratum": "synonym", "system": "snomed", "text": "Drug OD", "verdict": null}
+{"code": null, "display": null, "gold": ["T50.901A", "T50.901D", "T50.901S"], "id": "cond-163-s", "stratum": "synonym", "system": "icd10cm", "text": "Drug OD", "verdict": null}
+{"code": "200936003", "display": "Lupus erythematosus (disorder)", "gold": ["200936003"], "id": "cond-164-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Lupus erythematosus", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["L93.0"], "id": "cond-164-c", "stratum": "clinical", "system": "icd10cm", "text": "Lupus erythematosus", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-164-s", "stratum": "synonym", "system": "snomed", "text": "SLE", "verdict": null}
+{"code": null, "display": null, "gold": ["L93.0"], "id": "cond-164-s", "stratum": "synonym", "system": "icd10cm", "text": "SLE", "verdict": null}
+{"code": "79922009", "display": "Epigastric pain (finding)", "gold": ["79922009"], "id": "cond-165-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Epigastric pain", "verdict": "exact"}
+{"code": "R10.13", "display": "Epigastric pain", "gold": ["R10.13"], "id": "cond-165-c", "stratum": "clinical", "system": "icd10cm", "text": "Epigastric pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-165-s", "stratum": "synonym", "system": "snomed", "text": "abdominal pain epigastric", "verdict": null}
+{"code": null, "display": null, "gold": ["R10.13"], "id": "cond-165-s", "stratum": "synonym", "system": "icd10cm", "text": "abdominal pain epigastric", "verdict": null}
+{"code": "91669008", "display": "Perirectal abscess (disorder)", "gold": ["91669008"], "id": "cond-166-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Perirectal abscess", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["K61.1"], "id": "cond-166-c", "stratum": "clinical", "system": "icd10cm", "text": "Perirectal abscess", "verdict": null}
+{"code": "91669008", "display": "Perirectal abscess (disorder)", "gold": [], "id": "cond-166-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "abscess perirectal", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["K61.1"], "id": "cond-166-s", "stratum": "synonym", "system": "icd10cm", "text": "abscess perirectal", "verdict": null}
+{"code": "35498005", "display": "Stasis dermatitis (disorder)", "gold": ["35498005"], "id": "cond-167-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "stasis dermatitis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["I87.2"], "id": "cond-167-c", "stratum": "clinical", "system": "icd10cm", "text": "stasis dermatitis", "verdict": null}
+{"code": "35498005", "display": "Stasis dermatitis (disorder)", "gold": [], "id": "cond-167-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "dermatitis stasis", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["I87.2"], "id": "cond-167-s", "stratum": "synonym", "system": "icd10cm", "text": "dermatitis stasis", "verdict": null}
+{"code": "12676007", "display": "Fracture of radius (disorder)", "gold": [], "id": "cond-168-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Radius fracture", "verdict": "no gold label"}
+{"code": "S52.309A", "display": "Unspecified fracture of shaft of unspecified radius, initial encounter for closed fracture", "gold": ["S52.90XA", "S52.90XB", "S52.90XC", "S52.90XD", "S52.90XE", "S52.90XF", "S52.90XG", "S52.90XH", "S52.90XJ", "S52.90XK", "S52.90XM", "S52.90XN", "S52.90XP", "S52.90XQ", "S52.90XR", "S52.90XS"], "id": "cond-168-c", "stratum": "clinical", "system": "icd10cm", "text": "Radius fracture", "verdict": "same category, other code"}
+{"code": "65966004", "display": "Fracture of forearm (disorder)", "gold": ["65966004"], "id": "cond-168-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "Forearm fracture", "verdict": "exact"}
+{"code": "S52.90XA", "display": "Unspecified fracture of unspecified forearm, initial encounter for closed fracture", "gold": ["S52.90XA", "S52.90XB", "S52.90XC", "S52.90XD", "S52.90XE", "S52.90XF", "S52.90XG", "S52.90XH", "S52.90XJ", "S52.90XK", "S52.90XM", "S52.90XN", "S52.90XP", "S52.90XQ", "S52.90XR", "S52.90XS"], "id": "cond-168-s", "stratum": "synonym", "system": "icd10cm", "text": "Forearm fracture", "verdict": "exact"}
+{"code": "78267003", "display": "Cocaine abuse (disorder)", "gold": ["78267003"], "id": "cond-169-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Cocaine abuse", "verdict": "exact"}
+{"code": "F14.10", "display": "Cocaine abuse, uncomplicated", "gold": ["F14.10"], "id": "cond-169-c", "stratum": "clinical", "system": "icd10cm", "text": "Cocaine abuse", "verdict": "exact"}
+{"code": "31956009", "display": "Cocaine dependence (disorder)", "gold": [], "id": "cond-169-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "cocaine addiction", "verdict": "no gold label"}
+{"code": "F14.20", "display": "Cocaine dependence, uncomplicated", "gold": ["F14.10"], "id": "cond-169-s", "stratum": "synonym", "system": "icd10cm", "text": "cocaine addiction", "verdict": "same category, other code"}
+{"code": "7523003", "display": "Injury of thigh (disorder)", "gold": [], "id": "cond-170-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hip or thigh injury", "verdict": "no gold label"}
+{"code": "S79.929A", "display": "Unspecified injury of unspecified thigh, initial encounter", "gold": ["T14.8XXA", "T14.8XXD", "T14.8XXS"], "id": "cond-170-c", "stratum": "clinical", "system": "icd10cm", "text": "Hip or thigh injury", "verdict": "different entity"}
+{"code": "699063001", "display": "Injury of hip and thigh (disorder)", "gold": [], "id": "cond-170-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "injury to hip or thigh", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["T14.8XXA", "T14.8XXD", "T14.8XXS"], "id": "cond-170-s", "stratum": "synonym", "system": "icd10cm", "text": "injury to hip or thigh", "verdict": null}
+{"code": "304594002", "display": "Suicidal intent (finding)", "gold": [], "id": "cond-171-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Suicide attempt", "verdict": "no gold label"}
+{"code": "T14.91XA", "display": "Suicide attempt, initial encounter", "gold": ["T14.91XA", "T14.91XD", "T14.91XS"], "id": "cond-171-c", "stratum": "clinical", "system": "icd10cm", "text": "Suicide attempt", "verdict": "exact"}
+{"code": "203082005", "display": "Fibromyalgia (disorder)", "gold": ["203082005"], "id": "cond-172-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Fibromyalgia", "verdict": "exact"}
+{"code": "M79.7", "display": "Fibromyalgia", "gold": ["M79.7"], "id": "cond-172-c", "stratum": "clinical", "system": "icd10cm", "text": "Fibromyalgia", "verdict": "exact"}
+{"code": "24693007", "display": "Fibromyositis (disorder)", "gold": ["24693007"], "id": "cond-172-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "fibromyositis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["M79.7"], "id": "cond-172-s", "stratum": "synonym", "system": "icd10cm", "text": "fibromyositis", "verdict": null}
+{"code": "88610006", "display": "Heart murmur (finding)", "gold": ["88610006"], "id": "cond-173-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Heart murmur", "verdict": "exact"}
+{"code": "R01.1", "display": "Cardiac murmur, unspecified", "gold": ["R01.1"], "id": "cond-173-c", "stratum": "clinical", "system": "icd10cm", "text": "Heart murmur", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-173-s", "stratum": "synonym", "system": "snomed", "text": "cardiac murmurs NEC", "verdict": null}
+{"code": null, "display": null, "gold": ["R01.1"], "id": "cond-173-s", "stratum": "synonym", "system": "icd10cm", "text": "cardiac murmurs NEC", "verdict": null}
+{"code": "162397003", "display": "Pain in throat (finding)", "gold": ["162397003"], "id": "cond-174-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Throat pain", "verdict": "exact"}
+{"code": "R07.0", "display": "Pain in throat", "gold": ["R07.0"], "id": "cond-174-c", "stratum": "clinical", "system": "icd10cm", "text": "Throat pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["267102003"], "id": "cond-174-l", "stratum": "lay", "system": "snomed", "text": "Sore throat", "verdict": null}
+{"code": null, "display": null, "gold": ["R07.0"], "id": "cond-174-l", "stratum": "lay", "system": "icd10cm", "text": "Sore throat", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-174-s", "stratum": "synonym", "system": "snomed", "text": "pharyngodynia", "verdict": null}
+{"code": null, "display": null, "gold": ["R07.0"], "id": "cond-174-s", "stratum": "synonym", "system": "icd10cm", "text": "pharyngodynia", "verdict": null}
+{"code": null, "display": null, "gold": ["414396006"], "id": "cond-175-c", "stratum": "clinical", "system": "snomed", "text": "ventral hernia", "verdict": null}
+{"code": "K43.9", "display": "Ventral hernia without obstruction or gangrene", "gold": ["K43.9"], "id": "cond-175-c", "stratum": "clinical", "system": "icd10cm", "text": "ventral hernia", "verdict": "exact"}
+{"code": "128477000", "display": "Abscess (disorder)", "gold": ["128477000"], "id": "cond-176-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Abscess", "verdict": "exact"}
+{"code": "L02.91", "display": "Cutaneous abscess, unspecified", "gold": ["L02.91"], "id": "cond-176-c", "stratum": "clinical", "system": "icd10cm", "text": "Abscess", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-176-s", "stratum": "synonym", "system": "snomed", "text": "abcess", "verdict": null}
+{"code": null, "display": null, "gold": ["L02.91"], "id": "cond-176-s", "stratum": "synonym", "system": "icd10cm", "text": "abcess", "verdict": null}
+{"code": "247355005", "display": "Flank pain (finding)", "gold": ["247355005"], "id": "cond-177-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Flank pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R10.9"], "id": "cond-177-c", "stratum": "clinical", "system": "icd10cm", "text": "Flank pain", "verdict": null}
+{"code": null, "display": null, "gold": ["247355005"], "id": "cond-177-s", "stratum": "synonym", "system": "snomed", "text": "pain in flank", "verdict": null}
+{"code": null, "display": null, "gold": ["R10.9"], "id": "cond-177-s", "stratum": "synonym", "system": "icd10cm", "text": "pain in flank", "verdict": null}
+{"code": "64766004", "display": "Ulcerative colitis (disorder)", "gold": ["64766004"], "id": "cond-178-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "ulcerative colitis", "verdict": "exact"}
+{"code": "K51.90", "display": "Ulcerative colitis, unspecified, without complications", "gold": ["K51.90"], "id": "cond-178-c", "stratum": "clinical", "system": "icd10cm", "text": "ulcerative colitis", "verdict": "exact"}
+{"code": "57044006", "display": "Cyst of Bartholin's gland duct (disorder)", "gold": ["57044006"], "id": "cond-179-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Bartholin's gland cyst", "verdict": "exact"}
+{"code": "N75.0", "display": "Cyst of Bartholin's gland", "gold": ["N75.0"], "id": "cond-179-c", "stratum": "clinical", "system": "icd10cm", "text": "Bartholin's gland cyst", "verdict": "exact"}
+{"code": "419760006", "display": "Bacterial vaginosis (disorder)", "gold": ["419760006"], "id": "cond-180-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "bacterial vaginosis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["N76.0", "B96.89"], "id": "cond-180-c", "stratum": "clinical", "system": "icd10cm", "text": "bacterial vaginosis", "verdict": null}
+{"code": "69896004", "display": "Rheumatoid arthritis (disorder)", "gold": ["69896004"], "id": "cond-181-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Rheumatoid arthritis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["M06.9"], "id": "cond-181-c", "stratum": "clinical", "system": "icd10cm", "text": "Rheumatoid arthritis", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-181-s", "stratum": "synonym", "system": "snomed", "text": "RA", "verdict": null}
+{"code": null, "display": null, "gold": ["M06.9"], "id": "cond-181-s", "stratum": "synonym", "system": "icd10cm", "text": "RA", "verdict": null}
+{"code": null, "display": null, "gold": ["1482004"], "id": "cond-182-c", "stratum": "clinical", "system": "snomed", "text": "Chalazion", "verdict": null}
+{"code": null, "display": null, "gold": ["H00.19"], "id": "cond-182-c", "stratum": "clinical", "system": "icd10cm", "text": "Chalazion", "verdict": null}
+{"code": "41652007", "display": "Pain in eye (finding)", "gold": ["41652007"], "id": "cond-183-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Eye pain", "verdict": "exact"}
+{"code": "H57.10", "display": "Ocular pain, unspecified eye", "gold": ["H57.10"], "id": "cond-183-c", "stratum": "clinical", "system": "icd10cm", "text": "Eye pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-183-s", "stratum": "synonym", "system": "snomed", "text": "pain in or around eye", "verdict": null}
+{"code": null, "display": null, "gold": ["H57.10"], "id": "cond-183-s", "stratum": "synonym", "system": "icd10cm", "text": "pain in or around eye", "verdict": null}
+{"code": "72605008", "display": "Candidal vulvovaginitis (disorder)", "gold": ["72605008"], "id": "cond-184-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "candidal vulvovaginitis", "verdict": "exact"}
+{"code": "A60.04", "display": "Herpesviral vulvovaginitis", "gold": ["B37.31"], "id": "cond-184-c", "stratum": "clinical", "system": "icd10cm", "text": "candidal vulvovaginitis", "verdict": "different entity"}
+{"code": null, "display": null, "gold": [], "id": "cond-184-s", "stratum": "synonym", "system": "snomed", "text": "Yeast infection", "verdict": null}
+{"code": null, "display": null, "gold": ["B37.31"], "id": "cond-184-s", "stratum": "synonym", "system": "icd10cm", "text": "Yeast infection", "verdict": null}
+{"code": "80327007", "display": "Serous otitis media (disorder)", "gold": ["80327007"], "id": "cond-185-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "serous otitis media", "verdict": "exact"}
+{"code": "H65.00", "display": "Acute serous otitis media, unspecified ear", "gold": ["H65.90"], "id": "cond-185-c", "stratum": "clinical", "system": "icd10cm", "text": "serous otitis media", "verdict": "same category, other code"}
+{"code": "277170006", "display": "Edema of ear canal (finding)", "gold": [], "id": "cond-185-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Fluid in the ear", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["H65.90"], "id": "cond-185-l", "stratum": "lay", "system": "icd10cm", "text": "Fluid in the ear", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-185-s", "stratum": "synonym", "system": "snomed", "text": "SOM", "verdict": null}
+{"code": null, "display": null, "gold": ["H65.90"], "id": "cond-185-s", "stratum": "synonym", "system": "icd10cm", "text": "SOM", "verdict": null}
+{"code": null, "display": null, "gold": ["162031009"], "id": "cond-186-c", "stratum": "clinical", "system": "snomed", "text": "Dyspepsia", "verdict": null}
+{"code": null, "display": null, "gold": ["K30"], "id": "cond-186-c", "stratum": "clinical", "system": "icd10cm", "text": "Dyspepsia", "verdict": null}
+{"code": "162031009", "display": "Indigestion (finding)", "gold": ["162031009"], "id": "cond-186-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Indigestion", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["K30"], "id": "cond-186-l", "stratum": "lay", "system": "icd10cm", "text": "Indigestion", "verdict": null}
+{"code": "162059005", "display": "Upset stomach (finding)", "gold": ["162059005"], "id": "cond-186-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "upset stomach", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["K30"], "id": "cond-186-s", "stratum": "synonym", "system": "icd10cm", "text": "upset stomach", "verdict": null}
+{"code": "389086002", "display": "Hypoxia (disorder)", "gold": ["389086002"], "id": "cond-187-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hypoxia", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R09.02"], "id": "cond-187-c", "stratum": "clinical", "system": "icd10cm", "text": "Hypoxia", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-187-l", "stratum": "lay", "system": "snomed", "text": "low oxygen", "verdict": null}
+{"code": null, "display": null, "gold": ["R09.02"], "id": "cond-187-l", "stratum": "lay", "system": "icd10cm", "text": "low oxygen", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-187-s", "stratum": "synonym", "system": "snomed", "text": "O2 low", "verdict": null}
+{"code": null, "display": null, "gold": ["R09.02"], "id": "cond-187-s", "stratum": "synonym", "system": "icd10cm", "text": "O2 low", "verdict": null}
+{"code": "233604007", "display": "Pneumonia (disorder)", "gold": ["233604007"], "id": "cond-188-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Pneumonia", "verdict": "exact"}
+{"code": "J18.9", "display": "Pneumonia, unspecified organism", "gold": ["J18.9"], "id": "cond-188-c", "stratum": "clinical", "system": "icd10cm", "text": "Pneumonia", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-188-s", "stratum": "synonym", "system": "snomed", "text": "JSW", "verdict": null}
+{"code": null, "display": null, "gold": ["J18.9"], "id": "cond-188-s", "stratum": "synonym", "system": "icd10cm", "text": "JSW", "verdict": null}
+{"code": "16331000", "display": "Heartburn (finding)", "gold": ["16331000"], "id": "cond-189-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Heartburn", "verdict": "exact"}
+{"code": "R12", "display": "Heartburn", "gold": ["R12"], "id": "cond-189-c", "stratum": "clinical", "system": "icd10cm", "text": "Heartburn", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-189-s", "stratum": "synonym", "system": "snomed", "text": "heart burn", "verdict": null}
+{"code": null, "display": null, "gold": ["R12"], "id": "cond-189-s", "stratum": "synonym", "system": "icd10cm", "text": "heart burn", "verdict": null}
+{"code": "299703001", "display": "Mass of neck (finding)", "gold": [], "id": "cond-190-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Neck mass", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["R22.1"], "id": "cond-190-c", "stratum": "clinical", "system": "icd10cm", "text": "Neck mass", "verdict": null}
+{"code": "299703001", "display": "Mass of neck (finding)", "gold": [], "id": "cond-190-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "mass neck", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["R22.1"], "id": "cond-190-s", "stratum": "synonym", "system": "icd10cm", "text": "mass neck", "verdict": null}
+{"code": "359837005", "display": "Ulnar neuropathy (disorder)", "gold": ["359837005"], "id": "cond-191-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Ulnar neuropathy", "verdict": "exact"}
+{"code": "G56.20", "display": "Lesion of ulnar nerve, unspecified upper limb", "gold": ["G56.20"], "id": "cond-191-c", "stratum": "clinical", "system": "icd10cm", "text": "Ulnar neuropathy", "verdict": "exact"}
+{"code": "309529002", "display": "Lung mass (finding)", "gold": [], "id": "cond-192-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Pulmonary mass", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["R91.8"], "id": "cond-192-c", "stratum": "clinical", "system": "icd10cm", "text": "Pulmonary mass", "verdict": null}
+{"code": "309529002", "display": "Lung mass (finding)", "gold": ["309529002"], "id": "cond-192-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "lung mass", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R91.8"], "id": "cond-192-s", "stratum": "synonym", "system": "icd10cm", "text": "lung mass", "verdict": null}
+{"code": "50219008", "display": "Hoarse (finding)", "gold": ["50219008"], "id": "cond-193-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hoarse", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R49.8"], "id": "cond-193-c", "stratum": "clinical", "system": "icd10cm", "text": "Hoarse", "verdict": null}
+{"code": "16617009", "display": "Dysphonia (disorder)", "gold": ["16617009"], "id": "cond-193-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "dysphonia", "verdict": "exact"}
+{"code": "R49.0", "display": "Dysphonia", "gold": ["R49.8"], "id": "cond-193-s", "stratum": "synonym", "system": "icd10cm", "text": "dysphonia", "verdict": "same category, other code"}
+{"code": null, "display": null, "gold": ["57676002"], "id": "cond-194-c", "stratum": "clinical", "system": "snomed", "text": "Arthralgia", "verdict": null}
+{"code": null, "display": null, "gold": ["M25.50"], "id": "cond-194-c", "stratum": "clinical", "system": "icd10cm", "text": "Arthralgia", "verdict": null}
+{"code": "57676002", "display": "Joint pain (finding)", "gold": ["57676002"], "id": "cond-194-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Joint pain", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["M25.50"], "id": "cond-194-l", "stratum": "lay", "system": "icd10cm", "text": "Joint pain", "verdict": null}
+{"code": "127349007", "display": "Motor vehicle accident, driver (finding)", "gold": [], "id": "cond-195-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Motor vehicle accident", "verdict": "no gold label"}
+{"code": "V89.2XXA", "display": "Person injured in unspecified motor-vehicle accident, traffic, initial encounter", "gold": ["V89.2XXA", "V89.2XXD", "V89.2XXS"], "id": "cond-195-c", "stratum": "clinical", "system": "icd10cm", "text": "Motor vehicle accident", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-195-s", "stratum": "synonym", "system": "snomed", "text": "MVA", "verdict": null}
+{"code": null, "display": null, "gold": ["V89.2XXA", "V89.2XXD", "V89.2XXS"], "id": "cond-195-s", "stratum": "synonym", "system": "icd10cm", "text": "MVA", "verdict": null}
+{"code": "299709002", "display": "Dental abscess (disorder)", "gold": ["299709002"], "id": "cond-196-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Tooth abscess", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["K04.7"], "id": "cond-196-c", "stratum": "clinical", "system": "icd10cm", "text": "Tooth abscess", "verdict": null}
+{"code": "299709002", "display": "Dental abscess (disorder)", "gold": [], "id": "cond-196-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "abscessed tooth", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["K04.7"], "id": "cond-196-s", "stratum": "synonym", "system": "icd10cm", "text": "abscessed tooth", "verdict": null}
+{"code": "60046008", "display": "Pleural effusion (disorder)", "gold": ["60046008"], "id": "cond-197-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Pleural effusion", "verdict": "exact"}
+{"code": "J90", "display": "Pleural effusion, not elsewhere classified", "gold": ["J90"], "id": "cond-197-c", "stratum": "clinical", "system": "icd10cm", "text": "Pleural effusion", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-197-s", "stratum": "synonym", "system": "snomed", "text": "pl eff", "verdict": null}
+{"code": null, "display": null, "gold": ["J90"], "id": "cond-197-s", "stratum": "synonym", "system": "icd10cm", "text": "pl eff", "verdict": null}
+{"code": "12063002", "display": "Rectal hemorrhage (disorder)", "gold": ["12063002"], "id": "cond-198-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Rectal bleeding", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["K62.5"], "id": "cond-198-c", "stratum": "clinical", "system": "icd10cm", "text": "Rectal bleeding", "verdict": null}
+{"code": "90688005", "display": "Chronic renal failure syndrome (disorder)", "gold": ["90688005"], "id": "cond-199-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "chronic renal failure", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["N19"], "id": "cond-199-c", "stratum": "clinical", "system": "icd10cm", "text": "chronic renal failure", "verdict": null}
+{"code": "42399005", "display": "Renal failure syndrome (disorder)", "gold": [], "id": "cond-199-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Kidney failure", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["N19"], "id": "cond-199-l", "stratum": "lay", "system": "icd10cm", "text": "Kidney failure", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-199-s", "stratum": "synonym", "system": "snomed", "text": "CRF", "verdict": null}
+{"code": null, "display": null, "gold": ["N19"], "id": "cond-199-s", "stratum": "synonym", "system": "icd10cm", "text": "CRF", "verdict": null}
+{"code": null, "display": null, "gold": ["128869009"], "id": "cond-200-c", "stratum": "clinical", "system": "snomed", "text": "Scabies", "verdict": null}
+{"code": null, "display": null, "gold": ["B86"], "id": "cond-200-c", "stratum": "clinical", "system": "icd10cm", "text": "Scabies", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-200-s", "stratum": "synonym", "system": "snomed", "text": "mites", "verdict": null}
+{"code": null, "display": null, "gold": ["B86"], "id": "cond-200-s", "stratum": "synonym", "system": "icd10cm", "text": "mites", "verdict": null}
+{"code": "15805002", "display": "Acute sinusitis (disorder)", "gold": ["15805002"], "id": "cond-201-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "acute sinusitis", "verdict": "exact"}
+{"code": "J01.90", "display": "Acute sinusitis, unspecified", "gold": ["J01.90"], "id": "cond-201-c", "stratum": "clinical", "system": "icd10cm", "text": "acute sinusitis", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-202-c", "stratum": "clinical", "system": "snomed", "text": "cystic ovaries", "verdict": null}
+{"code": null, "display": null, "gold": ["N83.209"], "id": "cond-202-c", "stratum": "clinical", "system": "icd10cm", "text": "cystic ovaries", "verdict": null}
+{"code": "48532005", "display": "Muscle strain (disorder)", "gold": ["48532005"], "id": "cond-203-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Muscle strain", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["T14.8XXA", "T14.8XXD", "T14.8XXS"], "id": "cond-203-c", "stratum": "clinical", "system": "icd10cm", "text": "Muscle strain", "verdict": null}
+{"code": "48532005", "display": "Muscle strain (disorder)", "gold": [], "id": "cond-203-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "strained muscle", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["T14.8XXA", "T14.8XXD", "T14.8XXS"], "id": "cond-203-s", "stratum": "synonym", "system": "icd10cm", "text": "strained muscle", "verdict": null}
+{"code": "20376005", "display": "Benign neoplastic disease (disorder)", "gold": [], "id": "cond-204-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "benign neoplasm", "verdict": "no gold label"}
+{"code": "D36.9", "display": "Benign neoplasm, unspecified site", "gold": ["D36.9"], "id": "cond-204-c", "stratum": "clinical", "system": "icd10cm", "text": "benign neoplasm", "verdict": "exact"}
+{"code": "20376005", "display": "Benign neoplastic disease (disorder)", "gold": [], "id": "cond-204-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "neoplas benign", "verdict": "no gold label"}
+{"code": "D36.9", "display": "Benign neoplasm, unspecified site", "gold": ["D36.9"], "id": "cond-204-s", "stratum": "synonym", "system": "icd10cm", "text": "neoplas benign", "verdict": "exact"}
+{"code": "4120002", "display": "Bronchiolitis (disorder)", "gold": ["4120002"], "id": "cond-205-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Bronchiolitis", "verdict": "exact"}
+{"code": "J21.9", "display": "Acute bronchiolitis, unspecified", "gold": ["J21.9"], "id": "cond-205-c", "stratum": "clinical", "system": "icd10cm", "text": "Bronchiolitis", "verdict": "exact"}
+{"code": "5505005", "display": "Acute bronchiolitis (disorder)", "gold": ["5505005"], "id": "cond-205-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "acute bronchiolitis", "verdict": "exact"}
+{"code": "J21.9", "display": "Acute bronchiolitis, unspecified", "gold": ["J21.9"], "id": "cond-205-s", "stratum": "synonym", "system": "icd10cm", "text": "acute bronchiolitis", "verdict": "exact"}
+{"code": "193093009", "display": "Bell's palsy (disorder)", "gold": ["193093009"], "id": "cond-206-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Bells palsy", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["G51.0"], "id": "cond-206-c", "stratum": "clinical", "system": "icd10cm", "text": "Bells palsy", "verdict": null}
+{"code": "193093009", "display": "Bell's palsy (disorder)", "gold": ["193093009"], "id": "cond-206-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "Bell's palsy", "verdict": "exact"}
+{"code": "G51.0", "display": "Bell's palsy", "gold": ["G51.0"], "id": "cond-206-s", "stratum": "synonym", "system": "icd10cm", "text": "Bell's palsy", "verdict": "exact"}
+{"code": "281255004", "display": "Small bowel obstruction (disorder)", "gold": ["281255004"], "id": "cond-207-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Small bowel obstruction", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["K56.609"], "id": "cond-207-c", "stratum": "clinical", "system": "icd10cm", "text": "Small bowel obstruction", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-207-s", "stratum": "synonym", "system": "snomed", "text": "SBO", "verdict": null}
+{"code": null, "display": null, "gold": ["K56.609"], "id": "cond-207-s", "stratum": "synonym", "system": "icd10cm", "text": "SBO", "verdict": null}
+{"code": "60241006", "display": "Female urinary stress incontinence (finding)", "gold": ["60241006"], "id": "cond-208-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "female urinary stress incontinence", "verdict": "exact"}
+{"code": "N39.3", "display": "Stress incontinence (female) (male)", "gold": ["N39.3"], "id": "cond-208-c", "stratum": "clinical", "system": "icd10cm", "text": "female urinary stress incontinence", "verdict": "exact"}
+{"code": "60241006", "display": "Female urinary stress incontinence (finding)", "gold": [], "id": "cond-208-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "fem stress incontinence", "verdict": "no gold label"}
+{"code": "N39.3", "display": "Stress incontinence (female) (male)", "gold": ["N39.3"], "id": "cond-208-s", "stratum": "synonym", "system": "icd10cm", "text": "fem stress incontinence", "verdict": "exact"}
+{"code": "237443002", "display": "Mastitis of mumps (disorder)", "gold": ["266579006"], "id": "cond-209-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Mastitis", "verdict": "narrower"}
+{"code": "N61.0", "display": "Mastitis without abscess", "gold": ["N61.0"], "id": "cond-209-c", "stratum": "clinical", "system": "icd10cm", "text": "Mastitis", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-209-s", "stratum": "synonym", "system": "snomed", "text": "inflamed breast", "verdict": null}
+{"code": null, "display": null, "gold": ["N61.0"], "id": "cond-209-s", "stratum": "synonym", "system": "icd10cm", "text": "inflamed breast", "verdict": null}
+{"code": "10509002", "display": "Acute bronchitis (disorder)", "gold": ["10509002"], "id": "cond-210-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "acute bronchitis", "verdict": "exact"}
+{"code": "J20.9", "display": "Acute bronchitis, unspecified", "gold": ["J20.9"], "id": "cond-210-c", "stratum": "clinical", "system": "icd10cm", "text": "acute bronchitis", "verdict": "exact"}
+{"code": "32398004", "display": "Bronchitis (disorder)", "gold": [], "id": "cond-210-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "bronchitis acute", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["J20.9"], "id": "cond-210-s", "stratum": "synonym", "system": "icd10cm", "text": "bronchitis acute", "verdict": null}
+{"code": "65363002", "display": "Otitis media (disorder)", "gold": ["65363002"], "id": "cond-211-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Otitis media", "verdict": "exact"}
+{"code": "H66.90", "display": "Otitis media, unspecified, unspecified ear", "gold": ["H66.90"], "id": "cond-211-c", "stratum": "clinical", "system": "icd10cm", "text": "Otitis media", "verdict": "exact"}
+{"code": "129127001", "display": "Infection of ear (disorder)", "gold": ["129127001"], "id": "cond-211-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Ear infection", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["H66.90"], "id": "cond-211-l", "stratum": "lay", "system": "icd10cm", "text": "Ear infection", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-211-s", "stratum": "synonym", "system": "snomed", "text": "BOM", "verdict": null}
+{"code": null, "display": null, "gold": ["H66.90"], "id": "cond-211-s", "stratum": "synonym", "system": "icd10cm", "text": "BOM", "verdict": null}
+{"code": "300956001", "display": "Low back strain (disorder)", "gold": [], "id": "cond-212-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Back strain", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["S39.012A", "S39.012D", "S39.012S"], "id": "cond-212-c", "stratum": "clinical", "system": "icd10cm", "text": "Back strain", "verdict": null}
+{"code": "309710005", "display": "Lumbosacral strain (disorder)", "gold": [], "id": "cond-212-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "lumbo sacral strain", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["S39.012A", "S39.012D", "S39.012S"], "id": "cond-212-s", "stratum": "synonym", "system": "icd10cm", "text": "lumbo sacral strain", "verdict": null}
+{"code": "31822004", "display": "Urethritis (disorder)", "gold": ["31822004"], "id": "cond-213-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Urethritis", "verdict": "exact"}
+{"code": "N34.2", "display": "Other urethritis", "gold": ["N34.2"], "id": "cond-213-c", "stratum": "clinical", "system": "icd10cm", "text": "Urethritis", "verdict": "exact"}
+{"code": "13600006", "display": "Folliculitis (disorder)", "gold": ["13600006"], "id": "cond-214-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Folliculitis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["L73.9"], "id": "cond-214-c", "stratum": "clinical", "system": "icd10cm", "text": "Folliculitis", "verdict": null}
+{"code": "262525000", "display": "Chest injury (disorder)", "gold": [], "id": "cond-215-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Chest trauma", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["S29.9XXA", "S29.9XXD", "S29.9XXS"], "id": "cond-215-c", "stratum": "clinical", "system": "icd10cm", "text": "Chest trauma", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-215-s", "stratum": "synonym", "system": "snomed", "text": "rule out thoracic trauma observation", "verdict": null}
+{"code": null, "display": null, "gold": ["S29.9XXA", "S29.9XXD", "S29.9XXS"], "id": "cond-215-s", "stratum": "synonym", "system": "icd10cm", "text": "rule out thoracic trauma observation", "verdict": null}
+{"code": "733657002", "display": "Diverticulosis of colon (finding)", "gold": [], "id": "cond-216-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Colon diverticulosis", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["K57.30"], "id": "cond-216-c", "stratum": "clinical", "system": "icd10cm", "text": "Colon diverticulosis", "verdict": null}
+{"code": "398050005", "display": "Diverticular disease of colon (disorder)", "gold": [], "id": "cond-216-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "colonic diverticulosis", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["K57.30"], "id": "cond-216-s", "stratum": "synonym", "system": "icd10cm", "text": "colonic diverticulosis", "verdict": null}
+{"code": "9713002", "display": "Prostatitis (disorder)", "gold": ["9713002"], "id": "cond-217-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Prostatitis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["N41.9"], "id": "cond-217-c", "stratum": "clinical", "system": "icd10cm", "text": "Prostatitis", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-217-s", "stratum": "synonym", "system": "snomed", "text": "inflamed prostate", "verdict": null}
+{"code": null, "display": null, "gold": ["N41.9"], "id": "cond-217-s", "stratum": "synonym", "system": "icd10cm", "text": "inflamed prostate", "verdict": null}
+{"code": "15188001", "display": "Hearing loss (disorder)", "gold": ["15188001"], "id": "cond-218-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hearing loss", "verdict": "exact"}
+{"code": "H91.90", "display": "Unspecified hearing loss, unspecified ear", "gold": ["H91.90"], "id": "cond-218-c", "stratum": "clinical", "system": "icd10cm", "text": "Hearing loss", "verdict": "exact"}
+{"code": "162344009", "display": "Bilateral deafness (disorder)", "gold": [], "id": "cond-218-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "deafness", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["H91.90"], "id": "cond-218-s", "stratum": "synonym", "system": "icd10cm", "text": "deafness", "verdict": null}
+{"code": "302215000", "display": "Thrombocytopenic disorder (disorder)", "gold": ["302215000"], "id": "cond-219-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Thrombocytopenia", "verdict": "exact"}
+{"code": "D69.6", "display": "Thrombocytopenia, unspecified", "gold": ["D69.6"], "id": "cond-219-c", "stratum": "clinical", "system": "icd10cm", "text": "Thrombocytopenia", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-219-l", "stratum": "lay", "system": "snomed", "text": "low platelets", "verdict": null}
+{"code": null, "display": null, "gold": ["D69.6"], "id": "cond-219-l", "stratum": "lay", "system": "icd10cm", "text": "low platelets", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-219-s", "stratum": "synonym", "system": "snomed", "text": "platelets low", "verdict": null}
+{"code": null, "display": null, "gold": ["D69.6"], "id": "cond-219-s", "stratum": "synonym", "system": "icd10cm", "text": "platelets low", "verdict": null}
+{"code": "208388003", "display": "Fracture at wrist and/or hand level (disorder)", "gold": [], "id": "cond-220-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Wrist fracture", "verdict": "no gold label"}
+{"code": "S62", "display": "Fracture at wrist and hand level", "gold": ["S62.90XA", "S62.90XB", "S62.90XD", "S62.90XG", "S62.90XK", "S62.90XP", "S62.90XS"], "id": "cond-220-c", "stratum": "clinical", "system": "icd10cm", "text": "Wrist fracture", "verdict": "parent of the gold code"}
+{"code": null, "display": null, "gold": [], "id": "cond-220-s", "stratum": "synonym", "system": "snomed", "text": "Fx carpal bone", "verdict": null}
+{"code": null, "display": null, "gold": ["S62.90XA", "S62.90XB", "S62.90XD", "S62.90XG", "S62.90XK", "S62.90XP", "S62.90XS"], "id": "cond-220-s", "stratum": "synonym", "system": "icd10cm", "text": "Fx carpal bone", "verdict": null}
+{"code": "81418003", "display": "Nummular eczema (disorder)", "gold": ["81418003"], "id": "cond-221-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "nummular eczema", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["L30.0"], "id": "cond-221-c", "stratum": "clinical", "system": "icd10cm", "text": "nummular eczema", "verdict": null}
+{"code": "81418003", "display": "Nummular eczema (disorder)", "gold": [], "id": "cond-221-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "eczema nummular", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["L30.0"], "id": "cond-221-s", "stratum": "synonym", "system": "icd10cm", "text": "eczema nummular", "verdict": null}
+{"code": "15167005", "display": "Alcohol abuse (disorder)", "gold": ["15167005"], "id": "cond-222-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "alcohol abuse", "verdict": "exact"}
+{"code": "F10.10", "display": "Alcohol abuse, uncomplicated", "gold": ["F10.10"], "id": "cond-222-c", "stratum": "clinical", "system": "icd10cm", "text": "alcohol abuse", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-222-s", "stratum": "synonym", "system": "snomed", "text": "EtOH Abuse", "verdict": null}
+{"code": null, "display": null, "gold": ["F10.10"], "id": "cond-222-s", "stratum": "synonym", "system": "icd10cm", "text": "EtOH Abuse", "verdict": null}
+{"code": "93163002", "display": "Lipoma (disorder)", "gold": [], "id": "cond-223-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Lipoma", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["D17.9"], "id": "cond-223-c", "stratum": "clinical", "system": "icd10cm", "text": "Lipoma", "verdict": null}
+{"code": "57406009", "display": "Carpal tunnel syndrome (disorder)", "gold": ["57406009"], "id": "cond-224-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Carpal tunnel syndrome", "verdict": "exact"}
+{"code": "G56.00", "display": "Carpal tunnel syndrome, unspecified upper limb", "gold": ["G56.00"], "id": "cond-224-c", "stratum": "clinical", "system": "icd10cm", "text": "Carpal tunnel syndrome", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-224-s", "stratum": "synonym", "system": "snomed", "text": "CTS", "verdict": null}
+{"code": null, "display": null, "gold": ["G56.00"], "id": "cond-224-s", "stratum": "synonym", "system": "icd10cm", "text": "CTS", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-225-c", "stratum": "clinical", "system": "snomed", "text": "testicular adenoma", "verdict": null}
+{"code": null, "display": null, "gold": ["N50.89"], "id": "cond-225-c", "stratum": "clinical", "system": "icd10cm", "text": "testicular adenoma", "verdict": null}
+{"code": "444408007", "display": "Tubular adenoma (disorder)", "gold": [], "id": "cond-225-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "Pick's tubular adenoma", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["N50.89"], "id": "cond-225-s", "stratum": "synonym", "system": "icd10cm", "text": "Pick's tubular adenoma", "verdict": null}
+{"code": "3135009", "display": "Otitis externa (disorder)", "gold": ["3135009"], "id": "cond-226-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Otitis externa", "verdict": "exact"}
+{"code": "H60.8X2", "display": "Other otitis externa, left ear", "gold": ["H60.90"], "id": "cond-226-c", "stratum": "clinical", "system": "icd10cm", "text": "Otitis externa", "verdict": "same category, other code"}
+{"code": null, "display": null, "gold": ["3135009"], "id": "cond-226-l", "stratum": "lay", "system": "snomed", "text": "Swimmer's ear", "verdict": null}
+{"code": "H60.339", "display": "Swimmer's ear, unspecified ear", "gold": ["H60.90"], "id": "cond-226-l", "stratum": "lay", "system": "icd10cm", "text": "Swimmer's ear", "verdict": "same category, other code"}
+{"code": "86981007", "display": "Infective otitis externa (disorder)", "gold": [], "id": "cond-226-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "infec otitis externa NOS", "verdict": "no gold label"}
+{"code": "H60.39", "display": "Other infective otitis externa", "gold": ["H60.90"], "id": "cond-226-s", "stratum": "synonym", "system": "icd10cm", "text": "infec otitis externa NOS", "verdict": "same category, other code"}
+{"code": "53741008", "display": "Coronary arteriosclerosis (disorder)", "gold": ["53741008"], "id": "cond-227-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Coronary artery disease", "verdict": "exact"}
+{"code": "I25.10", "display": "Atherosclerotic heart disease of native coronary artery without angina pectoris", "gold": ["I25.10"], "id": "cond-227-c", "stratum": "clinical", "system": "icd10cm", "text": "Coronary artery disease", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-227-s", "stratum": "synonym", "system": "snomed", "text": "ASHD", "verdict": null}
+{"code": null, "display": null, "gold": ["I25.10"], "id": "cond-227-s", "stratum": "synonym", "system": "icd10cm", "text": "ASHD", "verdict": null}
+{"code": "80967001", "display": "Dental caries (disorder)", "gold": [], "id": "cond-228-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Carious teeth", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["K02.9"], "id": "cond-228-c", "stratum": "clinical", "system": "icd10cm", "text": "Carious teeth", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-228-l", "stratum": "lay", "system": "snomed", "text": "Dental cavities", "verdict": null}
+{"code": null, "display": null, "gold": ["K02.9"], "id": "cond-228-l", "stratum": "lay", "system": "icd10cm", "text": "Dental cavities", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-228-s", "stratum": "synonym", "system": "snomed", "text": "cavities", "verdict": null}
+{"code": null, "display": null, "gold": ["K02.9"], "id": "cond-228-s", "stratum": "synonym", "system": "icd10cm", "text": "cavities", "verdict": null}
+{"code": "397513003", "display": "Hordeolum (disorder)", "gold": ["397513003"], "id": "cond-229-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hordeolum", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["H00.019"], "id": "cond-229-c", "stratum": "clinical", "system": "icd10cm", "text": "Hordeolum", "verdict": null}
+{"code": null, "display": null, "gold": ["1489008"], "id": "cond-229-s", "stratum": "synonym", "system": "snomed", "text": "stye", "verdict": null}
+{"code": null, "display": null, "gold": ["H00.019"], "id": "cond-229-s", "stratum": "synonym", "system": "icd10cm", "text": "stye", "verdict": null}
+{"code": "128053003", "display": "Deep venous thrombosis (disorder)", "gold": ["128053003"], "id": "cond-230-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Deep vein thrombosis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["I82.409"], "id": "cond-230-c", "stratum": "clinical", "system": "icd10cm", "text": "Deep vein thrombosis", "verdict": null}
+{"code": null, "display": null, "gold": ["128053003"], "id": "cond-230-s", "stratum": "synonym", "system": "snomed", "text": "DVT", "verdict": null}
+{"code": null, "display": null, "gold": ["I82.409"], "id": "cond-230-s", "stratum": "synonym", "system": "icd10cm", "text": "DVT", "verdict": null}
+{"code": "419266001", "display": "Condyloma acuminata of cervix (disorder)", "gold": [], "id": "cond-231-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Condyloma acuminata", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["A63.0"], "id": "cond-231-c", "stratum": "clinical", "system": "icd10cm", "text": "Condyloma acuminata", "verdict": null}
+{"code": "266113007", "display": "Genital warts (disorder)", "gold": ["266113007"], "id": "cond-231-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Genital warts", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["A63.0"], "id": "cond-231-l", "stratum": "lay", "system": "icd10cm", "text": "Genital warts", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-231-s", "stratum": "synonym", "system": "snomed", "text": "cauliflower excrescence", "verdict": null}
+{"code": null, "display": null, "gold": ["A63.0"], "id": "cond-231-s", "stratum": "synonym", "system": "icd10cm", "text": "cauliflower excrescence", "verdict": null}
+{"code": "125595000", "display": "Injury of upper arm (disorder)", "gold": [], "id": "cond-232-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Shoulder or upper arm injury", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["S49.90XA", "S49.90XD", "S49.90XS"], "id": "cond-232-c", "stratum": "clinical", "system": "icd10cm", "text": "Shoulder or upper arm injury", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-232-s", "stratum": "synonym", "system": "snomed", "text": "injury to shoulder or upper arm", "verdict": null}
+{"code": null, "display": null, "gold": ["S49.90XA", "S49.90XD", "S49.90XS"], "id": "cond-232-s", "stratum": "synonym", "system": "icd10cm", "text": "injury to shoulder or upper arm", "verdict": null}
+{"code": "209557005", "display": "Neck sprain (disorder)", "gold": ["209557005"], "id": "cond-233-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Cervical sprain", "verdict": "exact"}
+{"code": "S13.4XXA", "display": "Sprain of ligaments of cervical spine, initial encounter", "gold": ["S13.9XXA", "S13.9XXD", "S13.9XXS"], "id": "cond-233-c", "stratum": "clinical", "system": "icd10cm", "text": "Cervical sprain", "verdict": "same category, other code"}
+{"code": null, "display": null, "gold": ["360450007"], "id": "cond-233-s", "stratum": "synonym", "system": "snomed", "text": "cervical strain", "verdict": null}
+{"code": null, "display": null, "gold": ["S13.9XXA", "S13.9XXD", "S13.9XXS"], "id": "cond-233-s", "stratum": "synonym", "system": "icd10cm", "text": "cervical strain", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-234-c", "stratum": "clinical", "system": "snomed", "text": "Cerumen impaction", "verdict": null}
+{"code": null, "display": null, "gold": ["H61.20"], "id": "cond-234-c", "stratum": "clinical", "system": "icd10cm", "text": "Cerumen impaction", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-234-s", "stratum": "synonym", "system": "snomed", "text": "ear wax impacted", "verdict": null}
+{"code": null, "display": null, "gold": ["H61.20"], "id": "cond-234-s", "stratum": "synonym", "system": "icd10cm", "text": "ear wax impacted", "verdict": null}
+{"code": "767666009", "display": "Epidermal inclusion cyst of eyelid (disorder)", "gold": ["419893006"], "id": "cond-235-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Epidermal inclusion cyst", "verdict": "narrower"}
+{"code": "L72.0", "display": "Epidermal cyst", "gold": ["L72.0"], "id": "cond-235-c", "stratum": "clinical", "system": "icd10cm", "text": "Epidermal inclusion cyst", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-235-s", "stratum": "synonym", "system": "snomed", "text": "EIC", "verdict": null}
+{"code": null, "display": null, "gold": ["L72.0"], "id": "cond-235-s", "stratum": "synonym", "system": "icd10cm", "text": "EIC", "verdict": null}
+{"code": "53891004", "display": "Lichen simplex chronicus (disorder)", "gold": ["53891004"], "id": "cond-236-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Lichen simplex chronicus", "verdict": "exact"}
+{"code": "L28.0", "display": "Lichen simplex chronicus", "gold": ["L28.0"], "id": "cond-236-c", "stratum": "clinical", "system": "icd10cm", "text": "Lichen simplex chronicus", "verdict": "exact"}
+{"code": null, "display": null, "gold": [], "id": "cond-236-s", "stratum": "synonym", "system": "snomed", "text": "LSC", "verdict": null}
+{"code": null, "display": null, "gold": ["L28.0"], "id": "cond-236-s", "stratum": "synonym", "system": "icd10cm", "text": "LSC", "verdict": null}
+{"code": "89362005", "display": "Weight loss (finding)", "gold": ["262285001"], "id": "cond-237-c", "inactive_now": true, "stratum": "clinical", "system": "snomed", "text": "Weight loss", "verdict": "stale: since replaced by the gold concept"}
+{"code": "R63.4", "display": "Abnormal weight loss", "gold": ["R63.4"], "id": "cond-237-c", "stratum": "clinical", "system": "icd10cm", "text": "Weight loss", "verdict": "exact"}
+{"code": "267024001", "display": "Abnormal weight loss (finding)", "gold": [], "id": "cond-237-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "abnormal loss of weight", "verdict": "no gold label"}
+{"code": "R63.4", "display": "Abnormal weight loss", "gold": ["R63.4"], "id": "cond-237-s", "stratum": "synonym", "system": "icd10cm", "text": "abnormal loss of weight", "verdict": "exact"}
+{"code": "81000006", "display": "Pediculosis capitis (disorder)", "gold": ["81000006"], "id": "cond-238-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Pediculosis capitis", "verdict": "exact"}
+{"code": "B85.0", "display": "Pediculosis due to Pediculus humanus capitis", "gold": ["B85.0"], "id": "cond-238-c", "stratum": "clinical", "system": "icd10cm", "text": "Pediculosis capitis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["81000006"], "id": "cond-238-l", "stratum": "lay", "system": "snomed", "text": "Head lice", "verdict": null}
+{"code": null, "display": null, "gold": ["B85.0"], "id": "cond-238-l", "stratum": "lay", "system": "icd10cm", "text": "Head lice", "verdict": null}
+{"code": "263129009", "display": "Sprain of ligament of finger (disorder)", "gold": [], "id": "cond-239-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Finger sprain", "verdict": "no gold label"}
+{"code": "S63.619A", "display": "Unspecified sprain of unspecified finger, initial encounter", "gold": ["S63.619A", "S63.619D", "S63.619S"], "id": "cond-239-c", "stratum": "clinical", "system": "icd10cm", "text": "Finger sprain", "verdict": "exact"}
+{"code": "266599000", "display": "Dysmenorrhea (disorder)", "gold": ["266599000"], "id": "cond-240-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Dysmenorrhea", "verdict": "exact"}
+{"code": "N94.6", "display": "Dysmenorrhea, unspecified", "gold": ["N94.6"], "id": "cond-240-c", "stratum": "clinical", "system": "icd10cm", "text": "Dysmenorrhea", "verdict": "exact"}
+{"code": "431416001", "display": "Menstrual cramp (finding)", "gold": ["266599000"], "id": "cond-240-l", "inactive_now": false, "stratum": "lay", "system": "snomed", "text": "Menstrual cramps", "verdict": "different entity"}
+{"code": null, "display": null, "gold": ["N94.6"], "id": "cond-240-l", "stratum": "lay", "system": "icd10cm", "text": "Menstrual cramps", "verdict": null}
+{"code": "431416001", "display": "Menstrual cramp (finding)", "gold": [], "id": "cond-240-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "menstrual cramping", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["N94.6"], "id": "cond-240-s", "stratum": "synonym", "system": "icd10cm", "text": "menstrual cramping", "verdict": null}
+{"code": null, "display": null, "gold": ["165816005"], "id": "cond-241-c", "stratum": "clinical", "system": "snomed", "text": "HIV positive", "verdict": null}
+{"code": null, "display": null, "gold": ["Z21"], "id": "cond-241-c", "stratum": "clinical", "system": "icd10cm", "text": "HIV positive", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-241-s", "stratum": "synonym", "system": "snomed", "text": "HIV+", "verdict": null}
+{"code": null, "display": null, "gold": ["Z21"], "id": "cond-241-s", "stratum": "synonym", "system": "icd10cm", "text": "HIV+", "verdict": null}
+{"code": "63491006", "display": "Intermittent claudication (finding)", "gold": ["63491006"], "id": "cond-242-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Claudication", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["I73.9"], "id": "cond-242-c", "stratum": "clinical", "system": "icd10cm", "text": "Claudication", "verdict": null}
+{"code": "162116003", "display": "Increased frequency of urination (finding)", "gold": ["162116003"], "id": "cond-243-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Urinary frequency", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R35.0"], "id": "cond-243-c", "stratum": "clinical", "system": "icd10cm", "text": "Urinary frequency", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-243-s", "stratum": "synonym", "system": "snomed", "text": "frequency", "verdict": null}
+{"code": null, "display": null, "gold": ["R35.0"], "id": "cond-243-s", "stratum": "synonym", "system": "icd10cm", "text": "frequency", "verdict": null}
+{"code": "33261009", "display": "Abscess of tonsil (disorder)", "gold": [], "id": "cond-244-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Tonsillar abscess", "verdict": "no gold label"}
+{"code": null, "display": null, "gold": ["J36"], "id": "cond-244-c", "stratum": "clinical", "system": "icd10cm", "text": "Tonsillar abscess", "verdict": null}
+{"code": "15033003", "display": "Peritonsillar abscess (disorder)", "gold": [], "id": "cond-244-s", "inactive_now": false, "stratum": "synonym", "system": "snomed", "text": "abscess peritonsillar", "verdict": "no gold label"}
+{"code": "J36", "display": "Peritonsillar abscess", "gold": ["J36"], "id": "cond-244-s", "stratum": "synonym", "system": "icd10cm", "text": "abscess peritonsillar", "verdict": "exact"}
+{"code": "25064002", "display": "Headache (finding)", "gold": ["25064002"], "id": "cond-245-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Headache", "verdict": "exact"}
+{"code": "R51.9", "display": "Headache, unspecified", "gold": ["R51.9"], "id": "cond-245-c", "stratum": "clinical", "system": "icd10cm", "text": "Headache", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["25064002"], "id": "cond-245-s", "stratum": "synonym", "system": "snomed", "text": "cephalgia", "verdict": null}
+{"code": null, "display": null, "gold": ["R51.9"], "id": "cond-245-s", "stratum": "synonym", "system": "icd10cm", "text": "cephalgia", "verdict": null}
+{"code": "82272006", "display": "Common cold (disorder)", "gold": ["82272006"], "id": "cond-246-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Common cold", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["J00"], "id": "cond-246-c", "stratum": "clinical", "system": "icd10cm", "text": "Common cold", "verdict": null}
+{"code": null, "display": null, "gold": ["82272006"], "id": "cond-246-s", "stratum": "synonym", "system": "snomed", "text": "Acute nasopharyngitis", "verdict": null}
+{"code": null, "display": null, "gold": ["J00"], "id": "cond-246-s", "stratum": "synonym", "system": "icd10cm", "text": "Acute nasopharyngitis", "verdict": null}
+{"code": "302227002", "display": "Ecchymosis (finding)", "gold": ["302227002"], "id": "cond-247-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Ecchymosis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["R58"], "id": "cond-247-c", "stratum": "clinical", "system": "icd10cm", "text": "Ecchymosis", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-247-l", "stratum": "lay", "system": "snomed", "text": "large bruise", "verdict": null}
+{"code": null, "display": null, "gold": ["R58"], "id": "cond-247-l", "stratum": "lay", "system": "icd10cm", "text": "large bruise", "verdict": null}
+{"code": null, "display": null, "gold": ["125667009"], "id": "cond-247-s", "stratum": "synonym", "system": "snomed", "text": "bruise", "verdict": null}
+{"code": null, "display": null, "gold": ["R58"], "id": "cond-247-s", "stratum": "synonym", "system": "icd10cm", "text": "bruise", "verdict": null}
+{"code": "66857006", "display": "Hemoptysis (finding)", "gold": ["66857006"], "id": "cond-248-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "Hemoptysis", "verdict": "exact"}
+{"code": "R04.2", "display": "Hemoptysis", "gold": ["R04.2"], "id": "cond-248-c", "stratum": "clinical", "system": "icd10cm", "text": "Hemoptysis", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["66857006"], "id": "cond-248-l", "stratum": "lay", "system": "snomed", "text": "Coughing up blood", "verdict": null}
+{"code": null, "display": null, "gold": ["R04.2"], "id": "cond-248-l", "stratum": "lay", "system": "icd10cm", "text": "Coughing up blood", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-248-s", "stratum": "synonym", "system": "snomed", "text": "blood in sputum", "verdict": null}
+{"code": null, "display": null, "gold": ["R04.2"], "id": "cond-248-s", "stratum": "synonym", "system": "icd10cm", "text": "blood in sputum", "verdict": null}
+{"code": "44991000119100", "display": "[term of a national extension, not reproduced]", "gold": ["44991000119100"], "id": "cond-249-c", "inactive_now": false, "stratum": "clinical", "system": "snomed", "text": "dysfunctional uterine bleeding", "verdict": "exact"}
+{"code": null, "display": null, "gold": ["N93.9"], "id": "cond-249-c", "stratum": "clinical", "system": "icd10cm", "text": "dysfunctional uterine bleeding", "verdict": null}
+{"code": null, "display": null, "gold": [], "id": "cond-249-s", "stratum": "synonym", "system": "snomed", "text": "DUB", "verdict": null}
+{"code": null, "display": null, "gold": ["N93.9"], "id": "cond-249-s", "stratum": "synonym", "system": "icd10cm", "text": "DUB", "verdict": null}
+{"code": null, "display": null, "gold": ["34000006"], "id": "cond-250-c", "stratum": "clinical", "system": "snomed", "text": "Crohns disease", "verdict": null}
+{"code": null, "display": null, "gold": ["K50.90"], "id": "cond-250-c", "stratum": "clinical", "system": "icd10cm", "text": "Crohns disease", "verdict": null}
+{"code": null, "display": null, "gold": ["50440006"], "id": "cond-250-s", "stratum": "synonym", "system": "snomed", "text": "granulomatous colitis", "verdict": null}
+{"code": null, "display": null, "gold": ["K50.90"], "id": "cond-250-s", "stratum": "synonym", "system": "icd10cm", "text": "granulomatous colitis", "verdict": null}

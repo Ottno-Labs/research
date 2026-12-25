@@ -1,0 +1,1041 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:159e69e6-b273-569b-a684-39197537a586"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:7c3932e8-0d97-54bc-9363-6025c8cb5bdb",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "7c3932e8-0d97-54bc-9363-6025c8cb5bdb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take bee stings without problems (severity: Moderate)</li><li>tolerates bee stings fine (reaction: hives)</li><li>shellfish allergy (reaction: trouble breathing)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:fad0738c-fe98-53ce-9546-e4a4e0ab1777"
+       },
+       {
+        "reference": "urn:uuid:0c235c59-1115-507b-b3ab-370003311351"
+       },
+       {
+        "reference": "urn:uuid:832965b9-c37e-5af2-963b-37dde8372751"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ear wax impacted (onset date: 2005-10-18)</li><li>Femur Fx (onset date: 1983-02-23)</li><li>Urethritis (resolved date: 1982-08)</li><li>drowsiness (onset date: 1988-08-12)</li><li>Recent Diagnoses: sister - osteoporosis (onset date: 1983-11) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e20b4de6-b6d5-5c29-a8a3-e3d668f92c2e"
+       },
+       {
+        "reference": "urn:uuid:92e9913a-924a-533e-a7df-754acd754229"
+       },
+       {
+        "reference": "urn:uuid:47972de6-9459-5367-ba29-6c4f58a3e1f9"
+       },
+       {
+        "reference": "urn:uuid:dc774ea2-fdb1-5c6e-a63f-20cf13910668"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nephrectomy (date: 2008-03-17)</li><li>Sclerotherapy for varicose or spider veins (date: 1972-03-19) [not yet reviewed by the person]</li><li>Vasectomy</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2320af58-3bc4-5873-8d69-c5782fe4b16c"
+       },
+       {
+        "reference": "urn:uuid:4d06b206-78fc-5aca-8b62-ff07df2af809"
+       },
+       {
+        "reference": "urn:uuid:d586d2fe-f757-5027-a115-acc1dd2756d4"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>HLA-DR (value: DONE) [not yet reviewed by the person]</li><li>Creatine Kinase (CK) (date: 1982-09-08; unit: IU/L; value: 73)</li><li>CD117 (value: DONE) [inactive]</li><li>Macrophages, Pleural Fluid (value: 9) [not yet reviewed by the person]</li><li>Oxygen (date: 1968-03; unit: %; value: 50)</li><li>Calculated TBG (date: 1961; unit: Ratio; value: 1.01) [inactive]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:deadca8d-975a-574a-b09f-481c9ef5d5a7"
+       },
+       {
+        "reference": "urn:uuid:58e4a792-2d37-5828-b38a-437dffd67c1a"
+       },
+       {
+        "reference": "urn:uuid:1a67b80c-6420-5efa-8890-2f29a8028208"
+       },
+       {
+        "reference": "urn:uuid:8dd0516a-7300-586d-84f1-b84ee84d3b79"
+       },
+       {
+        "reference": "urn:uuid:137eb825-f843-5faa-adaa-effd1ab87d18"
+       },
+       {
+        "reference": "urn:uuid:3d28c705-bbb7-5306-895f-95863d0a57e3"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1981-02)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:59df53eb-2570-5dd0-b60c-4a64f7842bb1"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Health care proxy on file [inactive]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia</li><li>Broken hip</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist [inactive, not yet reviewed by the person]</li><li>Dr. Example, endocrinology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "d46d952f-e746-537c-bf9a-718f9291a29c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person47 Synthetic, born 1930-03-25. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person47 Synthetic"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1930-03-25",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fad0738c-fe98-53ce-9546-e4a4e0ab1777",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "fad0738c-fe98-53ce-9546-e4a4e0ab1777",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take bee stings without problems (severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "I can take bee stings without problems"
+    },
+    "patient": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0c235c59-1115-507b-b3ab-370003311351",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "0c235c59-1115-507b-b3ab-370003311351",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tolerates bee stings fine (reaction: hives)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "tolerates bee stings fine"
+    },
+    "patient": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:832965b9-c37e-5af2-963b-37dde8372751",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "832965b9-c37e-5af2-963b-37dde8372751",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish allergy (reaction: trouble breathing)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e20b4de6-b6d5-5c29-a8a3-e3d668f92c2e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e20b4de6-b6d5-5c29-a8a3-e3d668f92c2e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ear wax impacted (onset date: 2005-10-18)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "ear wax impacted"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "onsetDateTime": "2005-10-18"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:92e9913a-924a-533e-a7df-754acd754229",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "92e9913a-924a-533e-a7df-754acd754229",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Femur Fx (onset date: 1983-02-23)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Femur Fx"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "onsetDateTime": "1983-02-23"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:47972de6-9459-5367-ba29-6c4f58a3e1f9",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "47972de6-9459-5367-ba29-6c4f58a3e1f9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urethritis (resolved date: 1982-08)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "31822004"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "N34.2"
+      }
+     ],
+     "text": "Urethritis"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dc774ea2-fdb1-5c6e-a63f-20cf13910668",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "dc774ea2-fdb1-5c6e-a63f-20cf13910668",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>drowsiness (onset date: 1988-08-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "271782001"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R40.0"
+      }
+     ],
+     "text": "drowsiness"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "onsetDateTime": "1988-08-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2320af58-3bc4-5873-8d69-c5782fe4b16c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "2320af58-3bc4-5873-8d69-c5782fe4b16c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nephrectomy (date: 2008-03-17)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "175905003"
+      }
+     ],
+     "text": "Nephrectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "performedDateTime": "2008-03-17"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d06b206-78fc-5aca-8b62-ff07df2af809",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "4d06b206-78fc-5aca-8b62-ff07df2af809",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sclerotherapy for varicose or spider veins (date: 1972-03-19) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Sclerotherapy for varicose or spider veins"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "performedDateTime": "1972-03-19"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d586d2fe-f757-5027-a115-acc1dd2756d4",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "d586d2fe-f757-5027-a115-acc1dd2756d4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vasectomy</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "22523008"
+      }
+     ],
+     "text": "Vasectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:deadca8d-975a-574a-b09f-481c9ef5d5a7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "deadca8d-975a-574a-b09f-481c9ef5d5a7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>HLA-DR (value: DONE) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "HLA-DR"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:58e4a792-2d37-5828-b38a-437dffd67c1a",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "58e4a792-2d37-5828-b38a-437dffd67c1a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Creatine Kinase (CK) (date: 1982-09-08; unit: IU/L; value: 73)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2157-6"
+      }
+     ],
+     "text": "Creatine Kinase (CK)"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "effectiveDateTime": "1982-09-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 73,
+     "unit": "IU/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "[IU]/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1a67b80c-6420-5efa-8890-2f29a8028208",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1a67b80c-6420-5efa-8890-2f29a8028208",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD117 (value: DONE) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD117"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8dd0516a-7300-586d-84f1-b84ee84d3b79",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "8dd0516a-7300-586d-84f1-b84ee84d3b79",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Macrophages, Pleural Fluid (value: 9) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Macrophages, Pleural Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 9
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:137eb825-f843-5faa-adaa-effd1ab87d18",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "137eb825-f843-5faa-adaa-effd1ab87d18",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Oxygen (date: 1968-03; unit: %; value: 50)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Oxygen"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "effectiveDateTime": "1968-03",
+    "performer": [
+     {
+      "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 50,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3d28c705-bbb7-5306-895f-95863d0a57e3",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3d28c705-bbb7-5306-895f-95863d0a57e3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Calculated TBG (date: 1961; unit: Ratio; value: 1.01) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Calculated TBG"
+    },
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "effectiveDateTime": "1961",
+    "performer": [
+     {
+      "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.01,
+     "unit": "Ratio",
+     "system": "http://unitsofmeasure.org",
+     "code": "{ratio}"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a528df2b-2fa6-5b1f-8c65-10df3b21804e",
+   "resource": {
+    "resourceType": "Device",
+    "id": "a528df2b-2fa6-5b1f-8c65-10df3b21804e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:59df53eb-2570-5dd0-b60c-4a64f7842bb1",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "59df53eb-2570-5dd0-b60c-4a64f7842bb1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1981-02)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:d46d952f-e746-537c-bf9a-718f9291a29c"
+    },
+    "timingDateTime": "1981-02",
+    "device": {
+     "reference": "urn:uuid:a528df2b-2fa6-5b1f-8c65-10df3b21804e"
+    }
+   }
+  }
+ ]
+}

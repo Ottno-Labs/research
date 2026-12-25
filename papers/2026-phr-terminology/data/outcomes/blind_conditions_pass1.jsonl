@@ -1,0 +1,470 @@
+{"coded": true, "codes": [{"code": "237570007", "display": "Multinodular goiter (disorder)", "system": "snomed"}], "id": "cond-001-c"}
+{"coded": false, "codes": [], "id": "cond-001-s"}
+{"coded": false, "codes": [], "id": "cond-002-c"}
+{"coded": true, "codes": [{"code": "40917007", "display": "Clouded consciousness (finding)", "system": "snomed"}, {"code": "R41.0", "display": "Disorientation, unspecified", "system": "icd10cm"}], "id": "cond-003-c"}
+{"coded": true, "codes": [{"code": "62476001", "display": "Disorientated (finding)", "system": "snomed"}, {"code": "R41.0", "display": "Disorientation, unspecified", "system": "icd10cm"}], "id": "cond-003-s"}
+{"coded": true, "codes": [{"code": "43339004", "display": "Hypokalemia (disorder)", "system": "snomed"}, {"code": "E87.6", "display": "Hypokalemia", "system": "icd10cm"}], "id": "cond-004-c"}
+{"coded": false, "codes": [], "id": "cond-004-l"}
+{"coded": false, "codes": [], "id": "cond-004-s"}
+{"coded": true, "codes": [{"code": "71620000", "display": "Fracture of femur (disorder)", "system": "snomed"}, {"code": "S72.90XA", "display": "Unspecified fracture of unspecified femur, initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-005-c"}
+{"coded": false, "codes": [], "id": "cond-005-s"}
+{"coded": true, "codes": [{"code": "32398004", "display": "Bronchitis (disorder)", "system": "snomed"}, {"code": "J40", "display": "Bronchitis, not specified as acute or chronic", "system": "icd10cm"}], "id": "cond-006-c"}
+{"coded": true, "codes": [{"code": "45816000", "display": "Pyelonephritis (disorder)", "system": "snomed"}, {"code": "N10", "display": "Acute pyelonephritis", "system": "icd10cm"}], "id": "cond-007-c"}
+{"coded": true, "codes": [{"code": "129128006", "display": "Infectious disorder of kidney (disorder)", "system": "snomed"}], "id": "cond-007-l"}
+{"coded": false, "codes": [], "id": "cond-008-c"}
+{"coded": false, "codes": [], "id": "cond-008-s"}
+{"coded": true, "codes": [{"code": "34801009", "display": "Ectopic pregnancy (disorder)", "system": "snomed"}, {"code": "O00.9", "display": "Ectopic pregnancy, unspecified", "system": "icd10cm"}], "id": "cond-009-c"}
+{"coded": true, "codes": [{"code": "34801009", "display": "Ectopic pregnancy (disorder)", "system": "snomed"}, {"code": "O00.9", "display": "Ectopic pregnancy, unspecified", "system": "icd10cm"}], "id": "cond-009-s"}
+{"coded": true, "codes": [{"code": "274667000", "display": "Jaw pain (finding)", "system": "snomed"}, {"code": "R68.84", "display": "Jaw pain", "system": "icd10cm"}], "id": "cond-010-c"}
+{"coded": false, "codes": [], "id": "cond-010-s"}
+{"coded": true, "codes": [{"code": "13645005", "display": "Chronic obstructive lung disease (disorder)", "system": "snomed"}, {"code": "J44.9", "display": "Chronic obstructive pulmonary disease, unspecified", "system": "icd10cm"}], "id": "cond-011-c"}
+{"coded": false, "codes": [], "id": "cond-011-s"}
+{"coded": true, "codes": [{"code": "89627008", "display": "Hyponatremia (disorder)", "system": "snomed"}], "id": "cond-012-c"}
+{"coded": false, "codes": [], "id": "cond-012-l"}
+{"coded": false, "codes": [], "id": "cond-012-s"}
+{"coded": true, "codes": [{"code": "57920007", "display": "Herpetic gingivostomatitis (disorder)", "system": "snomed"}, {"code": "B00.2", "display": "Herpesviral gingivostomatitis and pharyngotonsillitis", "system": "icd10cm"}], "id": "cond-013-c"}
+{"coded": true, "codes": [{"code": "235058001", "display": "Oral mucosal herpes (disorder)", "system": "snomed"}], "id": "cond-013-s"}
+{"coded": true, "codes": [{"code": "425322008", "display": "Stab wound (disorder)", "system": "snomed"}], "id": "cond-014-c"}
+{"coded": true, "codes": [{"code": "425265006", "display": "Knife wound (disorder)", "system": "snomed"}], "id": "cond-014-s"}
+{"coded": true, "codes": [{"code": "23056005", "display": "Sciatica (disorder)", "system": "snomed"}, {"code": "M54.30", "display": "Sciatica, unspecified side", "system": "icd10cm"}], "id": "cond-015-c"}
+{"coded": false, "codes": [], "id": "cond-015-s"}
+{"coded": true, "codes": [{"code": "78164000", "display": "Feeding problem (finding)", "system": "snomed"}, {"code": "R63.30", "display": "Feeding difficulties, unspecified", "system": "icd10cm"}], "id": "cond-016-c"}
+{"coded": true, "codes": [{"code": "60862001", "display": "Tinnitus (finding)", "system": "snomed"}, {"code": "H93.19", "display": "Tinnitus, unspecified ear", "system": "icd10cm"}], "id": "cond-017-c"}
+{"coded": false, "codes": [], "id": "cond-017-l"}
+{"coded": true, "codes": [{"code": "162352007", "display": "Ringing in ear (finding)", "system": "snomed"}], "id": "cond-017-s"}
+{"coded": false, "codes": [], "id": "cond-018-c"}
+{"coded": false, "codes": [], "id": "cond-018-l"}
+{"coded": false, "codes": [], "id": "cond-018-s"}
+{"coded": true, "codes": [{"code": "247471006", "display": "Maculopapular eruption (disorder)", "system": "snomed"}], "id": "cond-019-c"}
+{"coded": false, "codes": [], "id": "cond-019-s"}
+{"coded": true, "codes": [{"code": "473460002", "display": "Allergic conjunctivitis (disorder)", "system": "snomed"}, {"code": "H10.45", "display": "Other chronic allergic conjunctivitis", "system": "icd10cm"}], "id": "cond-020-c"}
+{"coded": false, "codes": [], "id": "cond-020-s"}
+{"coded": true, "codes": [{"code": "L60.2", "display": "Onychogryphosis", "system": "icd10cm"}], "id": "cond-021-c"}
+{"coded": true, "codes": [{"code": "24079001", "display": "Atopic dermatitis (disorder)", "system": "snomed"}, {"code": "L20", "display": "Atopic dermatitis", "system": "icd10cm"}], "id": "cond-022-c"}
+{"coded": true, "codes": [{"code": "24079001", "display": "Atopic dermatitis (disorder)", "system": "snomed"}], "id": "cond-022-s"}
+{"coded": true, "codes": [{"code": "208719004", "display": "Fracture of great toe (disorder)", "system": "snomed"}, {"code": "S92.919A", "display": "Unspecified fracture of unspecified toe(s), initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-023-c"}
+{"coded": false, "codes": [], "id": "cond-023-s"}
+{"coded": true, "codes": [{"code": "36715001", "display": "Erythema multiforme (disorder)", "system": "snomed"}, {"code": "L51.9", "display": "Erythema multiforme, unspecified", "system": "icd10cm"}], "id": "cond-024-c"}
+{"coded": true, "codes": [{"code": "405771009", "display": "Acquired kyphoscoliosis (disorder)", "system": "snomed"}], "id": "cond-025-c"}
+{"coded": true, "codes": [{"code": "84017003", "display": "Bursitis (disorder)", "system": "snomed"}], "id": "cond-026-c"}
+{"coded": true, "codes": [{"code": "95570007", "display": "Kidney stone (disorder)", "system": "snomed"}], "id": "cond-027-c"}
+{"coded": true, "codes": [{"code": "833291009", "display": "Calcium oxalate calculus of kidney (disorder)", "system": "snomed"}, {"code": "N20.0", "display": "Calculus of kidney", "system": "icd10cm"}], "id": "cond-027-s"}
+{"coded": true, "codes": [{"code": "65568007", "display": "Cigarette smoker (finding)", "system": "snomed"}], "id": "cond-028-c"}
+{"coded": false, "codes": [], "id": "cond-028-s"}
+{"coded": true, "codes": [{"code": "16114001", "display": "Fracture of ankle (disorder)", "system": "snomed"}, {"code": "M84.473A", "display": "Pathological fracture, unspecified ankle, initial encounter for fracture", "system": "icd10cm"}], "id": "cond-029-c"}
+{"coded": false, "codes": [], "id": "cond-029-s"}
+{"coded": false, "codes": [], "id": "cond-030-c"}
+{"coded": true, "codes": [{"code": "69322001", "display": "Psychotic disorder (disorder)", "system": "snomed"}, {"code": "F29", "display": "Unspecified psychosis not due to a substance or known physiological condition", "system": "icd10cm"}], "id": "cond-031-c"}
+{"coded": true, "codes": [{"code": "5387003", "display": "Pigmented hairy epidermal nevus (disorder)", "system": "snomed"}], "id": "cond-032-c"}
+{"coded": false, "codes": [], "id": "cond-032-s"}
+{"coded": true, "codes": [{"code": "O03.9", "display": "Complete or unspecified spontaneous abortion without complication", "system": "icd10cm"}], "id": "cond-033-c"}
+{"coded": false, "codes": [], "id": "cond-033-s"}
+{"coded": true, "codes": [{"code": "274898000", "display": "Trichoepithelioma (disorder)", "system": "snomed"}], "id": "cond-034-c"}
+{"coded": true, "codes": [{"code": "246636008", "display": "Hazy vision (disorder)", "system": "snomed"}], "id": "cond-035-c"}
+{"coded": true, "codes": [{"code": "111516008", "display": "Blurring of visual image (finding)", "system": "snomed"}], "id": "cond-035-s"}
+{"coded": true, "codes": [{"code": "38341003", "display": "Hypertensive disorder, systemic arterial (disorder)", "system": "snomed"}, {"code": "I10", "display": "Essential (primary) hypertension", "system": "icd10cm"}], "id": "cond-036-c"}
+{"coded": false, "codes": [], "id": "cond-036-l"}
+{"coded": false, "codes": [], "id": "cond-036-s"}
+{"coded": true, "codes": [{"code": "396347007", "display": "Umbilical hernia (disorder)", "system": "snomed"}, {"code": "K42.9", "display": "Umbilical hernia without obstruction or gangrene", "system": "icd10cm"}], "id": "cond-037-c"}
+{"coded": true, "codes": [{"code": "396347007", "display": "Umbilical hernia (disorder)", "system": "snomed"}, {"code": "K42.9", "display": "Umbilical hernia without obstruction or gangrene", "system": "icd10cm"}], "id": "cond-037-s"}
+{"coded": true, "codes": [{"code": "4740000", "display": "Herpes zoster (disorder)", "system": "snomed"}], "id": "cond-038-c"}
+{"coded": false, "codes": [], "id": "cond-038-l"}
+{"coded": true, "codes": [{"code": "125667009", "display": "Contusion (disorder)", "system": "snomed"}], "id": "cond-039-c"}
+{"coded": false, "codes": [], "id": "cond-039-l"}
+{"coded": true, "codes": [{"code": "81680005", "display": "Neck pain (finding)", "system": "snomed"}], "id": "cond-040-c"}
+{"coded": true, "codes": [{"code": "81680005", "display": "Neck pain (finding)", "system": "snomed"}, {"code": "M54.2", "display": "Cervicalgia", "system": "icd10cm"}], "id": "cond-040-s"}
+{"coded": true, "codes": [{"code": "53057004", "display": "Hand pain (finding)", "system": "snomed"}, {"code": "M79.643", "display": "Pain in unspecified hand", "system": "icd10cm"}], "id": "cond-041-c"}
+{"coded": true, "codes": [{"code": "B08.1", "display": "Molluscum contagiosum", "system": "icd10cm"}], "id": "cond-042-c"}
+{"coded": false, "codes": [], "id": "cond-042-s"}
+{"coded": true, "codes": [{"code": "21897009", "display": "Generalized anxiety disorder (disorder)", "system": "snomed"}, {"code": "F41.1", "display": "Generalized anxiety disorder", "system": "icd10cm"}], "id": "cond-043-c"}
+{"coded": true, "codes": [{"code": "203577005", "display": "Plantar flexion deformity of midtarsal joint (disorder)", "system": "snomed"}], "id": "cond-044-c"}
+{"coded": false, "codes": [], "id": "cond-045-c"}
+{"coded": true, "codes": [{"code": "394726009", "display": "Seborrheic keratosis (disorder)", "system": "snomed"}, {"code": "L82", "display": "Seborrheic keratosis", "system": "icd10cm"}], "id": "cond-046-c"}
+{"coded": true, "codes": [{"code": "394726009", "display": "Seborrheic keratosis (disorder)", "system": "snomed"}, {"code": "L82", "display": "Seborrheic keratosis", "system": "icd10cm"}], "id": "cond-046-s"}
+{"coded": false, "codes": [], "id": "cond-047-c"}
+{"coded": false, "codes": [], "id": "cond-047-s"}
+{"coded": true, "codes": [{"code": "279084009", "display": "Chest discomfort (finding)", "system": "snomed"}, {"code": "R07.89", "display": "Other chest pain", "system": "icd10cm"}], "id": "cond-048-c"}
+{"coded": false, "codes": [], "id": "cond-048-s"}
+{"coded": true, "codes": [{"code": "44882003", "display": "Balanitis (disorder)", "system": "snomed"}, {"code": "N48.1", "display": "Balanitis", "system": "icd10cm"}], "id": "cond-049-c"}
+{"coded": true, "codes": [{"code": "235494005", "display": "Chronic pancreatitis (disorder)", "system": "snomed"}], "id": "cond-050-c"}
+{"coded": true, "codes": [{"code": "302870006", "display": "Hypertriglyceridemia (disorder)", "system": "snomed"}], "id": "cond-051-c"}
+{"coded": false, "codes": [], "id": "cond-051-l"}
+{"coded": false, "codes": [], "id": "cond-051-s"}
+{"coded": true, "codes": [{"code": "271939006", "display": "Vaginal discharge (finding)", "system": "snomed"}], "id": "cond-052-c"}
+{"coded": false, "codes": [], "id": "cond-053-c"}
+{"coded": false, "codes": [], "id": "cond-053-s"}
+{"coded": true, "codes": [{"code": "125606003", "display": "Fracture of cervical spine (disorder)", "system": "snomed"}, {"code": "S12.100A", "display": "Unspecified displaced fracture of second cervical vertebra, initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-054-c"}
+{"coded": true, "codes": [{"code": "125606003", "display": "Fracture of cervical spine (disorder)", "system": "snomed"}, {"code": "S12.100A", "display": "Unspecified displaced fracture of second cervical vertebra, initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-054-s"}
+{"coded": true, "codes": [{"code": "42343007", "display": "Congestive heart failure (disorder)", "system": "snomed"}], "id": "cond-055-c"}
+{"coded": false, "codes": [], "id": "cond-055-s"}
+{"coded": true, "codes": [{"code": "70070008", "display": "Torticollis (disorder)", "system": "snomed"}, {"code": "M43.6", "display": "Torticollis", "system": "icd10cm"}], "id": "cond-056-c"}
+{"coded": true, "codes": [{"code": "301000119104", "display": "[term of a national extension, not reproduced]", "system": "snomed"}], "id": "cond-056-s"}
+{"coded": true, "codes": [{"code": "I63.9", "display": "Cerebral infarction, unspecified", "system": "icd10cm"}], "id": "cond-057-c"}
+{"coded": false, "codes": [], "id": "cond-057-s"}
+{"coded": true, "codes": [{"code": "87522002", "display": "Iron deficiency anemia (disorder)", "system": "snomed"}, {"code": "D50.9", "display": "Iron deficiency anemia, unspecified", "system": "icd10cm"}], "id": "cond-058-c"}
+{"coded": false, "codes": [], "id": "cond-058-s"}
+{"coded": true, "codes": [{"code": "58150001", "display": "Fracture of clavicle (disorder)", "system": "snomed"}, {"code": "S42.009A", "display": "Fracture of unspecified part of unspecified clavicle, initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-059-c"}
+{"coded": false, "codes": [], "id": "cond-059-s"}
+{"coded": true, "codes": [{"code": "59621000", "display": "Essential hypertension (disorder)", "system": "snomed"}], "id": "cond-060-c"}
+{"coded": false, "codes": [], "id": "cond-060-s"}
+{"coded": true, "codes": [{"code": "409622000", "display": "Respiratory failure (disorder)", "system": "snomed"}, {"code": "J96.9", "display": "Respiratory failure, unspecified", "system": "icd10cm"}], "id": "cond-061-c"}
+{"coded": true, "codes": [{"code": "57190000", "display": "Myopia (disorder)", "system": "snomed"}, {"code": "H52.10", "display": "Myopia, unspecified eye", "system": "icd10cm"}], "id": "cond-062-c"}
+{"coded": false, "codes": [], "id": "cond-062-l"}
+{"coded": true, "codes": [{"code": "260247008", "display": "Near vision finding (finding)", "system": "snomed"}], "id": "cond-062-s"}
+{"coded": true, "codes": [{"code": "271809000", "display": "Peripheral edema (disorder)", "system": "snomed"}], "id": "cond-063-c"}
+{"coded": true, "codes": [{"code": "449615005", "display": "Swelling of lower leg (finding)", "system": "snomed"}], "id": "cond-063-l"}
+{"coded": true, "codes": [{"code": "26237000", "display": "Ankle edema (finding)", "system": "snomed"}], "id": "cond-063-s"}
+{"coded": true, "codes": [{"code": "53430007", "display": "Pain of breast (finding)", "system": "snomed"}], "id": "cond-064-c"}
+{"coded": false, "codes": [], "id": "cond-064-s"}
+{"coded": true, "codes": [{"code": "230650009", "display": "Traumatic neuroma (disorder)", "system": "snomed"}], "id": "cond-065-c"}
+{"coded": true, "codes": [{"code": "230650009", "display": "Traumatic neuroma (disorder)", "system": "snomed"}], "id": "cond-065-s"}
+{"coded": true, "codes": [{"code": "54150009", "display": "Upper respiratory infection (disorder)", "system": "snomed"}, {"code": "J06.9", "display": "Acute upper respiratory infection, unspecified", "system": "icd10cm"}], "id": "cond-066-c"}
+{"coded": false, "codes": [], "id": "cond-066-s"}
+{"coded": true, "codes": [{"code": "56317004", "display": "Alopecia (disorder)", "system": "snomed"}, {"code": "L63.9", "display": "Alopecia areata, unspecified", "system": "icd10cm"}], "id": "cond-067-c"}
+{"coded": true, "codes": [{"code": "278040002", "display": "Loss of hair (finding)", "system": "snomed"}, {"code": "L65.9", "display": "Nonscarring hair loss, unspecified", "system": "icd10cm"}], "id": "cond-067-l"}
+{"coded": false, "codes": [], "id": "cond-067-s"}
+{"coded": true, "codes": [{"code": "263171005", "display": "Fractured nasal bones (disorder)", "system": "snomed"}, {"code": "S02.2XXA", "display": "Fracture of nasal bones, initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-068-c"}
+{"coded": false, "codes": [], "id": "cond-068-s"}
+{"coded": true, "codes": [{"code": "16506000", "display": "Mixed bipolar I disorder (disorder)", "system": "snomed"}, {"code": "F31.60", "display": "Bipolar disorder, current episode mixed, unspecified", "system": "icd10cm"}], "id": "cond-069-c"}
+{"coded": true, "codes": [{"code": "77252004", "display": "Pityriasis rosea (disorder)", "system": "snomed"}, {"code": "L42", "display": "Pityriasis rosea", "system": "icd10cm"}], "id": "cond-070-c"}
+{"coded": true, "codes": [{"code": "2237002", "display": "Pleuritic pain (finding)", "system": "snomed"}], "id": "cond-071-c"}
+{"coded": false, "codes": [], "id": "cond-071-s"}
+{"coded": true, "codes": [{"code": "719232003", "display": "Difficulty walking (finding)", "system": "snomed"}, {"code": "R26.2", "display": "Difficulty in walking, not elsewhere classified", "system": "icd10cm"}], "id": "cond-072-c"}
+{"coded": true, "codes": [{"code": "719232003", "display": "Difficulty walking (finding)", "system": "snomed"}, {"code": "R26.2", "display": "Difficulty in walking, not elsewhere classified", "system": "icd10cm"}], "id": "cond-072-s"}
+{"coded": true, "codes": [{"code": "55464009", "display": "Systemic lupus erythematosus (disorder)", "system": "snomed"}, {"code": "M32.9", "display": "Systemic lupus erythematosus, unspecified", "system": "icd10cm"}], "id": "cond-073-c"}
+{"coded": false, "codes": [], "id": "cond-073-s"}
+{"coded": true, "codes": [{"code": "54556006", "display": "Fracture of ulna (disorder)", "system": "snomed"}], "id": "cond-074-c"}
+{"coded": false, "codes": [], "id": "cond-074-s"}
+{"coded": true, "codes": [{"code": "37389005", "display": "Biliary colic (finding)", "system": "snomed"}], "id": "cond-075-c"}
+{"coded": false, "codes": [], "id": "cond-075-s"}
+{"coded": true, "codes": [{"code": "66071002", "display": "Viral hepatitis type B (disorder)", "system": "snomed"}], "id": "cond-076-c"}
+{"coded": true, "codes": [{"code": "400097005", "display": "Ingrowing nail (disorder)", "system": "snomed"}], "id": "cond-077-c"}
+{"coded": false, "codes": [], "id": "cond-077-s"}
+{"coded": true, "codes": [{"code": "73410007", "display": "Benign secondary renovascular hypertension (disorder)", "system": "snomed"}], "id": "cond-078-c"}
+{"coded": false, "codes": [], "id": "cond-078-s"}
+{"coded": true, "codes": [{"code": "398909004", "display": "Rosacea (disorder)", "system": "snomed"}, {"code": "L71.9", "display": "Rosacea, unspecified", "system": "icd10cm"}], "id": "cond-079-c"}
+{"coded": false, "codes": [], "id": "cond-079-s"}
+{"coded": true, "codes": [{"code": "193462001", "display": "Insomnia (disorder)", "system": "snomed"}, {"code": "G47.00", "display": "Insomnia, unspecified", "system": "icd10cm"}], "id": "cond-080-c"}
+{"coded": false, "codes": [], "id": "cond-080-s"}
+{"coded": true, "codes": [{"code": "31354001", "display": "Endocervicitis (disorder)", "system": "snomed"}], "id": "cond-081-c"}
+{"coded": true, "codes": [{"code": "19943007", "display": "Cirrhosis of liver (disorder)", "system": "snomed"}], "id": "cond-082-c"}
+{"coded": true, "codes": [{"code": "49049000", "display": "Parkinson's disease (disorder)", "system": "snomed"}, {"code": "G20", "display": "Parkinson's disease", "system": "icd10cm"}], "id": "cond-083-c"}
+{"coded": true, "codes": [{"code": "49049000", "display": "Parkinson's disease (disorder)", "system": "snomed"}, {"code": "G20", "display": "Parkinson's disease", "system": "icd10cm"}], "id": "cond-083-s"}
+{"coded": true, "codes": [{"code": "26929004", "display": "Alzheimer's disease (disorder)", "system": "snomed"}], "id": "cond-084-c"}
+{"coded": true, "codes": [{"code": "15662003", "display": "Senile dementia (disorder)", "system": "snomed"}], "id": "cond-084-s"}
+{"coded": true, "codes": [{"code": "309464009", "display": "Elbow fracture (disorder)", "system": "snomed"}, {"code": "S53.499A", "display": "Other sprain of unspecified elbow, initial encounter", "system": "icd10cm"}], "id": "cond-085-c"}
+{"coded": false, "codes": [], "id": "cond-085-s"}
+{"coded": false, "codes": [], "id": "cond-086-c"}
+{"coded": false, "codes": [], "id": "cond-086-s"}
+{"coded": true, "codes": [{"code": "R31.9", "display": "Hematuria, unspecified", "system": "icd10cm"}], "id": "cond-087-c"}
+{"coded": true, "codes": [{"code": "34436003", "display": "Blood in urine (finding)", "system": "snomed"}], "id": "cond-087-l"}
+{"coded": true, "codes": [{"code": "247398009", "display": "Neuropathic pain (finding)", "system": "snomed"}], "id": "cond-088-c"}
+{"coded": true, "codes": [{"code": "247398009", "display": "Neuropathic pain (finding)", "system": "snomed"}], "id": "cond-088-s"}
+{"coded": true, "codes": [{"code": "237495005", "display": "Thyroid nodule (disorder)", "system": "snomed"}], "id": "cond-089-c"}
+{"coded": true, "codes": [{"code": "254900004", "display": "Carcinoma of prostate (disorder)", "system": "snomed"}], "id": "cond-090-c"}
+{"coded": false, "codes": [], "id": "cond-090-s"}
+{"coded": true, "codes": [{"code": "91487003", "display": "Diaper rash (disorder)", "system": "snomed"}], "id": "cond-091-c"}
+{"coded": true, "codes": [{"code": "R40.0", "display": "Somnolence", "system": "icd10cm"}], "id": "cond-092-c"}
+{"coded": true, "codes": [{"code": "230490003", "display": "Excessive day and night-time sleepiness (disorder)", "system": "snomed"}], "id": "cond-092-l"}
+{"coded": true, "codes": [{"code": "271782001", "display": "Drowsy (finding)", "system": "snomed"}, {"code": "R40.0", "display": "Somnolence", "system": "icd10cm"}], "id": "cond-092-s"}
+{"coded": false, "codes": [], "id": "cond-093-c"}
+{"coded": true, "codes": [{"code": "68235000", "display": "Nasal congestion (finding)", "system": "snomed"}, {"code": "R09.81", "display": "Nasal congestion", "system": "icd10cm"}], "id": "cond-093-s"}
+{"coded": true, "codes": [{"code": "236037000", "display": "Incisional hernia (disorder)", "system": "snomed"}, {"code": "K43.2", "display": "Incisional hernia without obstruction or gangrene", "system": "icd10cm"}], "id": "cond-094-c"}
+{"coded": true, "codes": [{"code": "402863005", "display": "Venous stasis ulcer of leg (disorder)", "system": "snomed"}], "id": "cond-095-c"}
+{"coded": true, "codes": [{"code": "402863005", "display": "Venous stasis ulcer of leg (disorder)", "system": "snomed"}], "id": "cond-095-s"}
+{"coded": true, "codes": [{"code": "64226004", "display": "Colitis (disorder)", "system": "snomed"}], "id": "cond-096-c"}
+{"coded": false, "codes": [], "id": "cond-096-s"}
+{"coded": false, "codes": [], "id": "cond-097-c"}
+{"coded": false, "codes": [], "id": "cond-097-s"}
+{"coded": false, "codes": [], "id": "cond-098-c"}
+{"coded": true, "codes": [{"code": "46635009", "display": "Diabetes mellitus type 1 (disorder)", "system": "snomed"}, {"code": "E10.9", "display": "Type 1 diabetes mellitus without complications", "system": "icd10cm"}], "id": "cond-098-l"}
+{"coded": false, "codes": [], "id": "cond-098-s"}
+{"coded": true, "codes": [{"code": "400047006", "display": "Peripheral vascular disease (disorder)", "system": "snomed"}, {"code": "I73.9", "display": "Peripheral vascular disease, unspecified", "system": "icd10cm"}], "id": "cond-099-c"}
+{"coded": false, "codes": [], "id": "cond-099-s"}
+{"coded": true, "codes": [{"code": "84229001", "display": "Fatigue (finding)", "system": "snomed"}, {"code": "R53.83", "display": "Other fatigue", "system": "icd10cm"}], "id": "cond-100-c"}
+{"coded": true, "codes": [{"code": "248274002", "display": "Lack of energy (finding)", "system": "snomed"}], "id": "cond-100-s"}
+{"coded": true, "codes": [{"code": "282752000", "display": "Injury of eye region (disorder)", "system": "snomed"}, {"code": "S05.91XA", "display": "Unspecified injury of right eye and orbit, initial encounter", "system": "icd10cm"}], "id": "cond-101-c"}
+{"coded": true, "codes": [{"code": "282752000", "display": "Injury of eye region (disorder)", "system": "snomed"}, {"code": "S05.90XA", "display": "Unspecified injury of unspecified eye and orbit, initial encounter", "system": "icd10cm"}], "id": "cond-101-s"}
+{"coded": true, "codes": [{"code": "40739000", "display": "Dysphagia (disorder)", "system": "snomed"}, {"code": "R13.10", "display": "Dysphagia, unspecified", "system": "icd10cm"}], "id": "cond-102-c"}
+{"coded": true, "codes": [{"code": "288939007", "display": "Difficulty swallowing (finding)", "system": "snomed"}], "id": "cond-102-l"}
+{"coded": true, "codes": [{"code": "288939007", "display": "Difficulty swallowing (finding)", "system": "snomed"}], "id": "cond-102-s"}
+{"coded": true, "codes": [{"code": "387800004", "display": "Cervical spondylosis (disorder)", "system": "snomed"}, {"code": "M47.892", "display": "Other spondylosis, cervical region", "system": "icd10cm"}], "id": "cond-103-c"}
+{"coded": true, "codes": [{"code": "427578006", "display": "Herpes simplex of female genitalia (disorder)", "system": "snomed"}, {"code": "A60.00", "display": "Herpesviral infection of urogenital system, unspecified", "system": "icd10cm"}], "id": "cond-104-c"}
+{"coded": true, "codes": [{"code": "21186006", "display": "Chronic otitis media (disorder)", "system": "snomed"}, {"code": "H65.20", "display": "Chronic serous otitis media, unspecified ear", "system": "icd10cm"}], "id": "cond-105-c"}
+{"coded": false, "codes": [], "id": "cond-105-l"}
+{"coded": false, "codes": [], "id": "cond-105-s"}
+{"coded": true, "codes": [{"code": "34014006", "display": "Viral disease (disorder)", "system": "snomed"}, {"code": "B34.9", "display": "Viral infection, unspecified", "system": "icd10cm"}], "id": "cond-106-c"}
+{"coded": true, "codes": [{"code": "386692008", "display": "Menorrhagia (finding)", "system": "snomed"}], "id": "cond-107-c"}
+{"coded": false, "codes": [], "id": "cond-107-l"}
+{"coded": false, "codes": [], "id": "cond-107-s"}
+{"coded": true, "codes": [{"code": "202882003", "display": "Plantar fasciitis (disorder)", "system": "snomed"}, {"code": "M72.2", "display": "Plantar fascial fibromatosis", "system": "icd10cm"}], "id": "cond-108-c"}
+{"coded": true, "codes": [{"code": "73430006", "display": "Sleep apnea (disorder)", "system": "snomed"}, {"code": "G47.30", "display": "Sleep apnea, unspecified", "system": "icd10cm"}], "id": "cond-109-c"}
+{"coded": true, "codes": [{"code": "50563003", "display": "Seborrheic dermatitis (disorder)", "system": "snomed"}, {"code": "L21", "display": "Seborrheic dermatitis", "system": "icd10cm"}], "id": "cond-110-c"}
+{"coded": false, "codes": [], "id": "cond-111-c"}
+{"coded": true, "codes": [{"code": "62991000119101", "display": "[term of a national extension, not reproduced]", "system": "snomed"}, {"code": "O35.DXX0", "display": "Maternal care for other (suspected) fetal abnormality and damage, fetal gastrointestinal anomalies, not applicable or unspecified", "system": "icd10cm"}], "id": "cond-111-l"}
+{"coded": true, "codes": [{"code": "396275006", "display": "Osteoarthritis (disorder)", "system": "snomed"}], "id": "cond-112-c"}
+{"coded": false, "codes": [], "id": "cond-112-s"}
+{"coded": true, "codes": [{"code": "68566005", "display": "Urinary tract infectious disease (disorder)", "system": "snomed"}], "id": "cond-113-c"}
+{"coded": false, "codes": [], "id": "cond-113-s"}
+{"coded": true, "codes": [{"code": "48694002", "display": "Anxiety (finding)", "system": "snomed"}, {"code": "F41.9", "display": "Anxiety disorder, unspecified", "system": "icd10cm"}], "id": "cond-114-c"}
+{"coded": true, "codes": [{"code": "48694002", "display": "Anxiety (finding)", "system": "snomed"}, {"code": "F41.9", "display": "Anxiety disorder, unspecified", "system": "icd10cm"}], "id": "cond-114-s"}
+{"coded": true, "codes": [{"code": "44077006", "display": "Numbness (finding)", "system": "snomed"}], "id": "cond-115-c"}
+{"coded": false, "codes": [], "id": "cond-115-l"}
+{"coded": false, "codes": [], "id": "cond-115-s"}
+{"coded": true, "codes": [{"code": "95345008", "display": "Ulcer of foot (disorder)", "system": "snomed"}, {"code": "L97.509", "display": "Non-pressure chronic ulcer of other part of unspecified foot with unspecified severity", "system": "icd10cm"}], "id": "cond-116-c"}
+{"coded": true, "codes": [{"code": "95345008", "display": "Ulcer of foot (disorder)", "system": "snomed"}, {"code": "L97.509", "display": "Non-pressure chronic ulcer of other part of unspecified foot with unspecified severity", "system": "icd10cm"}], "id": "cond-116-s"}
+{"coded": true, "codes": [{"code": "271756005", "display": "Macular eruption (disorder)", "system": "snomed"}], "id": "cond-117-c"}
+{"coded": true, "codes": [{"code": "271756005", "display": "Macular eruption (disorder)", "system": "snomed"}], "id": "cond-117-s"}
+{"coded": true, "codes": [{"code": "198130006", "display": "Female pelvic inflammatory disease (disorder)", "system": "snomed"}, {"code": "N73.9", "display": "Female pelvic inflammatory disease, unspecified", "system": "icd10cm"}], "id": "cond-118-c"}
+{"coded": false, "codes": [], "id": "cond-118-s"}
+{"coded": true, "codes": [{"code": "33737001", "display": "Fracture of rib (disorder)", "system": "snomed"}, {"code": "S22.39XA", "display": "Fracture of one rib, unspecified side, initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-119-c"}
+{"coded": false, "codes": [], "id": "cond-119-s"}
+{"coded": true, "codes": [{"code": "59621000", "display": "Essential hypertension (disorder)", "system": "snomed"}], "id": "cond-120-c"}
+{"coded": false, "codes": [], "id": "cond-120-s"}
+{"coded": false, "codes": [], "id": "cond-121-c"}
+{"coded": false, "codes": [], "id": "cond-121-l"}
+{"coded": false, "codes": [], "id": "cond-121-s"}
+{"coded": true, "codes": [{"code": "449918009", "display": "Cramp in lower leg (finding)", "system": "snomed"}], "id": "cond-122-c"}
+{"coded": true, "codes": [{"code": "449918009", "display": "Cramp in lower leg (finding)", "system": "snomed"}], "id": "cond-122-s"}
+{"coded": true, "codes": [{"code": "45781009", "display": "Peripheral nerve entrapment syndrome (disorder)", "system": "snomed"}], "id": "cond-123-c"}
+{"coded": false, "codes": [], "id": "cond-123-s"}
+{"coded": true, "codes": [{"code": "75591007", "display": "Fracture of fibula (disorder)", "system": "snomed"}, {"code": "S82.409A", "display": "Unspecified fracture of shaft of unspecified fibula, initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-124-c"}
+{"coded": false, "codes": [], "id": "cond-124-s"}
+{"coded": false, "codes": [], "id": "cond-125-c"}
+{"coded": true, "codes": [{"code": "8098009", "display": "Sexually transmitted infectious disease (disorder)", "system": "snomed"}, {"code": "A64", "display": "Unspecified sexually transmitted disease", "system": "icd10cm"}], "id": "cond-125-l"}
+{"coded": false, "codes": [], "id": "cond-125-s"}
+{"coded": true, "codes": [{"code": "84849002", "display": "Tinea corporis (disorder)", "system": "snomed"}, {"code": "B35.4", "display": "Tinea corporis", "system": "icd10cm"}], "id": "cond-126-c"}
+{"coded": false, "codes": [], "id": "cond-126-l"}
+{"coded": true, "codes": [{"code": "47382004", "display": "Dermatophytosis (disorder)", "system": "snomed"}, {"code": "B35.9", "display": "Dermatophytosis, unspecified", "system": "icd10cm"}], "id": "cond-126-s"}
+{"coded": true, "codes": [{"code": "29857009", "display": "Chest pain (finding)", "system": "snomed"}, {"code": "R07.9", "display": "Chest pain, unspecified", "system": "icd10cm"}], "id": "cond-127-c"}
+{"coded": true, "codes": [{"code": "302866003", "display": "Hypoglycemia (disorder)", "system": "snomed"}, {"code": "E16.2", "display": "Hypoglycemia, unspecified", "system": "icd10cm"}], "id": "cond-128-c"}
+{"coded": false, "codes": [], "id": "cond-128-l"}
+{"coded": false, "codes": [], "id": "cond-128-s"}
+{"coded": true, "codes": [{"code": "58126003", "display": "Postoperative wound infection (disorder)", "system": "snomed"}], "id": "cond-129-c"}
+{"coded": false, "codes": [], "id": "cond-130-c"}
+{"coded": false, "codes": [], "id": "cond-130-s"}
+{"coded": true, "codes": [{"code": "301354004", "display": "Pain of ear structure (finding)", "system": "snomed"}, {"code": "H92.09", "display": "Otalgia, unspecified ear", "system": "icd10cm"}], "id": "cond-131-c"}
+{"coded": true, "codes": [{"code": "H92.09", "display": "Otalgia, unspecified ear", "system": "icd10cm"}], "id": "cond-131-s"}
+{"coded": true, "codes": [{"code": "76107001", "display": "Spinal stenosis (disorder)", "system": "snomed"}, {"code": "M48.00", "display": "Spinal stenosis, site unspecified", "system": "icd10cm"}], "id": "cond-132-c"}
+{"coded": true, "codes": [{"code": "238131007", "display": "Overweight (finding)", "system": "snomed"}, {"code": "E66.3", "display": "Overweight", "system": "icd10cm"}], "id": "cond-133-c"}
+{"coded": true, "codes": [{"code": "201101007", "display": "Actinic keratosis (disorder)", "system": "snomed"}, {"code": "L57.0", "display": "Actinic keratosis", "system": "icd10cm"}], "id": "cond-134-c"}
+{"coded": true, "codes": [{"code": "50711007", "display": "Viral hepatitis type C (disorder)", "system": "snomed"}], "id": "cond-135-c"}
+{"coded": true, "codes": [{"code": "417076003", "display": "Dislocation of shoulder joint (disorder)", "system": "snomed"}, {"code": "S43.006A", "display": "Unspecified dislocation of unspecified shoulder joint, initial encounter", "system": "icd10cm"}], "id": "cond-136-c"}
+{"coded": true, "codes": [{"code": "417076003", "display": "Dislocation of shoulder joint (disorder)", "system": "snomed"}, {"code": "S43.086A", "display": "Other dislocation of unspecified shoulder joint, initial encounter", "system": "icd10cm"}], "id": "cond-136-s"}
+{"coded": false, "codes": [], "id": "cond-137-c"}
+{"coded": true, "codes": [{"code": "37796009", "display": "Migraine (disorder)", "system": "snomed"}, {"code": "G43.9", "display": "Migraine, unspecified", "system": "icd10cm"}], "id": "cond-138-c"}
+{"coded": false, "codes": [], "id": "cond-138-s"}
+{"coded": false, "codes": [], "id": "cond-139-c"}
+{"coded": false, "codes": [], "id": "cond-139-s"}
+{"coded": true, "codes": [{"code": "74285003", "display": "Mass of pelvic structure (finding)", "system": "snomed"}], "id": "cond-140-c"}
+{"coded": true, "codes": [{"code": "111653006", "display": "Sprain of sacroiliac region (disorder)", "system": "snomed"}, {"code": "S33.6XXA", "display": "Sprain of sacroiliac joint, initial encounter", "system": "icd10cm"}], "id": "cond-141-c"}
+{"coded": true, "codes": [{"code": "111653006", "display": "Sprain of sacroiliac region (disorder)", "system": "snomed"}], "id": "cond-141-s"}
+{"coded": true, "codes": [{"code": "59282003", "display": "Pulmonary embolism (disorder)", "system": "snomed"}, {"code": "I26.99", "display": "Other pulmonary embolism without acute cor pulmonale", "system": "icd10cm"}], "id": "cond-142-c"}
+{"coded": false, "codes": [], "id": "cond-142-s"}
+{"coded": false, "codes": [], "id": "cond-143-c"}
+{"coded": true, "codes": [{"code": "58214004", "display": "Schizophrenia (disorder)", "system": "snomed"}], "id": "cond-144-c"}
+{"coded": true, "codes": [{"code": "708540005", "display": "Concussion injury of body structure (disorder)", "system": "snomed"}, {"code": "S06.0X0A", "display": "Concussion without loss of consciousness, initial encounter", "system": "icd10cm"}], "id": "cond-145-c"}
+{"coded": false, "codes": [], "id": "cond-146-c"}
+{"coded": true, "codes": [{"code": "78975002", "display": "Malignant essential hypertension (disorder)", "system": "snomed"}], "id": "cond-147-c"}
+{"coded": false, "codes": [], "id": "cond-147-s"}
+{"coded": true, "codes": [{"code": "312894000", "display": "Osteopenia (disorder)", "system": "snomed"}], "id": "cond-148-c"}
+{"coded": true, "codes": [{"code": "77547008", "display": "Degeneration of intervertebral disc (disorder)", "system": "snomed"}, {"code": "M51.36", "display": "Other intervertebral disc degeneration, lumbar region", "system": "icd10cm"}], "id": "cond-149-c"}
+{"coded": true, "codes": [{"code": "77547008", "display": "Degeneration of intervertebral disc (disorder)", "system": "snomed"}], "id": "cond-149-s"}
+{"coded": false, "codes": [], "id": "cond-150-c"}
+{"coded": true, "codes": [{"code": "263167007", "display": "Blow out fracture of orbit (disorder)", "system": "snomed"}, {"code": "S02.849A", "display": "Fracture of lateral orbital wall, unspecified side, initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-151-c"}
+{"coded": true, "codes": [{"code": "207787008", "display": "Fracture of orbital floor (disorder)", "system": "snomed"}, {"code": "S02.85XA", "display": "Fracture of orbit, unspecified, initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-151-s"}
+{"coded": true, "codes": [{"code": "17741008", "display": "Acute tonsillitis (disorder)", "system": "snomed"}, {"code": "J03.90", "display": "Acute tonsillitis, unspecified", "system": "icd10cm"}], "id": "cond-152-c"}
+{"coded": true, "codes": [{"code": "90176007", "display": "Tonsillitis (disorder)", "system": "snomed"}], "id": "cond-152-s"}
+{"coded": false, "codes": [], "id": "cond-153-c"}
+{"coded": true, "codes": [{"code": "49765009", "display": "Hyperpigmentation of skin (disorder)", "system": "snomed"}], "id": "cond-154-c"}
+{"coded": false, "codes": [], "id": "cond-154-s"}
+{"coded": true, "codes": [{"code": "16761005", "display": "Esophagitis (disorder)", "system": "snomed"}, {"code": "K20.90", "display": "Esophagitis, unspecified without bleeding", "system": "icd10cm"}], "id": "cond-155-c"}
+{"coded": true, "codes": [{"code": "40719004", "display": "Erosive esophagitis (disorder)", "system": "snomed"}, {"code": "K20.0", "display": "Eosinophilic esophagitis", "system": "icd10cm"}], "id": "cond-155-s"}
+{"coded": true, "codes": [{"code": "R04.0", "display": "Epistaxis", "system": "icd10cm"}], "id": "cond-156-c"}
+{"coded": false, "codes": [], "id": "cond-156-l"}
+{"coded": true, "codes": [{"code": "249366005", "display": "Bleeding from nose (finding)", "system": "snomed"}], "id": "cond-156-s"}
+{"coded": true, "codes": [{"code": "399029005", "display": "Tinea cruris (disorder)", "system": "snomed"}], "id": "cond-157-c"}
+{"coded": false, "codes": [], "id": "cond-157-l"}
+{"coded": true, "codes": [{"code": "126512005", "display": "Neoplasm of skin of groin (disorder)", "system": "snomed"}, {"code": "L02.224", "display": "Furuncle of groin", "system": "icd10cm"}], "id": "cond-157-s"}
+{"coded": true, "codes": [{"code": "48277006", "display": "Impetigo (disorder)", "system": "snomed"}, {"code": "L01.00", "display": "Impetigo, unspecified", "system": "icd10cm"}], "id": "cond-158-c"}
+{"coded": false, "codes": [], "id": "cond-158-s"}
+{"coded": true, "codes": [{"code": "14304000", "display": "Disorder of thyroid gland (disorder)", "system": "snomed"}, {"code": "E07.9", "display": "Disorder of thyroid, unspecified", "system": "icd10cm"}], "id": "cond-159-c"}
+{"coded": true, "codes": [{"code": "422587007", "display": "Nausea (finding)", "system": "snomed"}, {"code": "R11.0", "display": "Nausea", "system": "icd10cm"}], "id": "cond-160-c"}
+{"coded": true, "codes": [{"code": "6142004", "display": "Influenza (disorder)", "system": "snomed"}], "id": "cond-161-c"}
+{"coded": true, "codes": [{"code": "6142004", "display": "Influenza (disorder)", "system": "snomed"}], "id": "cond-161-l"}
+{"coded": false, "codes": [], "id": "cond-162-c"}
+{"coded": false, "codes": [], "id": "cond-162-s"}
+{"coded": true, "codes": [{"code": "708079007", "display": "Overdose of illicit drug (disorder)", "system": "snomed"}, {"code": "T50.901A", "display": "Poisoning by unspecified drugs, medicaments and biological substances, accidental (unintentional), initial encounter", "system": "icd10cm"}], "id": "cond-163-c"}
+{"coded": false, "codes": [], "id": "cond-163-s"}
+{"coded": true, "codes": [{"code": "200936003", "display": "Lupus erythematosus (disorder)", "system": "snomed"}], "id": "cond-164-c"}
+{"coded": false, "codes": [], "id": "cond-164-s"}
+{"coded": true, "codes": [{"code": "79922009", "display": "Epigastric pain (finding)", "system": "snomed"}, {"code": "R10.13", "display": "Epigastric pain", "system": "icd10cm"}], "id": "cond-165-c"}
+{"coded": false, "codes": [], "id": "cond-165-s"}
+{"coded": true, "codes": [{"code": "91669008", "display": "Perirectal abscess (disorder)", "system": "snomed"}], "id": "cond-166-c"}
+{"coded": true, "codes": [{"code": "91669008", "display": "Perirectal abscess (disorder)", "system": "snomed"}], "id": "cond-166-s"}
+{"coded": true, "codes": [{"code": "35498005", "display": "Stasis dermatitis (disorder)", "system": "snomed"}], "id": "cond-167-c"}
+{"coded": true, "codes": [{"code": "35498005", "display": "Stasis dermatitis (disorder)", "system": "snomed"}], "id": "cond-167-s"}
+{"coded": true, "codes": [{"code": "12676007", "display": "Fracture of radius (disorder)", "system": "snomed"}, {"code": "S52.309A", "display": "Unspecified fracture of shaft of unspecified radius, initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-168-c"}
+{"coded": true, "codes": [{"code": "65966004", "display": "Fracture of forearm (disorder)", "system": "snomed"}, {"code": "S52.90XA", "display": "Unspecified fracture of unspecified forearm, initial encounter for closed fracture", "system": "icd10cm"}], "id": "cond-168-s"}
+{"coded": true, "codes": [{"code": "78267003", "display": "Cocaine abuse (disorder)", "system": "snomed"}, {"code": "F14.10", "display": "Cocaine abuse, uncomplicated", "system": "icd10cm"}], "id": "cond-169-c"}
+{"coded": true, "codes": [{"code": "31956009", "display": "Cocaine dependence (disorder)", "system": "snomed"}, {"code": "F14.20", "display": "Cocaine dependence, uncomplicated", "system": "icd10cm"}], "id": "cond-169-s"}
+{"coded": true, "codes": [{"code": "7523003", "display": "Injury of thigh (disorder)", "system": "snomed"}, {"code": "S79.929A", "display": "Unspecified injury of unspecified thigh, initial encounter", "system": "icd10cm"}], "id": "cond-170-c"}
+{"coded": true, "codes": [{"code": "699063001", "display": "Injury of hip and thigh (disorder)", "system": "snomed"}], "id": "cond-170-s"}
+{"coded": true, "codes": [{"code": "304594002", "display": "Suicidal intent (finding)", "system": "snomed"}, {"code": "T14.91XA", "display": "Suicide attempt, initial encounter", "system": "icd10cm"}], "id": "cond-171-c"}
+{"coded": true, "codes": [{"code": "203082005", "display": "Fibromyalgia (disorder)", "system": "snomed"}, {"code": "M79.7", "display": "Fibromyalgia", "system": "icd10cm"}], "id": "cond-172-c"}
+{"coded": true, "codes": [{"code": "24693007", "display": "Fibromyositis (disorder)", "system": "snomed"}], "id": "cond-172-s"}
+{"coded": true, "codes": [{"code": "88610006", "display": "Heart murmur (finding)", "system": "snomed"}, {"code": "R01.1", "display": "Cardiac murmur, unspecified", "system": "icd10cm"}], "id": "cond-173-c"}
+{"coded": false, "codes": [], "id": "cond-173-s"}
+{"coded": true, "codes": [{"code": "162397003", "display": "Pain in throat (finding)", "system": "snomed"}, {"code": "R07.0", "display": "Pain in throat", "system": "icd10cm"}], "id": "cond-174-c"}
+{"coded": false, "codes": [], "id": "cond-174-l"}
+{"coded": false, "codes": [], "id": "cond-174-s"}
+{"coded": true, "codes": [{"code": "K43.9", "display": "Ventral hernia without obstruction or gangrene", "system": "icd10cm"}], "id": "cond-175-c"}
+{"coded": true, "codes": [{"code": "128477000", "display": "Abscess (disorder)", "system": "snomed"}, {"code": "L02.91", "display": "Cutaneous abscess, unspecified", "system": "icd10cm"}], "id": "cond-176-c"}
+{"coded": false, "codes": [], "id": "cond-176-s"}
+{"coded": true, "codes": [{"code": "247355005", "display": "Flank pain (finding)", "system": "snomed"}], "id": "cond-177-c"}
+{"coded": false, "codes": [], "id": "cond-177-s"}
+{"coded": true, "codes": [{"code": "64766004", "display": "Ulcerative colitis (disorder)", "system": "snomed"}, {"code": "K51.90", "display": "Ulcerative colitis, unspecified, without complications", "system": "icd10cm"}], "id": "cond-178-c"}
+{"coded": true, "codes": [{"code": "57044006", "display": "Cyst of Bartholin's gland duct (disorder)", "system": "snomed"}, {"code": "N75.0", "display": "Cyst of Bartholin's gland", "system": "icd10cm"}], "id": "cond-179-c"}
+{"coded": true, "codes": [{"code": "419760006", "display": "Bacterial vaginosis (disorder)", "system": "snomed"}], "id": "cond-180-c"}
+{"coded": true, "codes": [{"code": "69896004", "display": "Rheumatoid arthritis (disorder)", "system": "snomed"}], "id": "cond-181-c"}
+{"coded": false, "codes": [], "id": "cond-181-s"}
+{"coded": false, "codes": [], "id": "cond-182-c"}
+{"coded": true, "codes": [{"code": "41652007", "display": "Pain in eye (finding)", "system": "snomed"}, {"code": "H57.10", "display": "Ocular pain, unspecified eye", "system": "icd10cm"}], "id": "cond-183-c"}
+{"coded": false, "codes": [], "id": "cond-183-s"}
+{"coded": true, "codes": [{"code": "72605008", "display": "Candidal vulvovaginitis (disorder)", "system": "snomed"}, {"code": "A60.04", "display": "Herpesviral vulvovaginitis", "system": "icd10cm"}], "id": "cond-184-c"}
+{"coded": false, "codes": [], "id": "cond-184-s"}
+{"coded": true, "codes": [{"code": "80327007", "display": "Serous otitis media (disorder)", "system": "snomed"}, {"code": "H65.00", "display": "Acute serous otitis media, unspecified ear", "system": "icd10cm"}], "id": "cond-185-c"}
+{"coded": true, "codes": [{"code": "277170006", "display": "Edema of ear canal (finding)", "system": "snomed"}], "id": "cond-185-l"}
+{"coded": false, "codes": [], "id": "cond-185-s"}
+{"coded": false, "codes": [], "id": "cond-186-c"}
+{"coded": true, "codes": [{"code": "162031009", "display": "Indigestion (finding)", "system": "snomed"}], "id": "cond-186-l"}
+{"coded": true, "codes": [{"code": "162059005", "display": "Upset stomach (finding)", "system": "snomed"}], "id": "cond-186-s"}
+{"coded": true, "codes": [{"code": "389086002", "display": "Hypoxia (disorder)", "system": "snomed"}], "id": "cond-187-c"}
+{"coded": false, "codes": [], "id": "cond-187-l"}
+{"coded": false, "codes": [], "id": "cond-187-s"}
+{"coded": true, "codes": [{"code": "233604007", "display": "Pneumonia (disorder)", "system": "snomed"}, {"code": "J18.9", "display": "Pneumonia, unspecified organism", "system": "icd10cm"}], "id": "cond-188-c"}
+{"coded": false, "codes": [], "id": "cond-188-s"}
+{"coded": true, "codes": [{"code": "16331000", "display": "Heartburn (finding)", "system": "snomed"}, {"code": "R12", "display": "Heartburn", "system": "icd10cm"}], "id": "cond-189-c"}
+{"coded": false, "codes": [], "id": "cond-189-s"}
+{"coded": true, "codes": [{"code": "299703001", "display": "Mass of neck (finding)", "system": "snomed"}], "id": "cond-190-c"}
+{"coded": true, "codes": [{"code": "299703001", "display": "Mass of neck (finding)", "system": "snomed"}], "id": "cond-190-s"}
+{"coded": true, "codes": [{"code": "359837005", "display": "Ulnar neuropathy (disorder)", "system": "snomed"}, {"code": "G56.20", "display": "Lesion of ulnar nerve, unspecified upper limb", "system": "icd10cm"}], "id": "cond-191-c"}
+{"coded": true, "codes": [{"code": "309529002", "display": "Lung mass (finding)", "system": "snomed"}], "id": "cond-192-c"}
+{"coded": true, "codes": [{"code": "309529002", "display": "Lung mass (finding)", "system": "snomed"}], "id": "cond-192-s"}
+{"coded": true, "codes": [{"code": "50219008", "display": "Hoarse (finding)", "system": "snomed"}], "id": "cond-193-c"}
+{"coded": true, "codes": [{"code": "16617009", "display": "Dysphonia (disorder)", "system": "snomed"}, {"code": "R49.0", "display": "Dysphonia", "system": "icd10cm"}], "id": "cond-193-s"}
+{"coded": false, "codes": [], "id": "cond-194-c"}
+{"coded": true, "codes": [{"code": "57676002", "display": "Joint pain (finding)", "system": "snomed"}], "id": "cond-194-l"}
+{"coded": true, "codes": [{"code": "127349007", "display": "Motor vehicle accident, driver (finding)", "system": "snomed"}, {"code": "V89.2XXA", "display": "Person injured in unspecified motor-vehicle accident, traffic, initial encounter", "system": "icd10cm"}], "id": "cond-195-c"}
+{"coded": false, "codes": [], "id": "cond-195-s"}
+{"coded": true, "codes": [{"code": "299709002", "display": "Dental abscess (disorder)", "system": "snomed"}], "id": "cond-196-c"}
+{"coded": true, "codes": [{"code": "299709002", "display": "Dental abscess (disorder)", "system": "snomed"}], "id": "cond-196-s"}
+{"coded": true, "codes": [{"code": "60046008", "display": "Pleural effusion (disorder)", "system": "snomed"}, {"code": "J90", "display": "Pleural effusion, not elsewhere classified", "system": "icd10cm"}], "id": "cond-197-c"}
+{"coded": false, "codes": [], "id": "cond-197-s"}
+{"coded": true, "codes": [{"code": "12063002", "display": "Rectal hemorrhage (disorder)", "system": "snomed"}], "id": "cond-198-c"}
+{"coded": true, "codes": [{"code": "90688005", "display": "Chronic renal failure syndrome (disorder)", "system": "snomed"}], "id": "cond-199-c"}
+{"coded": true, "codes": [{"code": "42399005", "display": "Renal failure syndrome (disorder)", "system": "snomed"}], "id": "cond-199-l"}
+{"coded": false, "codes": [], "id": "cond-199-s"}
+{"coded": false, "codes": [], "id": "cond-200-c"}
+{"coded": false, "codes": [], "id": "cond-200-s"}
+{"coded": true, "codes": [{"code": "15805002", "display": "Acute sinusitis (disorder)", "system": "snomed"}, {"code": "J01.90", "display": "Acute sinusitis, unspecified", "system": "icd10cm"}], "id": "cond-201-c"}
+{"coded": false, "codes": [], "id": "cond-202-c"}
+{"coded": true, "codes": [{"code": "48532005", "display": "Muscle strain (disorder)", "system": "snomed"}], "id": "cond-203-c"}
+{"coded": true, "codes": [{"code": "48532005", "display": "Muscle strain (disorder)", "system": "snomed"}], "id": "cond-203-s"}
+{"coded": true, "codes": [{"code": "20376005", "display": "Benign neoplastic disease (disorder)", "system": "snomed"}, {"code": "D36.9", "display": "Benign neoplasm, unspecified site", "system": "icd10cm"}], "id": "cond-204-c"}
+{"coded": true, "codes": [{"code": "20376005", "display": "Benign neoplastic disease (disorder)", "system": "snomed"}, {"code": "D36.9", "display": "Benign neoplasm, unspecified site", "system": "icd10cm"}], "id": "cond-204-s"}
+{"coded": true, "codes": [{"code": "4120002", "display": "Bronchiolitis (disorder)", "system": "snomed"}, {"code": "J21.9", "display": "Acute bronchiolitis, unspecified", "system": "icd10cm"}], "id": "cond-205-c"}
+{"coded": true, "codes": [{"code": "5505005", "display": "Acute bronchiolitis (disorder)", "system": "snomed"}, {"code": "J21.9", "display": "Acute bronchiolitis, unspecified", "system": "icd10cm"}], "id": "cond-205-s"}
+{"coded": true, "codes": [{"code": "193093009", "display": "Bell's palsy (disorder)", "system": "snomed"}], "id": "cond-206-c"}
+{"coded": true, "codes": [{"code": "193093009", "display": "Bell's palsy (disorder)", "system": "snomed"}, {"code": "G51.0", "display": "Bell's palsy", "system": "icd10cm"}], "id": "cond-206-s"}
+{"coded": true, "codes": [{"code": "281255004", "display": "Small bowel obstruction (disorder)", "system": "snomed"}], "id": "cond-207-c"}
+{"coded": false, "codes": [], "id": "cond-207-s"}
+{"coded": true, "codes": [{"code": "60241006", "display": "Female urinary stress incontinence (finding)", "system": "snomed"}, {"code": "N39.3", "display": "Stress incontinence (female) (male)", "system": "icd10cm"}], "id": "cond-208-c"}
+{"coded": true, "codes": [{"code": "60241006", "display": "Female urinary stress incontinence (finding)", "system": "snomed"}, {"code": "N39.3", "display": "Stress incontinence (female) (male)", "system": "icd10cm"}], "id": "cond-208-s"}
+{"coded": true, "codes": [{"code": "237443002", "display": "Mastitis of mumps (disorder)", "system": "snomed"}, {"code": "N61.0", "display": "Mastitis without abscess", "system": "icd10cm"}], "id": "cond-209-c"}
+{"coded": false, "codes": [], "id": "cond-209-s"}
+{"coded": true, "codes": [{"code": "10509002", "display": "Acute bronchitis (disorder)", "system": "snomed"}, {"code": "J20.9", "display": "Acute bronchitis, unspecified", "system": "icd10cm"}], "id": "cond-210-c"}
+{"coded": true, "codes": [{"code": "32398004", "display": "Bronchitis (disorder)", "system": "snomed"}], "id": "cond-210-s"}
+{"coded": true, "codes": [{"code": "65363002", "display": "Otitis media (disorder)", "system": "snomed"}, {"code": "H66.90", "display": "Otitis media, unspecified, unspecified ear", "system": "icd10cm"}], "id": "cond-211-c"}
+{"coded": true, "codes": [{"code": "129127001", "display": "Infection of ear (disorder)", "system": "snomed"}], "id": "cond-211-l"}
+{"coded": false, "codes": [], "id": "cond-211-s"}
+{"coded": true, "codes": [{"code": "300956001", "display": "Low back strain (disorder)", "system": "snomed"}], "id": "cond-212-c"}
+{"coded": true, "codes": [{"code": "309710005", "display": "Lumbosacral strain (disorder)", "system": "snomed"}], "id": "cond-212-s"}
+{"coded": true, "codes": [{"code": "31822004", "display": "Urethritis (disorder)", "system": "snomed"}, {"code": "N34.2", "display": "Other urethritis", "system": "icd10cm"}], "id": "cond-213-c"}
+{"coded": true, "codes": [{"code": "13600006", "display": "Folliculitis (disorder)", "system": "snomed"}], "id": "cond-214-c"}
+{"coded": true, "codes": [{"code": "262525000", "display": "Chest injury (disorder)", "system": "snomed"}], "id": "cond-215-c"}
+{"coded": false, "codes": [], "id": "cond-215-s"}
+{"coded": true, "codes": [{"code": "733657002", "display": "Diverticulosis of colon (finding)", "system": "snomed"}], "id": "cond-216-c"}
+{"coded": true, "codes": [{"code": "398050005", "display": "Diverticular disease of colon (disorder)", "system": "snomed"}], "id": "cond-216-s"}
+{"coded": true, "codes": [{"code": "9713002", "display": "Prostatitis (disorder)", "system": "snomed"}], "id": "cond-217-c"}
+{"coded": false, "codes": [], "id": "cond-217-s"}
+{"coded": true, "codes": [{"code": "15188001", "display": "Hearing loss (disorder)", "system": "snomed"}, {"code": "H91.90", "display": "Unspecified hearing loss, unspecified ear", "system": "icd10cm"}], "id": "cond-218-c"}
+{"coded": true, "codes": [{"code": "162344009", "display": "Bilateral deafness (disorder)", "system": "snomed"}], "id": "cond-218-s"}
+{"coded": true, "codes": [{"code": "302215000", "display": "Thrombocytopenic disorder (disorder)", "system": "snomed"}, {"code": "D69.6", "display": "Thrombocytopenia, unspecified", "system": "icd10cm"}], "id": "cond-219-c"}
+{"coded": false, "codes": [], "id": "cond-219-l"}
+{"coded": false, "codes": [], "id": "cond-219-s"}
+{"coded": true, "codes": [{"code": "208388003", "display": "Fracture at wrist and/or hand level (disorder)", "system": "snomed"}, {"code": "S62", "display": "Fracture at wrist and hand level", "system": "icd10cm"}], "id": "cond-220-c"}
+{"coded": false, "codes": [], "id": "cond-220-s"}
+{"coded": true, "codes": [{"code": "81418003", "display": "Nummular eczema (disorder)", "system": "snomed"}], "id": "cond-221-c"}
+{"coded": true, "codes": [{"code": "81418003", "display": "Nummular eczema (disorder)", "system": "snomed"}], "id": "cond-221-s"}
+{"coded": true, "codes": [{"code": "15167005", "display": "Alcohol abuse (disorder)", "system": "snomed"}, {"code": "F10.10", "display": "Alcohol abuse, uncomplicated", "system": "icd10cm"}], "id": "cond-222-c"}
+{"coded": false, "codes": [], "id": "cond-222-s"}
+{"coded": true, "codes": [{"code": "93163002", "display": "Lipoma (disorder)", "system": "snomed"}], "id": "cond-223-c"}
+{"coded": true, "codes": [{"code": "57406009", "display": "Carpal tunnel syndrome (disorder)", "system": "snomed"}, {"code": "G56.00", "display": "Carpal tunnel syndrome, unspecified upper limb", "system": "icd10cm"}], "id": "cond-224-c"}
+{"coded": false, "codes": [], "id": "cond-224-s"}
+{"coded": false, "codes": [], "id": "cond-225-c"}
+{"coded": true, "codes": [{"code": "444408007", "display": "Tubular adenoma (disorder)", "system": "snomed"}], "id": "cond-225-s"}
+{"coded": true, "codes": [{"code": "3135009", "display": "Otitis externa (disorder)", "system": "snomed"}, {"code": "H60.8X2", "display": "Other otitis externa, left ear", "system": "icd10cm"}], "id": "cond-226-c"}
+{"coded": true, "codes": [{"code": "H60.339", "display": "Swimmer's ear, unspecified ear", "system": "icd10cm"}], "id": "cond-226-l"}
+{"coded": true, "codes": [{"code": "86981007", "display": "Infective otitis externa (disorder)", "system": "snomed"}, {"code": "H60.39", "display": "Other infective otitis externa", "system": "icd10cm"}], "id": "cond-226-s"}
+{"coded": true, "codes": [{"code": "53741008", "display": "Coronary arteriosclerosis (disorder)", "system": "snomed"}, {"code": "I25.10", "display": "Atherosclerotic heart disease of native coronary artery without angina pectoris", "system": "icd10cm"}], "id": "cond-227-c"}
+{"coded": false, "codes": [], "id": "cond-227-s"}
+{"coded": true, "codes": [{"code": "80967001", "display": "Dental caries (disorder)", "system": "snomed"}], "id": "cond-228-c"}
+{"coded": false, "codes": [], "id": "cond-228-l"}
+{"coded": false, "codes": [], "id": "cond-228-s"}
+{"coded": true, "codes": [{"code": "397513003", "display": "Hordeolum (disorder)", "system": "snomed"}], "id": "cond-229-c"}
+{"coded": false, "codes": [], "id": "cond-229-s"}
+{"coded": true, "codes": [{"code": "128053003", "display": "Deep venous thrombosis (disorder)", "system": "snomed"}], "id": "cond-230-c"}
+{"coded": false, "codes": [], "id": "cond-230-s"}
+{"coded": true, "codes": [{"code": "419266001", "display": "Condyloma acuminata of cervix (disorder)", "system": "snomed"}], "id": "cond-231-c"}
+{"coded": true, "codes": [{"code": "266113007", "display": "Genital warts (disorder)", "system": "snomed"}], "id": "cond-231-l"}
+{"coded": false, "codes": [], "id": "cond-231-s"}
+{"coded": true, "codes": [{"code": "125595000", "display": "Injury of upper arm (disorder)", "system": "snomed"}], "id": "cond-232-c"}
+{"coded": false, "codes": [], "id": "cond-232-s"}
+{"coded": true, "codes": [{"code": "209557005", "display": "Neck sprain (disorder)", "system": "snomed"}, {"code": "S13.4XXA", "display": "Sprain of ligaments of cervical spine, initial encounter", "system": "icd10cm"}], "id": "cond-233-c"}
+{"coded": false, "codes": [], "id": "cond-233-s"}
+{"coded": false, "codes": [], "id": "cond-234-c"}
+{"coded": false, "codes": [], "id": "cond-234-s"}
+{"coded": true, "codes": [{"code": "767666009", "display": "Epidermal inclusion cyst of eyelid (disorder)", "system": "snomed"}, {"code": "L72.0", "display": "Epidermal cyst", "system": "icd10cm"}], "id": "cond-235-c"}
+{"coded": false, "codes": [], "id": "cond-235-s"}
+{"coded": true, "codes": [{"code": "53891004", "display": "Lichen simplex chronicus (disorder)", "system": "snomed"}, {"code": "L28.0", "display": "Lichen simplex chronicus", "system": "icd10cm"}], "id": "cond-236-c"}
+{"coded": false, "codes": [], "id": "cond-236-s"}
+{"coded": true, "codes": [{"code": "89362005", "display": "Weight loss (finding)", "system": "snomed"}, {"code": "R63.4", "display": "Abnormal weight loss", "system": "icd10cm"}], "id": "cond-237-c"}
+{"coded": true, "codes": [{"code": "267024001", "display": "Abnormal weight loss (finding)", "system": "snomed"}, {"code": "R63.4", "display": "Abnormal weight loss", "system": "icd10cm"}], "id": "cond-237-s"}
+{"coded": true, "codes": [{"code": "81000006", "display": "Pediculosis capitis (disorder)", "system": "snomed"}, {"code": "B85.0", "display": "Pediculosis due to Pediculus humanus capitis", "system": "icd10cm"}], "id": "cond-238-c"}
+{"coded": false, "codes": [], "id": "cond-238-l"}
+{"coded": true, "codes": [{"code": "263129009", "display": "Sprain of ligament of finger (disorder)", "system": "snomed"}, {"code": "S63.619A", "display": "Unspecified sprain of unspecified finger, initial encounter", "system": "icd10cm"}], "id": "cond-239-c"}
+{"coded": true, "codes": [{"code": "266599000", "display": "Dysmenorrhea (disorder)", "system": "snomed"}, {"code": "N94.6", "display": "Dysmenorrhea, unspecified", "system": "icd10cm"}], "id": "cond-240-c"}
+{"coded": true, "codes": [{"code": "431416001", "display": "Menstrual cramp (finding)", "system": "snomed"}], "id": "cond-240-l"}
+{"coded": true, "codes": [{"code": "431416001", "display": "Menstrual cramp (finding)", "system": "snomed"}], "id": "cond-240-s"}
+{"coded": false, "codes": [], "id": "cond-241-c"}
+{"coded": false, "codes": [], "id": "cond-241-s"}
+{"coded": true, "codes": [{"code": "63491006", "display": "Intermittent claudication (finding)", "system": "snomed"}], "id": "cond-242-c"}
+{"coded": true, "codes": [{"code": "162116003", "display": "Increased frequency of urination (finding)", "system": "snomed"}], "id": "cond-243-c"}
+{"coded": false, "codes": [], "id": "cond-243-s"}
+{"coded": true, "codes": [{"code": "33261009", "display": "Abscess of tonsil (disorder)", "system": "snomed"}], "id": "cond-244-c"}
+{"coded": true, "codes": [{"code": "15033003", "display": "Peritonsillar abscess (disorder)", "system": "snomed"}, {"code": "J36", "display": "Peritonsillar abscess", "system": "icd10cm"}], "id": "cond-244-s"}
+{"coded": true, "codes": [{"code": "25064002", "display": "Headache (finding)", "system": "snomed"}, {"code": "R51.9", "display": "Headache, unspecified", "system": "icd10cm"}], "id": "cond-245-c"}
+{"coded": false, "codes": [], "id": "cond-245-s"}
+{"coded": true, "codes": [{"code": "82272006", "display": "Common cold (disorder)", "system": "snomed"}], "id": "cond-246-c"}
+{"coded": false, "codes": [], "id": "cond-246-s"}
+{"coded": true, "codes": [{"code": "302227002", "display": "Ecchymosis (finding)", "system": "snomed"}], "id": "cond-247-c"}
+{"coded": false, "codes": [], "id": "cond-247-l"}
+{"coded": false, "codes": [], "id": "cond-247-s"}
+{"coded": true, "codes": [{"code": "66857006", "display": "Hemoptysis (finding)", "system": "snomed"}, {"code": "R04.2", "display": "Hemoptysis", "system": "icd10cm"}], "id": "cond-248-c"}
+{"coded": false, "codes": [], "id": "cond-248-l"}
+{"coded": false, "codes": [], "id": "cond-248-s"}
+{"coded": true, "codes": [{"code": "44991000119100", "display": "[term of a national extension, not reproduced]", "system": "snomed"}], "id": "cond-249-c"}
+{"coded": false, "codes": [], "id": "cond-249-s"}
+{"coded": false, "codes": [], "id": "cond-250-c"}
+{"coded": false, "codes": [], "id": "cond-250-s"}

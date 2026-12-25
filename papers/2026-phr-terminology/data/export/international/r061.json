@@ -1,0 +1,772 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:d3be881c-a632-59e9-88b6-a9a5f2ae27c2"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:a5000f4e-598f-5375-8a44-0615bd26e6e9",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "a5000f4e-598f-5375-8a44-0615bd26e6e9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>empagliflozin (dose: 5 mg; frequency: twice a day; reason: for nerve pain relief)</li><li>ensartinib (dose: 5 mg; frequency: twice a day; start date: 1973)</li><li>topiarmate (route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6e1b2f28-deca-56fe-ac23-6b9dc003fa6d"
+       },
+       {
+        "reference": "urn:uuid:275090a5-6d9e-5729-8260-5836b4d1b41f"
+       },
+       {
+        "reference": "urn:uuid:8c1340e1-28aa-547d-9a06-1fab2cb5d58c"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings (rash) (reaction: hives)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:796821ad-18c6-5e4e-8239-b9e667b0829a"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>knife wound</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:99bacd89-56b6-5563-a87b-e78bbe0d4157"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone, Quadrivalent (date: 1966-03) [inactive]</li><li>MENHIBRIX (date: 2020-08) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e8b11ad5-f193-5fcb-85cb-5ad9e059f89c"
+       },
+       {
+        "reference": "urn:uuid:560206c1-105d-5243-910b-ec375af57b03"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram [not yet reviewed by the person]</li><li>Colonoscopy (date: 1999) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:bdb70f1f-8a08-5d01-8c45-d8550b8c13ca"
+       },
+       {
+        "reference": "urn:uuid:237de75f-b1c7-54b5-ab27-11d2676f7673"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD13 (date: 1972-11-14; reference range: see report; value: DONE) [inactive]</li><li>Barbiturate Screen (date: 1999-12; value: NEG) [not yet reviewed by the person]</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:77b034f4-32b1-5e51-8d31-aeedb723a309"
+       },
+       {
+        "reference": "urn:uuid:dfb8ddbc-b772-5786-a165-fe4c1ea22e48"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:caad9a02-3c66-57ff-92d9-b276f3506319"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood pressure at home</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Appendicitis [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Grandfather: stroke</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "28163d01-e5d6-5dda-aac1-46be287767d4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person61 Synthetic, born 1943-04-04. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person61"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1943-04-04",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6e1b2f28-deca-56fe-ac23-6b9dc003fa6d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "6e1b2f28-deca-56fe-ac23-6b9dc003fa6d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>empagliflozin (dose: 5 mg; frequency: twice a day; reason: for nerve pain relief)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1545653"
+      }
+     ],
+     "text": "empagliflozin"
+    },
+    "subject": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:275090a5-6d9e-5729-8260-5836b4d1b41f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "275090a5-6d9e-5729-8260-5836b4d1b41f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ensartinib (dose: 5 mg; frequency: twice a day; start date: 1973)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "ensartinib"
+    },
+    "subject": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "effectivePeriod": {
+     "start": "1973"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8c1340e1-28aa-547d-9a06-1fab2cb5d58c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8c1340e1-28aa-547d-9a06-1fab2cb5d58c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>topiarmate (route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "38404"
+      }
+     ],
+     "text": "topiarmate"
+    },
+    "subject": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:796821ad-18c6-5e4e-8239-b9e667b0829a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "796821ad-18c6-5e4e-8239-b9e667b0829a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings (rash) (reaction: hives)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings (rash)"
+    },
+    "patient": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:99bacd89-56b6-5563-a87b-e78bbe0d4157",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "99bacd89-56b6-5563-a87b-e78bbe0d4157",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>knife wound</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "425265006"
+      }
+     ],
+     "text": "knife wound"
+    },
+    "subject": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e8b11ad5-f193-5fcb-85cb-5ad9e059f89c",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "e8b11ad5-f193-5fcb-85cb-5ad9e059f89c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone, Quadrivalent (date: 1966-03) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "158"
+      }
+     ],
+     "text": "Fluzone, Quadrivalent"
+    },
+    "patient": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "occurrenceDateTime": "1966-03",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:560206c1-105d-5243-910b-ec375af57b03",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "560206c1-105d-5243-910b-ec375af57b03",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MENHIBRIX (date: 2020-08) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "148"
+      }
+     ],
+     "text": "MENHIBRIX"
+    },
+    "patient": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "occurrenceDateTime": "2020-08",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bdb70f1f-8a08-5d01-8c45-d8550b8c13ca",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "bdb70f1f-8a08-5d01-8c45-d8550b8c13ca",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:237de75f-b1c7-54b5-ab27-11d2676f7673",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "237de75f-b1c7-54b5-ab27-11d2676f7673",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1999) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "performedDateTime": "1999"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:77b034f4-32b1-5e51-8d31-aeedb723a309",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "77b034f4-32b1-5e51-8d31-aeedb723a309",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD13 (date: 1972-11-14; reference range: see report; value: DONE) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD13"
+    },
+    "subject": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "effectiveDateTime": "1972-11-14",
+    "performer": [
+     {
+      "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dfb8ddbc-b772-5786-a165-fe4c1ea22e48",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "dfb8ddbc-b772-5786-a165-fe4c1ea22e48",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Barbiturate Screen (date: 1999-12; value: NEG) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "20421-4"
+      }
+     ],
+     "text": "Barbiturate Screen"
+    },
+    "subject": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "effectiveDateTime": "1999-12",
+    "performer": [
+     {
+      "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:63b1ff6f-131a-5b29-8932-478108658e45",
+   "resource": {
+    "resourceType": "Device",
+    "id": "63b1ff6f-131a-5b29-8932-478108658e45",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:caad9a02-3c66-57ff-92d9-b276f3506319",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "caad9a02-3c66-57ff-92d9-b276f3506319",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:28163d01-e5d6-5dda-aac1-46be287767d4"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:63b1ff6f-131a-5b29-8932-478108658e45"
+    }
+   }
+  }
+ ]
+}

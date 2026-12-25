@@ -1,0 +1,850 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:831226ce-ef20-591d-a0fd-c9be49b340d7"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:f671ce46-d44a-581e-93f4-72ad8f69d427",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "f671ce46-d44a-581e-93f4-72ad8f69d427",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:658c9c26-58e7-5429-99be-69be3f75cf83"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>return glaucoma (onset date: 1993-06) [resolved, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b07ae395-91a7-5993-a735-b61c78c54bc0"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CERTIVA</li><li>PREVNAR 13 (date: 1964-08)</li><li>had novel influenza-h1n1-09, preservative-free vaccine (date: 1967-10)</li><li>HPV vaccine not done (date: 1962-02)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a1d8cd1b-f5de-5219-bafb-c6d264a31807"
+       },
+       {
+        "reference": "urn:uuid:c6751ed3-275f-5474-a351-203ffddf7981"
+       },
+       {
+        "reference": "urn:uuid:133f4add-7564-59f6-b2aa-8c7e4111e813"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urine Volume (value: 1325) [inactive, not yet reviewed by the person]</li><li>Amorphous Crystals, Urine (date: 1966-11-23; value: FEW)</li><li>Albumin, Body Fluid (date: 2003-11; reference range: see report; value: 3) [inactive, not yet reviewed by the person]</li><li>Monocytes, Ascites (date: 1992-09; unit: %; value: 10)</li><li>Myelocytes (date: 1983-06-10; value: 0) [not yet reviewed by the person]</li><li>Protein, Total (value: 6.1) [inactive]</li><li>CD5 (date: 2001; value: DONE)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a7c48868-4bab-53f9-b38c-ca529e4551f3"
+       },
+       {
+        "reference": "urn:uuid:eb224a5a-5698-5257-b348-3823c1a79043"
+       },
+       {
+        "reference": "urn:uuid:97bd88f9-e462-5418-8266-6487790438cc"
+       },
+       {
+        "reference": "urn:uuid:b282284c-71cb-5253-a4e5-f88c7191e7e6"
+       },
+       {
+        "reference": "urn:uuid:f81e1b04-a98f-5c96-a58f-a4c85e5df41c"
+       },
+       {
+        "reference": "urn:uuid:764d76d2-5a60-5495-90b3-7f82ca1cecb6"
+       },
+       {
+        "reference": "urn:uuid:7688bfd9-41fc-573b-835b-1ccc06ed15bb"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li><li>Pacemaker [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:548c6aa2-467c-587a-8000-68f52b204794"
+       },
+       {
+        "reference": "urn:uuid:5019c2f3-e983-5247-804a-49348c6bc1bc"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "e0e5fb5b-03c9-5069-8374-3130ae8e6474",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person184 Synthetic</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person184"
+      ]
+     }
+    ],
+    "gender": "male",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b07ae395-91a7-5993-a735-b61c78c54bc0",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b07ae395-91a7-5993-a735-b61c78c54bc0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>return glaucoma (onset date: 1993-06) [resolved, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "return glaucoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "onsetDateTime": "1993-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a1d8cd1b-f5de-5219-bafb-c6d264a31807",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "a1d8cd1b-f5de-5219-bafb-c6d264a31807",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CERTIVA</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "20"
+      }
+     ],
+     "text": "CERTIVA"
+    },
+    "patient": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c6751ed3-275f-5474-a351-203ffddf7981",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c6751ed3-275f-5474-a351-203ffddf7981",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PREVNAR 13 (date: 1964-08)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "133"
+      }
+     ],
+     "text": "PREVNAR 13"
+    },
+    "patient": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "occurrenceDateTime": "1964-08",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:133f4add-7564-59f6-b2aa-8c7e4111e813",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "133f4add-7564-59f6-b2aa-8c7e4111e813",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had novel influenza-h1n1-09, preservative-free vaccine (date: 1967-10)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "126"
+      }
+     ],
+     "text": "had novel influenza-h1n1-09, preservative-free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "occurrenceDateTime": "1967-10",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a7c48868-4bab-53f9-b38c-ca529e4551f3",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a7c48868-4bab-53f9-b38c-ca529e4551f3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urine Volume (value: 1325) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Urine Volume"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1325
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eb224a5a-5698-5257-b348-3823c1a79043",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "eb224a5a-5698-5257-b348-3823c1a79043",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Amorphous Crystals, Urine (date: 1966-11-23; value: FEW)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Amorphous Crystals, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "effectiveDateTime": "1966-11-23",
+    "performer": [
+     {
+      "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+     }
+    ],
+    "valueString": "FEW"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:97bd88f9-e462-5418-8266-6487790438cc",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "97bd88f9-e462-5418-8266-6487790438cc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Albumin, Body Fluid (date: 2003-11; reference range: see report; value: 3) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1747-5"
+      }
+     ],
+     "text": "Albumin, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "effectiveDateTime": "2003-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b282284c-71cb-5253-a4e5-f88c7191e7e6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b282284c-71cb-5253-a4e5-f88c7191e7e6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Monocytes, Ascites (date: 1992-09; unit: %; value: 10)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Monocytes, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "effectiveDateTime": "1992-09",
+    "performer": [
+     {
+      "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+     }
+    ],
+    "valueQuantity": {
+     "value": 10,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f81e1b04-a98f-5c96-a58f-a4c85e5df41c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f81e1b04-a98f-5c96-a58f-a4c85e5df41c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Myelocytes (date: 1983-06-10; value: 0) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Myelocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "effectiveDateTime": "1983-06-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:764d76d2-5a60-5495-90b3-7f82ca1cecb6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "764d76d2-5a60-5495-90b3-7f82ca1cecb6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein, Total (value: 6.1) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2885-2"
+      }
+     ],
+     "text": "Protein, Total"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+     }
+    ],
+    "valueQuantity": {
+     "value": 6.1
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7688bfd9-41fc-573b-835b-1ccc06ed15bb",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7688bfd9-41fc-573b-835b-1ccc06ed15bb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD5 (date: 2001; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD5"
+    },
+    "subject": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "effectiveDateTime": "2001",
+    "performer": [
+     {
+      "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b4ab8e7c-3796-559e-b34b-d0acad1cce7f",
+   "resource": {
+    "resourceType": "Device",
+    "id": "b4ab8e7c-3796-559e-b34b-d0acad1cce7f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:548c6aa2-467c-587a-8000-68f52b204794",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "548c6aa2-467c-587a-8000-68f52b204794",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:b4ab8e7c-3796-559e-b34b-d0acad1cce7f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e4639d33-241f-5217-a3b1-5f7930642981",
+   "resource": {
+    "resourceType": "Device",
+    "id": "e4639d33-241f-5217-a3b1-5f7930642981",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5019c2f3-e983-5247-804a-49348c6bc1bc",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "5019c2f3-e983-5247-804a-49348c6bc1bc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:e0e5fb5b-03c9-5069-8374-3130ae8e6474"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:e4639d33-241f-5217-a3b1-5f7930642981"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:658c9c26-58e7-5429-99be-69be3f75cf83",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "658c9c26-58e7-5429-99be-69be3f75cf83",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

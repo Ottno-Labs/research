@@ -1,0 +1,974 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:e45079cd-088e-5bc8-bed2-d15c88de0e79"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:ef8286c9-0b5c-558e-a94a-b959a4cbb121",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "ef8286c9-0b5c-558e-a94a-b959a4cbb121",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:0eb1107c-dc37-5a53-b4b6-9a0acfd29ef0"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pantoprazole</li><li>omeprazole 10 mg once daily (start date: 2023) [inactive]</li><li>went off amlodipine in June (dose: 1 tablet; frequency: daily; reason: for blood sugar; route: oral; start date: 2013-10)</li><li>clonazeapm (start date: 1972) [not yet reviewed by the person]</li><li>lidocsine (start date: 1995-10) [not yet reviewed by the person]</li><li>varicella zoster virus glycoprrotein E (dose: 10 mg; frequency: twice a day; start date: 1984) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4900c7c1-57c0-5365-91a2-aebd390610d6"
+       },
+       {
+        "reference": "urn:uuid:dbd61943-0230-5ba2-b227-0243de2a2d3a"
+       },
+       {
+        "reference": "urn:uuid:3e224879-d903-59bc-8f3b-2f9313f776f3"
+       },
+       {
+        "reference": "urn:uuid:6173bed6-49fe-5901-86e4-cc4cf5ea33c0"
+       },
+       {
+        "reference": "urn:uuid:798c2922-8166-5b24-bb90-84ab8433b649"
+       },
+       {
+        "reference": "urn:uuid:d615af02-6da1-5448-994c-6a1841c75a54"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs - throat closes up</li><li>possible latex allergy</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ac1ff69a-904f-53aa-97c1-bca42fe72f16"
+       },
+       {
+        "reference": "urn:uuid:04348d2b-a85b-5bf7-9ae6-cd9f037aacbb"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Liver cirrhosis (onset date: 1971)</li><li>gout prophylaxis (onset date: 1977-05)</li><li>&amp;lt;already escaped&amp;gt; omeprazole</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:955c02d0-8a6e-5d41-8560-23a4e932a119"
+       },
+       {
+        "reference": "urn:uuid:87f13569-3c9d-5c4d-b9d4-00dfd5011d9a"
+       },
+       {
+        "reference": "urn:uuid:e38ca01d-e69d-54e4-b97e-a3bb1aa4446a"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>kids all got HPV vaccine (date: 1999-02)</li><li>MMR x2 doses (date: 1962) [inactive, not yet reviewed by the person]</li><li>Childhood shots all done [not yet reviewed by the person]</li><li>opted out of Tdap</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3395a181-b030-5361-aeb8-759d2aa6e047"
+       },
+       {
+        "reference": "urn:uuid:f2c57831-4ba3-516e-9ce9-e36fe7f35ea0"
+       },
+       {
+        "reference": "urn:uuid:0940ad05-87dd-5ef2-af4d-e577b8965a92"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Large Platelets (date: 2005; value: 1+) [inactive, not yet reviewed by the person]</li><li>Triglycerides (date: 1984; reference range: see report; unit: mg/dL; value: 112)</li><li>Testosterone (date: 2004; value: 217) [not yet reviewed by the person]</li><li>RBC, Joint Fluid (date: 1971; value: 7000) [inactive]</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:16a243ce-d6f1-527a-a3d2-570a898fd03c"
+       },
+       {
+        "reference": "urn:uuid:173e9403-c814-501c-9f28-658a4dd471fa"
+       },
+       {
+        "reference": "urn:uuid:a2b02a94-62e5-5ff4-b3ff-7458c9a8e760"
+       },
+       {
+        "reference": "urn:uuid:a07a3035-4ce7-5c77-8f19-5cd25d2957d6"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "a6743ace-a506-5cf2-96de-dbce11ba7b4c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person139 Synthetic, born 1994-04-06. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person139"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1994-04-06",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4900c7c1-57c0-5365-91a2-aebd390610d6",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4900c7c1-57c0-5365-91a2-aebd390610d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pantoprazole</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "40790"
+      }
+     ],
+     "text": "pantoprazole"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dbd61943-0230-5ba2-b227-0243de2a2d3a",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "dbd61943-0230-5ba2-b227-0243de2a2d3a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>omeprazole 10 mg once daily (start date: 2023) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7646"
+      }
+     ],
+     "text": "omeprazole 10 mg once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "effectivePeriod": {
+     "start": "2023",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3e224879-d903-59bc-8f3b-2f9313f776f3",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "3e224879-d903-59bc-8f3b-2f9313f776f3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>went off amlodipine in June (dose: 1 tablet; frequency: daily; reason: for blood sugar; route: oral; start date: 2013-10)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "17767"
+      }
+     ],
+     "text": "went off amlodipine in June"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "effectivePeriod": {
+     "start": "2013-10"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6173bed6-49fe-5901-86e4-cc4cf5ea33c0",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "6173bed6-49fe-5901-86e4-cc4cf5ea33c0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>clonazeapm (start date: 1972) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2598"
+      }
+     ],
+     "text": "clonazeapm"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "effectivePeriod": {
+     "start": "1972"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:798c2922-8166-5b24-bb90-84ab8433b649",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "798c2922-8166-5b24-bb90-84ab8433b649",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lidocsine (start date: 1995-10) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "lidocsine"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "effectivePeriod": {
+     "start": "1995-10"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d615af02-6da1-5448-994c-6a1841c75a54",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d615af02-6da1-5448-994c-6a1841c75a54",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>varicella zoster virus glycoprrotein E (dose: 10 mg; frequency: twice a day; start date: 1984) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "varicella zoster virus glycoprrotein E"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "effectivePeriod": {
+     "start": "1984"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ac1ff69a-904f-53aa-97c1-bca42fe72f16",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "ac1ff69a-904f-53aa-97c1-bca42fe72f16",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs - throat closes up</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "sulfa drugs - throat closes up"
+    },
+    "patient": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:04348d2b-a85b-5bf7-9ae6-cd9f037aacbb",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "04348d2b-a85b-5bf7-9ae6-cd9f037aacbb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible latex allergy</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "possible latex allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:955c02d0-8a6e-5d41-8560-23a4e932a119",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "955c02d0-8a6e-5d41-8560-23a4e932a119",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Liver cirrhosis (onset date: 1971)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "19943007"
+      }
+     ],
+     "text": "Liver cirrhosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "onsetDateTime": "1971"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:87f13569-3c9d-5c4d-b9d4-00dfd5011d9a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "87f13569-3c9d-5c4d-b9d4-00dfd5011d9a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gout prophylaxis (onset date: 1977-05)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "gout prophylaxis"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "onsetDateTime": "1977-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e38ca01d-e69d-54e4-b97e-a3bb1aa4446a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e38ca01d-e69d-54e4-b97e-a3bb1aa4446a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>&amp;lt;already escaped&amp;gt; omeprazole</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "&lt;already escaped&gt; omeprazole"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3395a181-b030-5361-aeb8-759d2aa6e047",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "3395a181-b030-5361-aeb8-759d2aa6e047",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>kids all got HPV vaccine (date: 1999-02)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "137"
+      }
+     ],
+     "text": "kids all got HPV vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "occurrenceDateTime": "1999-02",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f2c57831-4ba3-516e-9ce9-e36fe7f35ea0",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "f2c57831-4ba3-516e-9ce9-e36fe7f35ea0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MMR x2 doses (date: 1962) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "03"
+      }
+     ],
+     "text": "MMR x2 doses"
+    },
+    "patient": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "occurrenceDateTime": "1962",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0940ad05-87dd-5ef2-af4d-e577b8965a92",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "0940ad05-87dd-5ef2-af4d-e577b8965a92",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Childhood shots all done"
+    },
+    "patient": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:16a243ce-d6f1-527a-a3d2-570a898fd03c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "16a243ce-d6f1-527a-a3d2-570a898fd03c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Large Platelets (date: 2005; value: 1+) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "105872-6"
+      }
+     ],
+     "text": "Large Platelets"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "effectiveDateTime": "2005",
+    "performer": [
+     {
+      "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+     }
+    ],
+    "valueString": "1+"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:173e9403-c814-501c-9f28-658a4dd471fa",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "173e9403-c814-501c-9f28-658a4dd471fa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Triglycerides (date: 1984; reference range: see report; unit: mg/dL; value: 112)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2571-8"
+      }
+     ],
+     "text": "Triglycerides"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "effectiveDateTime": "1984",
+    "performer": [
+     {
+      "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 112,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a2b02a94-62e5-5ff4-b3ff-7458c9a8e760",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a2b02a94-62e5-5ff4-b3ff-7458c9a8e760",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Testosterone (date: 2004; value: 217) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Testosterone"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "effectiveDateTime": "2004",
+    "performer": [
+     {
+      "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 217
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a07a3035-4ce7-5c77-8f19-5cd25d2957d6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a07a3035-4ce7-5c77-8f19-5cd25d2957d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, Joint Fluid (date: 1971; value: 7000) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26455-6"
+      }
+     ],
+     "text": "RBC, Joint Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+    },
+    "effectiveDateTime": "1971",
+    "performer": [
+     {
+      "reference": "urn:uuid:a6743ace-a506-5cf2-96de-dbce11ba7b4c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7000
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0eb1107c-dc37-5a53-b4b6-9a0acfd29ef0",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "0eb1107c-dc37-5a53-b4b6-9a0acfd29ef0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

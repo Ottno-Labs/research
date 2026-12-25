@@ -1,0 +1,415 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:bda76fca-06f0-5fed-b1ae-19416767029c"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:41dec17f-ed48-50c1-8eb3-857e26f2dcf7",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "41dec17f-ed48-50c1-8eb3-857e26f2dcf7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:f7ded243-e260-57e3-933a-d5a019ca64ab"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:f7ded243-e260-57e3-933a-d5a019ca64ab"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:6c498a84-dee7-5733-9644-727a76fb3150"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin (rash) (onset date: 1972-03-07; reaction: rash; severity: Severe)</li><li>peanuts allergy was a misdiagnosis (onset date: 1996; reaction: rash)</li><li>penicillin causes swelling (reaction: trouble breathing)</li><li>{\"resourceType\": \"Condition\", \"code\": {\"text\": \"injected\"}}</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:bef44edd-d6e9-5725-8328-06a7b3341b1e"
+       },
+       {
+        "reference": "urn:uuid:5da711e6-2f34-5916-ba31-1636c67be9b2"
+       },
+       {
+        "reference": "urn:uuid:ec032e00-426c-5a78-9320-c03a624104ff"
+       },
+       {
+        "reference": "urn:uuid:efca8712-09e4-535f-8c62-722079ffbbf2"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TBE vaccine (date: 1971)</li><li>Pfizer-BioNTech COVID-19 Vaccine (EUA labeled) COMIRNATY (BLA labeled) (date: 1978-10)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d70259d9-0c07-542d-8d46-4a84f00a8be1"
+       },
+       {
+        "reference": "urn:uuid:ce5d3cf7-6e9a-5456-ba2e-8d01f78d9717"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f7ded243-e260-57e3-933a-d5a019ca64ab",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "f7ded243-e260-57e3-933a-d5a019ca64ab",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person32 Synthetic, born 1973-10-16</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:f7ded243-e260-57e3-933a-d5a019ca64ab"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person32"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1973-10-16"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bef44edd-d6e9-5725-8328-06a7b3341b1e",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "bef44edd-d6e9-5725-8328-06a7b3341b1e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin (rash) (onset date: 1972-03-07; reaction: rash; severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin (rash)"
+    },
+    "patient": {
+     "reference": "urn:uuid:f7ded243-e260-57e3-933a-d5a019ca64ab"
+    },
+    "onsetDateTime": "1972-03-07",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ],
+      "severity": "severe"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5da711e6-2f34-5916-ba31-1636c67be9b2",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "5da711e6-2f34-5916-ba31-1636c67be9b2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts allergy was a misdiagnosis (onset date: 1996; reaction: rash)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts allergy was a misdiagnosis"
+    },
+    "patient": {
+     "reference": "urn:uuid:f7ded243-e260-57e3-933a-d5a019ca64ab"
+    },
+    "onsetDateTime": "1996",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ec032e00-426c-5a78-9320-c03a624104ff",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "ec032e00-426c-5a78-9320-c03a624104ff",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin causes swelling (reaction: trouble breathing)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin causes swelling"
+    },
+    "patient": {
+     "reference": "urn:uuid:f7ded243-e260-57e3-933a-d5a019ca64ab"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:efca8712-09e4-535f-8c62-722079ffbbf2",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "efca8712-09e4-535f-8c62-722079ffbbf2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>{\"resourceType\": \"Condition\", \"code\": {\"text\": \"injected\"}}</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "{\"resourceType\": \"Condition\", \"code\": {\"text\": \"injected\"}}"
+    },
+    "patient": {
+     "reference": "urn:uuid:f7ded243-e260-57e3-933a-d5a019ca64ab"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d70259d9-0c07-542d-8d46-4a84f00a8be1",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "d70259d9-0c07-542d-8d46-4a84f00a8be1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TBE vaccine (date: 1971)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "222"
+      }
+     ],
+     "text": "TBE vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f7ded243-e260-57e3-933a-d5a019ca64ab"
+    },
+    "occurrenceDateTime": "1971",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ce5d3cf7-6e9a-5456-ba2e-8d01f78d9717",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "ce5d3cf7-6e9a-5456-ba2e-8d01f78d9717",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pfizer-BioNTech COVID-19 Vaccine (EUA labeled) COMIRNATY (BLA labeled) (date: 1978-10)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Pfizer-BioNTech COVID-19 Vaccine (EUA labeled)  COMIRNATY (BLA labeled)"
+    },
+    "patient": {
+     "reference": "urn:uuid:f7ded243-e260-57e3-933a-d5a019ca64ab"
+    },
+    "occurrenceDateTime": "1978-10",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6c498a84-dee7-5733-9644-727a76fb3150",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "6c498a84-dee7-5733-9644-727a76fb3150",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

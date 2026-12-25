@@ -1,0 +1,813 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:29cfa791-26a9-58ca-b2c5-8816c936bdaf"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:33bc219c-ddb6-58c8-97ab-63fb3562e9e9",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "33bc219c-ddb6-58c8-97ab-63fb3562e9e9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:8a04ea5d-da91-55fa-8152-f0fc22821f61"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>asked about albuterol (dose: 2 puffs; frequency: daily)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:11715752-f4f7-5d15-a229-1d3b97e19a3f"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin allergy since childhood (severity: Moderate)</li><li>I can take penicillin without problems (reaction: hives; severity: Severe)</li><li>allergic to latex (severity: Moderate)</li><li>codeine: no (onset date: 1966-01-16; reaction: trouble breathing; severity: Moderate) [resolved]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3f075d50-dbf2-56e6-8406-b9065d1f385a"
+       },
+       {
+        "reference": "urn:uuid:ae4f57dc-530f-5912-a7c0-b39f7dd76e80"
+       },
+       {
+        "reference": "urn:uuid:467f9362-c7a0-5815-9aff-827426255e66"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Migraine (onset date: 1975-11)</li><li>pain neuropathic (onset date: 2025)</li><li>ringing ears (onset date: 1988-03)</li><li>they think it's osteoporosis (onset date: 1989-11-02)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2ef96883-d8f9-5ef1-8052-943ac846894d"
+       },
+       {
+        "reference": "urn:uuid:cefb53b7-4d95-5485-9d82-4c36b52d8b80"
+       },
+       {
+        "reference": "urn:uuid:e93f36e0-2bb3-5eb7-b9e4-214d0f763c0c"
+       },
+       {
+        "reference": "urn:uuid:56d7e9d1-b85e-5236-9c00-086aa0d042ea"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>JE vaccine</li><li>CERTIVA (date: 2001-04)</li><li>should get MMR</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2bc20341-f147-5e99-a5a9-e1187116bedd"
+       },
+       {
+        "reference": "urn:uuid:c970bfa3-ccbf-5401-9a78-998552e2f18a"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pyloroplasty-vagotomy (date: 1979-06; facility: Synthetic General Hospital)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:56ac6ebb-d4a7-598f-938f-4653ef7e8056"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Total Protein, Ascites (date: 2021-04-08; unit: g/dL; value: 1.4)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e258fc11-2573-506d-9e8a-bc6c5b1b2efc"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 1993-06) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d74931b2-fbbb-5d6d-99e5-1f1eeadd8c6c"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "f92b67d1-2c39-58e2-89ea-1743dac33632",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person27 Synthetic, born 1971-08-06. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person27"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1971-08-06",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:11715752-f4f7-5d15-a229-1d3b97e19a3f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "11715752-f4f7-5d15-a229-1d3b97e19a3f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>asked about albuterol (dose: 2 puffs; frequency: daily)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "435"
+      }
+     ],
+     "text": "asked about albuterol"
+    },
+    "subject": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3f075d50-dbf2-56e6-8406-b9065d1f385a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "3f075d50-dbf2-56e6-8406-b9065d1f385a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin allergy since childhood (severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin allergy since childhood"
+    },
+    "patient": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ae4f57dc-530f-5912-a7c0-b39f7dd76e80",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "ae4f57dc-530f-5912-a7c0-b39f7dd76e80",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take penicillin without problems (reaction: hives; severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "I can take penicillin without problems"
+    },
+    "patient": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ],
+      "severity": "severe"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:467f9362-c7a0-5815-9aff-827426255e66",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "467f9362-c7a0-5815-9aff-827426255e66",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>allergic to latex (severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "allergic to latex"
+    },
+    "patient": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2ef96883-d8f9-5ef1-8052-943ac846894d",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "2ef96883-d8f9-5ef1-8052-943ac846894d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Migraine (onset date: 1975-11)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "37796009"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "G43.9"
+      }
+     ],
+     "text": "Migraine"
+    },
+    "subject": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "onsetDateTime": "1975-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cefb53b7-4d95-5485-9d82-4c36b52d8b80",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "cefb53b7-4d95-5485-9d82-4c36b52d8b80",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pain neuropathic (onset date: 2025)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "247398009"
+      }
+     ],
+     "text": "pain neuropathic"
+    },
+    "subject": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "onsetDateTime": "2025"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e93f36e0-2bb3-5eb7-b9e4-214d0f763c0c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e93f36e0-2bb3-5eb7-b9e4-214d0f763c0c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ringing ears (onset date: 1988-03)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "ringing ears"
+    },
+    "subject": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "onsetDateTime": "1988-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:56d7e9d1-b85e-5236-9c00-086aa0d042ea",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "56d7e9d1-b85e-5236-9c00-086aa0d042ea",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>they think it's osteoporosis (onset date: 1989-11-02)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "they think it's osteoporosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "onsetDateTime": "1989-11-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2bc20341-f147-5e99-a5a9-e1187116bedd",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "2bc20341-f147-5e99-a5a9-e1187116bedd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>JE vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "129"
+      }
+     ],
+     "text": "JE vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c970bfa3-ccbf-5401-9a78-998552e2f18a",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c970bfa3-ccbf-5401-9a78-998552e2f18a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CERTIVA (date: 2001-04)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "20"
+      }
+     ],
+     "text": "CERTIVA"
+    },
+    "patient": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "occurrenceDateTime": "2001-04",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:56ac6ebb-d4a7-598f-938f-4653ef7e8056",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "56ac6ebb-d4a7-598f-938f-4653ef7e8056",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pyloroplasty-vagotomy (date: 1979-06; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "81569000"
+      }
+     ],
+     "text": "Pyloroplasty-vagotomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "performedDateTime": "1979-06",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e258fc11-2573-506d-9e8a-bc6c5b1b2efc",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e258fc11-2573-506d-9e8a-bc6c5b1b2efc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Total Protein, Ascites (date: 2021-04-08; unit: g/dL; value: 1.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Total Protein, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "effectiveDateTime": "2021-04-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.4,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aeefcc07-fcca-57e7-9425-0880a2088856",
+   "resource": {
+    "resourceType": "Device",
+    "id": "aeefcc07-fcca-57e7-9425-0880a2088856",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d74931b2-fbbb-5d6d-99e5-1f1eeadd8c6c",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "d74931b2-fbbb-5d6d-99e5-1f1eeadd8c6c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 1993-06) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:f92b67d1-2c39-58e2-89ea-1743dac33632"
+    },
+    "timingDateTime": "1993-06",
+    "device": {
+     "reference": "urn:uuid:aeefcc07-fcca-57e7-9425-0880a2088856"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8a04ea5d-da91-55fa-8152-f0fc22821f61",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "8a04ea5d-da91-55fa-8152-f0fc22821f61",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

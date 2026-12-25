@@ -1,0 +1,1013 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:c7f3371a-0acb-5d97-8c3f-4862ceb0491e"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:1c2b1b7e-f16b-50c9-a5f9-06ad6736cc0d",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "1c2b1b7e-f16b-50c9-a5f9-06ad6736cc0d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>off sertraline now (dose: 1 tablet; frequency: twice a day; reason: for nerve pain relief; route: oral; start date: 1991-02) [not yet reviewed by the person]</li><li>taking avapro every day (start date: 1998-08) [inactive]</li><li>budesonide/formoterol (dose: 10 mg; frequency: twice a day; route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f4cba99f-bb72-5cef-96c7-4f3c229f4950"
+       },
+       {
+        "reference": "urn:uuid:cb4cf05a-302a-565f-a9c6-3a3e05fc2b15"
+       },
+       {
+        "reference": "urn:uuid:93e14c08-0329-5c6a-95a8-c5f57935171c"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>aspirin: no [resolved]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>free of osteoporosis</li><li>Onychogryphosis</li><li>essential hypertension (resolved date: 1988-08)</li><li>Recent Diagnoses: no evidence asthma</li><li>Medical Conditions: does not look like osteoporosis</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:059109b9-1143-51aa-b6f7-0e93d01bddd4"
+       },
+       {
+        "reference": "urn:uuid:16521de3-2f6f-5837-88f9-0db429294901"
+       },
+       {
+        "reference": "urn:uuid:d26c5587-d718-59bb-9f23-99faffecf385"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had vaxelis vaccine (date: 1983-02)</li><li>had rotarix vaccine [inactive]</li><li>had certiva vaccine (date: 1989-07)</li><li>possibly HPV vaccine as a kid (date: 1980-07)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:bea6d44f-6b8e-5b3a-a103-3bc2cbd5a218"
+       },
+       {
+        "reference": "urn:uuid:93339192-39c6-5047-812e-0ac956e945a6"
+       },
+       {
+        "reference": "urn:uuid:7cce9155-3986-5555-9b29-e139ba8020e9"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Biliary surgery [not yet reviewed by the person]</li><li>Liver transplant (date: 1980-02)</li><li>Surgical History: on the waiting list for cholecystectomy (date: 2002-05; facility: Synthetic General Hospital)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:96d166ec-f1f1-5398-a648-7aa1000cdfa3"
+       },
+       {
+        "reference": "urn:uuid:a6946233-d2f1-5537-9b5f-56a80e927938"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sedimentation Rate (value: 74)</li><li>Glucose, Urine (date: 2012-12; unit: mg/dL; value: NEG)</li><li>Triglycerides, Pleural (date: 2004; reference range: see report; value: 60)</li><li>CA-125 (date: 2013-06-16; reference range: see report; unit: U/mL; value: 19) [inactive]</li><li>Glucose, Body Fluid (date: 2014-11; reference range: see report; unit: mg/dL; value: 46.5)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9de8eca3-ab6c-500e-bd13-9ba9b01c90b0"
+       },
+       {
+        "reference": "urn:uuid:cdbd696f-89b7-553e-b82e-4fe665f2c172"
+       },
+       {
+        "reference": "urn:uuid:b53bc7d7-4fef-5e81-a44d-d7639ade4bbc"
+       },
+       {
+        "reference": "urn:uuid:f14cb164-dd89-5eba-902e-81f040c875bc"
+       },
+       {
+        "reference": "urn:uuid:0c7437af-7099-5eb6-8ae2-974218a10498"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Health care proxy on file</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Temperature when sick</li><li>Morning pulse</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Broken hip [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Grandfather: stroke</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li><li>Dr. Example, endocrinology [not yet reviewed by the person]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "4f231fab-a7a4-526e-8f1a-87e1ecdc13e5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person108 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person108 Synthetic"
+     }
+    ],
+    "gender": "male",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f4cba99f-bb72-5cef-96c7-4f3c229f4950",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f4cba99f-bb72-5cef-96c7-4f3c229f4950",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>off sertraline now (dose: 1 tablet; frequency: twice a day; reason: for nerve pain relief; route: oral; start date: 1991-02) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "36437"
+      }
+     ],
+     "text": "off sertraline now"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "effectivePeriod": {
+     "start": "1991-02"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cb4cf05a-302a-565f-a9c6-3a3e05fc2b15",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "cb4cf05a-302a-565f-a9c6-3a3e05fc2b15",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking avapro every day (start date: 1998-08) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "153668"
+      }
+     ],
+     "text": "taking avapro every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "effectivePeriod": {
+     "start": "1998-08",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:93e14c08-0329-5c6a-95a8-c5f57935171c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "93e14c08-0329-5c6a-95a8-c5f57935171c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>budesonide/formoterol (dose: 10 mg; frequency: twice a day; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "389132"
+      }
+     ],
+     "text": "budesonide/formoterol"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "dosage": [
+     {
+      "text": "10 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:059109b9-1143-51aa-b6f7-0e93d01bddd4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "059109b9-1143-51aa-b6f7-0e93d01bddd4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>free of osteoporosis</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "free of osteoporosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:16521de3-2f6f-5837-88f9-0db429294901",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "16521de3-2f6f-5837-88f9-0db429294901",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Onychogryphosis</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "L60.2"
+      }
+     ],
+     "text": "Onychogryphosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d26c5587-d718-59bb-9f23-99faffecf385",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "d26c5587-d718-59bb-9f23-99faffecf385",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>essential hypertension (resolved date: 1988-08)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "59621000"
+      }
+     ],
+     "text": "essential hypertension"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bea6d44f-6b8e-5b3a-a103-3bc2cbd5a218",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "bea6d44f-6b8e-5b3a-a103-3bc2cbd5a218",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had vaxelis vaccine (date: 1983-02)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "146"
+      }
+     ],
+     "text": "had vaxelis vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "occurrenceDateTime": "1983-02",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:93339192-39c6-5047-812e-0ac956e945a6",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "93339192-39c6-5047-812e-0ac956e945a6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had rotarix vaccine [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "119"
+      }
+     ],
+     "text": "had rotarix vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7cce9155-3986-5555-9b29-e139ba8020e9",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "7cce9155-3986-5555-9b29-e139ba8020e9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had certiva vaccine (date: 1989-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "20"
+      }
+     ],
+     "text": "had certiva vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "occurrenceDateTime": "1989-07",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:96d166ec-f1f1-5398-a648-7aa1000cdfa3",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "96d166ec-f1f1-5398-a648-7aa1000cdfa3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Biliary surgery [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "42560003"
+      }
+     ],
+     "text": "Biliary surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a6946233-d2f1-5537-9b5f-56a80e927938",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a6946233-d2f1-5537-9b5f-56a80e927938",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Liver transplant (date: 1980-02)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "18027006"
+      }
+     ],
+     "text": "Liver transplant"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "performedDateTime": "1980-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9de8eca3-ab6c-500e-bd13-9ba9b01c90b0",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "9de8eca3-ab6c-500e-bd13-9ba9b01c90b0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sedimentation Rate (value: 74)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Sedimentation Rate"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+     }
+    ],
+    "valueQuantity": {
+     "value": 74
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cdbd696f-89b7-553e-b82e-4fe665f2c172",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "cdbd696f-89b7-553e-b82e-4fe665f2c172",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Urine (date: 2012-12; unit: mg/dL; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glucose, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "effectiveDateTime": "2012-12",
+    "performer": [
+     {
+      "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+     }
+    ],
+    "valueString": "NEG mg/dL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b53bc7d7-4fef-5e81-a44d-d7639ade4bbc",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b53bc7d7-4fef-5e81-a44d-d7639ade4bbc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Triglycerides, Pleural (date: 2004; reference range: see report; value: 60)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Triglycerides, Pleural"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "effectiveDateTime": "2004",
+    "performer": [
+     {
+      "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+     }
+    ],
+    "valueQuantity": {
+     "value": 60
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f14cb164-dd89-5eba-902e-81f040c875bc",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f14cb164-dd89-5eba-902e-81f040c875bc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CA-125 (date: 2013-06-16; reference range: see report; unit: U/mL; value: 19) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10334-1"
+      }
+     ],
+     "text": "CA-125"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "effectiveDateTime": "2013-06-16",
+    "performer": [
+     {
+      "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+     }
+    ],
+    "valueQuantity": {
+     "value": 19,
+     "unit": "U/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "U/mL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0c7437af-7099-5eb6-8ae2-974218a10498",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0c7437af-7099-5eb6-8ae2-974218a10498",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Body Fluid (date: 2014-11; reference range: see report; unit: mg/dL; value: 46.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2344-0"
+      }
+     ],
+     "text": "Glucose, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+    },
+    "effectiveDateTime": "2014-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:4f231fab-a7a4-526e-8f1a-87e1ecdc13e5"
+     }
+    ],
+    "valueQuantity": {
+     "value": 46.5,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  }
+ ]
+}

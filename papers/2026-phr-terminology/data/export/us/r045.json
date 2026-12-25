@@ -1,0 +1,1167 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:ad177467-285e-5afa-bb9c-a4d90d59695f"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:f9b50580-1021-540f-9a50-6bba104d66bf",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "f9b50580-1021-540f-9a50-6bba104d66bf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:93176b4d-4d08-5d52-b3e5-d01b852370b9"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking depakote every day (route: oral; start date: 1975)</li><li>taking mounjaro every day</li><li>pravastatin twice a day (reason: for mood; start date: 2016-11-02) [not yet reviewed by the person]</li><li>Zovirax (dose: 1 tablet; frequency: twice a day; route: oral; start date: 2006-09)</li><li>Cardura (dose: 1 tablet; end date: 2003; frequency: twice a day; reason: for cholesterol management; start date: 1975) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9e0f84e2-66d9-5a7c-96fd-8609ac457a18"
+       },
+       {
+        "reference": "urn:uuid:36a1b115-5b14-54e0-b25d-99b8f8c7af5e"
+       },
+       {
+        "reference": "urn:uuid:8eee63d1-3515-567d-80a1-04b93af20e17"
+       },
+       {
+        "reference": "urn:uuid:a8282496-00c4-57fa-a7b7-e10229d57e34"
+       },
+       {
+        "reference": "urn:uuid:f8117f77-7fa5-5a59-a2be-559dba744268"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish allergy (reaction: swelling) [inactive, not yet reviewed by the person]</li><li>codeine (rash) (onset date: 2016) [resolved, not yet reviewed by the person]</li><li>not sure about aspirin (onset date: 2013; severity: pretty bad)</li><li>Adhesive tape - skin rash [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:cc9b72e3-1b0d-576f-b4ad-895b5460c643"
+       },
+       {
+        "reference": "urn:uuid:2d8e1de5-fa98-5436-a945-604cd4249fb7"
+       },
+       {
+        "reference": "urn:uuid:7584e805-ed00-571d-9803-7319a2fdbd63"
+       },
+       {
+        "reference": "urn:uuid:c69560e7-7243-5a6c-acab-8bc0b47f66c2"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fx carpal bone (onset date: 2023-06-09; resolved date: 1993-12-04)</li><li>EtOH Abuse (onset date: 2017) [resolved, not yet reviewed by the person]</li><li>Radius/ulna fracture (onset date: 1988-10)</li><li>Medical Conditions: family history of asthma (onset date: 2006) [resolved]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4f597ce2-2a4c-510e-87e3-7d6d8e8b5d22"
+       },
+       {
+        "reference": "urn:uuid:5d4593e0-69bc-5064-a170-97d5f24aa8b5"
+       },
+       {
+        "reference": "urn:uuid:c3f02633-e9e3-589f-889c-4b1a66bb4ca0"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>JE vaccine</li><li>Flucelvax (lot: LOT3149)</li><li>had bexsero vaccine (date: 2023-04) [inactive]</li><li>I think I got MMR (date: 1962-02) [inactive]</li><li>HPV vaccine scheduled</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:438d9115-0eee-5446-8edf-1edb469b0eb9"
+       },
+       {
+        "reference": "urn:uuid:cad485fa-c0e8-53a9-92f5-644198512dbb"
+       },
+       {
+        "reference": "urn:uuid:47c7ff1e-db18-50a1-a6d7-70c65adb1588"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pancreas transplant [inactive]</li><li>Pap smear (date: 2012-03-05; result: normal)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5898942e-69b3-51ba-966d-09408736e83f"
+       },
+       {
+        "reference": "urn:uuid:f709cb31-a4f5-51dd-8a1e-672443fb53f9"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Alanine Aminotransferase (ALT) (date: 1998-08; reference range: see report; value: 33)</li><li>Nucleated Red Cells (date: 1984-07; unit: %; value: 2)</li><li>pH, Body Fluid (date: 1997-09-28; reference range: see report; value: 7.48)</li><li>Porphobilinogen Screen, Urine (date: 1969-06; unit: +/-; value: 1.6)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e0e6bc74-1000-59f7-8b45-2843fb8b2c65"
+       },
+       {
+        "reference": "urn:uuid:c06725f0-e26d-5fdc-a770-eb132349a75b"
+       },
+       {
+        "reference": "urn:uuid:5e3ee568-69bb-5397-bc37-a84a61335dda"
+       },
+       {
+        "reference": "urn:uuid:fe4cf535-4c0e-5edd-a94a-55a7d7790eae"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "85a1dd74-1c25-500a-9072-9b79c2c5d5d1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person45 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person45"
+      ]
+     }
+    ],
+    "gender": "male",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9e0f84e2-66d9-5a7c-96fd-8609ac457a18",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9e0f84e2-66d9-5a7c-96fd-8609ac457a18",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking depakote every day (route: oral; start date: 1975)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216459"
+      }
+     ],
+     "text": "taking depakote every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "effectivePeriod": {
+     "start": "1975"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:36a1b115-5b14-54e0-b25d-99b8f8c7af5e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "36a1b115-5b14-54e0-b25d-99b8f8c7af5e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking mounjaro every day</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2601734"
+      }
+     ],
+     "text": "taking mounjaro every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8eee63d1-3515-567d-80a1-04b93af20e17",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8eee63d1-3515-567d-80a1-04b93af20e17",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pravastatin twice a day (reason: for mood; start date: 2016-11-02) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "42463"
+      }
+     ],
+     "text": "pravastatin twice a day"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "effectivePeriod": {
+     "start": "2016-11-02"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a8282496-00c4-57fa-a7b7-e10229d57e34",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a8282496-00c4-57fa-a7b7-e10229d57e34",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Zovirax (dose: 1 tablet; frequency: twice a day; route: oral; start date: 2006-09)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "152535"
+      }
+     ],
+     "text": "Zovirax"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "effectivePeriod": {
+     "start": "2006-09"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f8117f77-7fa5-5a59-a2be-559dba744268",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f8117f77-7fa5-5a59-a2be-559dba744268",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cardura (dose: 1 tablet; end date: 2003; frequency: twice a day; reason: for cholesterol management; start date: 1975) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "196468"
+      }
+     ],
+     "text": "Cardura"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "effectivePeriod": {
+     "start": "1975",
+     "end": "2003"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cc9b72e3-1b0d-576f-b4ad-895b5460c643",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "cc9b72e3-1b0d-576f-b4ad-895b5460c643",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish allergy (reaction: swelling) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2d8e1de5-fa98-5436-a945-604cd4249fb7",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "2d8e1de5-fa98-5436-a945-604cd4249fb7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>codeine (rash) (onset date: 2016) [resolved, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "codeine (rash)"
+    },
+    "patient": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "onsetDateTime": "2016"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7584e805-ed00-571d-9803-7319a2fdbd63",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "7584e805-ed00-571d-9803-7319a2fdbd63",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not sure about aspirin (onset date: 2013; severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "not sure about aspirin"
+    },
+    "patient": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "onsetDateTime": "2013"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c69560e7-7243-5a6c-acab-8bc0b47f66c2",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "c69560e7-7243-5a6c-acab-8bc0b47f66c2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Adhesive tape - skin rash [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "Adhesive tape - skin rash"
+    },
+    "patient": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4f597ce2-2a4c-510e-87e3-7d6d8e8b5d22",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4f597ce2-2a4c-510e-87e3-7d6d8e8b5d22",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fx carpal bone (onset date: 2023-06-09; resolved date: 1993-12-04)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Fx carpal bone"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "onsetDateTime": "2023-06-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5d4593e0-69bc-5064-a170-97d5f24aa8b5",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "5d4593e0-69bc-5064-a170-97d5f24aa8b5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>EtOH Abuse (onset date: 2017) [resolved, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "EtOH Abuse"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "onsetDateTime": "2017"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c3f02633-e9e3-589f-889c-4b1a66bb4ca0",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c3f02633-e9e3-589f-889c-4b1a66bb4ca0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Radius/ulna fracture (onset date: 1988-10)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "54556006"
+      }
+     ],
+     "text": "Radius/ulna fracture"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "onsetDateTime": "1988-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:438d9115-0eee-5446-8edf-1edb469b0eb9",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "438d9115-0eee-5446-8edf-1edb469b0eb9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>JE vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "129"
+      }
+     ],
+     "text": "JE vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cad485fa-c0e8-53a9-92f5-644198512dbb",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "cad485fa-c0e8-53a9-92f5-644198512dbb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Flucelvax (lot: LOT3149)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Flucelvax"
+    },
+    "patient": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT3149",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:47c7ff1e-db18-50a1-a6d7-70c65adb1588",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "47c7ff1e-db18-50a1-a6d7-70c65adb1588",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had bexsero vaccine (date: 2023-04) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "163"
+      }
+     ],
+     "text": "had bexsero vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "occurrenceDateTime": "2023-04",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5898942e-69b3-51ba-966d-09408736e83f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "5898942e-69b3-51ba-966d-09408736e83f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pancreas transplant [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "62438007"
+      }
+     ],
+     "text": "Pancreas transplant"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f709cb31-a4f5-51dd-8a1e-672443fb53f9",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f709cb31-a4f5-51dd-8a1e-672443fb53f9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 2012-03-05; result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "performedDateTime": "2012-03-05",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e0e6bc74-1000-59f7-8b45-2843fb8b2c65",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e0e6bc74-1000-59f7-8b45-2843fb8b2c65",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Alanine Aminotransferase (ALT) (date: 1998-08; reference range: see report; value: 33)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1742-6"
+      }
+     ],
+     "text": "Alanine Aminotransferase (ALT)"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "effectiveDateTime": "1998-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+     }
+    ],
+    "valueQuantity": {
+     "value": 33
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c06725f0-e26d-5fdc-a770-eb132349a75b",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c06725f0-e26d-5fdc-a770-eb132349a75b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nucleated Red Cells (date: 1984-07; unit: %; value: 2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Nucleated Red Cells"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "effectiveDateTime": "1984-07",
+    "performer": [
+     {
+      "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5e3ee568-69bb-5397-bc37-a84a61335dda",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5e3ee568-69bb-5397-bc37-a84a61335dda",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pH, Body Fluid (date: 1997-09-28; reference range: see report; value: 7.48)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2748-2"
+      }
+     ],
+     "text": "pH, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "effectiveDateTime": "1997-09-28",
+    "performer": [
+     {
+      "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7.48
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fe4cf535-4c0e-5edd-a94a-55a7d7790eae",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "fe4cf535-4c0e-5edd-a94a-55a7d7790eae",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Porphobilinogen Screen, Urine (date: 1969-06; unit: +/-; value: 1.6)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Porphobilinogen Screen, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+    },
+    "effectiveDateTime": "1969-06",
+    "performer": [
+     {
+      "reference": "urn:uuid:85a1dd74-1c25-500a-9072-9b79c2c5d5d1"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.6,
+     "unit": "+/-"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:93176b4d-4d08-5d52-b3e5-d01b852370b9",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "93176b4d-4d08-5d52-b3e5-d01b852370b9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

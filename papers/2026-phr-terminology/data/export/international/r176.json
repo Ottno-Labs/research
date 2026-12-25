@@ -1,0 +1,661 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:70face71-2601-57c8-b3a0-fb91afcbb752"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:a9d45848-4332-56a0-a41f-afeee59fbfc0",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "a9d45848-4332-56a0-a41f-afeee59fbfc0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hydrochlorothiazide/losartan as needed (reason: for stomach acid; route: oral)</li><li>Mitigare (dose: 10 mg; frequency: twice a day; route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:263b2812-3afe-5653-bbb2-c0e4c4df078d"
+       },
+       {
+        "reference": "urn:uuid:104c44d3-cf0e-533e-83d5-17deea7465a2"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latex intolerance (reaction: swelling; severity: pretty bad) [resolved]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:757e3231-7aaf-50b9-ada0-d9acf3e61702"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cleared of migraine after testing (resolved date: 2008-06-07) [resolved, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:871b7408-b78a-5593-b15d-b3d6eaabab32"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1991)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5a1f68d0-1a0d-5eae-8b36-b68231a415ac"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lymphocytes (value: 11.1)</li><li>CD3 Cells, Percent (date: 2004; unit: %; value: DONE)</li><li>Hemoglobin (date: 2021; reference range: see report; value: 10) [inactive, not yet reviewed by the person]</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:75f2f68e-58e6-567e-9cfd-ac04eec3ad92"
+       },
+       {
+        "reference": "urn:uuid:b6705fa6-6eb1-5043-ad2e-ef951b6a151c"
+       },
+       {
+        "reference": "urn:uuid:832766cf-7d50-54c4-a326-b60aa8b9af96"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1965) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b567f8b8-5375-5341-8e28-d3dbaa7027cc"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>POLST form</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sister: type 1 diabetes [not yet reviewed by the person]</li><li>Father: heart attack at 52</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "8cd2cc88-5150-5df7-bfe1-902c09a3ec2e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person176 Synthetic</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person176 Synthetic"
+     }
+    ],
+    "gender": "female",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:263b2812-3afe-5653-bbb2-c0e4c4df078d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "263b2812-3afe-5653-bbb2-c0e4c4df078d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hydrochlorothiazide/losartan as needed (reason: for stomach acid; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "214619"
+      }
+     ],
+     "text": "hydrochlorothiazide/losartan as needed"
+    },
+    "subject": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:104c44d3-cf0e-533e-83d5-17deea7465a2",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "104c44d3-cf0e-533e-83d5-17deea7465a2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mitigare (dose: 10 mg; frequency: twice a day; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1550941"
+      }
+     ],
+     "text": "Mitigare"
+    },
+    "subject": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "dosage": [
+     {
+      "text": "10 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:757e3231-7aaf-50b9-ada0-d9acf3e61702",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "757e3231-7aaf-50b9-ada0-d9acf3e61702",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latex intolerance (reaction: swelling; severity: pretty bad) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "latex intolerance"
+    },
+    "patient": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:871b7408-b78a-5593-b15d-b3d6eaabab32",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "871b7408-b78a-5593-b15d-b3d6eaabab32",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cleared of migraine after testing (resolved date: 2008-06-07) [resolved, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "cleared of migraine after testing"
+    },
+    "subject": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "abatementDateTime": "2008-06-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5a1f68d0-1a0d-5eae-8b36-b68231a415ac",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "5a1f68d0-1a0d-5eae-8b36-b68231a415ac",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1991)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "performedDateTime": "1991"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:75f2f68e-58e6-567e-9cfd-ac04eec3ad92",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "75f2f68e-58e6-567e-9cfd-ac04eec3ad92",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lymphocytes (value: 11.1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Lymphocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 11.1
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b6705fa6-6eb1-5043-ad2e-ef951b6a151c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b6705fa6-6eb1-5043-ad2e-ef951b6a151c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD3 Cells, Percent (date: 2004; unit: %; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD3 Cells, Percent"
+    },
+    "subject": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "effectiveDateTime": "2004",
+    "performer": [
+     {
+      "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+     }
+    ],
+    "valueString": "DONE %"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:832766cf-7d50-54c4-a326-b60aa8b9af96",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "832766cf-7d50-54c4-a326-b60aa8b9af96",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hemoglobin (date: 2021; reference range: see report; value: 10) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Hemoglobin"
+    },
+    "subject": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "effectiveDateTime": "2021",
+    "performer": [
+     {
+      "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 10
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:173f8f8a-0e17-56ff-8e2d-207d1cee15aa",
+   "resource": {
+    "resourceType": "Device",
+    "id": "173f8f8a-0e17-56ff-8e2d-207d1cee15aa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b567f8b8-5375-5341-8e28-d3dbaa7027cc",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "b567f8b8-5375-5341-8e28-d3dbaa7027cc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1965) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:8cd2cc88-5150-5df7-bfe1-902c09a3ec2e"
+    },
+    "timingDateTime": "1965",
+    "device": {
+     "reference": "urn:uuid:173f8f8a-0e17-56ff-8e2d-207d1cee15aa"
+    }
+   }
+  }
+ ]
+}

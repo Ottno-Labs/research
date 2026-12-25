@@ -1,0 +1,1026 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:3a58a76a-3cd1-51d1-b3ea-7a631b4efba9"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:2d25caa0-0fbb-5a18-bd34-b1cf6b916147",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "2d25caa0-0fbb-5a18-bd34-b1cf6b916147",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking recorlev every day (end date: 1998-06-12; start date: 2004-03-11) [inactive]</li><li>digoxin (dose: 2 puffs; frequency: twice a day; route: oral; start date: 2023)</li><li>Current Prescription Medications: amlodipine (discontinued) (dose: 10 mg; frequency: twice a day; route: oral; start date: 2001-09-11)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:fbbfcf4f-1514-536d-b5e0-27afa11cf202"
+       },
+       {
+        "reference": "urn:uuid:203dbc21-0717-513a-8559-3558986c6bee"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish: anaphylaxis (reaction: rash; severity: Mild) [inactive]</li><li>possible shellfish allergy (onset date: 2018-01-10; reaction: rash)</li><li>bee stings allergy, no reaction since 2010 [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4c743d74-f62b-51be-846e-f8d701c0db77"
+       },
+       {
+        "reference": "urn:uuid:f9a9fdb5-a6b2-53b2-b251-9683fa9b17ed"
+       },
+       {
+        "reference": "urn:uuid:959c5919-5479-5abb-8773-580531019647"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>absence of asthma</li><li>Ankle Fx (onset date: 2003-08-27; resolved date: 2006-07)</li><li>could be epilepsy (onset date: 2004-11)</li><li>low blood sugar (onset date: 1972-01)</li><li>Recent Diagnoses: not have evidence of atrial fibrillation</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5dfa66a4-b87c-5155-8825-d972fcc7e330"
+       },
+       {
+        "reference": "urn:uuid:ea7e26f6-fbcb-5ff3-a26c-59e3a1545212"
+       },
+       {
+        "reference": "urn:uuid:b4e59b7a-19f5-59ab-bb6b-bc6091b9b500"
+       },
+       {
+        "reference": "urn:uuid:4c6af54d-ff9d-51ab-818d-cb9fb5623a76"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>VAXELIS (date: 1964-04)</li><li>had novel influenza-h1n1-09 vaccine (date: 1965)</li><li>had fluzone high-dose trivalent southern hemisphere vaccine (date: 2022-02; lot: LOT5626)</li><li>planning on HPV vaccine this fall (date: 2002-12-05)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9eb1219e-c14d-5f40-9e36-c29a39ddab0b"
+       },
+       {
+        "reference": "urn:uuid:0ca303df-233a-58d7-a440-59e38a0cd568"
+       },
+       {
+        "reference": "urn:uuid:2643c1d7-6bb2-534a-9c08-86020cce2208"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hysterectomy - recovered well (date: 1967-06; facility: Synthetic General Hospital)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b5b49ba3-8bb4-56db-9b73-5358ecce9dd6"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD41, Bone Marrow (date: 2013-05; value: DONE) [inactive]</li><li>Cancer Antigen 27.29 (date: 2010; value: 66)</li><li>Benzodiazepine Screen, Urine (date: 1996-04; value: NEG)</li><li>CD15, Bone Marrow (date: 1979-05-27; value: DONE) [inactive]</li><li>Sodium, Body Fluid (date: 1964-06-03; reference range: see report; value: 109) [inactive]</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9f40f70d-af30-5aa1-9a7d-9e35df6dd9a5"
+       },
+       {
+        "reference": "urn:uuid:dd6f4484-6840-585e-8506-06d0173bf6a7"
+       },
+       {
+        "reference": "urn:uuid:3ad80c51-36be-55c3-bd5d-4e8db242c431"
+       },
+       {
+        "reference": "urn:uuid:9f13f3ce-f7d5-5ae0-b48e-c4fedbac81e3"
+       },
+       {
+        "reference": "urn:uuid:6bd44456-de7a-5d43-b2ff-bb9fdea04a5d"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Grandfather: stroke [inactive]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person11 Synthetic, born 1975-09-28. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person11 Synthetic"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1975-09-28",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fbbfcf4f-1514-536d-b5e0-27afa11cf202",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "fbbfcf4f-1514-536d-b5e0-27afa11cf202",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking recorlev every day (end date: 1998-06-12; start date: 2004-03-11) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "taking recorlev every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "effectivePeriod": {
+     "start": "2004-03-11",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:203dbc21-0717-513a-8559-3558986c6bee",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "203dbc21-0717-513a-8559-3558986c6bee",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>digoxin (dose: 2 puffs; frequency: twice a day; route: oral; start date: 2023)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "3407"
+      }
+     ],
+     "text": "digoxin"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "effectivePeriod": {
+     "start": "2023"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c743d74-f62b-51be-846e-f8d701c0db77",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "4c743d74-f62b-51be-846e-f8d701c0db77",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish: anaphylaxis (reaction: rash; severity: Mild) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish: anaphylaxis"
+    },
+    "patient": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ],
+      "severity": "mild"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f9a9fdb5-a6b2-53b2-b251-9683fa9b17ed",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "f9a9fdb5-a6b2-53b2-b251-9683fa9b17ed",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible shellfish allergy (onset date: 2018-01-10; reaction: rash)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "possible shellfish allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "onsetDateTime": "2018-01-10",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:959c5919-5479-5abb-8773-580531019647",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "959c5919-5479-5abb-8773-580531019647",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings allergy, no reaction since 2010 [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings allergy, no reaction since 2010"
+    },
+    "patient": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5dfa66a4-b87c-5155-8825-d972fcc7e330",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "5dfa66a4-b87c-5155-8825-d972fcc7e330",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>absence of asthma</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "absence of asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ea7e26f6-fbcb-5ff3-a26c-59e3a1545212",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ea7e26f6-fbcb-5ff3-a26c-59e3a1545212",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ankle Fx (onset date: 2003-08-27; resolved date: 2006-07)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Ankle Fx"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "onsetDateTime": "2003-08-27"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b4e59b7a-19f5-59ab-bb6b-bc6091b9b500",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b4e59b7a-19f5-59ab-bb6b-bc6091b9b500",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>could be epilepsy (onset date: 2004-11)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "could be epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "onsetDateTime": "2004-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c6af54d-ff9d-51ab-818d-cb9fb5623a76",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4c6af54d-ff9d-51ab-818d-cb9fb5623a76",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>low blood sugar (onset date: 1972-01)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "low blood sugar"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "onsetDateTime": "1972-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9eb1219e-c14d-5f40-9e36-c29a39ddab0b",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "9eb1219e-c14d-5f40-9e36-c29a39ddab0b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>VAXELIS (date: 1964-04)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "146"
+      }
+     ],
+     "text": "VAXELIS"
+    },
+    "patient": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "occurrenceDateTime": "1964-04",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0ca303df-233a-58d7-a440-59e38a0cd568",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "0ca303df-233a-58d7-a440-59e38a0cd568",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had novel influenza-h1n1-09 vaccine (date: 1965)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "128"
+      }
+     ],
+     "text": "had novel influenza-h1n1-09 vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "occurrenceDateTime": "1965",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2643c1d7-6bb2-534a-9c08-86020cce2208",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "2643c1d7-6bb2-534a-9c08-86020cce2208",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had fluzone high-dose trivalent southern hemisphere vaccine (date: 2022-02; lot: LOT5626)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "337"
+      }
+     ],
+     "text": "had fluzone high-dose trivalent southern hemisphere vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "occurrenceDateTime": "2022-02",
+    "lotNumber": "LOT5626",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b5b49ba3-8bb4-56db-9b73-5358ecce9dd6",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "b5b49ba3-8bb4-56db-9b73-5358ecce9dd6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hysterectomy - recovered well (date: 1967-06; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "236886002"
+      }
+     ],
+     "text": "hysterectomy - recovered well"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "performedDateTime": "1967-06",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9f40f70d-af30-5aa1-9a7d-9e35df6dd9a5",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "9f40f70d-af30-5aa1-9a7d-9e35df6dd9a5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD41, Bone Marrow (date: 2013-05; value: DONE) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD41, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "effectiveDateTime": "2013-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dd6f4484-6840-585e-8506-06d0173bf6a7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "dd6f4484-6840-585e-8506-06d0173bf6a7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cancer Antigen 27.29 (date: 2010; value: 66)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "17842-6"
+      }
+     ],
+     "text": "Cancer Antigen 27.29"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "effectiveDateTime": "2010",
+    "performer": [
+     {
+      "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+     }
+    ],
+    "valueQuantity": {
+     "value": 66
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3ad80c51-36be-55c3-bd5d-4e8db242c431",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3ad80c51-36be-55c3-bd5d-4e8db242c431",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Benzodiazepine Screen, Urine (date: 1996-04; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "70141-7"
+      }
+     ],
+     "text": "Benzodiazepine Screen, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "effectiveDateTime": "1996-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9f13f3ce-f7d5-5ae0-b48e-c4fedbac81e3",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "9f13f3ce-f7d5-5ae0-b48e-c4fedbac81e3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD15, Bone Marrow (date: 1979-05-27; value: DONE) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD15, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "effectiveDateTime": "1979-05-27",
+    "performer": [
+     {
+      "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6bd44456-de7a-5d43-b2ff-bb9fdea04a5d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "6bd44456-de7a-5d43-b2ff-bb9fdea04a5d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sodium, Body Fluid (date: 1964-06-03; reference range: see report; value: 109) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Sodium, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+    },
+    "effectiveDateTime": "1964-06-03",
+    "performer": [
+     {
+      "reference": "urn:uuid:bbc0a3ef-0911-5bff-9c23-8c1d2d5f99a7"
+     }
+    ],
+    "valueQuantity": {
+     "value": 109
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  }
+ ]
+}

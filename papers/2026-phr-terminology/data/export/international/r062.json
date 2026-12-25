@@ -1,0 +1,1217 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:d01209d7-63f1-5ad0-8fc4-8ca9a2fc0503"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:a54faae2-acca-515c-b903-fcb43574c4fa",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "a54faae2-acca-515c-b903-fcb43574c4fa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Forzinity (reason: for nerve pain relief; start date: 2009-09-12)</li><li>glofitamab (dose: 5 mg; frequency: daily)</li><li>taking ozempic every day</li><li>Valtoco (dose: 2 puffs; frequency: twice a day; route: oral; start date: 1971)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0b513272-d891-5496-8ce2-2a0d68c44cc7"
+       },
+       {
+        "reference": "urn:uuid:0fcdcb84-8d5f-5e94-8046-e6ef2ac0e623"
+       },
+       {
+        "reference": "urn:uuid:fd2fbfc4-26e9-52e0-bf07-1c4a46082b59"
+       },
+       {
+        "reference": "urn:uuid:891fb241-59f5-5723-b068-fd3251a23f1e"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish allergy ruled out (reaction: swelling; severity: Mild) [resolved]</li><li>not allergic to peanuts (severity: Severe)</li><li>might be allergic to shellfish (reaction: trouble breathing)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:82f75847-d10a-5bd4-b705-013a146b1640"
+       },
+       {
+        "reference": "urn:uuid:482cfee0-f8f2-59f1-b023-3482d007b78d"
+       },
+       {
+        "reference": "urn:uuid:4c063257-7e44-5999-8ada-3a81042782bf"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tooth abscess [resolved]</li><li>could be gout [resolved]</li><li>Alopecia (resolved date: 1990) [inactive]</li><li>Genital warts (onset date: 1968)</li><li>Common cold (onset date: 2002-10)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:16a7c09f-9275-5e87-9559-44f8f94893fe"
+       },
+       {
+        "reference": "urn:uuid:7204737d-8306-534a-9914-766199cf2398"
+       },
+       {
+        "reference": "urn:uuid:2433adf1-cc6d-540f-a934-95c38794a2dd"
+       },
+       {
+        "reference": "urn:uuid:2a6b1ad3-1a66-537c-9c29-19541b2d5bd0"
+       },
+       {
+        "reference": "urn:uuid:913a573e-f529-559a-9af7-dbe36989eb91"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cholera vaccine (date: 2004-06-12) [inactive]</li><li>had fluad trivalent, preservative free vaccine (date: 1984-04-17)</li><li>passed on Tdap (date: 1975-02-07; lot: LOT1889)</li><li>haven't gotten hepatitis B vaccine (date: 1971-11; lot: LOT5504)</li><li>don't get flu shot [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:71e3813a-4a4c-56fc-a758-500105b1c348"
+       },
+       {
+        "reference": "urn:uuid:6798a79a-adaa-592c-b022-9b78223ba34a"
+       },
+       {
+        "reference": "urn:uuid:5e4d8d03-0c6e-5752-a6bf-50053d890178"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pancreas surgery</li><li>Cardiac pacemaker</li><li>partial splenectomy (date: 1974-05-28)</li><li>Low-dose chest CT (result: normal)</li><li>Skin check by dermatology (date: 2009-10-07)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6f273d15-8749-590d-b98d-2b4c3fa9d825"
+       },
+       {
+        "reference": "urn:uuid:a108a121-1904-5129-8331-e3d73951d45c"
+       },
+       {
+        "reference": "urn:uuid:e19e8907-9d47-5c2f-a9b3-6f027a76c696"
+       },
+       {
+        "reference": "urn:uuid:c604adb5-19a2-58b8-b4be-4baaf955394e"
+       },
+       {
+        "reference": "urn:uuid:51aa5fd8-60c0-5218-be29-33688a09ed2b"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Polys, Pleural Fluid (unit: %; value: 35) [not yet reviewed by the person]</li><li>CD23, Bone Marrow (reference range: see report; value: DONE)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:53b87485-f536-5d2c-8cd7-2b935dcc8d53"
+       },
+       {
+        "reference": "urn:uuid:1911c20b-6faf-5da6-a271-1038fdc2effd"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>POLST form</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood pressure at home</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Grandfather: stroke [inactive, not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "efa48bca-ec8e-5753-81fc-be169368ef02",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person62 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person62"
+      ]
+     }
+    ],
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0b513272-d891-5496-8ce2-2a0d68c44cc7",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0b513272-d891-5496-8ce2-2a0d68c44cc7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Forzinity (reason: for nerve pain relief; start date: 2009-09-12)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Forzinity"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "effectivePeriod": {
+     "start": "2009-09-12"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0fcdcb84-8d5f-5e94-8046-e6ef2ac0e623",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0fcdcb84-8d5f-5e94-8046-e6ef2ac0e623",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>glofitamab (dose: 5 mg; frequency: daily)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "glofitamab"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fd2fbfc4-26e9-52e0-bf07-1c4a46082b59",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "fd2fbfc4-26e9-52e0-bf07-1c4a46082b59",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking ozempic every day</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1991307"
+      }
+     ],
+     "text": "taking ozempic every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:891fb241-59f5-5723-b068-fd3251a23f1e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "891fb241-59f5-5723-b068-fd3251a23f1e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Valtoco (dose: 2 puffs; frequency: twice a day; route: oral; start date: 1971)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2272614"
+      }
+     ],
+     "text": "Valtoco"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "effectivePeriod": {
+     "start": "1971"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:82f75847-d10a-5bd4-b705-013a146b1640",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "82f75847-d10a-5bd4-b705-013a146b1640",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish allergy ruled out (reaction: swelling; severity: Mild) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish allergy ruled out"
+    },
+    "patient": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ],
+      "severity": "mild"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:482cfee0-f8f2-59f1-b023-3482d007b78d",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "482cfee0-f8f2-59f1-b023-3482d007b78d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not allergic to peanuts (severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "not allergic to peanuts"
+    },
+    "patient": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c063257-7e44-5999-8ada-3a81042782bf",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "4c063257-7e44-5999-8ada-3a81042782bf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>might be allergic to shellfish (reaction: trouble breathing)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "might be allergic to shellfish"
+    },
+    "patient": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:16a7c09f-9275-5e87-9559-44f8f94893fe",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "16a7c09f-9275-5e87-9559-44f8f94893fe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tooth abscess [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "299709002"
+      }
+     ],
+     "text": "Tooth abscess"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7204737d-8306-534a-9914-766199cf2398",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "7204737d-8306-534a-9914-766199cf2398",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>could be gout [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "could be gout"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2433adf1-cc6d-540f-a934-95c38794a2dd",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "2433adf1-cc6d-540f-a934-95c38794a2dd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Alopecia (resolved date: 1990) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "56317004"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "L63.9"
+      }
+     ],
+     "text": "Alopecia"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "abatementDateTime": "1990"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2a6b1ad3-1a66-537c-9c29-19541b2d5bd0",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "2a6b1ad3-1a66-537c-9c29-19541b2d5bd0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Genital warts (onset date: 1968)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "266113007"
+      }
+     ],
+     "text": "Genital warts"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "onsetDateTime": "1968"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:913a573e-f529-559a-9af7-dbe36989eb91",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "913a573e-f529-559a-9af7-dbe36989eb91",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Common cold (onset date: 2002-10)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "82272006"
+      }
+     ],
+     "text": "Common cold"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "onsetDateTime": "2002-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:71e3813a-4a4c-56fc-a758-500105b1c348",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "71e3813a-4a4c-56fc-a758-500105b1c348",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cholera vaccine (date: 2004-06-12) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "26"
+      }
+     ],
+     "text": "cholera vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "occurrenceDateTime": "2004-06-12",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6798a79a-adaa-592c-b022-9b78223ba34a",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "6798a79a-adaa-592c-b022-9b78223ba34a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had fluad trivalent, preservative free vaccine (date: 1984-04-17)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "168"
+      }
+     ],
+     "text": "had fluad trivalent, preservative free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "occurrenceDateTime": "1984-04-17",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5e4d8d03-0c6e-5752-a6bf-50053d890178",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "5e4d8d03-0c6e-5752-a6bf-50053d890178",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>passed on Tdap (date: 1975-02-07; lot: LOT1889)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "passed on Tdap"
+    },
+    "patient": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "occurrenceDateTime": "1975-02-07",
+    "lotNumber": "LOT1889",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6f273d15-8749-590d-b98d-2b4c3fa9d825",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "6f273d15-8749-590d-b98d-2b4c3fa9d825",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pancreas surgery</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "29630005"
+      }
+     ],
+     "text": "Pancreas surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a108a121-1904-5129-8331-e3d73951d45c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a108a121-1904-5129-8331-e3d73951d45c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cardiac pacemaker</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "233174007"
+      }
+     ],
+     "text": "Cardiac pacemaker"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e19e8907-9d47-5c2f-a9b3-6f027a76c696",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "e19e8907-9d47-5c2f-a9b3-6f027a76c696",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>partial splenectomy (date: 1974-05-28)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "67097003"
+      }
+     ],
+     "text": "partial splenectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "performedDateTime": "1974-05-28"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c604adb5-19a2-58b8-b4be-4baaf955394e",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "c604adb5-19a2-58b8-b4be-4baaf955394e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT (result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:51aa5fd8-60c0-5218-be29-33688a09ed2b",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "51aa5fd8-60c0-5218-be29-33688a09ed2b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (date: 2009-10-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "performedDateTime": "2009-10-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:53b87485-f536-5d2c-8cd7-2b935dcc8d53",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "53b87485-f536-5d2c-8cd7-2b935dcc8d53",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Polys, Pleural Fluid (unit: %; value: 35) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26513-2"
+      }
+     ],
+     "text": "Polys, Pleural Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+     }
+    ],
+    "valueQuantity": {
+     "value": 35,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1911c20b-6faf-5da6-a271-1038fdc2effd",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1911c20b-6faf-5da6-a271-1038fdc2effd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD23, Bone Marrow (reference range: see report; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD23, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:efa48bca-ec8e-5753-81fc-be169368ef02"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  }
+ ]
+}

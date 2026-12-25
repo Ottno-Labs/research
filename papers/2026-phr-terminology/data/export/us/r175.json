@@ -1,0 +1,1107 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:56b49b09-73b8-5cb9-a207-ad39993aed73"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:a36133e4-2a01-5daa-ab75-7efc561c74a8",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "a36133e4-2a01-5daa-ab75-7efc561c74a8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:756b488f-47c5-5021-9be8-dd4ebf0134f4"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blujepa (dose: 10 mg; frequency: daily; reason: for blood pressure control)</li><li>warfarin (refilled last week) [inactive]</li><li>taking lasix every day (dose: 1 tablet; frequency: daily; start date: 2023-11)</li><li>doctor wants me to start levothyroxine (dose: 1 tablet; frequency: twice a day; reason: for cholesterol management; route: oral)</li><li>Current Prescription Medications: warfarin: no (reason: for blood sugar; start date: 1979-12-06)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4200223e-1816-581e-b9b7-58036d658504"
+       },
+       {
+        "reference": "urn:uuid:f1356858-52e8-57eb-bf22-1c349669ab2b"
+       },
+       {
+        "reference": "urn:uuid:9f70dad3-82c8-5048-8e4d-69b50f28be2d"
+       },
+       {
+        "reference": "urn:uuid:58cdc4d8-d4f4-5b9a-9bf0-e70b2195f602"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>severe bee stings allergy</li><li>&lt;script&gt;alert('x')&lt;/script&gt; ibuprofen</li><li>no shellfish allergy [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:cb875773-63f0-54be-8990-b2a8ed7a09af"
+       },
+       {
+        "reference": "urn:uuid:8a0a1445-e7c8-56b9-b52e-c03932f9a2b6"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>heart burn</li><li>traumatic neuroma (onset date: 1963-09-21)</li><li>Fatigue</li><li>Muscle cramps</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ec2604dd-5554-5dd9-a1b2-5059d3499b6d"
+       },
+       {
+        "reference": "urn:uuid:aab9a1cf-f643-5f3d-8d45-952e16579b7f"
+       },
+       {
+        "reference": "urn:uuid:fb0f84f1-0119-5120-9c50-0344e282be67"
+       },
+       {
+        "reference": "urn:uuid:9774f9b4-c001-5d08-bd45-04beb88c6ec1"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>DAPTACEL (date: 1994-10-08) [inactive]</li><li>had pedvaxhib vaccine (date: 2024-07)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9749b3db-bdbd-54e2-8cdb-05a1ffed7164"
+       },
+       {
+        "reference": "urn:uuid:165ad7aa-9406-5809-b234-1de8b0516ce9"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Polypectomy (date: 1979)</li><li>Liver transplant (date: 1997-06; facility: Synthetic General Hospital) [inactive]</li><li>Skin check by dermatology (date: 1991)</li><li>Surgical History: maybe appendectomy? not sure what they did (date: 1989-11-04)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:016df506-f7de-5bd8-840b-74b51cc43e3d"
+       },
+       {
+        "reference": "urn:uuid:9096f0be-5490-56b3-804b-3c0c7b93c9fc"
+       },
+       {
+        "reference": "urn:uuid:a8f3ebac-cc07-512d-8862-6bd9bee10dde"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thyroxine (T4) (date: 2004; value: 5.4)</li><li>Troponin I (date: 1998-01; value: 0.7) [not yet reviewed by the person]</li><li>Calcium, Total (reference range: see report; value: 8.4)</li><li>Monocytes (date: 1985; value: 4.9)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b2ede105-d688-5e61-aaa6-46e07ba3c626"
+       },
+       {
+        "reference": "urn:uuid:2a4be790-48f0-5096-9903-c2d2e3473248"
+       },
+       {
+        "reference": "urn:uuid:4147ba63-15a4-5b32-b438-77f474f516a9"
+       },
+       {
+        "reference": "urn:uuid:e33d2754-773a-5345-babd-c3044ab91962"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:53f7311f-d9d1-5762-be37-10679bcfb8b6"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "900dbdbe-772f-521c-88a0-3f5d622b7112",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person175 Synthetic, born 1980-12-22. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person175"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1980-12-22",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4200223e-1816-581e-b9b7-58036d658504",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4200223e-1816-581e-b9b7-58036d658504",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blujepa (dose: 10 mg; frequency: daily; reason: for blood pressure control)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Blujepa"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f1356858-52e8-57eb-bf22-1c349669ab2b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f1356858-52e8-57eb-bf22-1c349669ab2b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>warfarin (refilled last week) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "11289"
+      }
+     ],
+     "text": "warfarin (refilled last week)"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9f70dad3-82c8-5048-8e4d-69b50f28be2d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9f70dad3-82c8-5048-8e4d-69b50f28be2d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lasix every day (dose: 1 tablet; frequency: daily; start date: 2023-11)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "202991"
+      }
+     ],
+     "text": "taking lasix every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "effectivePeriod": {
+     "start": "2023-11"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:58cdc4d8-d4f4-5b9a-9bf0-e70b2195f602",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "58cdc4d8-d4f4-5b9a-9bf0-e70b2195f602",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>doctor wants me to start levothyroxine (dose: 1 tablet; frequency: twice a day; reason: for cholesterol management; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10582"
+      }
+     ],
+     "text": "doctor wants me to start levothyroxine"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cb875773-63f0-54be-8990-b2a8ed7a09af",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "cb875773-63f0-54be-8990-b2a8ed7a09af",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>severe bee stings allergy</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "severe bee stings allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8a0a1445-e7c8-56b9-b52e-c03932f9a2b6",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "8a0a1445-e7c8-56b9-b52e-c03932f9a2b6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>&lt;script&gt;alert('x')&lt;/script&gt; ibuprofen</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "<script>alert('x')</script> ibuprofen"
+    },
+    "patient": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ec2604dd-5554-5dd9-a1b2-5059d3499b6d",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ec2604dd-5554-5dd9-a1b2-5059d3499b6d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>heart burn</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "heart burn"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aab9a1cf-f643-5f3d-8d45-952e16579b7f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "aab9a1cf-f643-5f3d-8d45-952e16579b7f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>traumatic neuroma (onset date: 1963-09-21)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "230650009"
+      }
+     ],
+     "text": "traumatic neuroma"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "onsetDateTime": "1963-09-21"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fb0f84f1-0119-5120-9c50-0344e282be67",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "fb0f84f1-0119-5120-9c50-0344e282be67",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fatigue</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "84229001"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R53.83"
+      }
+     ],
+     "text": "Fatigue"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9774f9b4-c001-5d08-bd45-04beb88c6ec1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9774f9b4-c001-5d08-bd45-04beb88c6ec1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Muscle cramps</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Muscle cramps"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9749b3db-bdbd-54e2-8cdb-05a1ffed7164",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "9749b3db-bdbd-54e2-8cdb-05a1ffed7164",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>DAPTACEL (date: 1994-10-08) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "106"
+      }
+     ],
+     "text": "DAPTACEL"
+    },
+    "patient": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "occurrenceDateTime": "1994-10-08",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:165ad7aa-9406-5809-b234-1de8b0516ce9",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "165ad7aa-9406-5809-b234-1de8b0516ce9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had pedvaxhib vaccine (date: 2024-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "49"
+      }
+     ],
+     "text": "had pedvaxhib vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "occurrenceDateTime": "2024-07",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:016df506-f7de-5bd8-840b-74b51cc43e3d",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "016df506-f7de-5bd8-840b-74b51cc43e3d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Polypectomy (date: 1979)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "274025005"
+      }
+     ],
+     "text": "Polypectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "performedDateTime": "1979"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9096f0be-5490-56b3-804b-3c0c7b93c9fc",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "9096f0be-5490-56b3-804b-3c0c7b93c9fc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Liver transplant (date: 1997-06; facility: Synthetic General Hospital) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "18027006"
+      }
+     ],
+     "text": "Liver transplant"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "performedDateTime": "1997-06",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a8f3ebac-cc07-512d-8862-6bd9bee10dde",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a8f3ebac-cc07-512d-8862-6bd9bee10dde",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (date: 1991)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "performedDateTime": "1991"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b2ede105-d688-5e61-aaa6-46e07ba3c626",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b2ede105-d688-5e61-aaa6-46e07ba3c626",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thyroxine (T4) (date: 2004; value: 5.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Thyroxine (T4)"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "effectiveDateTime": "2004",
+    "performer": [
+     {
+      "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+     }
+    ],
+    "valueQuantity": {
+     "value": 5.4
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2a4be790-48f0-5096-9903-c2d2e3473248",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2a4be790-48f0-5096-9903-c2d2e3473248",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Troponin I (date: 1998-01; value: 0.7) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10839-9"
+      }
+     ],
+     "text": "Troponin I"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "effectiveDateTime": "1998-01",
+    "performer": [
+     {
+      "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.7
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4147ba63-15a4-5b32-b438-77f474f516a9",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4147ba63-15a4-5b32-b438-77f474f516a9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Calcium, Total (reference range: see report; value: 8.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Calcium, Total"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+     }
+    ],
+    "valueQuantity": {
+     "value": 8.4
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e33d2754-773a-5345-babd-c3044ab91962",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e33d2754-773a-5345-babd-c3044ab91962",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Monocytes (date: 1985; value: 4.9)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Monocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "effectiveDateTime": "1985",
+    "performer": [
+     {
+      "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.9
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8ef734c8-24a1-552b-8ca2-d176d4fdcc74",
+   "resource": {
+    "resourceType": "Device",
+    "id": "8ef734c8-24a1-552b-8ca2-d176d4fdcc74",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:53f7311f-d9d1-5762-be37-10679bcfb8b6",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "53f7311f-d9d1-5762-be37-10679bcfb8b6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:900dbdbe-772f-521c-88a0-3f5d622b7112"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:8ef734c8-24a1-552b-8ca2-d176d4fdcc74"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:756b488f-47c5-5021-9be8-dd4ebf0134f4",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "756b488f-47c5-5021-9be8-dd4ebf0134f4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

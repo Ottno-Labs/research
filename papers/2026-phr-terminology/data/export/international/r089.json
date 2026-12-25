@@ -1,0 +1,1166 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:e7d8491e-1bf7-5d9c-ac66-c0b44b882d3a"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:103eef40-db05-5990-9226-0bdb8af39e94",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "103eef40-db05-5990-9226-0bdb8af39e94",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rozanolixizumab (reason: for nerve pain relief)</li><li>levothyrroxine (dose: 10 mg; frequency: daily; start date: 2018-04-22)</li><li>Zilretta [not yet reviewed by the person]</li><li>off warfarin now (dose: 10 mg; frequency: daily; start date: 2015) [inactive]</li><li>latanoprost (start date: 2023-05-25)</li><li>valsartan 160 mg as needed (end date: 1977; reason: for mood; route: oral) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:70868e45-2342-55c6-a9d9-7542472c4f89"
+       },
+       {
+        "reference": "urn:uuid:043acc25-c615-52d9-922c-c671fca8eab5"
+       },
+       {
+        "reference": "urn:uuid:61c4e9d0-50d3-5525-b983-72f406e5b01a"
+       },
+       {
+        "reference": "urn:uuid:56d3704d-cf20-52c8-b3ab-f10c4f57ce8b"
+       },
+       {
+        "reference": "urn:uuid:38c4604e-1611-5b3e-a13c-26610e6f1eb3"
+       },
+       {
+        "reference": "urn:uuid:100f5cb2-fcdd-5f11-89a8-f3d81f2b6038"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>codeine (rash) (severity: Moderate) [resolved, not yet reviewed by the person]</li><li>peanuts allergy (severity: Severe)</li><li>I can take penicillin without problems [resolved]</li><li>aspirin allergy ruled out [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c050ff77-5ea1-5084-9ac9-5b9d2e78fb69"
+       },
+       {
+        "reference": "urn:uuid:a2dd33d5-7671-532d-957c-dfd0c8debc28"
+       },
+       {
+        "reference": "urn:uuid:728af65b-7418-518a-9468-2ba75ed8068a"
+       },
+       {
+        "reference": "urn:uuid:b1a305d8-2aed-5d9d-a918-9ccaa6ff3f3f"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Medical Conditions: dad: epilepsy</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Breast biopsy (date: 1990-04)</li><li>Colonoscopy (result: normal) [inactive]</li><li>Pap smear (result: normal)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:926e84f4-80d6-5f0c-a75b-9e2debb5d6a3"
+       },
+       {
+        "reference": "urn:uuid:f213b2fc-38ba-537f-9a23-49b4ca20e81f"
+       },
+       {
+        "reference": "urn:uuid:25c4b636-605f-5138-9ab7-be8500175790"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Reticulocyte Count, Manual (date: 1981; reference range: see report; unit: %; value: 2.05) [not yet reviewed by the person]</li><li>WBC Count (date: 1995; unit: K/uL; value: 3.1) [inactive, not yet reviewed by the person]</li><li>Polys, Joint Fluid (reference range: see report; unit: %; value: 59.5)</li><li>Macrophage, Body Fluid (date: 1968-01; unit: %; value: 19)</li><li>CD14, Bone Marrow (date: 1965; reference range: see report; value: DONE)</li><li>CD8, Bone Marrow (date: 1985-02; value: DONE)</li><li>Hematocrit (date: 1963-10-10; reference range: see report; unit: %; value: 28.9)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:628b0457-1a50-582c-943c-5319201cfefd"
+       },
+       {
+        "reference": "urn:uuid:12a4c533-54ff-5765-a4a4-aa1381a260d6"
+       },
+       {
+        "reference": "urn:uuid:39fb412d-e4bc-5ae3-9443-55555bb7b848"
+       },
+       {
+        "reference": "urn:uuid:05e10232-fdfd-5021-ae57-dc495130ae1d"
+       },
+       {
+        "reference": "urn:uuid:c0cb3d4b-6ae4-58af-a0db-cb597d1f62d9"
+       },
+       {
+        "reference": "urn:uuid:a9a3fe88-a101-5794-887f-8cdd2f594527"
+       },
+       {
+        "reference": "urn:uuid:4d4502e5-467d-5fd6-916a-7d4c9427db66"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Health care proxy on file [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Morning pulse</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia [not yet reviewed by the person]</li><li>Chest pain observation [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Father: heart attack at 52 [not yet reviewed by the person]</li><li>Sister: type 1 diabetes</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "ef3ba23d-e7e4-525a-804f-9e4f57b10d57",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person89 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person89"
+      ]
+     }
+    ],
+    "gender": "female",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:70868e45-2342-55c6-a9d9-7542472c4f89",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "70868e45-2342-55c6-a9d9-7542472c4f89",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rozanolixizumab (reason: for nerve pain relief)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "rozanolixizumab"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:043acc25-c615-52d9-922c-c671fca8eab5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "043acc25-c615-52d9-922c-c671fca8eab5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levothyrroxine (dose: 10 mg; frequency: daily; start date: 2018-04-22)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10582"
+      }
+     ],
+     "text": "levothyrroxine"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "effectivePeriod": {
+     "start": "2018-04-22"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:61c4e9d0-50d3-5525-b983-72f406e5b01a",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "61c4e9d0-50d3-5525-b983-72f406e5b01a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Zilretta [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1947125"
+      }
+     ],
+     "text": "Zilretta"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:56d3704d-cf20-52c8-b3ab-f10c4f57ce8b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "56d3704d-cf20-52c8-b3ab-f10c4f57ce8b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>off warfarin now (dose: 10 mg; frequency: daily; start date: 2015) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "11289"
+      }
+     ],
+     "text": "off warfarin now"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "effectivePeriod": {
+     "start": "2015",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:38c4604e-1611-5b3e-a13c-26610e6f1eb3",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "38c4604e-1611-5b3e-a13c-26610e6f1eb3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latanoprost (start date: 2023-05-25)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "43611"
+      }
+     ],
+     "text": "latanoprost"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "effectivePeriod": {
+     "start": "2023-05-25"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:100f5cb2-fcdd-5f11-89a8-f3d81f2b6038",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "100f5cb2-fcdd-5f11-89a8-f3d81f2b6038",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>valsartan 160 mg as needed (end date: 1977; reason: for mood; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "69749"
+      }
+     ],
+     "text": "valsartan 160 mg as needed"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "effectivePeriod": {
+     "end": "1977"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c050ff77-5ea1-5084-9ac9-5b9d2e78fb69",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "c050ff77-5ea1-5084-9ac9-5b9d2e78fb69",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>codeine (rash) (severity: Moderate) [resolved, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "codeine (rash)"
+    },
+    "patient": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a2dd33d5-7671-532d-957c-dfd0c8debc28",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "a2dd33d5-7671-532d-957c-dfd0c8debc28",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts allergy (severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:728af65b-7418-518a-9468-2ba75ed8068a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "728af65b-7418-518a-9468-2ba75ed8068a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take penicillin without problems [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "I can take penicillin without problems"
+    },
+    "patient": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b1a305d8-2aed-5d9d-a918-9ccaa6ff3f3f",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "b1a305d8-2aed-5d9d-a918-9ccaa6ff3f3f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>aspirin allergy ruled out [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "aspirin allergy ruled out"
+    },
+    "patient": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:926e84f4-80d6-5f0c-a75b-9e2debb5d6a3",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "926e84f4-80d6-5f0c-a75b-9e2debb5d6a3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Breast biopsy (date: 1990-04)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "122548005"
+      }
+     ],
+     "text": "Breast biopsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "performedDateTime": "1990-04"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f213b2fc-38ba-537f-9a23-49b4ca20e81f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f213b2fc-38ba-537f-9a23-49b4ca20e81f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (result: normal) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:25c4b636-605f-5138-9ab7-be8500175790",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "25c4b636-605f-5138-9ab7-be8500175790",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:628b0457-1a50-582c-943c-5319201cfefd",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "628b0457-1a50-582c-943c-5319201cfefd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Reticulocyte Count, Manual (date: 1981; reference range: see report; unit: %; value: 2.05) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "31112-6"
+      }
+     ],
+     "text": "Reticulocyte Count, Manual"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "effectiveDateTime": "1981",
+    "performer": [
+     {
+      "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.05,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:12a4c533-54ff-5765-a4a4-aa1381a260d6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "12a4c533-54ff-5765-a4a4-aa1381a260d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC Count (date: 1995; unit: K/uL; value: 3.1) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26464-8"
+      }
+     ],
+     "text": "WBC Count"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "effectiveDateTime": "1995",
+    "performer": [
+     {
+      "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3.1,
+     "unit": "K/uL",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*3/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:39fb412d-e4bc-5ae3-9443-55555bb7b848",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "39fb412d-e4bc-5ae3-9443-55555bb7b848",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Polys, Joint Fluid (reference range: see report; unit: %; value: 59.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26513-2"
+      }
+     ],
+     "text": "Polys, Joint Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+     }
+    ],
+    "valueQuantity": {
+     "value": 59.5,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:05e10232-fdfd-5021-ae57-dc495130ae1d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "05e10232-fdfd-5021-ae57-dc495130ae1d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Macrophage, Body Fluid (date: 1968-01; unit: %; value: 19)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Macrophage, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "effectiveDateTime": "1968-01",
+    "performer": [
+     {
+      "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+     }
+    ],
+    "valueQuantity": {
+     "value": 19,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c0cb3d4b-6ae4-58af-a0db-cb597d1f62d9",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c0cb3d4b-6ae4-58af-a0db-cb597d1f62d9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD14, Bone Marrow (date: 1965; reference range: see report; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD14, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "effectiveDateTime": "1965",
+    "performer": [
+     {
+      "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a9a3fe88-a101-5794-887f-8cdd2f594527",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a9a3fe88-a101-5794-887f-8cdd2f594527",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD8, Bone Marrow (date: 1985-02; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD8, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "effectiveDateTime": "1985-02",
+    "performer": [
+     {
+      "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d4502e5-467d-5fd6-916a-7d4c9427db66",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4d4502e5-467d-5fd6-916a-7d4c9427db66",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hematocrit (date: 1963-10-10; reference range: see report; unit: %; value: 28.9)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Hematocrit"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+    },
+    "effectiveDateTime": "1963-10-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:ef3ba23d-e7e4-525a-804f-9e4f57b10d57"
+     }
+    ],
+    "valueQuantity": {
+     "value": 28.9,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  }
+ ]
+}

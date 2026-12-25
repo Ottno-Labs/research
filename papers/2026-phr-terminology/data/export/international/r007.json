@@ -1,0 +1,1038 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:f5e7a2a9-66c0-5117-a00a-75febd75b2b8"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:0f004fb1-ddd3-549a-a901-58a77c4aba41",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "0f004fb1-ddd3-549a-a901-58a77c4aba41",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin allergy since childhood (reaction: rash) [inactive, not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:046fa01b-22c2-53dc-ae39-a5f7350c3b7e"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>adequate to rule the patient out epilepsy</li><li>clear of epilepsy</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:52336b9e-f0de-577e-9a57-31e3c4d63d13"
+       },
+       {
+        "reference": "urn:uuid:053d9156-67ca-5295-abf7-bf47c7630df4"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had vaqta-peds vaccine (date: 1980-03-24) [inactive, not yet reviewed by the person]</li><li>had biavax ii vaccine (date: 2025-07-24)</li><li>RECOMBIVAX-ADULT (date: 1974) [inactive]</li><li>MMR (date: 2016)</li><li>had flumist vaccine (date: 1993-01)</li><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:94c0137c-80ac-5381-82d9-3256b59b9a04"
+       },
+       {
+        "reference": "urn:uuid:438bbe65-7a44-5313-a869-b79cc8e10fdc"
+       },
+       {
+        "reference": "urn:uuid:840bacd7-e965-5937-a7e5-f58a419bc2cb"
+       },
+       {
+        "reference": "urn:uuid:f5f7c35c-4d4b-527f-958b-7f8a86421d8a"
+       },
+       {
+        "reference": "urn:uuid:c1f944f5-d6ec-5f32-b57a-37f91439fa6e"
+       },
+       {
+        "reference": "urn:uuid:59353308-d774-535f-adf3-5a8fd96e8a68"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cholecystectomy (date: 2008-12-17)</li><li>PSA blood test (date: 1963-12-05; result: normal) [inactive]</li><li>Pap smear (date: 1991-10-24; result: normal) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:179ef487-158d-552d-98b1-21814f67dded"
+       },
+       {
+        "reference": "urn:uuid:50b4c4c6-9ef6-56fe-a685-b3586fde86e3"
+       },
+       {
+        "reference": "urn:uuid:76ac762c-3ba6-5363-bf60-0eea39a2fc94"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Albumin/Creatinine, Urine (date: 1962-09; unit: mg/g; value: 14.5)</li><li>RBC, Joint Fluid (unit: #/uL; value: 7000)</li><li>CD15 (value: DONE) [inactive]</li><li>pH, Urine (date: 2022-02-09; value: 6)</li><li>Calculated Bicarbonate, Whole Blood (reference range: see report; value: 24) [not yet reviewed by the person]</li><li>Triglycerides, Pleural (unit: mg/dL; value: 60)</li><li>CK-MB Index (date: 1965; reference range: see report; value: 4.5) [inactive]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7180cc92-a0be-5750-9fcf-3665e7def7ae"
+       },
+       {
+        "reference": "urn:uuid:c9f96b44-3139-5a24-b909-1d7e1d479733"
+       },
+       {
+        "reference": "urn:uuid:353bea5e-c4da-5e01-9f2e-0e4ed367a312"
+       },
+       {
+        "reference": "urn:uuid:c7128d3a-b2a0-51e3-80e7-56afdba063a7"
+       },
+       {
+        "reference": "urn:uuid:c9e51b3f-fa2c-5b8b-8b07-419fbf4e3132"
+       },
+       {
+        "reference": "urn:uuid:b1a20467-4a59-581f-9d1b-71ab870b82c3"
+       },
+       {
+        "reference": "urn:uuid:fc0933de-fd1d-5c8b-856b-5f63882cc7ab"
+       }
+      ]
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chest pain observation</li><li>Appendicitis [inactive, not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer</li><li>Father: heart attack at 52</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "20ff0776-eb3e-566d-8504-1806c8e1037d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person7 Synthetic, born 1931-07-24. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person7"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1931-07-24",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:046fa01b-22c2-53dc-ae39-a5f7350c3b7e",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "046fa01b-22c2-53dc-ae39-a5f7350c3b7e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin allergy since childhood (reaction: rash) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin allergy since childhood"
+    },
+    "patient": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:52336b9e-f0de-577e-9a57-31e3c4d63d13",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "52336b9e-f0de-577e-9a57-31e3c4d63d13",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>adequate to rule the patient out epilepsy</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "adequate to rule the patient out epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:053d9156-67ca-5295-abf7-bf47c7630df4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "053d9156-67ca-5295-abf7-bf47c7630df4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>clear of epilepsy</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "clear of epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:94c0137c-80ac-5381-82d9-3256b59b9a04",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "94c0137c-80ac-5381-82d9-3256b59b9a04",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had vaqta-peds vaccine (date: 1980-03-24) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "83"
+      }
+     ],
+     "text": "had vaqta-peds vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "occurrenceDateTime": "1980-03-24",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:438bbe65-7a44-5313-a869-b79cc8e10fdc",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "438bbe65-7a44-5313-a869-b79cc8e10fdc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had biavax ii vaccine (date: 2025-07-24)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "38"
+      }
+     ],
+     "text": "had biavax ii vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "occurrenceDateTime": "2025-07-24",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:840bacd7-e965-5937-a7e5-f58a419bc2cb",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "840bacd7-e965-5937-a7e5-f58a419bc2cb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RECOMBIVAX-ADULT (date: 1974) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "43"
+      }
+     ],
+     "text": "RECOMBIVAX-ADULT"
+    },
+    "patient": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "occurrenceDateTime": "1974",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f5f7c35c-4d4b-527f-958b-7f8a86421d8a",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "f5f7c35c-4d4b-527f-958b-7f8a86421d8a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MMR (date: 2016)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "03"
+      }
+     ],
+     "text": "MMR"
+    },
+    "patient": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "occurrenceDateTime": "2016",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c1f944f5-d6ec-5f32-b57a-37f91439fa6e",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c1f944f5-d6ec-5f32-b57a-37f91439fa6e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flumist vaccine (date: 1993-01)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "had flumist vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "occurrenceDateTime": "1993-01",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:59353308-d774-535f-adf3-5a8fd96e8a68",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "59353308-d774-535f-adf3-5a8fd96e8a68",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Childhood shots all done"
+    },
+    "patient": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:179ef487-158d-552d-98b1-21814f67dded",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "179ef487-158d-552d-98b1-21814f67dded",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cholecystectomy (date: 2008-12-17)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "38102005"
+      }
+     ],
+     "text": "cholecystectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "performedDateTime": "2008-12-17"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:50b4c4c6-9ef6-56fe-a685-b3586fde86e3",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "50b4c4c6-9ef6-56fe-a685-b3586fde86e3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test (date: 1963-12-05; result: normal) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "performedDateTime": "1963-12-05",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:76ac762c-3ba6-5363-bf60-0eea39a2fc94",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "76ac762c-3ba6-5363-bf60-0eea39a2fc94",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 1991-10-24; result: normal) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "performedDateTime": "1991-10-24",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7180cc92-a0be-5750-9fcf-3665e7def7ae",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7180cc92-a0be-5750-9fcf-3665e7def7ae",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Albumin/Creatinine, Urine (date: 1962-09; unit: mg/g; value: 14.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Albumin/Creatinine, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "effectiveDateTime": "1962-09",
+    "performer": [
+     {
+      "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 14.5,
+     "unit": "mg/g",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/g"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c9f96b44-3139-5a24-b909-1d7e1d479733",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c9f96b44-3139-5a24-b909-1d7e1d479733",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, Joint Fluid (unit: #/uL; value: 7000)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "RBC, Joint Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7000,
+     "unit": "#/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:353bea5e-c4da-5e01-9f2e-0e4ed367a312",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "353bea5e-c4da-5e01-9f2e-0e4ed367a312",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD15 (value: DONE) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD15"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c7128d3a-b2a0-51e3-80e7-56afdba063a7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c7128d3a-b2a0-51e3-80e7-56afdba063a7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pH, Urine (date: 2022-02-09; value: 6)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2756-5"
+      }
+     ],
+     "text": "pH, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "effectiveDateTime": "2022-02-09",
+    "performer": [
+     {
+      "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 6
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c9e51b3f-fa2c-5b8b-8b07-419fbf4e3132",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c9e51b3f-fa2c-5b8b-8b07-419fbf4e3132",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Calculated Bicarbonate, Whole Blood (reference range: see report; value: 24) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1959-6"
+      }
+     ],
+     "text": "Calculated Bicarbonate, Whole Blood"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 24
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b1a20467-4a59-581f-9d1b-71ab870b82c3",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b1a20467-4a59-581f-9d1b-71ab870b82c3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Triglycerides, Pleural (unit: mg/dL; value: 60)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Triglycerides, Pleural"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 60,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fc0933de-fd1d-5c8b-856b-5f63882cc7ab",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "fc0933de-fd1d-5c8b-856b-5f63882cc7ab",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CK-MB Index (date: 1965; reference range: see report; value: 4.5) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CK-MB Index"
+    },
+    "subject": {
+     "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+    },
+    "effectiveDateTime": "1965",
+    "performer": [
+     {
+      "reference": "urn:uuid:20ff0776-eb3e-566d-8504-1806c8e1037d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.5
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  }
+ ]
+}

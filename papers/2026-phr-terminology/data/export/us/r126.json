@@ -1,0 +1,1176 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:ea8e6a9c-b57a-51be-90ab-dcec9aedae6c"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:273be8b4-b099-5898-b744-363ae91acec6",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "273be8b4-b099-5898-b744-363ae91acec6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:ab8db1b0-bee3-5239-8205-50a1d4f469e1"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>teriparatide (reason: for nerve pain relief; start date: 2004-02)</li><li>Ozempic (dose: 5 mg; frequency: daily; route: oral)</li><li>cyclobenzaprine (end date: 2005) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:938b839a-d95d-5d96-98e4-34614024aacd"
+       },
+       {
+        "reference": "urn:uuid:a1ae8b72-bcaf-5aa4-b14d-b8c363a3e420"
+       },
+       {
+        "reference": "urn:uuid:ffec98f7-605a-5379-8dcd-7afaf6790cd9"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not sure about aspirin (severity: Severe)</li><li>codeine, carry an EpiPen (onset date: 1960-08; reaction: hives)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f00eaeca-0740-54fd-8c8f-b771b710c4d6"
+       },
+       {
+        "reference": "urn:uuid:57394047-67a0-5e1a-8d94-bb028a419120"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Kidney failure (onset date: 2021-10)</li><li>Pick's tubular adenoma (onset date: 1967) [resolved, not yet reviewed by the person]</li><li>they think it's glaucoma</li><li>Medical Conditions: never had psoriasis (onset date: 1979-12) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4ccb539a-c9e7-5521-993a-4dd230eab2d1"
+       },
+       {
+        "reference": "urn:uuid:25997c58-fa2a-5ead-9ab2-76f8507ecaf4"
+       },
+       {
+        "reference": "urn:uuid:1af86adb-25dd-527e-8594-e6056b7ded7e"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>flu shot (date: 1984-07; lot: LOT1842)</li><li>had flulaval quadrivalent vaccine</li><li>KINRIX (date: 1978) [inactive]</li><li>had bexsero vaccine (lot: LOT5164)</li><li>missed Tdap (date: 2002-06)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:35fe60f0-688e-528c-963b-72825960b923"
+       },
+       {
+        "reference": "urn:uuid:a13521e4-44f2-548f-b080-9bea012e9d4d"
+       },
+       {
+        "reference": "urn:uuid:10546458-bc42-5803-9a36-f7a37f87e409"
+       },
+       {
+        "reference": "urn:uuid:b4f42219-a8d9-5a6b-a764-437705dcf4e7"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pyloroplasty-vagotomy (date: 1960; facility: Synthetic General Hospital) [inactive, not yet reviewed by the person]</li><li>Liver surgery (date: 2017-11-13; facility: Synthetic General Hospital) [inactive]</li><li>Nephrectomy (date: 1973-12-09; facility: Synthetic General Hospital)</li><li>Colonoscopy (date: 2013-05)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4c5a8070-5567-5b4c-b2ac-7b7c86dafec7"
+       },
+       {
+        "reference": "urn:uuid:76094ce4-2e76-54f2-a5dc-16acb12b22e5"
+       },
+       {
+        "reference": "urn:uuid:9679d4b2-4c7c-58f3-8063-241e29bc7214"
+       },
+       {
+        "reference": "urn:uuid:4c633d4d-b04d-5608-854b-f21c1dae00d0"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Myelocytes (unit: %; value: 0)</li><li>Bilirubin, Direct (date: 1977-12-18; value: 1.8)</li><li>Barbiturate Screen (date: 2021-07; reference range: see report; value: NEG)</li><li>pO2 (date: 2009-08-14; reference range: see report; unit: mm Hg; value: 100)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:747a553f-e227-5879-970e-fa17db41bbdd"
+       },
+       {
+        "reference": "urn:uuid:aa0282fa-0dac-5515-b05a-2108d549b8c9"
+       },
+       {
+        "reference": "urn:uuid:de3ae479-80ad-5d88-952d-a9d57f0c8f8f"
+       },
+       {
+        "reference": "urn:uuid:31c84761-4840-5737-b004-5e0e42b0da19"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses (implanted date: 2012) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:50947359-ee93-5ea8-8971-80e3a591b2c3"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "31c7d383-84b6-5f93-8b43-84c494402556",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person126 Synthetic, born 1949-06-06. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person126 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1949-06-06",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:938b839a-d95d-5d96-98e4-34614024aacd",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "938b839a-d95d-5d96-98e4-34614024aacd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>teriparatide (reason: for nerve pain relief; start date: 2004-02)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "32915"
+      }
+     ],
+     "text": "teriparatide"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "effectivePeriod": {
+     "start": "2004-02"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a1ae8b72-bcaf-5aa4-b14d-b8c363a3e420",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a1ae8b72-bcaf-5aa4-b14d-b8c363a3e420",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ozempic (dose: 5 mg; frequency: daily; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1991307"
+      }
+     ],
+     "text": "Ozempic"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ffec98f7-605a-5379-8dcd-7afaf6790cd9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ffec98f7-605a-5379-8dcd-7afaf6790cd9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cyclobenzaprine (end date: 2005) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "21949"
+      }
+     ],
+     "text": "cyclobenzaprine"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "effectivePeriod": {
+     "end": "2005"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f00eaeca-0740-54fd-8c8f-b771b710c4d6",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "f00eaeca-0740-54fd-8c8f-b771b710c4d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not sure about aspirin (severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "not sure about aspirin"
+    },
+    "patient": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:57394047-67a0-5e1a-8d94-bb028a419120",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "57394047-67a0-5e1a-8d94-bb028a419120",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>codeine, carry an EpiPen (onset date: 1960-08; reaction: hives)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "codeine, carry an EpiPen"
+    },
+    "patient": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "onsetDateTime": "1960-08",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4ccb539a-c9e7-5521-993a-4dd230eab2d1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4ccb539a-c9e7-5521-993a-4dd230eab2d1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Kidney failure (onset date: 2021-10)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "42399005"
+      }
+     ],
+     "text": "Kidney failure"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "onsetDateTime": "2021-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:25997c58-fa2a-5ead-9ab2-76f8507ecaf4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "25997c58-fa2a-5ead-9ab2-76f8507ecaf4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pick's tubular adenoma (onset date: 1967) [resolved, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "444408007"
+      }
+     ],
+     "text": "Pick's tubular adenoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "onsetDateTime": "1967"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1af86adb-25dd-527e-8594-e6056b7ded7e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "1af86adb-25dd-527e-8594-e6056b7ded7e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>they think it's glaucoma</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "they think it's glaucoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:35fe60f0-688e-528c-963b-72825960b923",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "35fe60f0-688e-528c-963b-72825960b923",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>flu shot (date: 1984-07; lot: LOT1842)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "88"
+      }
+     ],
+     "text": "flu shot"
+    },
+    "patient": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "occurrenceDateTime": "1984-07",
+    "lotNumber": "LOT1842",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a13521e4-44f2-548f-b080-9bea012e9d4d",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "a13521e4-44f2-548f-b080-9bea012e9d4d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flulaval quadrivalent vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "had flulaval quadrivalent vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:10546458-bc42-5803-9a36-f7a37f87e409",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "10546458-bc42-5803-9a36-f7a37f87e409",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>KINRIX (date: 1978) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "130"
+      }
+     ],
+     "text": "KINRIX"
+    },
+    "patient": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "occurrenceDateTime": "1978",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b4f42219-a8d9-5a6b-a764-437705dcf4e7",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "b4f42219-a8d9-5a6b-a764-437705dcf4e7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had bexsero vaccine (lot: LOT5164)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "163"
+      }
+     ],
+     "text": "had bexsero vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT5164",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c5a8070-5567-5b4c-b2ac-7b7c86dafec7",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "4c5a8070-5567-5b4c-b2ac-7b7c86dafec7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pyloroplasty-vagotomy (date: 1960; facility: Synthetic General Hospital) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "81569000"
+      }
+     ],
+     "text": "Pyloroplasty-vagotomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "performedDateTime": "1960",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:76094ce4-2e76-54f2-a5dc-16acb12b22e5",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "76094ce4-2e76-54f2-a5dc-16acb12b22e5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Liver surgery (date: 2017-11-13; facility: Synthetic General Hospital) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "4974007"
+      }
+     ],
+     "text": "Liver surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "performedDateTime": "2017-11-13",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9679d4b2-4c7c-58f3-8063-241e29bc7214",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "9679d4b2-4c7c-58f3-8063-241e29bc7214",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nephrectomy (date: 1973-12-09; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "175905003"
+      }
+     ],
+     "text": "Nephrectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "performedDateTime": "1973-12-09",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c633d4d-b04d-5608-854b-f21c1dae00d0",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "4c633d4d-b04d-5608-854b-f21c1dae00d0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 2013-05)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "performedDateTime": "2013-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:747a553f-e227-5879-970e-fa17db41bbdd",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "747a553f-e227-5879-970e-fa17db41bbdd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Myelocytes (unit: %; value: 0)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26498-6"
+      }
+     ],
+     "text": "Myelocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aa0282fa-0dac-5515-b05a-2108d549b8c9",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "aa0282fa-0dac-5515-b05a-2108d549b8c9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Direct (date: 1977-12-18; value: 1.8)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bilirubin, Direct"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "effectiveDateTime": "1977-12-18",
+    "performer": [
+     {
+      "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.8
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:de3ae479-80ad-5d88-952d-a9d57f0c8f8f",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "de3ae479-80ad-5d88-952d-a9d57f0c8f8f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Barbiturate Screen (date: 2021-07; reference range: see report; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "20421-4"
+      }
+     ],
+     "text": "Barbiturate Screen"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "effectiveDateTime": "2021-07",
+    "performer": [
+     {
+      "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+     }
+    ],
+    "valueString": "NEG",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:31c84761-4840-5737-b004-5e0e42b0da19",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "31c84761-4840-5737-b004-5e0e42b0da19",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pO2 (date: 2009-08-14; reference range: see report; unit: mm Hg; value: 100)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "11556-8"
+      }
+     ],
+     "text": "pO2"
+    },
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "effectiveDateTime": "2009-08-14",
+    "performer": [
+     {
+      "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+     }
+    ],
+    "valueQuantity": {
+     "value": 100,
+     "unit": "mm Hg",
+     "system": "http://unitsofmeasure.org",
+     "code": "mm[Hg]"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:72b18903-1ad7-52c1-9e8a-303aa8f09178",
+   "resource": {
+    "resourceType": "Device",
+    "id": "72b18903-1ad7-52c1-9e8a-303aa8f09178",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:50947359-ee93-5ea8-8971-80e3a591b2c3",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "50947359-ee93-5ea8-8971-80e3a591b2c3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses (implanted date: 2012) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:31c7d383-84b6-5f93-8b43-84c494402556"
+    },
+    "timingDateTime": "2012",
+    "device": {
+     "reference": "urn:uuid:72b18903-1ad7-52c1-9e8a-303aa8f09178"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ab8db1b0-bee3-5239-8205-50a1d4f469e1",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "ab8db1b0-bee3-5239-8205-50a1d4f469e1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

@@ -1,0 +1,900 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:033b0177-833d-5939-b374-e77f4de978be"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:ae3d7236-6ff6-563a-ae63-53451d421a9d",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "ae3d7236-6ff6-563a-ae63-53451d421a9d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>clindamyxin (dose: 1 tablet; frequency: twice a day; route: oral)</li><li>Baxfendy (dose: 5 mg; frequency: daily; start date: 2025)</li><li>atenolol (end date: 2015; reason: for mood; route: oral) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1b8b8587-5abd-596f-b499-ae96128f62f7"
+       },
+       {
+        "reference": "urn:uuid:32aafd17-0c52-5420-bacc-467a9183aa88"
+       },
+       {
+        "reference": "urn:uuid:bc77c640-e96b-5531-a622-a9ea76272399"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish - stomach upset (onset date: 1967; severity: pretty bad)</li><li>tested negative for aspirin allergy (reaction: swelling)</li><li>aspirin: anaphylaxis (reaction: trouble breathing) [resolved]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4c1c1ba4-9cf2-5f0e-bef6-4ddc64a92f92"
+       },
+       {
+        "reference": "urn:uuid:a07755f5-3584-5da3-b4e2-00342469eaa7"
+       },
+       {
+        "reference": "urn:uuid:2b7b6e55-14b7-5489-be2b-386ae7b6150b"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>come back for gout (onset date: 2001) [resolved]</li><li>unstable angina (resolved date: 2003-07) [resolved]</li><li>Molluscum contagiosum</li><li>gout - doing fine on treatment (onset date: 1962-06; resolved date: 1999-04-26) [resolved, not yet reviewed by the person]</li><li>Medical Conditions: atrial fibrillation was ruled out [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2641d9a8-d72b-500b-8ebc-2621fad8d5b9"
+       },
+       {
+        "reference": "urn:uuid:b774d5c5-9aa0-5fed-a649-332f4f471401"
+       },
+       {
+        "reference": "urn:uuid:0ab9c3d9-1ec9-5b42-9534-297ce154c8c6"
+       },
+       {
+        "reference": "urn:uuid:05c057d0-3991-53ff-ad0c-d3f1ca091f84"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>allergic to Tdap</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vena cava ligation (date: 2014-11) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:396ebc39-16c5-56c2-a530-14073714112f"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mesothelial Cells, Pleural Fluid (date: 2003-04; reference range: see report; value: 3)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:73e7ede2-5ec1-51d3-ab95-2f5bf55d5cce"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li><li>Left knee implant (implanted date: 1962-01)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a41351e7-e6a9-54eb-8433-387f91556970"
+       },
+       {
+        "reference": "urn:uuid:0acecad5-6967-5577-a45e-ebc6bfa24ac2"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>POLST form</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Weight</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Father: heart attack at 52</li><li>Sister: type 1 diabetes</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "effeb4c7-e563-55a5-b4fb-aef173a10efa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person102 Synthetic, born 1989-04-10. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person102 Synthetic"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1989-04-10",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1b8b8587-5abd-596f-b499-ae96128f62f7",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1b8b8587-5abd-596f-b499-ae96128f62f7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>clindamyxin (dose: 1 tablet; frequency: twice a day; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2582"
+      }
+     ],
+     "text": "clindamyxin"
+    },
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:32aafd17-0c52-5420-bacc-467a9183aa88",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "32aafd17-0c52-5420-bacc-467a9183aa88",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Baxfendy (dose: 5 mg; frequency: daily; start date: 2025)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Baxfendy"
+    },
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "effectivePeriod": {
+     "start": "2025"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bc77c640-e96b-5531-a622-a9ea76272399",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "bc77c640-e96b-5531-a622-a9ea76272399",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>atenolol (end date: 2015; reason: for mood; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1202"
+      }
+     ],
+     "text": "atenolol"
+    },
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "effectivePeriod": {
+     "end": "2015"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c1c1ba4-9cf2-5f0e-bef6-4ddc64a92f92",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "4c1c1ba4-9cf2-5f0e-bef6-4ddc64a92f92",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish - stomach upset (onset date: 1967; severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish - stomach upset"
+    },
+    "patient": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "onsetDateTime": "1967"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a07755f5-3584-5da3-b4e2-00342469eaa7",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "a07755f5-3584-5da3-b4e2-00342469eaa7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tested negative for aspirin allergy (reaction: swelling)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "tested negative for aspirin allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2b7b6e55-14b7-5489-be2b-386ae7b6150b",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "2b7b6e55-14b7-5489-be2b-386ae7b6150b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>aspirin: anaphylaxis (reaction: trouble breathing) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "aspirin: anaphylaxis"
+    },
+    "patient": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2641d9a8-d72b-500b-8ebc-2621fad8d5b9",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "2641d9a8-d72b-500b-8ebc-2621fad8d5b9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>come back for gout (onset date: 2001) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "come back for gout"
+    },
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "onsetDateTime": "2001"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b774d5c5-9aa0-5fed-a649-332f4f471401",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b774d5c5-9aa0-5fed-a649-332f4f471401",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>unstable angina (resolved date: 2003-07) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "unstable angina"
+    },
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "abatementDateTime": "2003-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0ab9c3d9-1ec9-5b42-9534-297ce154c8c6",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "0ab9c3d9-1ec9-5b42-9534-297ce154c8c6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Molluscum contagiosum</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "B08.1"
+      }
+     ],
+     "text": "Molluscum contagiosum"
+    },
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:05c057d0-3991-53ff-ad0c-d3f1ca091f84",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "05c057d0-3991-53ff-ad0c-d3f1ca091f84",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gout - doing fine on treatment (onset date: 1962-06; resolved date: 1999-04-26) [resolved, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "gout - doing fine on treatment"
+    },
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "onsetDateTime": "1962-06",
+    "abatementDateTime": "1999-04-26"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:396ebc39-16c5-56c2-a530-14073714112f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "396ebc39-16c5-56c2-a530-14073714112f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vena cava ligation (date: 2014-11) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "232990001"
+      }
+     ],
+     "text": "Vena cava ligation"
+    },
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "performedDateTime": "2014-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:73e7ede2-5ec1-51d3-ab95-2f5bf55d5cce",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "73e7ede2-5ec1-51d3-ab95-2f5bf55d5cce",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mesothelial Cells, Pleural Fluid (date: 2003-04; reference range: see report; value: 3)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "28544-5"
+      }
+     ],
+     "text": "Mesothelial Cells, Pleural Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "effectiveDateTime": "2003-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b443cb3d-7f20-514e-98f0-3e7e0c81b81d",
+   "resource": {
+    "resourceType": "Device",
+    "id": "b443cb3d-7f20-514e-98f0-3e7e0c81b81d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a41351e7-e6a9-54eb-8433-387f91556970",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "a41351e7-e6a9-54eb-8433-387f91556970",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:b443cb3d-7f20-514e-98f0-3e7e0c81b81d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:98fe5fc3-8f9d-5778-a96c-87545bde9fc6",
+   "resource": {
+    "resourceType": "Device",
+    "id": "98fe5fc3-8f9d-5778-a96c-87545bde9fc6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0acecad5-6967-5577-a45e-ebc6bfa24ac2",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "0acecad5-6967-5577-a45e-ebc6bfa24ac2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1962-01)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:effeb4c7-e563-55a5-b4fb-aef173a10efa"
+    },
+    "timingDateTime": "1962-01",
+    "device": {
+     "reference": "urn:uuid:98fe5fc3-8f9d-5778-a96c-87545bde9fc6"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,982 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:acad0ef8-95cb-5bef-9c7b-fde53bebc012"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:eb61712f-461a-5a6d-a1f6-15d78a2e19d5",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "eb61712f-461a-5a6d-a1f6-15d78a2e19d5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>icosapeent ethyl (dose: 1 tablet; frequency: twice a day)</li><li>metfomrin (dose: 10 mg; frequency: daily) [not yet reviewed by the person]</li><li>taking nystop every day (dose: 10 mg; frequency: daily; start date: 2003-05-15) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:90da892e-c1f4-5058-be41-985b0500a8ad"
+       },
+       {
+        "reference": "urn:uuid:69b687b9-ffa5-5f99-9f75-c9be4b8fbe34"
+       },
+       {
+        "reference": "urn:uuid:443e876e-8640-53f0-b216-abe505fcae99"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>codeine: anaphylaxis (reaction: swelling; severity: Severe)</li><li>bee stings, carry an EpiPen</li><li>shellfish: anaphylaxis (onset date: 2018-12)</li><li>codeine allergy (mother) (onset date: 1983)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:22d525f6-9a24-5720-bedf-63ae57215701"
+       },
+       {
+        "reference": "urn:uuid:8d2fed0d-112e-5c27-8416-7720a3521e9b"
+       },
+       {
+        "reference": "urn:uuid:0181c508-bab9-5302-9e6e-9cde1e9e177a"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>type 2 diabetes unlikely (onset date: 1993-10-05)</li><li>Recent Diagnoses: type 2 diabetes is to be ruled out (resolved date: 1987-11)</li><li>Medical Conditions: never had gout (onset date: 2002; resolved date: 1997)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:46c7241a-10bf-5484-8f72-a97ee5a00280"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PEDVAXHIB [inactive]</li><li>HPV vaccine scheduled (date: 1991-01)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:34a4257e-1674-5762-92b4-def181951a2f"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nevus removal (mole removal) (date: 1968; facility: Synthetic General Hospital) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1e7bc502-1fde-5908-b887-3cd35defa0be"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD117, Bone Marrow (value: DONE)</li><li>Hematocrit, Other Fluid (date: 2019-08; value: 2.5)</li><li>LD, Body Fluid (value: 752) [not yet reviewed by the person]</li><li>Porphobilinogen Screen, Urine (date: 1994-02-25; reference range: see report; value: 1.6) [not yet reviewed by the person]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1da16e81-fe9b-5013-a20f-b9d6dabc4120"
+       },
+       {
+        "reference": "urn:uuid:37e5374c-64cf-57b5-bbee-bf435e5146fa"
+       },
+       {
+        "reference": "urn:uuid:63a95375-a757-59b6-8756-4a66ef3980ec"
+       },
+       {
+        "reference": "urn:uuid:75fbfa2b-8108-5256-af25-ee619fe50298"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li><li>Insulin pump</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:46791d87-6ee5-5187-868b-806e2cd6509b"
+       },
+       {
+        "reference": "urn:uuid:5d047c1c-d386-5ab8-962b-cf431b89b641"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Living will</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Weight [inactive]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chest pain observation</li><li>Appendicitis</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer [inactive]</li><li>Father: heart attack at 52 [inactive]</li><li>Grandfather: stroke [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "edd03276-2500-571f-9fce-2b068a367361",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person141 Synthetic, born 1989-02-02. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person141"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1989-02-02",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:90da892e-c1f4-5058-be41-985b0500a8ad",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "90da892e-c1f4-5058-be41-985b0500a8ad",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>icosapeent ethyl (dose: 1 tablet; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1304974"
+      }
+     ],
+     "text": "icosapeent ethyl"
+    },
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:69b687b9-ffa5-5f99-9f75-c9be4b8fbe34",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "69b687b9-ffa5-5f99-9f75-c9be4b8fbe34",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>metfomrin (dose: 10 mg; frequency: daily) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "metfomrin"
+    },
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:443e876e-8640-53f0-b216-abe505fcae99",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "443e876e-8640-53f0-b216-abe505fcae99",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking nystop every day (dose: 10 mg; frequency: daily; start date: 2003-05-15) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "218830"
+      }
+     ],
+     "text": "taking nystop every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "effectivePeriod": {
+     "start": "2003-05-15",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:22d525f6-9a24-5720-bedf-63ae57215701",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "22d525f6-9a24-5720-bedf-63ae57215701",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>codeine: anaphylaxis (reaction: swelling; severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "codeine: anaphylaxis"
+    },
+    "patient": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ],
+      "severity": "severe"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8d2fed0d-112e-5c27-8416-7720a3521e9b",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "8d2fed0d-112e-5c27-8416-7720a3521e9b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings, carry an EpiPen</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings, carry an EpiPen"
+    },
+    "patient": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0181c508-bab9-5302-9e6e-9cde1e9e177a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "0181c508-bab9-5302-9e6e-9cde1e9e177a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish: anaphylaxis (onset date: 2018-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish: anaphylaxis"
+    },
+    "patient": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "onsetDateTime": "2018-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:46c7241a-10bf-5484-8f72-a97ee5a00280",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "46c7241a-10bf-5484-8f72-a97ee5a00280",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>type 2 diabetes unlikely (onset date: 1993-10-05)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "type 2 diabetes unlikely"
+    },
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "onsetDateTime": "1993-10-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:34a4257e-1674-5762-92b4-def181951a2f",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "34a4257e-1674-5762-92b4-def181951a2f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PEDVAXHIB [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "49"
+      }
+     ],
+     "text": "PEDVAXHIB"
+    },
+    "patient": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1e7bc502-1fde-5908-b887-3cd35defa0be",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "1e7bc502-1fde-5908-b887-3cd35defa0be",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nevus removal (mole removal) (date: 1968; facility: Synthetic General Hospital) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Nevus removal (mole removal)"
+    },
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "performedDateTime": "1968",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1da16e81-fe9b-5013-a20f-b9d6dabc4120",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1da16e81-fe9b-5013-a20f-b9d6dabc4120",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD117, Bone Marrow (value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD117, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:37e5374c-64cf-57b5-bbee-bf435e5146fa",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "37e5374c-64cf-57b5-bbee-bf435e5146fa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hematocrit, Other Fluid (date: 2019-08; value: 2.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "11153-4"
+      }
+     ],
+     "text": "Hematocrit, Other Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "effectiveDateTime": "2019-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.5
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:63a95375-a757-59b6-8756-4a66ef3980ec",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "63a95375-a757-59b6-8756-4a66ef3980ec",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>LD, Body Fluid (value: 752) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "LD, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+     }
+    ],
+    "valueQuantity": {
+     "value": 752
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:75fbfa2b-8108-5256-af25-ee619fe50298",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "75fbfa2b-8108-5256-af25-ee619fe50298",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Porphobilinogen Screen, Urine (date: 1994-02-25; reference range: see report; value: 1.6) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Porphobilinogen Screen, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "effectiveDateTime": "1994-02-25",
+    "performer": [
+     {
+      "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.6
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f0cfe209-012c-51f5-a967-a36bf35854d6",
+   "resource": {
+    "resourceType": "Device",
+    "id": "f0cfe209-012c-51f5-a967-a36bf35854d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:46791d87-6ee5-5187-868b-806e2cd6509b",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "46791d87-6ee5-5187-868b-806e2cd6509b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:f0cfe209-012c-51f5-a967-a36bf35854d6"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a347e2e2-8281-5450-82ed-c65a3f81ce3e",
+   "resource": {
+    "resourceType": "Device",
+    "id": "a347e2e2-8281-5450-82ed-c65a3f81ce3e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5d047c1c-d386-5ab8-962b-cf431b89b641",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "5d047c1c-d386-5ab8-962b-cf431b89b641",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:edd03276-2500-571f-9fce-2b068a367361"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:a347e2e2-8281-5450-82ed-c65a3f81ce3e"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,771 @@
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "rx-top-001-g"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "rx-top-001-gs"}
+{"coded": false, "codes": [], "id": "rx-top-001-gt"}
+{"coded": true, "codes": [{"code": "153165", "display": "lipitor", "system": "rxnorm"}], "id": "rx-top-001-b"}
+{"coded": true, "codes": [{"code": "153165", "display": "lipitor", "system": "rxnorm"}], "id": "rx-top-001-bl"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "rx-top-002-g"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "rx-top-002-gs"}
+{"coded": false, "codes": [], "id": "rx-top-002-gt"}
+{"coded": true, "codes": [{"code": "58927", "display": "norvasc", "system": "rxnorm"}], "id": "rx-top-002-b"}
+{"coded": true, "codes": [{"code": "58927", "display": "norvasc", "system": "rxnorm"}], "id": "rx-top-002-bl"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "rx-top-003-g"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "rx-top-003-gs"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "rx-top-003-gt"}
+{"coded": true, "codes": [{"code": "224920", "display": "synthroid", "system": "rxnorm"}], "id": "rx-top-003-b"}
+{"coded": true, "codes": [{"code": "224920", "display": "synthroid", "system": "rxnorm"}], "id": "rx-top-003-bl"}
+{"coded": true, "codes": [{"code": "25480", "display": "gabapentin", "system": "rxnorm"}], "id": "rx-top-004-g"}
+{"coded": true, "codes": [{"code": "25480", "display": "gabapentin", "system": "rxnorm"}], "id": "rx-top-004-gs"}
+{"coded": true, "codes": [{"code": "25480", "display": "gabapentin", "system": "rxnorm"}], "id": "rx-top-004-gt"}
+{"coded": true, "codes": [{"code": "1095698", "display": "horizant", "system": "rxnorm"}], "id": "rx-top-004-b"}
+{"coded": true, "codes": [{"code": "1095698", "display": "horizant", "system": "rxnorm"}], "id": "rx-top-004-bl"}
+{"coded": true, "codes": [{"code": "29046", "display": "lisinopril", "system": "rxnorm"}], "id": "rx-top-005-g"}
+{"coded": true, "codes": [{"code": "29046", "display": "lisinopril", "system": "rxnorm"}], "id": "rx-top-005-gs"}
+{"coded": false, "codes": [], "id": "rx-top-005-gt"}
+{"coded": true, "codes": [{"code": "196472", "display": "zestril", "system": "rxnorm"}], "id": "rx-top-005-b"}
+{"coded": true, "codes": [{"code": "196472", "display": "zestril", "system": "rxnorm"}], "id": "rx-top-005-bl"}
+{"coded": true, "codes": [{"code": "52175", "display": "losartan", "system": "rxnorm"}], "id": "rx-top-006-g"}
+{"coded": true, "codes": [{"code": "52175", "display": "losartan", "system": "rxnorm"}], "id": "rx-top-006-gs"}
+{"coded": true, "codes": [{"code": "52175", "display": "losartan", "system": "rxnorm"}], "id": "rx-top-006-gt"}
+{"coded": true, "codes": [{"code": "151558", "display": "cozaar", "system": "rxnorm"}], "id": "rx-top-006-b"}
+{"coded": true, "codes": [{"code": "151558", "display": "cozaar", "system": "rxnorm"}], "id": "rx-top-006-bl"}
+{"coded": true, "codes": [{"code": "6918", "display": "metoprolol", "system": "rxnorm"}], "id": "rx-top-007-g"}
+{"coded": true, "codes": [{"code": "6918", "display": "metoprolol", "system": "rxnorm"}], "id": "rx-top-007-gs"}
+{"coded": true, "codes": [{"code": "6918", "display": "metoprolol", "system": "rxnorm"}], "id": "rx-top-007-gt"}
+{"coded": true, "codes": [{"code": "203344", "display": "lopressor", "system": "rxnorm"}], "id": "rx-top-007-b"}
+{"coded": true, "codes": [{"code": "203344", "display": "lopressor", "system": "rxnorm"}], "id": "rx-top-007-bl"}
+{"coded": true, "codes": [{"code": "301542", "display": "rosuvastatin", "system": "rxnorm"}], "id": "rx-top-008-g"}
+{"coded": true, "codes": [{"code": "301542", "display": "rosuvastatin", "system": "rxnorm"}], "id": "rx-top-008-gs"}
+{"coded": true, "codes": [{"code": "301542", "display": "rosuvastatin", "system": "rxnorm"}], "id": "rx-top-008-gt"}
+{"coded": true, "codes": [{"code": "320864", "display": "crestor", "system": "rxnorm"}], "id": "rx-top-008-b"}
+{"coded": true, "codes": [{"code": "320864", "display": "crestor", "system": "rxnorm"}], "id": "rx-top-008-bl"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "rx-top-009-g"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "rx-top-009-gs"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "rx-top-009-gt"}
+{"coded": true, "codes": [{"code": "203345", "display": "prilosec", "system": "rxnorm"}], "id": "rx-top-009-b"}
+{"coded": true, "codes": [{"code": "203345", "display": "prilosec", "system": "rxnorm"}], "id": "rx-top-009-bl"}
+{"coded": true, "codes": [{"code": "40790", "display": "pantoprazole", "system": "rxnorm"}], "id": "rx-top-010-g"}
+{"coded": true, "codes": [{"code": "40790", "display": "pantoprazole", "system": "rxnorm"}], "id": "rx-top-010-gs"}
+{"coded": true, "codes": [{"code": "40790", "display": "pantoprazole", "system": "rxnorm"}], "id": "rx-top-010-gt"}
+{"coded": true, "codes": [{"code": "261624", "display": "protonix", "system": "rxnorm"}], "id": "rx-top-010-b"}
+{"coded": true, "codes": [{"code": "261624", "display": "protonix", "system": "rxnorm"}], "id": "rx-top-010-bl"}
+{"coded": true, "codes": [{"code": "1364430", "display": "apixaban", "system": "rxnorm"}], "id": "rx-top-011-g"}
+{"coded": true, "codes": [{"code": "1364430", "display": "apixaban", "system": "rxnorm"}], "id": "rx-top-011-gs"}
+{"coded": true, "codes": [{"code": "1364430", "display": "apixaban", "system": "rxnorm"}], "id": "rx-top-011-gt"}
+{"coded": true, "codes": [{"code": "1364436", "display": "eliquis", "system": "rxnorm"}], "id": "rx-top-011-b"}
+{"coded": true, "codes": [{"code": "1364436", "display": "eliquis", "system": "rxnorm"}], "id": "rx-top-011-bl"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "rx-top-012-g"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "rx-top-012-gs"}
+{"coded": false, "codes": [], "id": "rx-top-012-gt"}
+{"coded": true, "codes": [{"code": "645109", "display": "glumetza", "system": "rxnorm"}], "id": "rx-top-012-b"}
+{"coded": true, "codes": [{"code": "645109", "display": "glumetza", "system": "rxnorm"}], "id": "rx-top-012-bl"}
+{"coded": true, "codes": [{"code": "4603", "display": "furosemide", "system": "rxnorm"}], "id": "rx-top-013-g"}
+{"coded": true, "codes": [{"code": "4603", "display": "furosemide", "system": "rxnorm"}], "id": "rx-top-013-gs"}
+{"coded": true, "codes": [{"code": "4603", "display": "furosemide", "system": "rxnorm"}], "id": "rx-top-013-gt"}
+{"coded": true, "codes": [{"code": "202991", "display": "lasix", "system": "rxnorm"}], "id": "rx-top-013-b"}
+{"coded": true, "codes": [{"code": "202991", "display": "lasix", "system": "rxnorm"}], "id": "rx-top-013-bl"}
+{"coded": true, "codes": [{"code": "77492", "display": "tamsulosin", "system": "rxnorm"}], "id": "rx-top-014-g"}
+{"coded": true, "codes": [{"code": "77492", "display": "tamsulosin", "system": "rxnorm"}], "id": "rx-top-014-gs"}
+{"coded": true, "codes": [{"code": "77492", "display": "tamsulosin", "system": "rxnorm"}], "id": "rx-top-014-gt"}
+{"coded": true, "codes": [{"code": "190283", "display": "flomax", "system": "rxnorm"}], "id": "rx-top-014-b"}
+{"coded": true, "codes": [{"code": "190283", "display": "flomax", "system": "rxnorm"}], "id": "rx-top-014-bl"}
+{"coded": true, "codes": [{"code": "214182", "display": "acetaminophen / hydrocodone", "system": "rxnorm"}], "id": "rx-top-015-g"}
+{"coded": true, "codes": [{"code": "214182", "display": "acetaminophen / hydrocodone", "system": "rxnorm"}], "id": "rx-top-015-gs"}
+{"coded": true, "codes": [{"code": "5487", "display": "hydrochlorothiazide", "system": "rxnorm"}], "id": "rx-top-016-g"}
+{"coded": true, "codes": [{"code": "5487", "display": "hydrochlorothiazide", "system": "rxnorm"}], "id": "rx-top-016-gs"}
+{"coded": true, "codes": [{"code": "5487", "display": "hydrochlorothiazide", "system": "rxnorm"}], "id": "rx-top-016-gt"}
+{"coded": true, "codes": [{"code": "10737", "display": "trazodone", "system": "rxnorm"}], "id": "rx-top-017-g"}
+{"coded": true, "codes": [{"code": "10737", "display": "trazodone", "system": "rxnorm"}], "id": "rx-top-017-gs"}
+{"coded": true, "codes": [{"code": "10737", "display": "trazodone", "system": "rxnorm"}], "id": "rx-top-017-gt"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "rx-top-018-g"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "rx-top-018-gs"}
+{"coded": false, "codes": [], "id": "rx-top-018-gt"}
+{"coded": true, "codes": [{"code": "82728", "display": "zoloft", "system": "rxnorm"}], "id": "rx-top-018-b"}
+{"coded": true, "codes": [{"code": "82728", "display": "zoloft", "system": "rxnorm"}], "id": "rx-top-018-bl"}
+{"coded": true, "codes": [{"code": "8640", "display": "prednisone", "system": "rxnorm"}], "id": "rx-top-019-g"}
+{"coded": true, "codes": [{"code": "8640", "display": "prednisone", "system": "rxnorm"}], "id": "rx-top-019-gs"}
+{"coded": true, "codes": [{"code": "8640", "display": "prednisone", "system": "rxnorm"}], "id": "rx-top-019-gt"}
+{"coded": true, "codes": [{"code": "1303126", "display": "rayos", "system": "rxnorm"}], "id": "rx-top-019-b"}
+{"coded": true, "codes": [{"code": "1303126", "display": "rayos", "system": "rxnorm"}], "id": "rx-top-019-bl"}
+{"coded": true, "codes": [{"code": "20352", "display": "carvedilol", "system": "rxnorm"}], "id": "rx-top-020-g"}
+{"coded": true, "codes": [{"code": "20352", "display": "carvedilol", "system": "rxnorm"}], "id": "rx-top-020-gs"}
+{"coded": false, "codes": [], "id": "rx-top-020-gt"}
+{"coded": true, "codes": [{"code": "216221", "display": "coreg", "system": "rxnorm"}], "id": "rx-top-020-b"}
+{"coded": true, "codes": [{"code": "216221", "display": "coreg", "system": "rxnorm"}], "id": "rx-top-020-bl"}
+{"coded": true, "codes": [{"code": "36567", "display": "simvastatin", "system": "rxnorm"}], "id": "rx-top-021-g"}
+{"coded": true, "codes": [{"code": "36567", "display": "simvastatin", "system": "rxnorm"}], "id": "rx-top-021-gs"}
+{"coded": true, "codes": [{"code": "36567", "display": "simvastatin", "system": "rxnorm"}], "id": "rx-top-021-gt"}
+{"coded": true, "codes": [{"code": "196503", "display": "zocor", "system": "rxnorm"}], "id": "rx-top-021-b"}
+{"coded": true, "codes": [{"code": "196503", "display": "zocor", "system": "rxnorm"}], "id": "rx-top-021-bl"}
+{"coded": true, "codes": [{"code": "8591", "display": "potassium chloride", "system": "rxnorm"}], "id": "rx-top-022-g"}
+{"coded": true, "codes": [{"code": "8591", "display": "potassium chloride", "system": "rxnorm"}], "id": "rx-top-022-gs"}
+{"coded": false, "codes": [], "id": "rx-top-022-gt"}
+{"coded": true, "codes": [{"code": "217905", "display": "klor-con", "system": "rxnorm"}], "id": "rx-top-022-b"}
+{"coded": true, "codes": [{"code": "217905", "display": "klor-con", "system": "rxnorm"}], "id": "rx-top-022-bl"}
+{"coded": true, "codes": [{"code": "4278", "display": "famotidine", "system": "rxnorm"}], "id": "rx-top-023-g"}
+{"coded": true, "codes": [{"code": "4278", "display": "famotidine", "system": "rxnorm"}], "id": "rx-top-023-gs"}
+{"coded": true, "codes": [{"code": "4278", "display": "famotidine", "system": "rxnorm"}], "id": "rx-top-023-gt"}
+{"coded": true, "codes": [{"code": "32968", "display": "clopidogrel", "system": "rxnorm"}], "id": "rx-top-024-g"}
+{"coded": true, "codes": [{"code": "32968", "display": "clopidogrel", "system": "rxnorm"}], "id": "rx-top-024-gs"}
+{"coded": false, "codes": [], "id": "rx-top-024-gt"}
+{"coded": true, "codes": [{"code": "174742", "display": "plavix", "system": "rxnorm"}], "id": "rx-top-024-b"}
+{"coded": true, "codes": [{"code": "174742", "display": "plavix", "system": "rxnorm"}], "id": "rx-top-024-bl"}
+{"coded": true, "codes": [{"code": "72625", "display": "duloxetine", "system": "rxnorm"}], "id": "rx-top-025-g"}
+{"coded": true, "codes": [{"code": "72625", "display": "duloxetine", "system": "rxnorm"}], "id": "rx-top-025-gs"}
+{"coded": false, "codes": [], "id": "rx-top-025-gt"}
+{"coded": true, "codes": [{"code": "482574", "display": "cymbalta", "system": "rxnorm"}], "id": "rx-top-025-b"}
+{"coded": true, "codes": [{"code": "482574", "display": "cymbalta", "system": "rxnorm"}], "id": "rx-top-025-bl"}
+{"coded": true, "codes": [{"code": "10689", "display": "tramadol", "system": "rxnorm"}], "id": "rx-top-026-g"}
+{"coded": true, "codes": [{"code": "10689", "display": "tramadol", "system": "rxnorm"}], "id": "rx-top-026-gs"}
+{"coded": true, "codes": [{"code": "10689", "display": "tramadol", "system": "rxnorm"}], "id": "rx-top-026-gt"}
+{"coded": true, "codes": [{"code": "321988", "display": "escitalopram", "system": "rxnorm"}], "id": "rx-top-027-g"}
+{"coded": true, "codes": [{"code": "321988", "display": "escitalopram", "system": "rxnorm"}], "id": "rx-top-027-gs"}
+{"coded": true, "codes": [{"code": "321988", "display": "escitalopram", "system": "rxnorm"}], "id": "rx-top-027-gt"}
+{"coded": true, "codes": [{"code": "352741", "display": "lexapro", "system": "rxnorm"}], "id": "rx-top-027-b"}
+{"coded": true, "codes": [{"code": "352741", "display": "lexapro", "system": "rxnorm"}], "id": "rx-top-027-bl"}
+{"coded": true, "codes": [{"code": "88249", "display": "montelukast", "system": "rxnorm"}], "id": "rx-top-028-g"}
+{"coded": true, "codes": [{"code": "88249", "display": "montelukast", "system": "rxnorm"}], "id": "rx-top-028-gs"}
+{"coded": false, "codes": [], "id": "rx-top-028-gt"}
+{"coded": true, "codes": [{"code": "153889", "display": "singulair", "system": "rxnorm"}], "id": "rx-top-028-b"}
+{"coded": true, "codes": [{"code": "153889", "display": "singulair", "system": "rxnorm"}], "id": "rx-top-028-bl"}
+{"coded": true, "codes": [{"code": "41493", "display": "meloxicam", "system": "rxnorm"}], "id": "rx-top-029-g"}
+{"coded": true, "codes": [{"code": "41493", "display": "meloxicam", "system": "rxnorm"}], "id": "rx-top-029-gs"}
+{"coded": false, "codes": [], "id": "rx-top-029-gt"}
+{"coded": true, "codes": [{"code": "596", "display": "alprazolam", "system": "rxnorm"}], "id": "rx-top-030-g"}
+{"coded": true, "codes": [{"code": "596", "display": "alprazolam", "system": "rxnorm"}], "id": "rx-top-030-gs"}
+{"coded": true, "codes": [{"code": "596", "display": "alprazolam", "system": "rxnorm"}], "id": "rx-top-030-gt"}
+{"coded": true, "codes": [{"code": "202363", "display": "xanax", "system": "rxnorm"}], "id": "rx-top-030-b"}
+{"coded": true, "codes": [{"code": "202363", "display": "xanax", "system": "rxnorm"}], "id": "rx-top-030-bl"}
+{"coded": true, "codes": [{"code": "1545653", "display": "empagliflozin", "system": "rxnorm"}], "id": "rx-top-031-g"}
+{"coded": true, "codes": [{"code": "1545653", "display": "empagliflozin", "system": "rxnorm"}], "id": "rx-top-031-gs"}
+{"coded": true, "codes": [{"code": "1545653", "display": "empagliflozin", "system": "rxnorm"}], "id": "rx-top-031-gt"}
+{"coded": true, "codes": [{"code": "1545659", "display": "jardiance", "system": "rxnorm"}], "id": "rx-top-031-b"}
+{"coded": true, "codes": [{"code": "1545659", "display": "jardiance", "system": "rxnorm"}], "id": "rx-top-031-bl"}
+{"coded": true, "codes": [{"code": "43611", "display": "latanoprost", "system": "rxnorm"}], "id": "rx-top-032-g"}
+{"coded": true, "codes": [{"code": "43611", "display": "latanoprost", "system": "rxnorm"}], "id": "rx-top-032-gs"}
+{"coded": true, "codes": [{"code": "43611", "display": "latanoprost", "system": "rxnorm"}], "id": "rx-top-032-gt"}
+{"coded": false, "codes": [], "id": "rx-top-032-b"}
+{"coded": false, "codes": [], "id": "rx-top-032-bl"}
+{"coded": true, "codes": [{"code": "1991302", "display": "semaglutide", "system": "rxnorm"}], "id": "rx-top-033-g"}
+{"coded": true, "codes": [{"code": "1991302", "display": "semaglutide", "system": "rxnorm"}], "id": "rx-top-033-gs"}
+{"coded": true, "codes": [{"code": "1991302", "display": "semaglutide", "system": "rxnorm"}], "id": "rx-top-033-gt"}
+{"coded": true, "codes": [{"code": "1991307", "display": "ozempic", "system": "rxnorm"}], "id": "rx-top-033-b"}
+{"coded": true, "codes": [{"code": "1991307", "display": "ozempic", "system": "rxnorm"}], "id": "rx-top-033-bl"}
+{"coded": true, "codes": [{"code": "519", "display": "allopurinol", "system": "rxnorm"}], "id": "rx-top-034-g"}
+{"coded": true, "codes": [{"code": "519", "display": "allopurinol", "system": "rxnorm"}], "id": "rx-top-034-gs"}
+{"coded": true, "codes": [{"code": "519", "display": "allopurinol", "system": "rxnorm"}], "id": "rx-top-034-gt"}
+{"coded": true, "codes": [{"code": "723", "display": "amoxicillin", "system": "rxnorm"}], "id": "rx-top-035-g"}
+{"coded": true, "codes": [{"code": "723", "display": "amoxicillin", "system": "rxnorm"}], "id": "rx-top-035-gs"}
+{"coded": true, "codes": [{"code": "723", "display": "amoxicillin", "system": "rxnorm"}], "id": "rx-top-035-gt"}
+{"coded": true, "codes": [{"code": "42463", "display": "pravastatin", "system": "rxnorm"}], "id": "rx-top-036-g"}
+{"coded": true, "codes": [{"code": "42463", "display": "pravastatin", "system": "rxnorm"}], "id": "rx-top-036-gs"}
+{"coded": true, "codes": [{"code": "42463", "display": "pravastatin", "system": "rxnorm"}], "id": "rx-top-036-gt"}
+{"coded": true, "codes": [{"code": "51272", "display": "quetiapine", "system": "rxnorm"}], "id": "rx-top-037-g"}
+{"coded": true, "codes": [{"code": "51272", "display": "quetiapine", "system": "rxnorm"}], "id": "rx-top-037-gs"}
+{"coded": true, "codes": [{"code": "51272", "display": "quetiapine", "system": "rxnorm"}], "id": "rx-top-037-gt"}
+{"coded": true, "codes": [{"code": "83553", "display": "seroquel", "system": "rxnorm"}], "id": "rx-top-037-b"}
+{"coded": true, "codes": [{"code": "83553", "display": "seroquel", "system": "rxnorm"}], "id": "rx-top-037-bl"}
+{"coded": true, "codes": [{"code": "7804", "display": "oxycodone", "system": "rxnorm"}], "id": "rx-top-038-g"}
+{"coded": true, "codes": [{"code": "7804", "display": "oxycodone", "system": "rxnorm"}], "id": "rx-top-038-gs"}
+{"coded": false, "codes": [], "id": "rx-top-038-gt"}
+{"coded": true, "codes": [{"code": "218986", "display": "oxycontin", "system": "rxnorm"}], "id": "rx-top-038-b"}
+{"coded": true, "codes": [{"code": "218986", "display": "oxycontin", "system": "rxnorm"}], "id": "rx-top-038-bl"}
+{"coded": true, "codes": [{"code": "9997", "display": "spironolactone", "system": "rxnorm"}], "id": "rx-top-039-g"}
+{"coded": true, "codes": [{"code": "9997", "display": "spironolactone", "system": "rxnorm"}], "id": "rx-top-039-gs"}
+{"coded": true, "codes": [{"code": "9997", "display": "spironolactone", "system": "rxnorm"}], "id": "rx-top-039-gt"}
+{"coded": true, "codes": [{"code": "151317", "display": "aldactone", "system": "rxnorm"}], "id": "rx-top-039-b"}
+{"coded": true, "codes": [{"code": "151317", "display": "aldactone", "system": "rxnorm"}], "id": "rx-top-039-bl"}
+{"coded": true, "codes": [{"code": "214183", "display": "acetaminophen / oxycodone", "system": "rxnorm"}], "id": "rx-top-040-g"}
+{"coded": true, "codes": [{"code": "214183", "display": "acetaminophen / oxycodone", "system": "rxnorm"}], "id": "rx-top-040-gs"}
+{"coded": true, "codes": [{"code": "216903", "display": "endocet", "system": "rxnorm"}], "id": "rx-top-040-b"}
+{"coded": true, "codes": [{"code": "216903", "display": "endocet", "system": "rxnorm"}], "id": "rx-top-040-bl"}
+{"coded": true, "codes": [{"code": "2598", "display": "clonazepam", "system": "rxnorm"}], "id": "rx-top-041-g"}
+{"coded": true, "codes": [{"code": "2598", "display": "clonazepam", "system": "rxnorm"}], "id": "rx-top-041-gs"}
+{"coded": true, "codes": [{"code": "2598", "display": "clonazepam", "system": "rxnorm"}], "id": "rx-top-041-gt"}
+{"coded": true, "codes": [{"code": "202585", "display": "klonopin", "system": "rxnorm"}], "id": "rx-top-041-b"}
+{"coded": true, "codes": [{"code": "202585", "display": "klonopin", "system": "rxnorm"}], "id": "rx-top-041-bl"}
+{"coded": true, "codes": [{"code": "46041", "display": "alendronate", "system": "rxnorm"}], "id": "rx-top-042-g"}
+{"coded": true, "codes": [{"code": "46041", "display": "alendronate", "system": "rxnorm"}], "id": "rx-top-042-gs"}
+{"coded": false, "codes": [], "id": "rx-top-042-gt"}
+{"coded": true, "codes": [{"code": "114265", "display": "fosamax", "system": "rxnorm"}], "id": "rx-top-042-b"}
+{"coded": true, "codes": [{"code": "114265", "display": "fosamax", "system": "rxnorm"}], "id": "rx-top-042-bl"}
+{"coded": true, "codes": [{"code": "341248", "display": "ezetimibe", "system": "rxnorm"}], "id": "rx-top-043-g"}
+{"coded": true, "codes": [{"code": "341248", "display": "ezetimibe", "system": "rxnorm"}], "id": "rx-top-043-gs"}
+{"coded": true, "codes": [{"code": "341248", "display": "ezetimibe", "system": "rxnorm"}], "id": "rx-top-043-gt"}
+{"coded": true, "codes": [{"code": "353099", "display": "zetia", "system": "rxnorm"}], "id": "rx-top-043-b"}
+{"coded": true, "codes": [{"code": "353099", "display": "zetia", "system": "rxnorm"}], "id": "rx-top-043-bl"}
+{"coded": true, "codes": [{"code": "15996", "display": "mirtazapine", "system": "rxnorm"}], "id": "rx-top-044-g"}
+{"coded": true, "codes": [{"code": "15996", "display": "mirtazapine", "system": "rxnorm"}], "id": "rx-top-044-gs"}
+{"coded": false, "codes": [], "id": "rx-top-044-gt"}
+{"coded": true, "codes": [{"code": "134774", "display": "remeron", "system": "rxnorm"}], "id": "rx-top-044-b"}
+{"coded": true, "codes": [{"code": "134774", "display": "remeron", "system": "rxnorm"}], "id": "rx-top-044-bl"}
+{"coded": true, "codes": [{"code": "6470", "display": "lorazepam", "system": "rxnorm"}], "id": "rx-top-045-g"}
+{"coded": true, "codes": [{"code": "6470", "display": "lorazepam", "system": "rxnorm"}], "id": "rx-top-045-gs"}
+{"coded": true, "codes": [{"code": "6470", "display": "lorazepam", "system": "rxnorm"}], "id": "rx-top-045-gt"}
+{"coded": true, "codes": [{"code": "202479", "display": "ativan", "system": "rxnorm"}], "id": "rx-top-045-b"}
+{"coded": true, "codes": [{"code": "202479", "display": "ativan", "system": "rxnorm"}], "id": "rx-top-045-bl"}
+{"coded": true, "codes": [{"code": "135447", "display": "donepezil", "system": "rxnorm"}], "id": "rx-top-046-g"}
+{"coded": true, "codes": [{"code": "135447", "display": "donepezil", "system": "rxnorm"}], "id": "rx-top-046-gs"}
+{"coded": true, "codes": [{"code": "135447", "display": "donepezil", "system": "rxnorm"}], "id": "rx-top-046-gt"}
+{"coded": true, "codes": [{"code": "2597448", "display": "adlarity", "system": "rxnorm"}], "id": "rx-top-046-b"}
+{"coded": true, "codes": [{"code": "2597448", "display": "adlarity", "system": "rxnorm"}], "id": "rx-top-046-bl"}
+{"coded": true, "codes": [{"code": "1827", "display": "buspirone", "system": "rxnorm"}], "id": "rx-top-047-g"}
+{"coded": true, "codes": [{"code": "1827", "display": "buspirone", "system": "rxnorm"}], "id": "rx-top-047-gs"}
+{"coded": true, "codes": [{"code": "1827", "display": "buspirone", "system": "rxnorm"}], "id": "rx-top-047-gt"}
+{"coded": true, "codes": [{"code": "39993", "display": "zolpidem", "system": "rxnorm"}], "id": "rx-top-048-g"}
+{"coded": true, "codes": [{"code": "39993", "display": "zolpidem", "system": "rxnorm"}], "id": "rx-top-048-gs"}
+{"coded": false, "codes": [], "id": "rx-top-048-gt"}
+{"coded": true, "codes": [{"code": "131725", "display": "ambien", "system": "rxnorm"}], "id": "rx-top-048-b"}
+{"coded": true, "codes": [{"code": "131725", "display": "ambien", "system": "rxnorm"}], "id": "rx-top-048-bl"}
+{"coded": true, "codes": [{"code": "187832", "display": "pregabalin", "system": "rxnorm"}], "id": "rx-top-049-g"}
+{"coded": true, "codes": [{"code": "187832", "display": "pregabalin", "system": "rxnorm"}], "id": "rx-top-049-gs"}
+{"coded": true, "codes": [{"code": "187832", "display": "pregabalin", "system": "rxnorm"}], "id": "rx-top-049-gt"}
+{"coded": true, "codes": [{"code": "593441", "display": "lyrica", "system": "rxnorm"}], "id": "rx-top-049-b"}
+{"coded": true, "codes": [{"code": "593441", "display": "lyrica", "system": "rxnorm"}], "id": "rx-top-049-bl"}
+{"coded": true, "codes": [{"code": "2231", "display": "cephalexin", "system": "rxnorm"}], "id": "rx-top-050-g"}
+{"coded": true, "codes": [{"code": "2231", "display": "cephalexin", "system": "rxnorm"}], "id": "rx-top-050-gs"}
+{"coded": true, "codes": [{"code": "2231", "display": "cephalexin", "system": "rxnorm"}], "id": "rx-top-050-gt"}
+{"coded": true, "codes": [{"code": "4493", "display": "fluoxetine", "system": "rxnorm"}], "id": "rx-top-051-g"}
+{"coded": true, "codes": [{"code": "4493", "display": "fluoxetine", "system": "rxnorm"}], "id": "rx-top-051-gs"}
+{"coded": true, "codes": [{"code": "4493", "display": "fluoxetine", "system": "rxnorm"}], "id": "rx-top-051-gt"}
+{"coded": true, "codes": [{"code": "58827", "display": "prozac", "system": "rxnorm"}], "id": "rx-top-051-b"}
+{"coded": true, "codes": [{"code": "58827", "display": "prozac", "system": "rxnorm"}], "id": "rx-top-051-bl"}
+{"coded": true, "codes": [{"code": "21949", "display": "cyclobenzaprine", "system": "rxnorm"}], "id": "rx-top-052-g"}
+{"coded": true, "codes": [{"code": "21949", "display": "cyclobenzaprine", "system": "rxnorm"}], "id": "rx-top-052-gs"}
+{"coded": true, "codes": [{"code": "21949", "display": "cyclobenzaprine", "system": "rxnorm"}], "id": "rx-top-052-gt"}
+{"coded": true, "codes": [{"code": "25025", "display": "finasteride", "system": "rxnorm"}], "id": "rx-top-053-g"}
+{"coded": true, "codes": [{"code": "25025", "display": "finasteride", "system": "rxnorm"}], "id": "rx-top-053-gs"}
+{"coded": false, "codes": [], "id": "rx-top-053-gt"}
+{"coded": true, "codes": [{"code": "196476", "display": "proscar", "system": "rxnorm"}], "id": "rx-top-053-b"}
+{"coded": true, "codes": [{"code": "196476", "display": "proscar", "system": "rxnorm"}], "id": "rx-top-053-bl"}
+{"coded": true, "codes": [{"code": "5640", "display": "ibuprofen", "system": "rxnorm"}], "id": "rx-top-054-g"}
+{"coded": true, "codes": [{"code": "5640", "display": "ibuprofen", "system": "rxnorm"}], "id": "rx-top-054-gs"}
+{"coded": true, "codes": [{"code": "5640", "display": "ibuprofen", "system": "rxnorm"}], "id": "rx-top-054-gt"}
+{"coded": true, "codes": [{"code": "217693", "display": "ibu", "system": "rxnorm"}], "id": "rx-top-054-b"}
+{"coded": true, "codes": [{"code": "217693", "display": "ibu", "system": "rxnorm"}], "id": "rx-top-054-bl"}
+{"coded": true, "codes": [{"code": "57258", "display": "tizanidine", "system": "rxnorm"}], "id": "rx-top-055-g"}
+{"coded": true, "codes": [{"code": "57258", "display": "tizanidine", "system": "rxnorm"}], "id": "rx-top-055-gs"}
+{"coded": false, "codes": [], "id": "rx-top-055-gt"}
+{"coded": true, "codes": [{"code": "153736", "display": "zanaflex", "system": "rxnorm"}], "id": "rx-top-055-b"}
+{"coded": true, "codes": [{"code": "153736", "display": "zanaflex", "system": "rxnorm"}], "id": "rx-top-055-bl"}
+{"coded": true, "codes": [{"code": "2556", "display": "citalopram", "system": "rxnorm"}], "id": "rx-top-056-g"}
+{"coded": true, "codes": [{"code": "2556", "display": "citalopram", "system": "rxnorm"}], "id": "rx-top-056-gs"}
+{"coded": false, "codes": [], "id": "rx-top-056-gt"}
+{"coded": true, "codes": [{"code": "215928", "display": "celexa", "system": "rxnorm"}], "id": "rx-top-056-b"}
+{"coded": true, "codes": [{"code": "215928", "display": "celexa", "system": "rxnorm"}], "id": "rx-top-056-bl"}
+{"coded": true, "codes": [{"code": "3355", "display": "diclofenac", "system": "rxnorm"}], "id": "rx-top-057-g"}
+{"coded": true, "codes": [{"code": "3355", "display": "diclofenac", "system": "rxnorm"}], "id": "rx-top-057-gs"}
+{"coded": false, "codes": [], "id": "rx-top-057-gt"}
+{"coded": true, "codes": [{"code": "2385121", "display": "licart", "system": "rxnorm"}], "id": "rx-top-057-b"}
+{"coded": true, "codes": [{"code": "2385121", "display": "licart", "system": "rxnorm"}], "id": "rx-top-057-bl"}
+{"coded": true, "codes": [{"code": "1114195", "display": "rivaroxaban", "system": "rxnorm"}], "id": "rx-top-058-g"}
+{"coded": true, "codes": [{"code": "1114195", "display": "rivaroxaban", "system": "rxnorm"}], "id": "rx-top-058-gs"}
+{"coded": true, "codes": [{"code": "1114195", "display": "rivaroxaban", "system": "rxnorm"}], "id": "rx-top-058-gt"}
+{"coded": true, "codes": [{"code": "1114199", "display": "xarelto", "system": "rxnorm"}], "id": "rx-top-058-b"}
+{"coded": true, "codes": [{"code": "1114199", "display": "xarelto", "system": "rxnorm"}], "id": "rx-top-058-bl"}
+{"coded": true, "codes": [{"code": "10759", "display": "triamcinolone", "system": "rxnorm"}], "id": "rx-top-059-g"}
+{"coded": true, "codes": [{"code": "10759", "display": "triamcinolone", "system": "rxnorm"}], "id": "rx-top-059-gs"}
+{"coded": true, "codes": [{"code": "10759", "display": "triamcinolone", "system": "rxnorm"}], "id": "rx-top-059-gt"}
+{"coded": true, "codes": [{"code": "1947125", "display": "zilretta", "system": "rxnorm"}], "id": "rx-top-059-b"}
+{"coded": true, "codes": [{"code": "1947125", "display": "zilretta", "system": "rxnorm"}], "id": "rx-top-059-bl"}
+{"coded": true, "codes": [{"code": "1202", "display": "atenolol", "system": "rxnorm"}], "id": "rx-top-060-g"}
+{"coded": true, "codes": [{"code": "1202", "display": "atenolol", "system": "rxnorm"}], "id": "rx-top-060-gs"}
+{"coded": true, "codes": [{"code": "1202", "display": "atenolol", "system": "rxnorm"}], "id": "rx-top-060-gt"}
+{"coded": true, "codes": [{"code": "152413", "display": "tenormin", "system": "rxnorm"}], "id": "rx-top-060-b"}
+{"coded": true, "codes": [{"code": "152413", "display": "tenormin", "system": "rxnorm"}], "id": "rx-top-060-bl"}
+{"coded": true, "codes": [{"code": "6902", "display": "methylprednisolone", "system": "rxnorm"}], "id": "rx-top-061-g"}
+{"coded": true, "codes": [{"code": "6902", "display": "methylprednisolone", "system": "rxnorm"}], "id": "rx-top-061-gs"}
+{"coded": true, "codes": [{"code": "6902", "display": "methylprednisolone", "system": "rxnorm"}], "id": "rx-top-061-gt"}
+{"coded": true, "codes": [{"code": "203856", "display": "solu-medrol", "system": "rxnorm"}], "id": "rx-top-061-b"}
+{"coded": true, "codes": [{"code": "203856", "display": "solu-medrol", "system": "rxnorm"}], "id": "rx-top-061-bl"}
+{"coded": true, "codes": [{"code": "140587", "display": "celecoxib", "system": "rxnorm"}], "id": "rx-top-062-g"}
+{"coded": true, "codes": [{"code": "140587", "display": "celecoxib", "system": "rxnorm"}], "id": "rx-top-062-gs"}
+{"coded": true, "codes": [{"code": "140587", "display": "celecoxib", "system": "rxnorm"}], "id": "rx-top-062-gt"}
+{"coded": true, "codes": [{"code": "215927", "display": "celebrex", "system": "rxnorm"}], "id": "rx-top-062-b"}
+{"coded": true, "codes": [{"code": "215927", "display": "celebrex", "system": "rxnorm"}], "id": "rx-top-062-bl"}
+{"coded": true, "codes": [{"code": "214618", "display": "hydrochlorothiazide / lisinopril", "system": "rxnorm"}], "id": "rx-top-063-g"}
+{"coded": true, "codes": [{"code": "214618", "display": "hydrochlorothiazide / lisinopril", "system": "rxnorm"}], "id": "rx-top-063-gs"}
+{"coded": true, "codes": [{"code": "85783", "display": "zestoretic", "system": "rxnorm"}], "id": "rx-top-063-b"}
+{"coded": true, "codes": [{"code": "85783", "display": "zestoretic", "system": "rxnorm"}], "id": "rx-top-063-bl"}
+{"coded": true, "codes": [{"code": "1488564", "display": "dapagliflozin", "system": "rxnorm"}], "id": "rx-top-064-g"}
+{"coded": true, "codes": [{"code": "1488564", "display": "dapagliflozin", "system": "rxnorm"}], "id": "rx-top-064-gs"}
+{"coded": true, "codes": [{"code": "1488564", "display": "dapagliflozin", "system": "rxnorm"}], "id": "rx-top-064-gt"}
+{"coded": true, "codes": [{"code": "1486972", "display": "farxiga", "system": "rxnorm"}], "id": "rx-top-064-b"}
+{"coded": true, "codes": [{"code": "1486972", "display": "farxiga", "system": "rxnorm"}], "id": "rx-top-064-bl"}
+{"coded": true, "codes": [{"code": "6719", "display": "memantine", "system": "rxnorm"}], "id": "rx-top-065-g"}
+{"coded": true, "codes": [{"code": "6719", "display": "memantine", "system": "rxnorm"}], "id": "rx-top-065-gs"}
+{"coded": true, "codes": [{"code": "6719", "display": "memantine", "system": "rxnorm"}], "id": "rx-top-065-gt"}
+{"coded": true, "codes": [{"code": "405206", "display": "namenda", "system": "rxnorm"}], "id": "rx-top-065-b"}
+{"coded": true, "codes": [{"code": "405206", "display": "namenda", "system": "rxnorm"}], "id": "rx-top-065-bl"}
+{"coded": true, "codes": [{"code": "214619", "display": "hydrochlorothiazide / losartan", "system": "rxnorm"}], "id": "rx-top-066-g"}
+{"coded": true, "codes": [{"code": "214619", "display": "hydrochlorothiazide / losartan", "system": "rxnorm"}], "id": "rx-top-066-gs"}
+{"coded": true, "codes": [{"code": "217681", "display": "hyzaar", "system": "rxnorm"}], "id": "rx-top-066-b"}
+{"coded": true, "codes": [{"code": "217681", "display": "hyzaar", "system": "rxnorm"}], "id": "rx-top-066-bl"}
+{"coded": true, "codes": [{"code": "1292", "display": "baclofen", "system": "rxnorm"}], "id": "rx-top-067-g"}
+{"coded": true, "codes": [{"code": "1292", "display": "baclofen", "system": "rxnorm"}], "id": "rx-top-067-gs"}
+{"coded": true, "codes": [{"code": "1292", "display": "baclofen", "system": "rxnorm"}], "id": "rx-top-067-gt"}
+{"coded": true, "codes": [{"code": "2586590", "display": "lyvispah", "system": "rxnorm"}], "id": "rx-top-067-b"}
+{"coded": true, "codes": [{"code": "2586590", "display": "lyvispah", "system": "rxnorm"}], "id": "rx-top-067-bl"}
+{"coded": true, "codes": [{"code": "2601723", "display": "tirzepatide", "system": "rxnorm"}], "id": "rx-top-068-g"}
+{"coded": true, "codes": [{"code": "2601723", "display": "tirzepatide", "system": "rxnorm"}], "id": "rx-top-068-gs"}
+{"coded": true, "codes": [{"code": "2601723", "display": "tirzepatide", "system": "rxnorm"}], "id": "rx-top-068-gt"}
+{"coded": true, "codes": [{"code": "2601734", "display": "mounjaro", "system": "rxnorm"}], "id": "rx-top-068-b"}
+{"coded": true, "codes": [{"code": "2601734", "display": "mounjaro", "system": "rxnorm"}], "id": "rx-top-068-bl"}
+{"coded": true, "codes": [{"code": "10831", "display": "sulfamethoxazole / trimethoprim", "system": "rxnorm"}], "id": "rx-top-069-g"}
+{"coded": true, "codes": [{"code": "10831", "display": "sulfamethoxazole / trimethoprim", "system": "rxnorm"}], "id": "rx-top-069-gs"}
+{"coded": true, "codes": [{"code": "69749", "display": "valsartan", "system": "rxnorm"}], "id": "rx-top-070-g"}
+{"coded": true, "codes": [{"code": "69749", "display": "valsartan", "system": "rxnorm"}], "id": "rx-top-070-gs"}
+{"coded": true, "codes": [{"code": "69749", "display": "valsartan", "system": "rxnorm"}], "id": "rx-top-070-gt"}
+{"coded": true, "codes": [{"code": "216652", "display": "diovan", "system": "rxnorm"}], "id": "rx-top-070-b"}
+{"coded": true, "codes": [{"code": "216652", "display": "diovan", "system": "rxnorm"}], "id": "rx-top-070-bl"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "rx-top-071-g"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "rx-top-071-gs"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "rx-top-071-gt"}
+{"coded": true, "codes": [{"code": "405155", "display": "jantoven", "system": "rxnorm"}], "id": "rx-top-071-b"}
+{"coded": true, "codes": [{"code": "405155", "display": "jantoven", "system": "rxnorm"}], "id": "rx-top-071-bl"}
+{"coded": true, "codes": [{"code": "114477", "display": "levetiracetam", "system": "rxnorm"}], "id": "rx-top-072-g"}
+{"coded": true, "codes": [{"code": "114477", "display": "levetiracetam", "system": "rxnorm"}], "id": "rx-top-072-gs"}
+{"coded": true, "codes": [{"code": "114477", "display": "levetiracetam", "system": "rxnorm"}], "id": "rx-top-072-gt"}
+{"coded": true, "codes": [{"code": "261547", "display": "keppra", "system": "rxnorm"}], "id": "rx-top-072-b"}
+{"coded": true, "codes": [{"code": "261547", "display": "keppra", "system": "rxnorm"}], "id": "rx-top-072-bl"}
+{"coded": true, "codes": [{"code": "25789", "display": "glimepiride", "system": "rxnorm"}], "id": "rx-top-073-g"}
+{"coded": true, "codes": [{"code": "25789", "display": "glimepiride", "system": "rxnorm"}], "id": "rx-top-073-gs"}
+{"coded": true, "codes": [{"code": "25789", "display": "glimepiride", "system": "rxnorm"}], "id": "rx-top-073-gt"}
+{"coded": true, "codes": [{"code": "4821", "display": "glipizide", "system": "rxnorm"}], "id": "rx-top-074-g"}
+{"coded": true, "codes": [{"code": "4821", "display": "glipizide", "system": "rxnorm"}], "id": "rx-top-074-gs"}
+{"coded": true, "codes": [{"code": "4821", "display": "glipizide", "system": "rxnorm"}], "id": "rx-top-074-gt"}
+{"coded": true, "codes": [{"code": "1551291", "display": "dulaglutide", "system": "rxnorm"}], "id": "rx-top-075-g"}
+{"coded": true, "codes": [{"code": "1551291", "display": "dulaglutide", "system": "rxnorm"}], "id": "rx-top-075-gs"}
+{"coded": true, "codes": [{"code": "1551291", "display": "dulaglutide", "system": "rxnorm"}], "id": "rx-top-075-gt"}
+{"coded": true, "codes": [{"code": "1551296", "display": "trulicity", "system": "rxnorm"}], "id": "rx-top-075-b"}
+{"coded": true, "codes": [{"code": "1551296", "display": "trulicity", "system": "rxnorm"}], "id": "rx-top-075-bl"}
+{"coded": true, "codes": [{"code": "6135", "display": "ketoconazole", "system": "rxnorm"}], "id": "rx-top-076-g"}
+{"coded": true, "codes": [{"code": "6135", "display": "ketoconazole", "system": "rxnorm"}], "id": "rx-top-076-gs"}
+{"coded": true, "codes": [{"code": "6135", "display": "ketoconazole", "system": "rxnorm"}], "id": "rx-top-076-gt"}
+{"coded": true, "codes": [{"code": "2588849", "display": "recorlev", "system": "rxnorm"}], "id": "rx-top-076-b"}
+{"coded": false, "codes": [], "id": "rx-top-076-bl"}
+{"coded": true, "codes": [{"code": "28439", "display": "lamotrigine", "system": "rxnorm"}], "id": "rx-top-077-g"}
+{"coded": true, "codes": [{"code": "28439", "display": "lamotrigine", "system": "rxnorm"}], "id": "rx-top-077-gs"}
+{"coded": true, "codes": [{"code": "28439", "display": "lamotrigine", "system": "rxnorm"}], "id": "rx-top-077-gt"}
+{"coded": true, "codes": [{"code": "196502", "display": "lamictal", "system": "rxnorm"}], "id": "rx-top-077-b"}
+{"coded": true, "codes": [{"code": "196502", "display": "lamictal", "system": "rxnorm"}], "id": "rx-top-077-bl"}
+{"coded": true, "codes": [{"code": "593411", "display": "sitagliptin", "system": "rxnorm"}], "id": "rx-top-078-g"}
+{"coded": true, "codes": [{"code": "593411", "display": "sitagliptin", "system": "rxnorm"}], "id": "rx-top-078-gs"}
+{"coded": true, "codes": [{"code": "593411", "display": "sitagliptin", "system": "rxnorm"}], "id": "rx-top-078-gt"}
+{"coded": true, "codes": [{"code": "638596", "display": "januvia", "system": "rxnorm"}], "id": "rx-top-078-b"}
+{"coded": true, "codes": [{"code": "638596", "display": "januvia", "system": "rxnorm"}], "id": "rx-top-078-bl"}
+{"coded": true, "codes": [{"code": "1986821", "display": "varicella zoster virus glycoprotein e", "system": "rxnorm"}], "id": "rx-top-079-g"}
+{"coded": true, "codes": [{"code": "1986821", "display": "varicella zoster virus glycoprotein e", "system": "rxnorm"}], "id": "rx-top-079-gs"}
+{"coded": false, "codes": [], "id": "rx-top-079-gt"}
+{"coded": true, "codes": [{"code": "1986826", "display": "shingrix", "system": "rxnorm"}], "id": "rx-top-079-b"}
+{"coded": true, "codes": [{"code": "1986826", "display": "shingrix", "system": "rxnorm"}], "id": "rx-top-079-bl"}
+{"coded": true, "codes": [{"code": "42372", "display": "mupirocin", "system": "rxnorm"}], "id": "rx-top-080-g"}
+{"coded": true, "codes": [{"code": "42372", "display": "mupirocin", "system": "rxnorm"}], "id": "rx-top-080-gs"}
+{"coded": false, "codes": [], "id": "rx-top-080-gt"}
+{"coded": true, "codes": [{"code": "1656339", "display": "sacubitril / valsartan", "system": "rxnorm"}], "id": "rx-top-081-g"}
+{"coded": false, "codes": [], "id": "rx-top-081-gs"}
+{"coded": true, "codes": [{"code": "1656341", "display": "entresto", "system": "rxnorm"}], "id": "rx-top-081-b"}
+{"coded": true, "codes": [{"code": "1656341", "display": "entresto", "system": "rxnorm"}], "id": "rx-top-081-bl"}
+{"coded": true, "codes": [{"code": "89013", "display": "aripiprazole", "system": "rxnorm"}], "id": "rx-top-082-g"}
+{"coded": true, "codes": [{"code": "89013", "display": "aripiprazole", "system": "rxnorm"}], "id": "rx-top-082-gs"}
+{"coded": true, "codes": [{"code": "89013", "display": "aripiprazole", "system": "rxnorm"}], "id": "rx-top-082-gt"}
+{"coded": true, "codes": [{"code": "352393", "display": "abilify", "system": "rxnorm"}], "id": "rx-top-082-b"}
+{"coded": true, "codes": [{"code": "352393", "display": "abilify", "system": "rxnorm"}], "id": "rx-top-082-bl"}
+{"coded": true, "codes": [{"code": "8638", "display": "prednisolone", "system": "rxnorm"}], "id": "rx-top-083-g"}
+{"coded": true, "codes": [{"code": "8638", "display": "prednisolone", "system": "rxnorm"}], "id": "rx-top-083-gs"}
+{"coded": false, "codes": [], "id": "rx-top-083-gt"}
+{"coded": true, "codes": [{"code": "202844", "display": "pred forte", "system": "rxnorm"}], "id": "rx-top-083-b"}
+{"coded": true, "codes": [{"code": "202844", "display": "pred forte", "system": "rxnorm"}], "id": "rx-top-083-bl"}
+{"coded": true, "codes": [{"code": "4450", "display": "fluconazole", "system": "rxnorm"}], "id": "rx-top-084-g"}
+{"coded": true, "codes": [{"code": "4450", "display": "fluconazole", "system": "rxnorm"}], "id": "rx-top-084-gs"}
+{"coded": true, "codes": [{"code": "4450", "display": "fluconazole", "system": "rxnorm"}], "id": "rx-top-084-gt"}
+{"coded": true, "codes": [{"code": "704", "display": "amitriptyline", "system": "rxnorm"}], "id": "rx-top-085-g"}
+{"coded": true, "codes": [{"code": "704", "display": "amitriptyline", "system": "rxnorm"}], "id": "rx-top-085-gs"}
+{"coded": true, "codes": [{"code": "704", "display": "amitriptyline", "system": "rxnorm"}], "id": "rx-top-085-gt"}
+{"coded": true, "codes": [{"code": "35636", "display": "risperidone", "system": "rxnorm"}], "id": "rx-top-086-g"}
+{"coded": true, "codes": [{"code": "35636", "display": "risperidone", "system": "rxnorm"}], "id": "rx-top-086-gs"}
+{"coded": false, "codes": [], "id": "rx-top-086-gt"}
+{"coded": false, "codes": [], "id": "rx-top-086-b"}
+{"coded": false, "codes": [], "id": "rx-top-086-bl"}
+{"coded": true, "codes": [{"code": "40254", "display": "valproate", "system": "rxnorm"}], "id": "rx-top-087-g"}
+{"coded": true, "codes": [{"code": "40254", "display": "valproate", "system": "rxnorm"}], "id": "rx-top-087-gs"}
+{"coded": true, "codes": [{"code": "40254", "display": "valproate", "system": "rxnorm"}], "id": "rx-top-087-gt"}
+{"coded": true, "codes": [{"code": "216459", "display": "depakote", "system": "rxnorm"}], "id": "rx-top-087-b"}
+{"coded": true, "codes": [{"code": "216459", "display": "depakote", "system": "rxnorm"}], "id": "rx-top-087-bl"}
+{"coded": true, "codes": [{"code": "321064", "display": "olmesartan", "system": "rxnorm"}], "id": "rx-top-088-g"}
+{"coded": true, "codes": [{"code": "321064", "display": "olmesartan", "system": "rxnorm"}], "id": "rx-top-088-gs"}
+{"coded": true, "codes": [{"code": "321064", "display": "olmesartan", "system": "rxnorm"}], "id": "rx-top-088-gt"}
+{"coded": true, "codes": [{"code": "327503", "display": "benicar", "system": "rxnorm"}], "id": "rx-top-088-b"}
+{"coded": true, "codes": [{"code": "327503", "display": "benicar", "system": "rxnorm"}], "id": "rx-top-088-bl"}
+{"coded": true, "codes": [{"code": "2599", "display": "clonidine", "system": "rxnorm"}], "id": "rx-top-089-g"}
+{"coded": true, "codes": [{"code": "2599", "display": "clonidine", "system": "rxnorm"}], "id": "rx-top-089-gs"}
+{"coded": true, "codes": [{"code": "2599", "display": "clonidine", "system": "rxnorm"}], "id": "rx-top-089-gt"}
+{"coded": true, "codes": [{"code": "1300786", "display": "mirabegron", "system": "rxnorm"}], "id": "rx-top-090-g"}
+{"coded": true, "codes": [{"code": "1300786", "display": "mirabegron", "system": "rxnorm"}], "id": "rx-top-090-gs"}
+{"coded": false, "codes": [], "id": "rx-top-090-gt"}
+{"coded": true, "codes": [{"code": "1300792", "display": "myrbetriq", "system": "rxnorm"}], "id": "rx-top-090-b"}
+{"coded": true, "codes": [{"code": "1300792", "display": "myrbetriq", "system": "rxnorm"}], "id": "rx-top-090-bl"}
+{"coded": true, "codes": [{"code": "72302", "display": "ropinirole", "system": "rxnorm"}], "id": "rx-top-091-g"}
+{"coded": true, "codes": [{"code": "72302", "display": "ropinirole", "system": "rxnorm"}], "id": "rx-top-091-gs"}
+{"coded": true, "codes": [{"code": "72302", "display": "ropinirole", "system": "rxnorm"}], "id": "rx-top-091-gt"}
+{"coded": true, "codes": [{"code": "32937", "display": "paroxetine", "system": "rxnorm"}], "id": "rx-top-092-g"}
+{"coded": true, "codes": [{"code": "32937", "display": "paroxetine", "system": "rxnorm"}], "id": "rx-top-092-gs"}
+{"coded": false, "codes": [], "id": "rx-top-092-gt"}
+{"coded": true, "codes": [{"code": "114228", "display": "paxil", "system": "rxnorm"}], "id": "rx-top-092-b"}
+{"coded": true, "codes": [{"code": "114228", "display": "paxil", "system": "rxnorm"}], "id": "rx-top-092-bl"}
+{"coded": true, "codes": [{"code": "38404", "display": "topiramate", "system": "rxnorm"}], "id": "rx-top-093-g"}
+{"coded": true, "codes": [{"code": "38404", "display": "topiramate", "system": "rxnorm"}], "id": "rx-top-093-gs"}
+{"coded": true, "codes": [{"code": "38404", "display": "topiramate", "system": "rxnorm"}], "id": "rx-top-093-gt"}
+{"coded": true, "codes": [{"code": "220343", "display": "topamax", "system": "rxnorm"}], "id": "rx-top-093-b"}
+{"coded": true, "codes": [{"code": "220343", "display": "topamax", "system": "rxnorm"}], "id": "rx-top-093-bl"}
+{"coded": true, "codes": [{"code": "73645", "display": "valacyclovir", "system": "rxnorm"}], "id": "rx-top-094-g"}
+{"coded": true, "codes": [{"code": "73645", "display": "valacyclovir", "system": "rxnorm"}], "id": "rx-top-094-gs"}
+{"coded": true, "codes": [{"code": "73645", "display": "valacyclovir", "system": "rxnorm"}], "id": "rx-top-094-gt"}
+{"coded": true, "codes": [{"code": "152490", "display": "valtrex", "system": "rxnorm"}], "id": "rx-top-094-b"}
+{"coded": true, "codes": [{"code": "152490", "display": "valtrex", "system": "rxnorm"}], "id": "rx-top-094-bl"}
+{"coded": true, "codes": [{"code": "33738", "display": "pioglitazone", "system": "rxnorm"}], "id": "rx-top-095-g"}
+{"coded": true, "codes": [{"code": "33738", "display": "pioglitazone", "system": "rxnorm"}], "id": "rx-top-095-gs"}
+{"coded": true, "codes": [{"code": "33738", "display": "pioglitazone", "system": "rxnorm"}], "id": "rx-top-095-gt"}
+{"coded": true, "codes": [{"code": "261442", "display": "actos", "system": "rxnorm"}], "id": "rx-top-095-b"}
+{"coded": true, "codes": [{"code": "261442", "display": "actos", "system": "rxnorm"}], "id": "rx-top-095-bl"}
+{"coded": true, "codes": [{"code": "6845", "display": "methocarbamol", "system": "rxnorm"}], "id": "rx-top-096-g"}
+{"coded": true, "codes": [{"code": "6845", "display": "methocarbamol", "system": "rxnorm"}], "id": "rx-top-096-gs"}
+{"coded": true, "codes": [{"code": "6845", "display": "methocarbamol", "system": "rxnorm"}], "id": "rx-top-096-gt"}
+{"coded": true, "codes": [{"code": "6676", "display": "meclizine", "system": "rxnorm"}], "id": "rx-top-097-g"}
+{"coded": true, "codes": [{"code": "6676", "display": "meclizine", "system": "rxnorm"}], "id": "rx-top-097-gs"}
+{"coded": false, "codes": [], "id": "rx-top-097-gt"}
+{"coded": true, "codes": [{"code": "38413", "display": "torsemide", "system": "rxnorm"}], "id": "rx-top-098-g"}
+{"coded": true, "codes": [{"code": "38413", "display": "torsemide", "system": "rxnorm"}], "id": "rx-top-098-gs"}
+{"coded": true, "codes": [{"code": "38413", "display": "torsemide", "system": "rxnorm"}], "id": "rx-top-098-gt"}
+{"coded": true, "codes": [{"code": "2589872", "display": "soaanz", "system": "rxnorm"}], "id": "rx-top-098-b"}
+{"coded": true, "codes": [{"code": "2589872", "display": "soaanz", "system": "rxnorm"}], "id": "rx-top-098-bl"}
+{"coded": true, "codes": [{"code": "7597", "display": "nystatin", "system": "rxnorm"}], "id": "rx-top-099-g"}
+{"coded": true, "codes": [{"code": "7597", "display": "nystatin", "system": "rxnorm"}], "id": "rx-top-099-gs"}
+{"coded": true, "codes": [{"code": "7597", "display": "nystatin", "system": "rxnorm"}], "id": "rx-top-099-gt"}
+{"coded": true, "codes": [{"code": "218830", "display": "nystop", "system": "rxnorm"}], "id": "rx-top-099-b"}
+{"coded": true, "codes": [{"code": "218830", "display": "nystop", "system": "rxnorm"}], "id": "rx-top-099-bl"}
+{"coded": true, "codes": [{"code": "3322", "display": "diazepam", "system": "rxnorm"}], "id": "rx-top-100-g"}
+{"coded": true, "codes": [{"code": "3322", "display": "diazepam", "system": "rxnorm"}], "id": "rx-top-100-gs"}
+{"coded": false, "codes": [], "id": "rx-top-100-gt"}
+{"coded": true, "codes": [{"code": "2272614", "display": "valtoco", "system": "rxnorm"}], "id": "rx-top-100-b"}
+{"coded": true, "codes": [{"code": "2272614", "display": "valtoco", "system": "rxnorm"}], "id": "rx-top-100-bl"}
+{"coded": true, "codes": [{"code": "103990", "display": "carbidopa / levodopa", "system": "rxnorm"}], "id": "rx-top-101-g"}
+{"coded": true, "codes": [{"code": "103990", "display": "carbidopa / levodopa", "system": "rxnorm"}], "id": "rx-top-101-gs"}
+{"coded": true, "codes": [{"code": "1599245", "display": "rytary", "system": "rxnorm"}], "id": "rx-top-101-b"}
+{"coded": true, "codes": [{"code": "1599245", "display": "rytary", "system": "rxnorm"}], "id": "rx-top-101-bl"}
+{"coded": true, "codes": [{"code": "662263", "display": "dorzolamide / timolol", "system": "rxnorm"}], "id": "rx-top-102-g"}
+{"coded": true, "codes": [{"code": "662263", "display": "dorzolamide / timolol", "system": "rxnorm"}], "id": "rx-top-102-gs"}
+{"coded": true, "codes": [{"code": "216253", "display": "cosopt", "system": "rxnorm"}], "id": "rx-top-102-b"}
+{"coded": true, "codes": [{"code": "216253", "display": "cosopt", "system": "rxnorm"}], "id": "rx-top-102-bl"}
+{"coded": true, "codes": [{"code": "2409", "display": "chlorthalidone", "system": "rxnorm"}], "id": "rx-top-103-g"}
+{"coded": true, "codes": [{"code": "2409", "display": "chlorthalidone", "system": "rxnorm"}], "id": "rx-top-103-gs"}
+{"coded": true, "codes": [{"code": "2409", "display": "chlorthalidone", "system": "rxnorm"}], "id": "rx-top-103-gt"}
+{"coded": true, "codes": [{"code": "203477", "display": "thalitone", "system": "rxnorm"}], "id": "rx-top-103-b"}
+{"coded": true, "codes": [{"code": "203477", "display": "thalitone", "system": "rxnorm"}], "id": "rx-top-103-bl"}
+{"coded": true, "codes": [{"code": "283742", "display": "esomeprazole", "system": "rxnorm"}], "id": "rx-top-104-g"}
+{"coded": true, "codes": [{"code": "283742", "display": "esomeprazole", "system": "rxnorm"}], "id": "rx-top-104-gs"}
+{"coded": true, "codes": [{"code": "283742", "display": "esomeprazole", "system": "rxnorm"}], "id": "rx-top-104-gt"}
+{"coded": true, "codes": [{"code": "284799", "display": "nexium", "system": "rxnorm"}], "id": "rx-top-104-b"}
+{"coded": true, "codes": [{"code": "284799", "display": "nexium", "system": "rxnorm"}], "id": "rx-top-104-bl"}
+{"coded": true, "codes": [{"code": "7258", "display": "naproxen", "system": "rxnorm"}], "id": "rx-top-105-g"}
+{"coded": true, "codes": [{"code": "7258", "display": "naproxen", "system": "rxnorm"}], "id": "rx-top-105-gs"}
+{"coded": true, "codes": [{"code": "7258", "display": "naproxen", "system": "rxnorm"}], "id": "rx-top-105-gt"}
+{"coded": false, "codes": [], "id": "rx-top-106-g"}
+{"coded": false, "codes": [], "id": "rx-top-106-gs"}
+{"coded": false, "codes": [], "id": "rx-top-106-gt"}
+{"coded": false, "codes": [], "id": "rx-top-106-b"}
+{"coded": false, "codes": [], "id": "rx-top-106-bl"}
+{"coded": true, "codes": [{"code": "258337", "display": "hydrochlorothiazide / triamterene", "system": "rxnorm"}], "id": "rx-top-107-g"}
+{"coded": true, "codes": [{"code": "258337", "display": "hydrochlorothiazide / triamterene", "system": "rxnorm"}], "id": "rx-top-107-gs"}
+{"coded": true, "codes": [{"code": "2590", "display": "clobetasol", "system": "rxnorm"}], "id": "rx-top-108-g"}
+{"coded": true, "codes": [{"code": "2590", "display": "clobetasol", "system": "rxnorm"}], "id": "rx-top-108-gs"}
+{"coded": true, "codes": [{"code": "2590", "display": "clobetasol", "system": "rxnorm"}], "id": "rx-top-108-gt"}
+{"coded": true, "codes": [{"code": "2358", "display": "chlorhexidine", "system": "rxnorm"}], "id": "rx-top-109-g"}
+{"coded": true, "codes": [{"code": "2358", "display": "chlorhexidine", "system": "rxnorm"}], "id": "rx-top-109-gs"}
+{"coded": true, "codes": [{"code": "2358", "display": "chlorhexidine", "system": "rxnorm"}], "id": "rx-top-109-gt"}
+{"coded": true, "codes": [{"code": "219169", "display": "periogard", "system": "rxnorm"}], "id": "rx-top-109-b"}
+{"coded": true, "codes": [{"code": "219169", "display": "periogard", "system": "rxnorm"}], "id": "rx-top-109-bl"}
+{"coded": true, "codes": [{"code": "284635", "display": "fluticasone / salmeterol", "system": "rxnorm"}], "id": "rx-top-110-g"}
+{"coded": true, "codes": [{"code": "284635", "display": "fluticasone / salmeterol", "system": "rxnorm"}], "id": "rx-top-110-gs"}
+{"coded": true, "codes": [{"code": "83818", "display": "irbesartan", "system": "rxnorm"}], "id": "rx-top-111-g"}
+{"coded": true, "codes": [{"code": "83818", "display": "irbesartan", "system": "rxnorm"}], "id": "rx-top-111-gs"}
+{"coded": true, "codes": [{"code": "83818", "display": "irbesartan", "system": "rxnorm"}], "id": "rx-top-111-gt"}
+{"coded": true, "codes": [{"code": "153668", "display": "avapro", "system": "rxnorm"}], "id": "rx-top-111-b"}
+{"coded": true, "codes": [{"code": "153668", "display": "avapro", "system": "rxnorm"}], "id": "rx-top-111-bl"}
+{"coded": true, "codes": [{"code": "5521", "display": "hydroxychloroquine", "system": "rxnorm"}], "id": "rx-top-112-g"}
+{"coded": true, "codes": [{"code": "5521", "display": "hydroxychloroquine", "system": "rxnorm"}], "id": "rx-top-112-gs"}
+{"coded": true, "codes": [{"code": "5521", "display": "hydroxychloroquine", "system": "rxnorm"}], "id": "rx-top-112-gt"}
+{"coded": true, "codes": [{"code": "202462", "display": "plaquenil", "system": "rxnorm"}], "id": "rx-top-112-b"}
+{"coded": true, "codes": [{"code": "202462", "display": "plaquenil", "system": "rxnorm"}], "id": "rx-top-112-bl"}
+{"coded": true, "codes": [{"code": "6472", "display": "lovastatin", "system": "rxnorm"}], "id": "rx-top-113-g"}
+{"coded": true, "codes": [{"code": "6472", "display": "lovastatin", "system": "rxnorm"}], "id": "rx-top-113-gs"}
+{"coded": true, "codes": [{"code": "6472", "display": "lovastatin", "system": "rxnorm"}], "id": "rx-top-113-gt"}
+{"coded": true, "codes": [{"code": "541841", "display": "altoprev", "system": "rxnorm"}], "id": "rx-top-113-b"}
+{"coded": true, "codes": [{"code": "541841", "display": "altoprev", "system": "rxnorm"}], "id": "rx-top-113-bl"}
+{"coded": true, "codes": [{"code": "1307404", "display": "linaclotide", "system": "rxnorm"}], "id": "rx-top-114-g"}
+{"coded": true, "codes": [{"code": "1307404", "display": "linaclotide", "system": "rxnorm"}], "id": "rx-top-114-gs"}
+{"coded": false, "codes": [], "id": "rx-top-114-gt"}
+{"coded": true, "codes": [{"code": "1307410", "display": "linzess", "system": "rxnorm"}], "id": "rx-top-114-b"}
+{"coded": true, "codes": [{"code": "1307410", "display": "linzess", "system": "rxnorm"}], "id": "rx-top-114-bl"}
+{"coded": true, "codes": [{"code": "82122", "display": "levofloxacin", "system": "rxnorm"}], "id": "rx-top-115-g"}
+{"coded": true, "codes": [{"code": "82122", "display": "levofloxacin", "system": "rxnorm"}], "id": "rx-top-115-gs"}
+{"coded": true, "codes": [{"code": "82122", "display": "levofloxacin", "system": "rxnorm"}], "id": "rx-top-115-gt"}
+{"coded": true, "codes": [{"code": "134615", "display": "brimonidine", "system": "rxnorm"}], "id": "rx-top-116-g"}
+{"coded": true, "codes": [{"code": "134615", "display": "brimonidine", "system": "rxnorm"}], "id": "rx-top-116-gs"}
+{"coded": true, "codes": [{"code": "134615", "display": "brimonidine", "system": "rxnorm"}], "id": "rx-top-116-gt"}
+{"coded": true, "codes": [{"code": "6851", "display": "methotrexate", "system": "rxnorm"}], "id": "rx-top-117-g"}
+{"coded": true, "codes": [{"code": "6851", "display": "methotrexate", "system": "rxnorm"}], "id": "rx-top-117-gs"}
+{"coded": true, "codes": [{"code": "6851", "display": "methotrexate", "system": "rxnorm"}], "id": "rx-top-117-gt"}
+{"coded": true, "codes": [{"code": "1544379", "display": "rasuvo", "system": "rxnorm"}], "id": "rx-top-117-b"}
+{"coded": true, "codes": [{"code": "1544379", "display": "rasuvo", "system": "rxnorm"}], "id": "rx-top-117-bl"}
+{"coded": true, "codes": [{"code": "1808", "display": "bumetanide", "system": "rxnorm"}], "id": "rx-top-118-g"}
+{"coded": true, "codes": [{"code": "1808", "display": "bumetanide", "system": "rxnorm"}], "id": "rx-top-118-gs"}
+{"coded": true, "codes": [{"code": "1808", "display": "bumetanide", "system": "rxnorm"}], "id": "rx-top-118-gt"}
+{"coded": true, "codes": [{"code": "10156", "display": "sucralfate", "system": "rxnorm"}], "id": "rx-top-119-g"}
+{"coded": true, "codes": [{"code": "10156", "display": "sucralfate", "system": "rxnorm"}], "id": "rx-top-119-gs"}
+{"coded": true, "codes": [{"code": "10156", "display": "sucralfate", "system": "rxnorm"}], "id": "rx-top-119-gt"}
+{"coded": true, "codes": [{"code": "227743", "display": "carafate", "system": "rxnorm"}], "id": "rx-top-119-b"}
+{"coded": true, "codes": [{"code": "227743", "display": "carafate", "system": "rxnorm"}], "id": "rx-top-119-bl"}
+{"coded": true, "codes": [{"code": "4917", "display": "nitroglycerin", "system": "rxnorm"}], "id": "rx-top-120-g"}
+{"coded": true, "codes": [{"code": "4917", "display": "nitroglycerin", "system": "rxnorm"}], "id": "rx-top-120-gs"}
+{"coded": true, "codes": [{"code": "4917", "display": "nitroglycerin", "system": "rxnorm"}], "id": "rx-top-120-gt"}
+{"coded": true, "codes": [{"code": "202516", "display": "nitro-bid", "system": "rxnorm"}], "id": "rx-top-120-b"}
+{"coded": true, "codes": [{"code": "202516", "display": "nitro-bid", "system": "rxnorm"}], "id": "rx-top-120-bl"}
+{"coded": true, "codes": [{"code": "356887", "display": "levocetirizine", "system": "rxnorm"}], "id": "rx-top-121-g"}
+{"coded": true, "codes": [{"code": "356887", "display": "levocetirizine", "system": "rxnorm"}], "id": "rx-top-121-gs"}
+{"coded": false, "codes": [], "id": "rx-top-121-gt"}
+{"coded": true, "codes": [{"code": "25037", "display": "cefdinir", "system": "rxnorm"}], "id": "rx-top-122-g"}
+{"coded": true, "codes": [{"code": "25037", "display": "cefdinir", "system": "rxnorm"}], "id": "rx-top-122-gs"}
+{"coded": true, "codes": [{"code": "25037", "display": "cefdinir", "system": "rxnorm"}], "id": "rx-top-122-gt"}
+{"coded": true, "codes": [{"code": "817579", "display": "acetaminophen / codeine", "system": "rxnorm"}], "id": "rx-top-123-g"}
+{"coded": true, "codes": [{"code": "817579", "display": "acetaminophen / codeine", "system": "rxnorm"}], "id": "rx-top-123-gs"}
+{"coded": true, "codes": [{"code": "10355", "display": "temazepam", "system": "rxnorm"}], "id": "rx-top-124-g"}
+{"coded": true, "codes": [{"code": "10355", "display": "temazepam", "system": "rxnorm"}], "id": "rx-top-124-gs"}
+{"coded": true, "codes": [{"code": "10355", "display": "temazepam", "system": "rxnorm"}], "id": "rx-top-124-gt"}
+{"coded": true, "codes": [{"code": "49276", "display": "doxazosin", "system": "rxnorm"}], "id": "rx-top-125-g"}
+{"coded": true, "codes": [{"code": "49276", "display": "doxazosin", "system": "rxnorm"}], "id": "rx-top-125-gs"}
+{"coded": false, "codes": [], "id": "rx-top-125-gt"}
+{"coded": true, "codes": [{"code": "196468", "display": "cardura", "system": "rxnorm"}], "id": "rx-top-125-b"}
+{"coded": true, "codes": [{"code": "196468", "display": "cardura", "system": "rxnorm"}], "id": "rx-top-125-bl"}
+{"coded": true, "codes": [{"code": "2582", "display": "clindamycin", "system": "rxnorm"}], "id": "rx-top-126-g"}
+{"coded": true, "codes": [{"code": "2582", "display": "clindamycin", "system": "rxnorm"}], "id": "rx-top-126-gs"}
+{"coded": true, "codes": [{"code": "2582", "display": "clindamycin", "system": "rxnorm"}], "id": "rx-top-126-gt"}
+{"coded": true, "codes": [{"code": "18867", "display": "benazepril", "system": "rxnorm"}], "id": "rx-top-127-g"}
+{"coded": true, "codes": [{"code": "18867", "display": "benazepril", "system": "rxnorm"}], "id": "rx-top-127-gs"}
+{"coded": true, "codes": [{"code": "18867", "display": "benazepril", "system": "rxnorm"}], "id": "rx-top-127-gt"}
+{"coded": true, "codes": [{"code": "8703", "display": "fenofibrate", "system": "rxnorm"}], "id": "rx-top-128-g"}
+{"coded": true, "codes": [{"code": "8703", "display": "fenofibrate", "system": "rxnorm"}], "id": "rx-top-128-gs"}
+{"coded": true, "codes": [{"code": "8703", "display": "fenofibrate", "system": "rxnorm"}], "id": "rx-top-128-gt"}
+{"coded": true, "codes": [{"code": "220456", "display": "tricor", "system": "rxnorm"}], "id": "rx-top-128-b"}
+{"coded": true, "codes": [{"code": "220456", "display": "tricor", "system": "rxnorm"}], "id": "rx-top-128-bl"}
+{"coded": true, "codes": [{"code": "281", "display": "acyclovir", "system": "rxnorm"}], "id": "rx-top-129-g"}
+{"coded": true, "codes": [{"code": "281", "display": "acyclovir", "system": "rxnorm"}], "id": "rx-top-129-gs"}
+{"coded": true, "codes": [{"code": "281", "display": "acyclovir", "system": "rxnorm"}], "id": "rx-top-129-gt"}
+{"coded": true, "codes": [{"code": "152535", "display": "zovirax", "system": "rxnorm"}], "id": "rx-top-129-b"}
+{"coded": true, "codes": [{"code": "152535", "display": "zovirax", "system": "rxnorm"}], "id": "rx-top-129-bl"}
+{"coded": true, "codes": [{"code": "3827", "display": "enalapril", "system": "rxnorm"}], "id": "rx-top-130-g"}
+{"coded": true, "codes": [{"code": "3827", "display": "enalapril", "system": "rxnorm"}], "id": "rx-top-130-gs"}
+{"coded": true, "codes": [{"code": "3827", "display": "enalapril", "system": "rxnorm"}], "id": "rx-top-130-gt"}
+{"coded": true, "codes": [{"code": "224921", "display": "vasotec", "system": "rxnorm"}], "id": "rx-top-130-b"}
+{"coded": true, "codes": [{"code": "224921", "display": "vasotec", "system": "rxnorm"}], "id": "rx-top-130-bl"}
+{"coded": true, "codes": [{"code": "32675", "display": "oxybutynin", "system": "rxnorm"}], "id": "rx-top-131-g"}
+{"coded": true, "codes": [{"code": "32675", "display": "oxybutynin", "system": "rxnorm"}], "id": "rx-top-131-gs"}
+{"coded": true, "codes": [{"code": "32675", "display": "oxybutynin", "system": "rxnorm"}], "id": "rx-top-131-gt"}
+{"coded": true, "codes": [{"code": "356886", "display": "oxytrol", "system": "rxnorm"}], "id": "rx-top-131-b"}
+{"coded": true, "codes": [{"code": "356886", "display": "oxytrol", "system": "rxnorm"}], "id": "rx-top-131-bl"}
+{"coded": true, "codes": [{"code": "3640", "display": "doxycycline", "system": "rxnorm"}], "id": "rx-top-132-g"}
+{"coded": true, "codes": [{"code": "3640", "display": "doxycycline", "system": "rxnorm"}], "id": "rx-top-132-gs"}
+{"coded": true, "codes": [{"code": "3640", "display": "doxycycline", "system": "rxnorm"}], "id": "rx-top-132-gt"}
+{"coded": true, "codes": [{"code": "643822", "display": "oracea", "system": "rxnorm"}], "id": "rx-top-132-b"}
+{"coded": true, "codes": [{"code": "643822", "display": "oracea", "system": "rxnorm"}], "id": "rx-top-132-bl"}
+{"coded": true, "codes": [{"code": "389132", "display": "budesonide / formoterol", "system": "rxnorm"}], "id": "rx-top-133-g"}
+{"coded": true, "codes": [{"code": "389132", "display": "budesonide / formoterol", "system": "rxnorm"}], "id": "rx-top-133-gs"}
+{"coded": true, "codes": [{"code": "327148", "display": "symbicort", "system": "rxnorm"}], "id": "rx-top-133-b"}
+{"coded": true, "codes": [{"code": "327148", "display": "symbicort", "system": "rxnorm"}], "id": "rx-top-133-bl"}
+{"coded": false, "codes": [], "id": "rx-top-134-g"}
+{"coded": false, "codes": [], "id": "rx-top-134-gs"}
+{"coded": true, "codes": [{"code": "746741", "display": "pramipexole", "system": "rxnorm"}], "id": "rx-top-135-g"}
+{"coded": true, "codes": [{"code": "746741", "display": "pramipexole", "system": "rxnorm"}], "id": "rx-top-135-gs"}
+{"coded": true, "codes": [{"code": "746741", "display": "pramipexole", "system": "rxnorm"}], "id": "rx-top-135-gt"}
+{"coded": false, "codes": [], "id": "rx-top-136-g"}
+{"coded": false, "codes": [], "id": "rx-top-136-gs"}
+{"coded": true, "codes": [{"code": "4018", "display": "ergocalciferol", "system": "rxnorm"}], "id": "rx-top-137-g"}
+{"coded": true, "codes": [{"code": "4018", "display": "ergocalciferol", "system": "rxnorm"}], "id": "rx-top-137-gs"}
+{"coded": true, "codes": [{"code": "4018", "display": "ergocalciferol", "system": "rxnorm"}], "id": "rx-top-137-gt"}
+{"coded": true, "codes": [{"code": "214626", "display": "hydrochlorothiazide / valsartan", "system": "rxnorm"}], "id": "rx-top-138-g"}
+{"coded": true, "codes": [{"code": "214626", "display": "hydrochlorothiazide / valsartan", "system": "rxnorm"}], "id": "rx-top-138-gs"}
+{"coded": true, "codes": [{"code": "216653", "display": "diovan hct", "system": "rxnorm"}], "id": "rx-top-138-b"}
+{"coded": true, "codes": [{"code": "216653", "display": "diovan hct", "system": "rxnorm"}], "id": "rx-top-138-bl"}
+{"coded": true, "codes": [{"code": "84857", "display": "anastrozole", "system": "rxnorm"}], "id": "rx-top-139-g"}
+{"coded": true, "codes": [{"code": "84857", "display": "anastrozole", "system": "rxnorm"}], "id": "rx-top-139-gs"}
+{"coded": true, "codes": [{"code": "84857", "display": "anastrozole", "system": "rxnorm"}], "id": "rx-top-139-gt"}
+{"coded": true, "codes": [{"code": "262485", "display": "arimidex", "system": "rxnorm"}], "id": "rx-top-139-b"}
+{"coded": true, "codes": [{"code": "262485", "display": "arimidex", "system": "rxnorm"}], "id": "rx-top-139-bl"}
+{"coded": true, "codes": [{"code": "214223", "display": "amlodipine / benazepril", "system": "rxnorm"}], "id": "rx-top-140-g"}
+{"coded": true, "codes": [{"code": "214223", "display": "amlodipine / benazepril", "system": "rxnorm"}], "id": "rx-top-140-gs"}
+{"coded": true, "codes": [{"code": "218090", "display": "lotrel", "system": "rxnorm"}], "id": "rx-top-140-b"}
+{"coded": true, "codes": [{"code": "218090", "display": "lotrel", "system": "rxnorm"}], "id": "rx-top-140-bl"}
+{"coded": true, "codes": [{"code": "35827", "display": "ketorolac", "system": "rxnorm"}], "id": "rx-top-141-g"}
+{"coded": true, "codes": [{"code": "35827", "display": "ketorolac", "system": "rxnorm"}], "id": "rx-top-141-gs"}
+{"coded": true, "codes": [{"code": "35827", "display": "ketorolac", "system": "rxnorm"}], "id": "rx-top-141-gt"}
+{"coded": true, "codes": [{"code": "992421", "display": "sprix", "system": "rxnorm"}], "id": "rx-top-141-b"}
+{"coded": true, "codes": [{"code": "992421", "display": "sprix", "system": "rxnorm"}], "id": "rx-top-141-bl"}
+{"coded": true, "codes": [{"code": "6387", "display": "lidocaine", "system": "rxnorm"}], "id": "rx-top-142-g"}
+{"coded": true, "codes": [{"code": "6387", "display": "lidocaine", "system": "rxnorm"}], "id": "rx-top-142-gs"}
+{"coded": false, "codes": [], "id": "rx-top-142-gt"}
+{"coded": true, "codes": [{"code": "2001435", "display": "ztlido", "system": "rxnorm"}], "id": "rx-top-142-b"}
+{"coded": true, "codes": [{"code": "2001435", "display": "ztlido", "system": "rxnorm"}], "id": "rx-top-142-bl"}
+{"coded": true, "codes": [{"code": "6963", "display": "midodrine", "system": "rxnorm"}], "id": "rx-top-143-g"}
+{"coded": true, "codes": [{"code": "6963", "display": "midodrine", "system": "rxnorm"}], "id": "rx-top-143-gs"}
+{"coded": true, "codes": [{"code": "6963", "display": "midodrine", "system": "rxnorm"}], "id": "rx-top-143-gt"}
+{"coded": false, "codes": [], "id": "rx-top-144-g"}
+{"coded": false, "codes": [], "id": "rx-top-144-gs"}
+{"coded": true, "codes": [{"code": "352990", "display": "suboxone", "system": "rxnorm"}], "id": "rx-top-144-b"}
+{"coded": true, "codes": [{"code": "352990", "display": "suboxone", "system": "rxnorm"}], "id": "rx-top-144-bl"}
+{"coded": true, "codes": [{"code": "3407", "display": "digoxin", "system": "rxnorm"}], "id": "rx-top-145-g"}
+{"coded": true, "codes": [{"code": "3407", "display": "digoxin", "system": "rxnorm"}], "id": "rx-top-145-gs"}
+{"coded": true, "codes": [{"code": "3407", "display": "digoxin", "system": "rxnorm"}], "id": "rx-top-145-gt"}
+{"coded": true, "codes": [{"code": "202988", "display": "lanoxin", "system": "rxnorm"}], "id": "rx-top-145-b"}
+{"coded": true, "codes": [{"code": "202988", "display": "lanoxin", "system": "rxnorm"}], "id": "rx-top-145-bl"}
+{"coded": true, "codes": [{"code": "5553", "display": "hydroxyzine", "system": "rxnorm"}], "id": "rx-top-146-g"}
+{"coded": true, "codes": [{"code": "5553", "display": "hydroxyzine", "system": "rxnorm"}], "id": "rx-top-146-gs"}
+{"coded": true, "codes": [{"code": "5553", "display": "hydroxyzine", "system": "rxnorm"}], "id": "rx-top-146-gt"}
+{"coded": true, "codes": [{"code": "6218", "display": "lactulose", "system": "rxnorm"}], "id": "rx-top-147-g"}
+{"coded": true, "codes": [{"code": "6218", "display": "lactulose", "system": "rxnorm"}], "id": "rx-top-147-gs"}
+{"coded": true, "codes": [{"code": "6218", "display": "lactulose", "system": "rxnorm"}], "id": "rx-top-147-gt"}
+{"coded": true, "codes": [{"code": "216928", "display": "enulose", "system": "rxnorm"}], "id": "rx-top-147-b"}
+{"coded": true, "codes": [{"code": "216928", "display": "enulose", "system": "rxnorm"}], "id": "rx-top-147-bl"}
+{"coded": true, "codes": [{"code": "35296", "display": "ramipril", "system": "rxnorm"}], "id": "rx-top-148-g"}
+{"coded": true, "codes": [{"code": "35296", "display": "ramipril", "system": "rxnorm"}], "id": "rx-top-148-gs"}
+{"coded": false, "codes": [], "id": "rx-top-148-gt"}
+{"coded": true, "codes": [{"code": "262418", "display": "altace", "system": "rxnorm"}], "id": "rx-top-148-b"}
+{"coded": true, "codes": [{"code": "262418", "display": "altace", "system": "rxnorm"}], "id": "rx-top-148-bl"}
+{"coded": true, "codes": [{"code": "2683", "display": "colchicine", "system": "rxnorm"}], "id": "rx-top-149-g"}
+{"coded": true, "codes": [{"code": "2683", "display": "colchicine", "system": "rxnorm"}], "id": "rx-top-149-gs"}
+{"coded": false, "codes": [], "id": "rx-top-149-gt"}
+{"coded": true, "codes": [{"code": "1550941", "display": "mitigare", "system": "rxnorm"}], "id": "rx-top-149-b"}
+{"coded": true, "codes": [{"code": "1550941", "display": "mitigare", "system": "rxnorm"}], "id": "rx-top-149-bl"}
+{"coded": true, "codes": [{"code": "1304974", "display": "icosapent ethyl", "system": "rxnorm"}], "id": "rx-top-150-g"}
+{"coded": true, "codes": [{"code": "1304974", "display": "icosapent ethyl", "system": "rxnorm"}], "id": "rx-top-150-gs"}
+{"coded": true, "codes": [{"code": "1304974", "display": "icosapent ethyl", "system": "rxnorm"}], "id": "rx-top-150-gt"}
+{"coded": true, "codes": [{"code": "1304980", "display": "vascepa", "system": "rxnorm"}], "id": "rx-top-150-b"}
+{"coded": true, "codes": [{"code": "1304980", "display": "vascepa", "system": "rxnorm"}], "id": "rx-top-150-bl"}
+{"coded": false, "codes": [], "id": "rx-new-001-g"}
+{"coded": false, "codes": [], "id": "rx-new-001-b"}
+{"coded": false, "codes": [], "id": "rx-new-002-g"}
+{"coded": false, "codes": [], "id": "rx-new-002-b"}
+{"coded": false, "codes": [], "id": "rx-new-003-g"}
+{"coded": false, "codes": [], "id": "rx-new-003-b"}
+{"coded": false, "codes": [], "id": "rx-new-004-g"}
+{"coded": false, "codes": [], "id": "rx-new-004-b"}
+{"coded": false, "codes": [], "id": "rx-new-005-g"}
+{"coded": false, "codes": [], "id": "rx-new-005-b"}
+{"coded": false, "codes": [], "id": "rx-new-006-g"}
+{"coded": false, "codes": [], "id": "rx-new-006-b"}
+{"coded": true, "codes": [{"code": "32915", "display": "teriparatide", "system": "rxnorm"}], "id": "rx-new-007-g"}
+{"coded": false, "codes": [], "id": "rx-new-007-b"}
+{"coded": false, "codes": [], "id": "rx-new-008-g"}
+{"coded": false, "codes": [], "id": "rx-new-008-b"}
+{"coded": false, "codes": [], "id": "rx-new-009-g"}
+{"coded": false, "codes": [], "id": "rx-new-009-b"}
+{"coded": false, "codes": [], "id": "rx-new-010-g"}
+{"coded": false, "codes": [], "id": "rx-new-010-b"}
+{"coded": false, "codes": [], "id": "rx-new-011-g"}
+{"coded": false, "codes": [], "id": "rx-new-011-b"}
+{"coded": false, "codes": [], "id": "rx-new-012-g"}
+{"coded": false, "codes": [], "id": "rx-new-012-b"}
+{"coded": false, "codes": [], "id": "rx-new-013-g"}
+{"coded": false, "codes": [], "id": "rx-new-013-b"}
+{"coded": false, "codes": [], "id": "rx-new-014-g"}
+{"coded": false, "codes": [], "id": "rx-new-014-b"}
+{"coded": false, "codes": [], "id": "rx-new-015-g"}
+{"coded": false, "codes": [], "id": "rx-new-015-b"}
+{"coded": false, "codes": [], "id": "rx-new-016-g"}
+{"coded": false, "codes": [], "id": "rx-new-016-b"}
+{"coded": false, "codes": [], "id": "rx-new-017-g"}
+{"coded": false, "codes": [], "id": "rx-new-017-b"}
+{"coded": false, "codes": [], "id": "rx-new-018-g"}
+{"coded": false, "codes": [], "id": "rx-new-018-b"}
+{"coded": false, "codes": [], "id": "rx-new-019-g"}
+{"coded": false, "codes": [], "id": "rx-new-019-b"}
+{"coded": false, "codes": [], "id": "rx-new-020-g"}
+{"coded": false, "codes": [], "id": "rx-new-020-b"}
+{"coded": false, "codes": [], "id": "rx-new-021-g"}
+{"coded": false, "codes": [], "id": "rx-new-021-b"}
+{"coded": false, "codes": [], "id": "rx-new-022-g"}
+{"coded": false, "codes": [], "id": "rx-new-022-b"}
+{"coded": false, "codes": [], "id": "rx-new-023-g"}
+{"coded": false, "codes": [], "id": "rx-new-023-b"}
+{"coded": false, "codes": [], "id": "rx-new-024-g"}
+{"coded": false, "codes": [], "id": "rx-new-024-b"}
+{"coded": false, "codes": [], "id": "rx-new-025-g"}
+{"coded": false, "codes": [], "id": "rx-new-025-b"}
+{"coded": false, "codes": [], "id": "rx-new-026-g"}
+{"coded": false, "codes": [], "id": "rx-new-026-b"}
+{"coded": false, "codes": [], "id": "rx-new-027-g"}
+{"coded": false, "codes": [], "id": "rx-new-027-b"}
+{"coded": false, "codes": [], "id": "rx-new-028-g"}
+{"coded": false, "codes": [], "id": "rx-new-028-b"}
+{"coded": false, "codes": [], "id": "rx-new-029-g"}
+{"coded": false, "codes": [], "id": "rx-new-029-b"}
+{"coded": false, "codes": [], "id": "rx-new-030-g"}
+{"coded": false, "codes": [], "id": "rx-new-030-b"}
+{"coded": false, "codes": [], "id": "rx-new-031-g"}
+{"coded": false, "codes": [], "id": "rx-new-031-b"}
+{"coded": false, "codes": [], "id": "rx-new-032-g"}
+{"coded": false, "codes": [], "id": "rx-new-032-b"}
+{"coded": false, "codes": [], "id": "rx-new-033-g"}
+{"coded": false, "codes": [], "id": "rx-new-033-b"}
+{"coded": false, "codes": [], "id": "rx-new-034-g"}
+{"coded": false, "codes": [], "id": "rx-new-034-b"}
+{"coded": false, "codes": [], "id": "rx-new-035-g"}
+{"coded": false, "codes": [], "id": "rx-new-035-b"}
+{"coded": false, "codes": [], "id": "rx-new-036-g"}
+{"coded": false, "codes": [], "id": "rx-new-036-b"}
+{"coded": false, "codes": [], "id": "rx-new-037-g"}
+{"coded": false, "codes": [], "id": "rx-new-037-b"}
+{"coded": false, "codes": [], "id": "rx-new-038-g"}
+{"coded": false, "codes": [], "id": "rx-new-038-b"}
+{"coded": false, "codes": [], "id": "rx-new-039-g"}
+{"coded": false, "codes": [], "id": "rx-new-039-b"}
+{"coded": false, "codes": [], "id": "rx-new-040-g"}
+{"coded": false, "codes": [], "id": "rx-new-040-b"}
+{"coded": false, "codes": [], "id": "rx-new-041-g"}
+{"coded": false, "codes": [], "id": "rx-new-041-b"}
+{"coded": false, "codes": [], "id": "rx-new-042-g"}
+{"coded": false, "codes": [], "id": "rx-new-042-b"}
+{"coded": false, "codes": [], "id": "rx-new-043-g"}
+{"coded": false, "codes": [], "id": "rx-new-043-b"}
+{"coded": false, "codes": [], "id": "rx-new-044-g"}
+{"coded": false, "codes": [], "id": "rx-new-044-b"}
+{"coded": false, "codes": [], "id": "rx-new-045-g"}
+{"coded": false, "codes": [], "id": "rx-new-045-b"}
+{"coded": false, "codes": [], "id": "rx-new-046-g"}
+{"coded": false, "codes": [], "id": "rx-new-046-b"}
+{"coded": false, "codes": [], "id": "rx-new-047-g"}
+{"coded": false, "codes": [], "id": "rx-new-047-b"}
+{"coded": false, "codes": [], "id": "rx-new-048-g"}
+{"coded": false, "codes": [], "id": "rx-new-048-b"}
+{"coded": false, "codes": [], "id": "rx-new-049-g"}
+{"coded": false, "codes": [], "id": "rx-new-049-b"}
+{"coded": false, "codes": [], "id": "rx-new-050-g"}
+{"coded": false, "codes": [], "id": "rx-new-050-b"}
+{"coded": false, "codes": [], "id": "rx-new-051-g"}
+{"coded": false, "codes": [], "id": "rx-new-051-b"}
+{"coded": false, "codes": [], "id": "rx-new-052-g"}
+{"coded": false, "codes": [], "id": "rx-new-052-b"}
+{"coded": false, "codes": [], "id": "rx-new-053-g"}
+{"coded": false, "codes": [], "id": "rx-new-053-b"}
+{"coded": false, "codes": [], "id": "rx-new-054-g"}
+{"coded": false, "codes": [], "id": "rx-new-054-b"}
+{"coded": false, "codes": [], "id": "rx-new-055-g"}
+{"coded": false, "codes": [], "id": "rx-new-055-b"}
+{"coded": false, "codes": [], "id": "rx-new-056-g"}
+{"coded": false, "codes": [], "id": "rx-new-056-b"}
+{"coded": false, "codes": [], "id": "rx-new-057-g"}
+{"coded": false, "codes": [], "id": "rx-new-057-b"}
+{"coded": false, "codes": [], "id": "rx-new-058-g"}
+{"coded": false, "codes": [], "id": "rx-new-058-b"}
+{"coded": false, "codes": [], "id": "rx-new-059-g"}
+{"coded": false, "codes": [], "id": "rx-new-059-b"}
+{"coded": false, "codes": [], "id": "rx-new-060-g"}
+{"coded": false, "codes": [], "id": "rx-new-060-b"}

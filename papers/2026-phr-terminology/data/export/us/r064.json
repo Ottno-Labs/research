@@ -1,0 +1,1289 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:b249d146-0353-579f-bede-b5dcc66e6c0a"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:935e1e56-27f9-54c7-b556-31a240e8e094",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "935e1e56-27f9-54c7-b556-31a240e8e094",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:b22a2c42-24e9-5cb5-a9f7-b4bf69d3df76"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>my roommate takes metformin (dose: 1 tablet; frequency: daily; route: oral)</li><li>trazodone 75 mg twice a day (dose: 10 mg; frequency: daily; reason: for blood pressure control)</li><li>furosemide 12.5 mg once daily (dose: 2 puffs; frequency: twice a day; reason: for blood pressure control; start date: 1960-01-12)</li><li>fenofibrate (dose: 2 puffs; frequency: twice a day; reason: for blood sugar; route: oral) [not yet reviewed by the person]</li><li>Coreg (dose: 10 mg; frequency: daily; reason: for stomach acid; start date: 1994-07-18)</li><li>Current Prescription Medications: I don't take amlodipine (dose: 1 tablet; frequency: daily; start date: 1988-07)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:15954ef5-93d9-5a7e-b64e-ba2f89f2e448"
+       },
+       {
+        "reference": "urn:uuid:7ec130c9-126f-50a7-8637-45e426b262ed"
+       },
+       {
+        "reference": "urn:uuid:8c0fe025-9e7b-59b8-a093-e1e267679a58"
+       },
+       {
+        "reference": "urn:uuid:589d178f-ad9c-523d-8cc1-cd8f18f89357"
+       },
+       {
+        "reference": "urn:uuid:dd56c787-fa9b-58bd-87af-1d0deb5befda"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dermatophytosis of body (onset date: 1983)</li><li>Recent Diagnoses: my brother was diagnosed with epilepsy (onset date: 1997)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8b3e39bf-eef7-509f-b3ae-fcac7bf26b88"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had janssen (j&amp;j) covid-19 vaccine vaccine (date: 2001-08-22) [not yet reviewed by the person]</li><li>HPV vaccine booster done (date: 2002-10) [not yet reviewed by the person]</li><li>IXCHIQ (date: 1964)</li><li>had prevnar 13 vaccine (date: 1970)</li><li>possibly hepatitis B vaccine as a kid (date: 2020)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5da0075f-d2de-5e14-b60e-201ed3755623"
+       },
+       {
+        "reference": "urn:uuid:3a044d82-0f81-5290-bcc1-48d4c2a42438"
+       },
+       {
+        "reference": "urn:uuid:c14b66ef-9d0b-5fb8-bd0a-9c2771947e4f"
+       },
+       {
+        "reference": "urn:uuid:f30f4415-1c5e-5401-b069-2cb2d358c4c4"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>transuretheral resection of prostate (facility: Synthetic General Hospital)</li><li>Myringotomy and insertion of ventilation tube (date: 2021; facility: Synthetic General Hospital)</li><li>Low-dose chest CT</li><li>Pap smear (date: 1994-12)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0ea92899-3413-5654-9cca-7f72816ca470"
+       },
+       {
+        "reference": "urn:uuid:85d58fb1-0e7b-5a6e-91c6-d76ca0d70898"
+       },
+       {
+        "reference": "urn:uuid:9de31ec2-696d-5d58-b51d-197e7573dcfe"
+       },
+       {
+        "reference": "urn:uuid:9c8e3e18-772c-5806-aa07-63fa6a2ed21c"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hepatitis A Virus Antibody (date: 1985-04-05; value: NEGATIVE)</li><li>Calculated TBG (date: 1972-11; reference range: see report; unit: Ratio; value: 1.01)</li><li>Fibrin Degradation Products (date: 2019-10-16; value: 0-10)</li><li>Lactate Dehydrogenase (LD) (value: 307)</li><li>CD3, Bone Marrow (date: 2018-08-15; value: DONE)</li><li>CK-MB Index (reference range: see report; value: 4.5) [inactive]</li><li>Luteinizing Hormone (date: 1991-09-16; unit: mIU/mL; value: 10)</li><li>Calculated Thyroxine (T4) Index (value: 3.1) [inactive, not yet reviewed by the person]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:35c1cf8f-fb72-50b2-90bc-217f24486b67"
+       },
+       {
+        "reference": "urn:uuid:eeffff0c-0866-5247-a2a4-45da00382603"
+       },
+       {
+        "reference": "urn:uuid:a9115e17-bf40-5940-9e6f-6287694e2b10"
+       },
+       {
+        "reference": "urn:uuid:a7bfa110-b250-5e05-851d-d59558c1be56"
+       },
+       {
+        "reference": "urn:uuid:8a49aa89-c836-58b3-963e-330673f341eb"
+       },
+       {
+        "reference": "urn:uuid:52827cc4-29e3-517b-9c03-32fb5c010bac"
+       },
+       {
+        "reference": "urn:uuid:61bc955b-58cd-51d6-848c-4287f5d257de"
+       },
+       {
+        "reference": "urn:uuid:76ea97de-562a-57fe-8ffc-d3e7c678fc32"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 2017-08-26)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:257f6a6d-7331-5933-bfc0-c2942c5064e4"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "c20542de-7efb-51b6-bfb6-b5a1f2678fc3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person64 Synthetic, born 1984-04-17. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person64"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1984-04-17",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:15954ef5-93d9-5a7e-b64e-ba2f89f2e448",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "15954ef5-93d9-5a7e-b64e-ba2f89f2e448",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>my roommate takes metformin (dose: 1 tablet; frequency: daily; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6809"
+      }
+     ],
+     "text": "my roommate takes metformin"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7ec130c9-126f-50a7-8637-45e426b262ed",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7ec130c9-126f-50a7-8637-45e426b262ed",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>trazodone 75 mg twice a day (dose: 10 mg; frequency: daily; reason: for blood pressure control)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10737"
+      }
+     ],
+     "text": "trazodone 75 mg twice a day"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8c0fe025-9e7b-59b8-a093-e1e267679a58",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8c0fe025-9e7b-59b8-a093-e1e267679a58",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>furosemide 12.5 mg once daily (dose: 2 puffs; frequency: twice a day; reason: for blood pressure control; start date: 1960-01-12)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "4603"
+      }
+     ],
+     "text": "furosemide 12.5 mg once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "effectivePeriod": {
+     "start": "1960-01-12"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:589d178f-ad9c-523d-8cc1-cd8f18f89357",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "589d178f-ad9c-523d-8cc1-cd8f18f89357",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fenofibrate (dose: 2 puffs; frequency: twice a day; reason: for blood sugar; route: oral) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "8703"
+      }
+     ],
+     "text": "fenofibrate"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dd56c787-fa9b-58bd-87af-1d0deb5befda",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "dd56c787-fa9b-58bd-87af-1d0deb5befda",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Coreg (dose: 10 mg; frequency: daily; reason: for stomach acid; start date: 1994-07-18)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216221"
+      }
+     ],
+     "text": "Coreg"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "effectivePeriod": {
+     "start": "1994-07-18"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8b3e39bf-eef7-509f-b3ae-fcac7bf26b88",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "8b3e39bf-eef7-509f-b3ae-fcac7bf26b88",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dermatophytosis of body (onset date: 1983)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "47382004"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "B35.9"
+      }
+     ],
+     "text": "dermatophytosis of body"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "onsetDateTime": "1983"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5da0075f-d2de-5e14-b60e-201ed3755623",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "5da0075f-d2de-5e14-b60e-201ed3755623",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had janssen (j&amp;j) covid-19 vaccine vaccine (date: 2001-08-22) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "212"
+      }
+     ],
+     "text": "had janssen (j&j) covid-19 vaccine vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "occurrenceDateTime": "2001-08-22",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3a044d82-0f81-5290-bcc1-48d4c2a42438",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "3a044d82-0f81-5290-bcc1-48d4c2a42438",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>HPV vaccine booster done (date: 2002-10) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "137"
+      }
+     ],
+     "text": "HPV vaccine booster done"
+    },
+    "patient": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "occurrenceDateTime": "2002-10",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c14b66ef-9d0b-5fb8-bd0a-9c2771947e4f",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c14b66ef-9d0b-5fb8-bd0a-9c2771947e4f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>IXCHIQ (date: 1964)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "317"
+      }
+     ],
+     "text": "IXCHIQ"
+    },
+    "patient": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "occurrenceDateTime": "1964",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f30f4415-1c5e-5401-b069-2cb2d358c4c4",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "f30f4415-1c5e-5401-b069-2cb2d358c4c4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had prevnar 13 vaccine (date: 1970)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "133"
+      }
+     ],
+     "text": "had prevnar 13 vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "occurrenceDateTime": "1970",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0ea92899-3413-5654-9cca-7f72816ca470",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "0ea92899-3413-5654-9cca-7f72816ca470",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>transuretheral resection of prostate (facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "90199006"
+      }
+     ],
+     "text": "transuretheral resection of prostate"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:85d58fb1-0e7b-5a6e-91c6-d76ca0d70898",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "85d58fb1-0e7b-5a6e-91c6-d76ca0d70898",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Myringotomy and insertion of ventilation tube (date: 2021; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Myringotomy and insertion of ventilation tube"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "performedDateTime": "2021",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9de31ec2-696d-5d58-b51d-197e7573dcfe",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "9de31ec2-696d-5d58-b51d-197e7573dcfe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9c8e3e18-772c-5806-aa07-63fa6a2ed21c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "9c8e3e18-772c-5806-aa07-63fa6a2ed21c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 1994-12)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "performedDateTime": "1994-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:35c1cf8f-fb72-50b2-90bc-217f24486b67",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "35c1cf8f-fb72-50b2-90bc-217f24486b67",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hepatitis A Virus Antibody (date: 1985-04-05; value: NEGATIVE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "20575-7"
+      }
+     ],
+     "text": "Hepatitis A Virus Antibody"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "effectiveDateTime": "1985-04-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+     }
+    ],
+    "valueString": "NEGATIVE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eeffff0c-0866-5247-a2a4-45da00382603",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "eeffff0c-0866-5247-a2a4-45da00382603",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Calculated TBG (date: 1972-11; reference range: see report; unit: Ratio; value: 1.01)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Calculated TBG"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "effectiveDateTime": "1972-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.01,
+     "unit": "Ratio",
+     "system": "http://unitsofmeasure.org",
+     "code": "{ratio}"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a9115e17-bf40-5940-9e6f-6287694e2b10",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a9115e17-bf40-5940-9e6f-6287694e2b10",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fibrin Degradation Products (date: 2019-10-16; value: 0-10)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Fibrin Degradation Products"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "effectiveDateTime": "2019-10-16",
+    "performer": [
+     {
+      "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+     }
+    ],
+    "valueString": "0-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a7bfa110-b250-5e05-851d-d59558c1be56",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a7bfa110-b250-5e05-851d-d59558c1be56",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lactate Dehydrogenase (LD) (value: 307)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Lactate Dehydrogenase (LD)"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 307
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8a49aa89-c836-58b3-963e-330673f341eb",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "8a49aa89-c836-58b3-963e-330673f341eb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD3, Bone Marrow (date: 2018-08-15; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD3, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "effectiveDateTime": "2018-08-15",
+    "performer": [
+     {
+      "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:52827cc4-29e3-517b-9c03-32fb5c010bac",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "52827cc4-29e3-517b-9c03-32fb5c010bac",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CK-MB Index (reference range: see report; value: 4.5) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CK-MB Index"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.5
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:61bc955b-58cd-51d6-848c-4287f5d257de",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "61bc955b-58cd-51d6-848c-4287f5d257de",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Luteinizing Hormone (date: 1991-09-16; unit: mIU/mL; value: 10)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10501-5"
+      }
+     ],
+     "text": "Luteinizing Hormone"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "effectiveDateTime": "1991-09-16",
+    "performer": [
+     {
+      "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 10,
+     "unit": "mIU/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "m[IU]/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:76ea97de-562a-57fe-8ffc-d3e7c678fc32",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "76ea97de-562a-57fe-8ffc-d3e7c678fc32",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Calculated Thyroxine (T4) Index (value: 3.1) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "32215-6"
+      }
+     ],
+     "text": "Calculated Thyroxine (T4) Index"
+    },
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3.1
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b50d4679-bcfa-5ab7-a817-aca35d8a8637",
+   "resource": {
+    "resourceType": "Device",
+    "id": "b50d4679-bcfa-5ab7-a817-aca35d8a8637",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:257f6a6d-7331-5933-bfc0-c2942c5064e4",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "257f6a6d-7331-5933-bfc0-c2942c5064e4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 2017-08-26)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:c20542de-7efb-51b6-bfb6-b5a1f2678fc3"
+    },
+    "timingDateTime": "2017-08-26",
+    "device": {
+     "reference": "urn:uuid:b50d4679-bcfa-5ab7-a817-aca35d8a8637"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b22a2c42-24e9-5cb5-a9f7-b4bf69d3df76",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "b22a2c42-24e9-5cb5-a9f7-b4bf69d3df76",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

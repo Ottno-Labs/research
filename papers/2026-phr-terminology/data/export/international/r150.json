@@ -1,0 +1,900 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:3b8add34-d9be-53dd-828d-5124cf24a886"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:4021cccd-0425-5f59-ad01-e7811ded10b0",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "4021cccd-0425-5f59-ad01-e7811ded10b0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mitigare (dose: 1 tablet; frequency: twice a day; reason: for stomach acid; route: oral; start date: 2014) [not yet reviewed by the person]</li><li>mupircoin (dose: 1 tablet; frequency: daily) [not yet reviewed by the person]</li><li>omeprazole 10 mg once daily (dose: 2 puffs; frequency: daily) [inactive]</li><li>suralfate (dose: 10 mg; frequency: twice a day; start date: 2025-01)</li><li>starting omeprazole after my next visit [not yet reviewed by the person]</li><li>&amp;lt;already escaped&amp;gt; omeprazole</li><li>Current Prescription Medications: stopped metformin last year (dose: 2 puffs; frequency: daily; reason: for cholesterol management; route: oral; start date: 2005-05) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:92a552a1-f243-51c8-804e-d417dc00d63f"
+       },
+       {
+        "reference": "urn:uuid:4696d1aa-7294-56b9-8738-671f07316146"
+       },
+       {
+        "reference": "urn:uuid:f04f4033-7883-5cb4-9ccc-b282dd384469"
+       },
+       {
+        "reference": "urn:uuid:9ae44bdd-6f57-5e66-9763-e21d880d65b9"
+       },
+       {
+        "reference": "urn:uuid:a4c8b6ba-0902-523d-af3c-7de491db8d37"
+       },
+       {
+        "reference": "urn:uuid:4a099f0e-1019-5b7d-b5c9-985bcb024da5"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hypothyroidism (mild) (onset date: 2016-09)</li><li>Pleuritic pain</li><li>abscess peritonsillar [inactive]</li><li>fitful sleep (resolved date: 2003-09) [resolved]</li><li>Medical Conditions: dad: gout</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:df63d2fc-44f5-530b-bfcf-2e5414e498ed"
+       },
+       {
+        "reference": "urn:uuid:69ba16a6-45e0-5676-9d32-172b91444715"
+       },
+       {
+        "reference": "urn:uuid:0512a0d9-b07b-5540-9fd4-cf64f82b4c6b"
+       },
+       {
+        "reference": "urn:uuid:80249386-2762-5062-8066-3e8a1b7c4969"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>opted out of Tdap (date: 2005-11-08) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (date: 1968-06) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:50b3bc67-393f-5494-8252-7d2d4ba66b79"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Oxygen Saturation (unit: %; value: 96) [not yet reviewed by the person]</li><li>Absolute A1c (date: 1980-10-06; value: DONE)</li><li>Glucose, Ascites (date: 2015-03; reference range: see report; unit: mg/dL; value: 119.5) [not yet reviewed by the person]</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c228cbd3-a133-5f17-9041-9bb856568683"
+       },
+       {
+        "reference": "urn:uuid:7edb9831-eb64-572a-8845-85983ca8d99b"
+       },
+       {
+        "reference": "urn:uuid:2e3ad048-cbeb-558b-a509-1cb487d90105"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Weight</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Broken hip [inactive]</li><li>Chest pain observation</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist [not yet reviewed by the person]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person150 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person150"
+      ]
+     }
+    ],
+    "gender": "female",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:92a552a1-f243-51c8-804e-d417dc00d63f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "92a552a1-f243-51c8-804e-d417dc00d63f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mitigare (dose: 1 tablet; frequency: twice a day; reason: for stomach acid; route: oral; start date: 2014) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1550941"
+      }
+     ],
+     "text": "Mitigare"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "effectivePeriod": {
+     "start": "2014"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4696d1aa-7294-56b9-8738-671f07316146",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4696d1aa-7294-56b9-8738-671f07316146",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mupircoin (dose: 1 tablet; frequency: daily) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "mupircoin"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f04f4033-7883-5cb4-9ccc-b282dd384469",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f04f4033-7883-5cb4-9ccc-b282dd384469",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>omeprazole 10 mg once daily (dose: 2 puffs; frequency: daily) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7646"
+      }
+     ],
+     "text": "omeprazole 10 mg once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9ae44bdd-6f57-5e66-9763-e21d880d65b9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9ae44bdd-6f57-5e66-9763-e21d880d65b9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>suralfate (dose: 10 mg; frequency: twice a day; start date: 2025-01)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10156"
+      }
+     ],
+     "text": "suralfate"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "effectivePeriod": {
+     "start": "2025-01"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a4c8b6ba-0902-523d-af3c-7de491db8d37",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a4c8b6ba-0902-523d-af3c-7de491db8d37",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>starting omeprazole after my next visit [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7646"
+      }
+     ],
+     "text": "starting omeprazole after my next visit"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4a099f0e-1019-5b7d-b5c9-985bcb024da5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4a099f0e-1019-5b7d-b5c9-985bcb024da5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>&amp;lt;already escaped&amp;gt; omeprazole</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "&lt;already escaped&gt; omeprazole"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:df63d2fc-44f5-530b-bfcf-2e5414e498ed",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "df63d2fc-44f5-530b-bfcf-2e5414e498ed",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hypothyroidism (mild) (onset date: 2016-09)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "40930008"
+      }
+     ],
+     "text": "hypothyroidism (mild)"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "onsetDateTime": "2016-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:69ba16a6-45e0-5676-9d32-172b91444715",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "69ba16a6-45e0-5676-9d32-172b91444715",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pleuritic pain</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "2237002"
+      }
+     ],
+     "text": "Pleuritic pain"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0512a0d9-b07b-5540-9fd4-cf64f82b4c6b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "0512a0d9-b07b-5540-9fd4-cf64f82b4c6b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>abscess peritonsillar [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "15033003"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "J36"
+      }
+     ],
+     "text": "abscess peritonsillar"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:80249386-2762-5062-8066-3e8a1b7c4969",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "80249386-2762-5062-8066-3e8a1b7c4969",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fitful sleep (resolved date: 2003-09) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "fitful sleep"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "abatementDateTime": "2003-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:50b3bc67-393f-5494-8252-7d2d4ba66b79",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "50b3bc67-393f-5494-8252-7d2d4ba66b79",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (date: 1968-06) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "performedDateTime": "1968-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c228cbd3-a133-5f17-9041-9bb856568683",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c228cbd3-a133-5f17-9041-9bb856568683",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Oxygen Saturation (unit: %; value: 96) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Oxygen Saturation"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+     }
+    ],
+    "valueQuantity": {
+     "value": 96,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7edb9831-eb64-572a-8845-85983ca8d99b",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7edb9831-eb64-572a-8845-85983ca8d99b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Absolute A1c (date: 1980-10-06; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Absolute A1c"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "effectiveDateTime": "1980-10-06",
+    "performer": [
+     {
+      "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2e3ad048-cbeb-558b-a509-1cb487d90105",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2e3ad048-cbeb-558b-a509-1cb487d90105",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Ascites (date: 2015-03; reference range: see report; unit: mg/dL; value: 119.5) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glucose, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+    },
+    "effectiveDateTime": "2015-03",
+    "performer": [
+     {
+      "reference": "urn:uuid:b5a0f866-1ee1-53d7-9a2c-4f802b9a50cb"
+     }
+    ],
+    "valueQuantity": {
+     "value": 119.5,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  }
+ ]
+}

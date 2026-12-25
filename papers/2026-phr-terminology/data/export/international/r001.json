@@ -1,0 +1,587 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:a03933e6-b223-5939-832f-519b837a0730"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:55e19f27-b9ad-5532-9180-cac254e82855",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "55e19f27-b9ad-5532-9180-cac254e82855",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lidocaine 50 mg every morning (dose: 5 mg; frequency: daily; route: oral; start date: 1980)</li><li>apixban</li><li>acetaminophen/oxycodone as needed (dose: 2 puffs; end date: 1960-03; frequency: twice a day; start date: 1976-12) [inactive]</li><li>busirone (end date: 2004-06-05; route: oral; start date: 1987-03-23) [inactive]</li><li>used to take amlodipine (dose: 1 tablet; frequency: daily; route: oral)</li><li>brimonidine (dose: 1 tablet; frequency: daily; route: oral)</li><li>respiratory syncytial virus pre-fusion F protein every morning (start date: 1997-06) [not yet reviewed by the person]</li><li>meclizine (dose: 2 puffs; end date: 1971-09-11; frequency: twice a day) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c8da8c21-6e55-5c79-bf72-1eb6ddb4bdd5"
+       },
+       {
+        "reference": "urn:uuid:177e4822-6675-53f7-b1e2-5909026fc647"
+       },
+       {
+        "reference": "urn:uuid:0b89d8ed-b222-5ce4-a4ae-ca3830568a1b"
+       },
+       {
+        "reference": "urn:uuid:2978595d-7724-566b-9cf1-d8e2cce382d8"
+       },
+       {
+        "reference": "urn:uuid:b9077f03-d9d2-5fe4-90c6-d4ce63fd76c2"
+       },
+       {
+        "reference": "urn:uuid:7361abd2-9691-50c6-9a2b-ad121c28f868"
+       },
+       {
+        "reference": "urn:uuid:60f6a42e-4d5e-5a43-907e-81c8532ea7dd"
+       },
+       {
+        "reference": "urn:uuid:caf00ec2-a02d-5dcb-a5eb-804719cd4c2f"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had adacel vaccine (date: 1983-03-08; lot: LOT6732) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5663bfce-7356-557e-9640-f29efd7a8edc"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Appendicitis [not yet reviewed by the person]</li><li>Broken hip [inactive, not yet reviewed by the person]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "1b2a62c5-c635-5e18-9919-7d518ff01a69",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person1 Synthetic, born 1959-05-12</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person1"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1959-05-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c8da8c21-6e55-5c79-bf72-1eb6ddb4bdd5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c8da8c21-6e55-5c79-bf72-1eb6ddb4bdd5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lidocaine 50 mg every morning (dose: 5 mg; frequency: daily; route: oral; start date: 1980)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6387"
+      }
+     ],
+     "text": "lidocaine 50 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "effectivePeriod": {
+     "start": "1980"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:177e4822-6675-53f7-b1e2-5909026fc647",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "177e4822-6675-53f7-b1e2-5909026fc647",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>apixban</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1364430"
+      }
+     ],
+     "text": "apixban"
+    },
+    "subject": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0b89d8ed-b222-5ce4-a4ae-ca3830568a1b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0b89d8ed-b222-5ce4-a4ae-ca3830568a1b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>acetaminophen/oxycodone as needed (dose: 2 puffs; end date: 1960-03; frequency: twice a day; start date: 1976-12) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "214183"
+      }
+     ],
+     "text": "acetaminophen/oxycodone as needed"
+    },
+    "subject": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "effectivePeriod": {
+     "start": "1976-12",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2978595d-7724-566b-9cf1-d8e2cce382d8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2978595d-7724-566b-9cf1-d8e2cce382d8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>busirone (end date: 2004-06-05; route: oral; start date: 1987-03-23) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1827"
+      }
+     ],
+     "text": "busirone"
+    },
+    "subject": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "effectivePeriod": {
+     "start": "1987-03-23",
+     "end": "2004-06-05"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b9077f03-d9d2-5fe4-90c6-d4ce63fd76c2",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b9077f03-d9d2-5fe4-90c6-d4ce63fd76c2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>used to take amlodipine (dose: 1 tablet; frequency: daily; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "17767"
+      }
+     ],
+     "text": "used to take amlodipine"
+    },
+    "subject": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7361abd2-9691-50c6-9a2b-ad121c28f868",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7361abd2-9691-50c6-9a2b-ad121c28f868",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>brimonidine (dose: 1 tablet; frequency: daily; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "134615"
+      }
+     ],
+     "text": "brimonidine"
+    },
+    "subject": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:60f6a42e-4d5e-5a43-907e-81c8532ea7dd",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "60f6a42e-4d5e-5a43-907e-81c8532ea7dd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>respiratory syncytial virus pre-fusion F protein every morning (start date: 1997-06) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "respiratory syncytial virus pre-fusion F protein every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "effectivePeriod": {
+     "start": "1997-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:caf00ec2-a02d-5dcb-a5eb-804719cd4c2f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "caf00ec2-a02d-5dcb-a5eb-804719cd4c2f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>meclizine (dose: 2 puffs; end date: 1971-09-11; frequency: twice a day) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6676"
+      }
+     ],
+     "text": "meclizine"
+    },
+    "subject": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "effectivePeriod": {
+     "end": "1971-09-11"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5663bfce-7356-557e-9640-f29efd7a8edc",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "5663bfce-7356-557e-9640-f29efd7a8edc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had adacel vaccine (date: 1983-03-08; lot: LOT6732) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "115"
+      }
+     ],
+     "text": "had adacel vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:1b2a62c5-c635-5e18-9919-7d518ff01a69"
+    },
+    "occurrenceDateTime": "1983-03-08",
+    "lotNumber": "LOT6732",
+    "primarySource": false
+   }
+  }
+ ]
+}

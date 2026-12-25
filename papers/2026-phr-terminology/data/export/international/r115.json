@@ -1,0 +1,1187 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:ed5dc92b-9e91-5e92-9ef7-17c7d27a9174"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:a186722e-303b-5a8c-b86a-5f88ff9dd640",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "a186722e-303b-5a8c-b86a-5f88ff9dd640",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking solu-medrol every day (dose: 1 tablet; frequency: twice a day)</li><li>Trulicity (reason: for mood; route: oral; start date: 1965)</li><li>lisinopril if my numbers don't improve (dose: 10 mg; frequency: twice a day; reason: for blood pressure control)</li><li>fluticasone/salmeterol twice a day</li><li>Over-the-Counter Medications: my mother takes warfarin (dose: 5 mg; frequency: twice a day; route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6315804f-8440-52cc-bd09-350ec36b0afe"
+       },
+       {
+        "reference": "urn:uuid:bd62ec2b-e91c-5035-88cb-eeb409d1f7f3"
+       },
+       {
+        "reference": "urn:uuid:3dd3bd61-6731-5567-9e9c-6ca7038955a7"
+       },
+       {
+        "reference": "urn:uuid:cc264078-cb85-5fe2-b11d-53a071439d89"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish allergy ruled out (reaction: trouble breathing; severity: Moderate) [resolved]</li><li>sulfa drugs is fine for me (reaction: hives; severity: Moderate)</li><li>aspirin: no (reaction: hives; severity: Moderate) [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b9e82705-8bac-5d3b-83d1-4c166ecb6bee"
+       },
+       {
+        "reference": "urn:uuid:151a289b-2b1c-5fc4-92a4-71a000642f3e"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>should the patient hypothyroidism (onset date: 1970-12) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2c65d16c-6066-54dd-872e-228da092a111"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had hibtiter vaccine</li><li>had rotarix vaccine (date: 2024-12-19)</li><li>had imovax id vaccine (lot: LOT6025)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:76905036-08db-57c2-ac59-de2bbda493ad"
+       },
+       {
+        "reference": "urn:uuid:c07c0540-23db-52a0-8529-4f64115f2d15"
+       },
+       {
+        "reference": "urn:uuid:1bb208da-5a82-5e14-ba70-785bf87d5b0f"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bilateral reduction mammoplasty (facility: Synthetic General Hospital)</li><li>Low-dose chest CT (date: 1987) [inactive]</li><li>Pap smear (date: 2015-02; result: normal) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4d7e1621-4ebc-5a45-90be-f24b31c52669"
+       },
+       {
+        "reference": "urn:uuid:823d170f-b946-5d70-ada1-d3fa8b62d290"
+       },
+       {
+        "reference": "urn:uuid:04748937-b5b3-5793-98bb-b92c71f8fc48"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Magnesium (date: 2005-07; value: 2)</li><li>Sickle Cell Preparation (date: 1969-04-14; value: POS)</li><li>Carcinoembyronic Antigen (CEA) (date: 1989-12-13; value: 11)</li><li>Ketone, Urine (date: 2016-09-06; value: NEG)</li><li>Fibrin Degradation Products (date: 2001-08-19; unit: ug/mL; value: 0-10)</li><li>Atypical Lymphocytes (reference range: see report; value: 0) [inactive, not yet reviewed by the person]</li><li>RBC, Pleural (date: 2010-08-12; unit: #/uL; value: 5920)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8c7a7b43-29ba-54cf-a415-5ff3292bc185"
+       },
+       {
+        "reference": "urn:uuid:7f75c2df-59f2-5881-a4db-91aa23106bd7"
+       },
+       {
+        "reference": "urn:uuid:1b8ae826-4297-5c25-b209-97acffa74447"
+       },
+       {
+        "reference": "urn:uuid:b5c019e7-6cef-5ef8-b40e-08d980aae179"
+       },
+       {
+        "reference": "urn:uuid:c700f004-5b6e-5747-acc8-c636a75780e0"
+       },
+       {
+        "reference": "urn:uuid:e48918f4-e4f8-508d-8b9a-0a5e621cdfe7"
+       },
+       {
+        "reference": "urn:uuid:3309f309-f313-54d3-a87c-1b7206420352"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2f55244f-12ee-5b91-a522-01c0afbae921"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Temperature when sick</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia</li><li>Appendicitis</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Father: heart attack at 52</li><li>Grandfather: stroke [inactive]</li><li>Mother: breast cancer</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "aa98d479-fdbc-500e-a60a-ed48c5519afb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person115 Synthetic, born 1947-11-10. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person115 Synthetic"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1947-11-10",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6315804f-8440-52cc-bd09-350ec36b0afe",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "6315804f-8440-52cc-bd09-350ec36b0afe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking solu-medrol every day (dose: 1 tablet; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "203856"
+      }
+     ],
+     "text": "taking solu-medrol every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bd62ec2b-e91c-5035-88cb-eeb409d1f7f3",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "bd62ec2b-e91c-5035-88cb-eeb409d1f7f3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Trulicity (reason: for mood; route: oral; start date: 1965)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1551296"
+      }
+     ],
+     "text": "Trulicity"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "effectivePeriod": {
+     "start": "1965"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3dd3bd61-6731-5567-9e9c-6ca7038955a7",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "3dd3bd61-6731-5567-9e9c-6ca7038955a7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lisinopril if my numbers don't improve (dose: 10 mg; frequency: twice a day; reason: for blood pressure control)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "lisinopril if my numbers don't improve"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cc264078-cb85-5fe2-b11d-53a071439d89",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "cc264078-cb85-5fe2-b11d-53a071439d89",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>fluticasone/salmeterol twice a day</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "284635"
+      }
+     ],
+     "text": "fluticasone/salmeterol twice a day"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b9e82705-8bac-5d3b-83d1-4c166ecb6bee",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "b9e82705-8bac-5d3b-83d1-4c166ecb6bee",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish allergy ruled out (reaction: trouble breathing; severity: Moderate) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish allergy ruled out"
+    },
+    "patient": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:151a289b-2b1c-5fc4-92a4-71a000642f3e",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "151a289b-2b1c-5fc4-92a4-71a000642f3e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs is fine for me (reaction: hives; severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "sulfa drugs is fine for me"
+    },
+    "patient": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2c65d16c-6066-54dd-872e-228da092a111",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "2c65d16c-6066-54dd-872e-228da092a111",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>should the patient hypothyroidism (onset date: 1970-12) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "40930008"
+      }
+     ],
+     "text": "should the patient hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "onsetDateTime": "1970-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:76905036-08db-57c2-ac59-de2bbda493ad",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "76905036-08db-57c2-ac59-de2bbda493ad",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had hibtiter vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "47"
+      }
+     ],
+     "text": "had hibtiter vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c07c0540-23db-52a0-8529-4f64115f2d15",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c07c0540-23db-52a0-8529-4f64115f2d15",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had rotarix vaccine (date: 2024-12-19)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "119"
+      }
+     ],
+     "text": "had rotarix vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "occurrenceDateTime": "2024-12-19",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1bb208da-5a82-5e14-ba70-785bf87d5b0f",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "1bb208da-5a82-5e14-ba70-785bf87d5b0f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had imovax id vaccine (lot: LOT6025)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "40"
+      }
+     ],
+     "text": "had imovax id vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT6025",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d7e1621-4ebc-5a45-90be-f24b31c52669",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "4d7e1621-4ebc-5a45-90be-f24b31c52669",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bilateral reduction mammoplasty (facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "237421005"
+      }
+     ],
+     "text": "bilateral reduction mammoplasty"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:823d170f-b946-5d70-ada1-d3fa8b62d290",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "823d170f-b946-5d70-ada1-d3fa8b62d290",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT (date: 1987) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "performedDateTime": "1987"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:04748937-b5b3-5793-98bb-b92c71f8fc48",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "04748937-b5b3-5793-98bb-b92c71f8fc48",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 2015-02; result: normal) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "performedDateTime": "2015-02",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8c7a7b43-29ba-54cf-a415-5ff3292bc185",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "8c7a7b43-29ba-54cf-a415-5ff3292bc185",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Magnesium (date: 2005-07; value: 2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Magnesium"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "effectiveDateTime": "2005-07",
+    "performer": [
+     {
+      "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7f75c2df-59f2-5881-a4db-91aa23106bd7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7f75c2df-59f2-5881-a4db-91aa23106bd7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sickle Cell Preparation (date: 1969-04-14; value: POS)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Sickle Cell Preparation"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "effectiveDateTime": "1969-04-14",
+    "performer": [
+     {
+      "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+     }
+    ],
+    "valueString": "POS"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1b8ae826-4297-5c25-b209-97acffa74447",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1b8ae826-4297-5c25-b209-97acffa74447",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Carcinoembyronic Antigen (CEA) (date: 1989-12-13; value: 11)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Carcinoembyronic Antigen (CEA)"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "effectiveDateTime": "1989-12-13",
+    "performer": [
+     {
+      "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+     }
+    ],
+    "valueQuantity": {
+     "value": 11
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b5c019e7-6cef-5ef8-b40e-08d980aae179",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b5c019e7-6cef-5ef8-b40e-08d980aae179",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ketone, Urine (date: 2016-09-06; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Ketone, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "effectiveDateTime": "2016-09-06",
+    "performer": [
+     {
+      "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c700f004-5b6e-5747-acc8-c636a75780e0",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c700f004-5b6e-5747-acc8-c636a75780e0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fibrin Degradation Products (date: 2001-08-19; unit: ug/mL; value: 0-10)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Fibrin Degradation Products"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "effectiveDateTime": "2001-08-19",
+    "performer": [
+     {
+      "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+     }
+    ],
+    "valueString": "0-10 ug/mL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e48918f4-e4f8-508d-8b9a-0a5e621cdfe7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e48918f4-e4f8-508d-8b9a-0a5e621cdfe7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Atypical Lymphocytes (reference range: see report; value: 0) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Atypical Lymphocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3309f309-f313-54d3-a87c-1b7206420352",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3309f309-f313-54d3-a87c-1b7206420352",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, Pleural (date: 2010-08-12; unit: #/uL; value: 5920)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "RBC, Pleural"
+    },
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "effectiveDateTime": "2010-08-12",
+    "performer": [
+     {
+      "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+     }
+    ],
+    "valueQuantity": {
+     "value": 5920,
+     "unit": "#/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f029ea90-7da8-53e8-b453-681cee7f575b",
+   "resource": {
+    "resourceType": "Device",
+    "id": "f029ea90-7da8-53e8-b453-681cee7f575b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2f55244f-12ee-5b91-a522-01c0afbae921",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "2f55244f-12ee-5b91-a522-01c0afbae921",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:aa98d479-fdbc-500e-a60a-ed48c5519afb"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:f029ea90-7da8-53e8-b453-681cee7f575b"
+    }
+   }
+  }
+ ]
+}

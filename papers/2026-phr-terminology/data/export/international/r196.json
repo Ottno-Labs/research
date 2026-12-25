@@ -1,0 +1,456 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:b7d9f825-435f-59f4-be25-b92972fae19c"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:f92aae22-f7dd-5c26-ab0e-e3555c60b1f8",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "f92aae22-f7dd-5c26-ab0e-e3555c60b1f8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:c7ef2e31-dded-5b7b-8c7c-bec0beae9154"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:c7ef2e31-dded-5b7b-8c7c-bec0beae9154"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latex allergy was a misdiagnosis (reaction: swelling; severity: pretty bad)</li><li>tolerates penicillin fine (reaction: swelling)</li><li>bee stings: no (severity: pretty bad)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ae00b4a2-4201-5a5d-8483-83842172a74d"
+       },
+       {
+        "reference": "urn:uuid:2b411565-bc39-525c-b0de-2dfe3183497d"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Breast lumpectomy (date: 1974) [not yet reviewed by the person]</li><li>PSA blood test</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:40c2d727-baa2-5d36-a9ef-90f6519ef2ab"
+       },
+       {
+        "reference": "urn:uuid:7c6e9239-bb37-5116-941f-91c7d074fd57"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 1972-09)</li><li>Contact lenses (implanted date: 1969)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5b0b624f-791c-5289-a0fa-8fa222ce4c8e"
+       },
+       {
+        "reference": "urn:uuid:99ac5a0c-32a1-5fde-a08a-3b0494f3bfc8"
+       }
+      ]
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology [not yet reviewed by the person]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c7ef2e31-dded-5b7b-8c7c-bec0beae9154",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "c7ef2e31-dded-5b7b-8c7c-bec0beae9154",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person196 Synthetic, born 1974-11-23. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person196 Synthetic"
+     }
+    ],
+    "birthDate": "1974-11-23",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ae00b4a2-4201-5a5d-8483-83842172a74d",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "ae00b4a2-4201-5a5d-8483-83842172a74d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latex allergy was a misdiagnosis (reaction: swelling; severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "latex allergy was a misdiagnosis"
+    },
+    "patient": {
+     "reference": "urn:uuid:c7ef2e31-dded-5b7b-8c7c-bec0beae9154"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2b411565-bc39-525c-b0de-2dfe3183497d",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "2b411565-bc39-525c-b0de-2dfe3183497d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tolerates penicillin fine (reaction: swelling)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "tolerates penicillin fine"
+    },
+    "patient": {
+     "reference": "urn:uuid:c7ef2e31-dded-5b7b-8c7c-bec0beae9154"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:40c2d727-baa2-5d36-a9ef-90f6519ef2ab",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "40c2d727-baa2-5d36-a9ef-90f6519ef2ab",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Breast lumpectomy (date: 1974) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "392021009"
+      }
+     ],
+     "text": "Breast lumpectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:c7ef2e31-dded-5b7b-8c7c-bec0beae9154"
+    },
+    "performedDateTime": "1974"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7c6e9239-bb37-5116-941f-91c7d074fd57",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "7c6e9239-bb37-5116-941f-91c7d074fd57",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:c7ef2e31-dded-5b7b-8c7c-bec0beae9154"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f3ebddb4-d732-5117-ae6f-dee764881836",
+   "resource": {
+    "resourceType": "Device",
+    "id": "f3ebddb4-d732-5117-ae6f-dee764881836",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:c7ef2e31-dded-5b7b-8c7c-bec0beae9154"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5b0b624f-791c-5289-a0fa-8fa222ce4c8e",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "5b0b624f-791c-5289-a0fa-8fa222ce4c8e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 1972-09)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:c7ef2e31-dded-5b7b-8c7c-bec0beae9154"
+    },
+    "timingDateTime": "1972-09",
+    "device": {
+     "reference": "urn:uuid:f3ebddb4-d732-5117-ae6f-dee764881836"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f4cc24eb-8cba-578b-9511-e546787472cb",
+   "resource": {
+    "resourceType": "Device",
+    "id": "f4cc24eb-8cba-578b-9511-e546787472cb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:c7ef2e31-dded-5b7b-8c7c-bec0beae9154"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:99ac5a0c-32a1-5fde-a08a-3b0494f3bfc8",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "99ac5a0c-32a1-5fde-a08a-3b0494f3bfc8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses (implanted date: 1969)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:c7ef2e31-dded-5b7b-8c7c-bec0beae9154"
+    },
+    "timingDateTime": "1969",
+    "device": {
+     "reference": "urn:uuid:f4cc24eb-8cba-578b-9511-e546787472cb"
+    }
+   }
+  }
+ ]
+}

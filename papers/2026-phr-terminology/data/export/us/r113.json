@@ -1,0 +1,685 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:80fdbe29-5873-52e9-8a88-6dad925a5382"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:259fcb51-4c0a-5f71-a33f-22d6d6e6be90",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "259fcb51-4c0a-5f71-a33f-22d6d6e6be90",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:b4d7126a-2803-5bcf-b7ba-2fc42fea9042"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Celexa (reason: for stomach acid)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b693a4da-5194-503d-abeb-8a55ba8fc311"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insomnia (onset date: 2010-02-12)</li><li>Fx nasal (onset date: 1969-08-04)</li><li>FH: type 2 diabetes (onset date: 1979-01-03)</li><li>uncontrolled hypertension (resolved date: 2025-01-09) [resolved]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ec571614-9c7b-5964-9a5f-13def47527f4"
+       },
+       {
+        "reference": "urn:uuid:2af1f859-52c6-5fc9-b28e-bc220d64c6f8"
+       },
+       {
+        "reference": "urn:uuid:0b7c652e-d566-5c5e-9e37-c12a2e312742"
+       },
+       {
+        "reference": "urn:uuid:2e6aaa3b-c095-50c2-ba70-40be2e4c817b"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had engerix b-peds vaccine</li><li>PREVNAR 7 (date: 1963-11)</li><li>my son got flu shot (date: 1967-06-15)</li><li>hepatitis B vaccine scheduled (date: 1967-09)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:257638c2-0a5f-5bc4-8b63-d5d72fae7abe"
+       },
+       {
+        "reference": "urn:uuid:cb08beaa-8cbe-5203-8248-e4a12494d022"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pectus excavatum repair (date: 1996)</li><li>Colonoscopy (date: 2015)</li><li>Surgical History: never had hip replacement (date: 2010-06-13; facility: Synthetic General Hospital)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f4407b3e-6c52-5ce9-83d0-78c2f72c9ba8"
+       },
+       {
+        "reference": "urn:uuid:01a2ca86-9fea-50dc-a0f9-456e837e7299"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:72a40967-9340-5262-85f8-676b6c946659"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "5e8525dd-e31b-5616-90a4-02c1a7885386",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person113 Synthetic, born 1943-07-17. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person113"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1943-07-17",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b693a4da-5194-503d-abeb-8a55ba8fc311",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b693a4da-5194-503d-abeb-8a55ba8fc311",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Celexa (reason: for stomach acid)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "215928"
+      }
+     ],
+     "text": "Celexa"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ec571614-9c7b-5964-9a5f-13def47527f4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ec571614-9c7b-5964-9a5f-13def47527f4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insomnia (onset date: 2010-02-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "193462001"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "G47.00"
+      }
+     ],
+     "text": "Insomnia"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "onsetDateTime": "2010-02-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2af1f859-52c6-5fc9-b28e-bc220d64c6f8",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "2af1f859-52c6-5fc9-b28e-bc220d64c6f8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fx nasal (onset date: 1969-08-04)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Fx nasal"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "onsetDateTime": "1969-08-04"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0b7c652e-d566-5c5e-9e37-c12a2e312742",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "0b7c652e-d566-5c5e-9e37-c12a2e312742",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FH: type 2 diabetes (onset date: 1979-01-03)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "FH: type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "onsetDateTime": "1979-01-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2e6aaa3b-c095-50c2-ba70-40be2e4c817b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "2e6aaa3b-c095-50c2-ba70-40be2e4c817b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>uncontrolled hypertension (resolved date: 2025-01-09) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "uncontrolled hypertension"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "abatementDateTime": "2025-01-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:257638c2-0a5f-5bc4-8b63-d5d72fae7abe",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "257638c2-0a5f-5bc4-8b63-d5d72fae7abe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had engerix b-peds vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "08"
+      }
+     ],
+     "text": "had engerix b-peds vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cb08beaa-8cbe-5203-8248-e4a12494d022",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "cb08beaa-8cbe-5203-8248-e4a12494d022",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PREVNAR 7 (date: 1963-11)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "100"
+      }
+     ],
+     "text": "PREVNAR 7"
+    },
+    "patient": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "occurrenceDateTime": "1963-11",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f4407b3e-6c52-5ce9-83d0-78c2f72c9ba8",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f4407b3e-6c52-5ce9-83d0-78c2f72c9ba8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pectus excavatum repair (date: 1996)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "77969008"
+      }
+     ],
+     "text": "Pectus excavatum repair"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "performedDateTime": "1996"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:01a2ca86-9fea-50dc-a0f9-456e837e7299",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "01a2ca86-9fea-50dc-a0f9-456e837e7299",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 2015)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "performedDateTime": "2015"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:86a3da43-70ee-578d-a4c0-a212c2cf218c",
+   "resource": {
+    "resourceType": "Device",
+    "id": "86a3da43-70ee-578d-a4c0-a212c2cf218c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:72a40967-9340-5262-85f8-676b6c946659",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "72a40967-9340-5262-85f8-676b6c946659",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:5e8525dd-e31b-5616-90a4-02c1a7885386"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:86a3da43-70ee-578d-a4c0-a212c2cf218c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b4d7126a-2803-5bcf-b7ba-2fc42fea9042",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "b4d7126a-2803-5bcf-b7ba-2fc42fea9042",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

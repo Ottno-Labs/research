@@ -1,0 +1,1089 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:047c9d3b-ae16-509c-980c-4f3b6de7bda0"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:863b5895-9f2b-55eb-89bf-d9eb1a20dcad",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "863b5895-9f2b-55eb-89bf-d9eb1a20dcad",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gabapentin, never miss a dose (dose: 5 mg; frequency: daily; reason: for blood pressure control; start date: 1970-11-09)</li><li>lovasttin (dose: 2 puffs; frequency: daily; start date: 1992-10-03) [not yet reviewed by the person]</li><li>omepraole (dose: 1 tablet; frequency: twice a day; route: oral; start date: 2021) [inactive]</li><li>pirtobrutinib (reason: for cholesterol management) [not yet reviewed by the person]</li><li>methylprednisolone (dose: 5 mg; frequency: twice a day; reason: for blood sugar; start date: 1990)</li><li>metformin once daily (dose: 10 mg; frequency: twice a day) [inactive]</li><li>tirzepatide (dose: 2 puffs; frequency: daily) [not yet reviewed by the person]</li><li>Nereus (dose: 10 mg; frequency: twice a day; start date: 1970-04-19) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:811c346d-0a30-5ee9-a0f6-f36446cfcd97"
+       },
+       {
+        "reference": "urn:uuid:25bfa809-6f48-5982-8d1f-688a5e263e9a"
+       },
+       {
+        "reference": "urn:uuid:c683dc43-8f97-5831-811e-054e0ae9a26b"
+       },
+       {
+        "reference": "urn:uuid:e372c529-0f5b-53d1-a015-c7e8ef8a7f69"
+       },
+       {
+        "reference": "urn:uuid:20fcad25-933b-5b76-85f2-b1354156bbc1"
+       },
+       {
+        "reference": "urn:uuid:5856b0dc-a9de-53ee-9d22-cb05b6fc954a"
+       },
+       {
+        "reference": "urn:uuid:5d614ba4-2379-5e95-b21d-35ed4b05e0d9"
+       },
+       {
+        "reference": "urn:uuid:8fc00b12-eefa-52a6-a849-789672aa5881"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lisinopril \u202e10 mg\u202c daily</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:af44de4d-98d5-56b9-8fc4-efc4a5b2184d"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>neck spasm (onset date: 1998-10)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:299f1e26-db06-573c-bb53-105c108e0efb"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RabAvert (date: 2017) [inactive]</li><li>had fluzone quadrivalent southern hemisphere, pediatric vaccine (date: 1967-05-15) [not yet reviewed by the person]</li><li>had menactra vaccine (date: 1970) [inactive]</li><li>not sure if I had flu shot (date: 1983-06) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e847f4ac-071d-5e77-89cb-de4ef055990b"
+       },
+       {
+        "reference": "urn:uuid:0528df3b-fc5b-594f-b71e-db2b2bc04944"
+       },
+       {
+        "reference": "urn:uuid:0deaae3f-059e-5d2a-93d8-162229b725bd"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Surgical History: mother had cesarean section [not yet reviewed by the person]</li><li>Surgical History: have not had tonsillectomy (date: 1980-04-15) [inactive]</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Transferrin (value: 166) [not yet reviewed by the person]</li><li>Length of Urine Collection (date: 2017-01; value: RANDOM)</li><li>Creatine Kinase, MB Isoenzyme (unit: ng/mL; value: 6) [inactive]</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d05c815c-1a53-5a1c-b42f-ba0a5e2f23c9"
+       },
+       {
+        "reference": "urn:uuid:94e0a83c-4322-594c-b2ba-c95ce0d6204c"
+       },
+       {
+        "reference": "urn:uuid:5a29d290-102c-52ff-a248-38eedb45d5f7"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses [inactive]</li><li>Pacemaker (implanted date: 1981)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f7ef7544-cd12-5aca-8d48-d29691b7f0e2"
+       },
+       {
+        "reference": "urn:uuid:5f47e261-c68e-576d-9e5e-ffda63317e51"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Living will</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "bfeb6488-db6e-5833-bad1-31199e58ec68",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person180 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person180"
+      ]
+     }
+    ],
+    "gender": "female",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:811c346d-0a30-5ee9-a0f6-f36446cfcd97",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "811c346d-0a30-5ee9-a0f6-f36446cfcd97",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gabapentin, never miss a dose (dose: 5 mg; frequency: daily; reason: for blood pressure control; start date: 1970-11-09)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "gabapentin, never miss a dose"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "effectivePeriod": {
+     "start": "1970-11-09"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:25bfa809-6f48-5982-8d1f-688a5e263e9a",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "25bfa809-6f48-5982-8d1f-688a5e263e9a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lovasttin (dose: 2 puffs; frequency: daily; start date: 1992-10-03) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6472"
+      }
+     ],
+     "text": "lovasttin"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "effectivePeriod": {
+     "start": "1992-10-03"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c683dc43-8f97-5831-811e-054e0ae9a26b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c683dc43-8f97-5831-811e-054e0ae9a26b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>omepraole (dose: 1 tablet; frequency: twice a day; route: oral; start date: 2021) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7646"
+      }
+     ],
+     "text": "omepraole"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "effectivePeriod": {
+     "start": "2021",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e372c529-0f5b-53d1-a015-c7e8ef8a7f69",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "e372c529-0f5b-53d1-a015-c7e8ef8a7f69",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pirtobrutinib (reason: for cholesterol management) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "pirtobrutinib"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:20fcad25-933b-5b76-85f2-b1354156bbc1",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "20fcad25-933b-5b76-85f2-b1354156bbc1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>methylprednisolone (dose: 5 mg; frequency: twice a day; reason: for blood sugar; start date: 1990)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6902"
+      }
+     ],
+     "text": "methylprednisolone"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "effectivePeriod": {
+     "start": "1990"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5856b0dc-a9de-53ee-9d22-cb05b6fc954a",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "5856b0dc-a9de-53ee-9d22-cb05b6fc954a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>metformin once daily (dose: 10 mg; frequency: twice a day) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6809"
+      }
+     ],
+     "text": "metformin once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5d614ba4-2379-5e95-b21d-35ed4b05e0d9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "5d614ba4-2379-5e95-b21d-35ed4b05e0d9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tirzepatide (dose: 2 puffs; frequency: daily) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2601723"
+      }
+     ],
+     "text": "tirzepatide"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8fc00b12-eefa-52a6-a849-789672aa5881",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8fc00b12-eefa-52a6-a849-789672aa5881",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nereus (dose: 10 mg; frequency: twice a day; start date: 1970-04-19) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Nereus"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "effectivePeriod": {
+     "start": "1970-04-19"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:af44de4d-98d5-56b9-8fc4-efc4a5b2184d",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "af44de4d-98d5-56b9-8fc4-efc4a5b2184d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lisinopril \u202e10 mg\u202c daily</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "lisinopril \u202e10 mg\u202c daily"
+    },
+    "patient": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:299f1e26-db06-573c-bb53-105c108e0efb",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "299f1e26-db06-573c-bb53-105c108e0efb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>neck spasm (onset date: 1998-10)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "neck spasm"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "onsetDateTime": "1998-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e847f4ac-071d-5e77-89cb-de4ef055990b",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "e847f4ac-071d-5e77-89cb-de4ef055990b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RabAvert (date: 2017) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "176"
+      }
+     ],
+     "text": "RabAvert"
+    },
+    "patient": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "occurrenceDateTime": "2017",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0528df3b-fc5b-594f-b71e-db2b2bc04944",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "0528df3b-fc5b-594f-b71e-db2b2bc04944",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had fluzone quadrivalent southern hemisphere, pediatric vaccine (date: 1967-05-15) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "200"
+      }
+     ],
+     "text": "had fluzone quadrivalent southern hemisphere, pediatric vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "occurrenceDateTime": "1967-05-15",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0deaae3f-059e-5d2a-93d8-162229b725bd",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "0deaae3f-059e-5d2a-93d8-162229b725bd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had menactra vaccine (date: 1970) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "114"
+      }
+     ],
+     "text": "had menactra vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "occurrenceDateTime": "1970",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d05c815c-1a53-5a1c-b42f-ba0a5e2f23c9",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d05c815c-1a53-5a1c-b42f-ba0a5e2f23c9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Transferrin (value: 166) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Transferrin"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+     }
+    ],
+    "valueQuantity": {
+     "value": 166
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:94e0a83c-4322-594c-b2ba-c95ce0d6204c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "94e0a83c-4322-594c-b2ba-c95ce0d6204c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Length of Urine Collection (date: 2017-01; value: RANDOM)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Length of Urine Collection"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "effectiveDateTime": "2017-01",
+    "performer": [
+     {
+      "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+     }
+    ],
+    "valueString": "RANDOM"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5a29d290-102c-52ff-a248-38eedb45d5f7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5a29d290-102c-52ff-a248-38eedb45d5f7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Creatine Kinase, MB Isoenzyme (unit: ng/mL; value: 6) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "13969-1"
+      }
+     ],
+     "text": "Creatine Kinase, MB Isoenzyme"
+    },
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+     }
+    ],
+    "valueQuantity": {
+     "value": 6,
+     "unit": "ng/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ng/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7c23a4c6-151e-51c1-b9b2-14242d5e4f0a",
+   "resource": {
+    "resourceType": "Device",
+    "id": "7c23a4c6-151e-51c1-b9b2-14242d5e4f0a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f7ef7544-cd12-5aca-8d48-d29691b7f0e2",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "f7ef7544-cd12-5aca-8d48-d29691b7f0e2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:7c23a4c6-151e-51c1-b9b2-14242d5e4f0a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:75701f50-ad34-5ed7-a806-df34656fc9d4",
+   "resource": {
+    "resourceType": "Device",
+    "id": "75701f50-ad34-5ed7-a806-df34656fc9d4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5f47e261-c68e-576d-9e5e-ffda63317e51",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "5f47e261-c68e-576d-9e5e-ffda63317e51",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1981)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:bfeb6488-db6e-5833-bad1-31199e58ec68"
+    },
+    "timingDateTime": "1981",
+    "device": {
+     "reference": "urn:uuid:75701f50-ad34-5ed7-a806-df34656fc9d4"
+    }
+   }
+  }
+ ]
+}

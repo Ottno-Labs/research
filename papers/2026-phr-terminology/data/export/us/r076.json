@@ -1,0 +1,915 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:5d09316b-d25b-5eab-9905-04a842b36632"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:7d81f486-1c69-5241-b24f-c9a7d1afa932",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "7d81f486-1c69-5241-b24f-c9a7d1afa932",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:f39cfd2a-5003-54f1-9c85-5fd3464a24aa"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>benazepril at bedtime (dose: 10 mg; frequency: daily; start date: 1979)</li><li>taking sprix every day</li><li>lazertinib (dose: 5 mg; frequency: daily; start date: 1966)</li><li>aripiprazole 10 mg every morning (dose: 10 mg; frequency: twice a day)</li><li>Current Prescription Medications: can't tolerate gabapentin (dose: 5 mg; frequency: twice a day; start date: 1994)</li><li>Over-the-Counter Medications: I think it's levothyroxine (reason: for thyroid replacement; route: oral; start date: 2016-07)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:da02307e-688c-5e7f-a36d-3e2dc4a64b8c"
+       },
+       {
+        "reference": "urn:uuid:8ac25060-db68-53d9-a5b0-18993a274639"
+       },
+       {
+        "reference": "urn:uuid:cc996945-ad52-5ed0-961d-f33750c33614"
+       },
+       {
+        "reference": "urn:uuid:fa279a22-f3ca-5a88-918b-267113d5127e"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>no reaction to latex [resolved]</li><li>warfarin &lt;!-- comment --&gt; 5 mg</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a3176175-f051-581c-97f6-8a8e9b8d5e7c"
+       },
+       {
+        "reference": "urn:uuid:49b744a0-7e5a-5cb4-8043-a3c99bc0087c"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mites (onset date: 2008-05; resolved date: 1999-02-07)</li><li>Recent Diagnoses: what must be ruled out is hypothyroidism (onset date: 2026-09-16)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:81959386-2eb6-52f9-a82e-2adb2c4e0b77"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sanofi COVID-19 (date: 1992-11-28; lot: LOT2241) [not yet reviewed by the person]</li><li>Afluria, preservative free</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:51b18ef0-64c9-5274-a13d-e3941f573e74"
+       },
+       {
+        "reference": "urn:uuid:ba6ce427-4749-5504-b09c-2cb620473dfb"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>exploratory laparotomy</li><li>Reduction of buttocks (date: 2020-03)</li><li>Augmentation mammoplasty (date: 2001-06-15) [inactive]</li><li>Mammogram</li><li>Pap smear (date: 2022)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6c4c763f-32eb-537b-be5e-b5c5d25d324f"
+       },
+       {
+        "reference": "urn:uuid:f9b5017e-4f45-57b3-a940-c59d4c3cfdd3"
+       },
+       {
+        "reference": "urn:uuid:c08f1f98-3aa4-53f3-8942-b125c1056760"
+       },
+       {
+        "reference": "urn:uuid:da7262a3-0b70-587f-84f9-bfe12d01f2de"
+       },
+       {
+        "reference": "urn:uuid:43d1602c-c92e-5f18-8c63-4f1fd1f9018c"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bands (reference range: see report; value: 0)</li><li>Absolute CD8 Count (reference range: see report; unit: #/uL; value: 602)</li><li>Triglycer, Body Fluid (date: 2007-11-01; value: 36)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:217bfb5f-6b94-5178-96d3-3c44916f6bc8"
+       },
+       {
+        "reference": "urn:uuid:105eb6f1-5b7e-58f5-820c-0052c580332e"
+       },
+       {
+        "reference": "urn:uuid:45dd9066-3e72-5dc2-8416-563a0d45a37e"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "4345aed4-46d9-53f8-83af-9553a09c7329",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person76 Synthetic, born 1953-12-28. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person76"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1953-12-28",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:da02307e-688c-5e7f-a36d-3e2dc4a64b8c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "da02307e-688c-5e7f-a36d-3e2dc4a64b8c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>benazepril at bedtime (dose: 10 mg; frequency: daily; start date: 1979)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "18867"
+      }
+     ],
+     "text": "benazepril at bedtime"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "effectivePeriod": {
+     "start": "1979"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8ac25060-db68-53d9-a5b0-18993a274639",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8ac25060-db68-53d9-a5b0-18993a274639",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking sprix every day</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "992421"
+      }
+     ],
+     "text": "taking sprix every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cc996945-ad52-5ed0-961d-f33750c33614",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "cc996945-ad52-5ed0-961d-f33750c33614",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lazertinib (dose: 5 mg; frequency: daily; start date: 1966)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "lazertinib"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "effectivePeriod": {
+     "start": "1966"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fa279a22-f3ca-5a88-918b-267113d5127e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "fa279a22-f3ca-5a88-918b-267113d5127e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>aripiprazole 10 mg every morning (dose: 10 mg; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "89013"
+      }
+     ],
+     "text": "aripiprazole 10 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a3176175-f051-581c-97f6-8a8e9b8d5e7c",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "a3176175-f051-581c-97f6-8a8e9b8d5e7c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>no reaction to latex [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "no reaction to latex"
+    },
+    "patient": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:49b744a0-7e5a-5cb4-8043-a3c99bc0087c",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "49b744a0-7e5a-5cb4-8043-a3c99bc0087c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>warfarin &lt;!-- comment --&gt; 5 mg</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "warfarin <!-- comment --> 5 mg"
+    },
+    "patient": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:81959386-2eb6-52f9-a82e-2adb2c4e0b77",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "81959386-2eb6-52f9-a82e-2adb2c4e0b77",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mites (onset date: 2008-05; resolved date: 1999-02-07)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "mites"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "onsetDateTime": "2008-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:51b18ef0-64c9-5274-a13d-e3941f573e74",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "51b18ef0-64c9-5274-a13d-e3941f573e74",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sanofi COVID-19 (date: 1992-11-28; lot: LOT2241) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Sanofi COVID-19"
+    },
+    "patient": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "occurrenceDateTime": "1992-11-28",
+    "lotNumber": "LOT2241",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ba6ce427-4749-5504-b09c-2cb620473dfb",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "ba6ce427-4749-5504-b09c-2cb620473dfb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Afluria, preservative free</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "140"
+      }
+     ],
+     "text": "Afluria, preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6c4c763f-32eb-537b-be5e-b5c5d25d324f",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "6c4c763f-32eb-537b-be5e-b5c5d25d324f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>exploratory laparotomy</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "74770008"
+      }
+     ],
+     "text": "exploratory laparotomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f9b5017e-4f45-57b3-a940-c59d4c3cfdd3",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f9b5017e-4f45-57b3-a940-c59d4c3cfdd3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Reduction of buttocks (date: 2020-03)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "37158000"
+      }
+     ],
+     "text": "Reduction of buttocks"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "performedDateTime": "2020-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c08f1f98-3aa4-53f3-8942-b125c1056760",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "c08f1f98-3aa4-53f3-8942-b125c1056760",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Augmentation mammoplasty (date: 2001-06-15) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "22890008"
+      }
+     ],
+     "text": "Augmentation mammoplasty"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "performedDateTime": "2001-06-15"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:da7262a3-0b70-587f-84f9-bfe12d01f2de",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "da7262a3-0b70-587f-84f9-bfe12d01f2de",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:43d1602c-c92e-5f18-8c63-4f1fd1f9018c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "43d1602c-c92e-5f18-8c63-4f1fd1f9018c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 2022)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "performedDateTime": "2022"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:217bfb5f-6b94-5178-96d3-3c44916f6bc8",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "217bfb5f-6b94-5178-96d3-3c44916f6bc8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bands (reference range: see report; value: 0)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bands"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:105eb6f1-5b7e-58f5-820c-0052c580332e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "105eb6f1-5b7e-58f5-820c-0052c580332e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Absolute CD8 Count (reference range: see report; unit: #/uL; value: 602)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Absolute CD8 Count"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+     }
+    ],
+    "valueQuantity": {
+     "value": 602,
+     "unit": "#/uL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:45dd9066-3e72-5dc2-8416-563a0d45a37e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "45dd9066-3e72-5dc2-8416-563a0d45a37e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Triglycer, Body Fluid (date: 2007-11-01; value: 36)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Triglycer, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+    },
+    "effectiveDateTime": "2007-11-01",
+    "performer": [
+     {
+      "reference": "urn:uuid:4345aed4-46d9-53f8-83af-9553a09c7329"
+     }
+    ],
+    "valueQuantity": {
+     "value": 36
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f39cfd2a-5003-54f1-9c85-5fd3464a24aa",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "f39cfd2a-5003-54f1-9c85-5fd3464a24aa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

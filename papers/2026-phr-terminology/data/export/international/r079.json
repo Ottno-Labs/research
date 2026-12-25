@@ -1,0 +1,1091 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:733eb791-2240-539b-8054-7bc414f5a81a"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:03792a98-e8ff-54bc-a612-9723dab60bdd",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "03792a98-e8ff-54bc-a612-9723dab60bdd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>midodrine every morning (start date: 2002-03-19) [not yet reviewed by the person]</li><li>tramaddol (reason: for nerve pain relief; route: oral)</li><li>Licart (dose: 10 mg; frequency: daily)</li><li>sertraline (refilled last week) (start date: 2007)</li><li>trazodone (dose: 2 puffs; end date: 2025-05; frequency: twice a day) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:334dab4e-dbb6-5d26-97b7-7436249549f5"
+       },
+       {
+        "reference": "urn:uuid:f94adff7-3069-5743-9e12-ebe69b7030fa"
+       },
+       {
+        "reference": "urn:uuid:ad847c0a-d85f-5778-85bb-b1c5c3eed1be"
+       },
+       {
+        "reference": "urn:uuid:bada1a14-6c96-5b1b-9603-7b6fa84f7ca8"
+       },
+       {
+        "reference": "urn:uuid:6fca0aaf-5553-5b06-88f5-af67f930596e"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible shellfish allergy (onset date: 1999-11-02) [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b0e6b617-5c78-50de-bd1c-e9156370d4eb"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rule the patient out migraine</li><li>Hyperpigmentation [inactive, not yet reviewed by the person]</li><li>evaluate for asthma (onset date: 2022-11-19)</li><li>Medical Conditions: no cause of hypothyroidism (onset date: 2001) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:715dd333-1ef4-5d55-b7b7-55d5c844d425"
+       },
+       {
+        "reference": "urn:uuid:1a8156eb-0a43-5c4f-b269-f50d3f8c4d15"
+       },
+       {
+        "reference": "urn:uuid:032f1e2a-b29d-5329-8fb4-040d2215cb62"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>missed Shingrix (date: 1972)</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pre-op for cesarean section on Friday (date: 2005; facility: Synthetic General Hospital) [not yet reviewed by the person]</li><li>Surgical History: upcoming hysterectomy (date: 2024)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0ade3ae9-16bb-5a9f-a013-dd41f93a63c8"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thyroxine (T4) (value: 5.4)</li><li>MCHC (date: 1969-01-26; unit: %; value: 33.5) [inactive]</li><li>Albumin, Ascites (reference range: see report; unit: g/dL; value: 1.6) [not yet reviewed by the person]</li><li>Amylase, Urine (date: 1981-10-22; unit: U/L; value: 13)</li><li>CD41 (reference range: see report; value: DONE)</li><li>Polys, Ascites (reference range: see report; unit: %; value: 8)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:45adea97-1b3c-5026-80d9-50de0cc483cf"
+       },
+       {
+        "reference": "urn:uuid:5a703e5f-0240-5c52-b497-71e5f7d4c421"
+       },
+       {
+        "reference": "urn:uuid:0ff1c03b-0627-53e2-ba8d-1663c589046c"
+       },
+       {
+        "reference": "urn:uuid:d9161b02-2907-5a52-aa94-ec0a64a235ba"
+       },
+       {
+        "reference": "urn:uuid:6959f596-bc8d-524a-a05c-856a0eb9bdea"
+       },
+       {
+        "reference": "urn:uuid:e0491c68-8943-5a67-90bf-bfc55991c756"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:61eb3ad5-79f0-59c3-855a-794bcdc21dbc"
+       }
+      ]
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Appendicitis</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sister: type 1 diabetes</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Example, endocrinology [inactive]</li><li>Dr. Synthetic, cardiology [inactive]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "71b2ac1c-d0ec-57c9-9222-8608e0ba8331",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person79 Synthetic, born 1947-06-06. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person79"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1947-06-06",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:334dab4e-dbb6-5d26-97b7-7436249549f5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "334dab4e-dbb6-5d26-97b7-7436249549f5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>midodrine every morning (start date: 2002-03-19) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6963"
+      }
+     ],
+     "text": "midodrine every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "effectivePeriod": {
+     "start": "2002-03-19"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f94adff7-3069-5743-9e12-ebe69b7030fa",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f94adff7-3069-5743-9e12-ebe69b7030fa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tramaddol (reason: for nerve pain relief; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10689"
+      }
+     ],
+     "text": "tramaddol"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ad847c0a-d85f-5778-85bb-b1c5c3eed1be",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ad847c0a-d85f-5778-85bb-b1c5c3eed1be",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Licart (dose: 10 mg; frequency: daily)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2385121"
+      }
+     ],
+     "text": "Licart"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bada1a14-6c96-5b1b-9603-7b6fa84f7ca8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "bada1a14-6c96-5b1b-9603-7b6fa84f7ca8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sertraline (refilled last week) (start date: 2007)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "36437"
+      }
+     ],
+     "text": "sertraline (refilled last week)"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "effectivePeriod": {
+     "start": "2007"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6fca0aaf-5553-5b06-88f5-af67f930596e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "6fca0aaf-5553-5b06-88f5-af67f930596e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>trazodone (dose: 2 puffs; end date: 2025-05; frequency: twice a day) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10737"
+      }
+     ],
+     "text": "trazodone"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "effectivePeriod": {
+     "end": "2025-05"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b0e6b617-5c78-50de-bd1c-e9156370d4eb",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "b0e6b617-5c78-50de-bd1c-e9156370d4eb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible shellfish allergy (onset date: 1999-11-02) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "possible shellfish allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "onsetDateTime": "1999-11-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:715dd333-1ef4-5d55-b7b7-55d5c844d425",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "715dd333-1ef4-5d55-b7b7-55d5c844d425",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rule the patient out migraine</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "rule the patient out migraine"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1a8156eb-0a43-5c4f-b269-f50d3f8c4d15",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "1a8156eb-0a43-5c4f-b269-f50d3f8c4d15",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hyperpigmentation [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "49765009"
+      }
+     ],
+     "text": "Hyperpigmentation"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:032f1e2a-b29d-5329-8fb4-040d2215cb62",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "032f1e2a-b29d-5329-8fb4-040d2215cb62",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>evaluate for asthma (onset date: 2022-11-19)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "195967001"
+      }
+     ],
+     "text": "evaluate for asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "onsetDateTime": "2022-11-19"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0ade3ae9-16bb-5a9f-a013-dd41f93a63c8",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "0ade3ae9-16bb-5a9f-a013-dd41f93a63c8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pre-op for cesarean section on Friday (date: 2005; facility: Synthetic General Hospital) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "pre-op for cesarean section on Friday"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "performedDateTime": "2005",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:45adea97-1b3c-5026-80d9-50de0cc483cf",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "45adea97-1b3c-5026-80d9-50de0cc483cf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thyroxine (T4) (value: 5.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Thyroxine (T4)"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+     }
+    ],
+    "valueQuantity": {
+     "value": 5.4
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5a703e5f-0240-5c52-b497-71e5f7d4c421",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5a703e5f-0240-5c52-b497-71e5f7d4c421",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MCHC (date: 1969-01-26; unit: %; value: 33.5) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "MCHC"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "effectiveDateTime": "1969-01-26",
+    "performer": [
+     {
+      "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+     }
+    ],
+    "valueQuantity": {
+     "value": 33.5,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0ff1c03b-0627-53e2-ba8d-1663c589046c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0ff1c03b-0627-53e2-ba8d-1663c589046c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Albumin, Ascites (reference range: see report; unit: g/dL; value: 1.6) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Albumin, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.6,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d9161b02-2907-5a52-aa94-ec0a64a235ba",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d9161b02-2907-5a52-aa94-ec0a64a235ba",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Amylase, Urine (date: 1981-10-22; unit: U/L; value: 13)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Amylase, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "effectiveDateTime": "1981-10-22",
+    "performer": [
+     {
+      "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+     }
+    ],
+    "valueQuantity": {
+     "value": 13,
+     "unit": "U/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "U/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6959f596-bc8d-524a-a05c-856a0eb9bdea",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "6959f596-bc8d-524a-a05c-856a0eb9bdea",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD41 (reference range: see report; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD41"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e0491c68-8943-5a67-90bf-bfc55991c756",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e0491c68-8943-5a67-90bf-bfc55991c756",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Polys, Ascites (reference range: see report; unit: %; value: 8)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Polys, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+     }
+    ],
+    "valueQuantity": {
+     "value": 8,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1ce40bd4-927d-571d-8b99-e4403652db21",
+   "resource": {
+    "resourceType": "Device",
+    "id": "1ce40bd4-927d-571d-8b99-e4403652db21",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:61eb3ad5-79f0-59c3-855a-794bcdc21dbc",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "61eb3ad5-79f0-59c3-855a-794bcdc21dbc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:71b2ac1c-d0ec-57c9-9222-8608e0ba8331"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:1ce40bd4-927d-571d-8b99-e4403652db21"
+    }
+   }
+  }
+ ]
+}

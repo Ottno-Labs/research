@@ -1,0 +1,985 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:558d288e-25bc-5ab2-b945-ee528084b6bb"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:52f9a2d1-06a4-5cec-96f9-55f34993f183",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "52f9a2d1-06a4-5cec-96f9-55f34993f183",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:ae3e27c0-c7b0-5d0c-a8d0-685310e0f617"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>olmesartan (route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1018ed33-4d30-5b0d-ab4a-4f9ea9580e21"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latex - throat closes up (reaction: trouble breathing)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:25359bd2-17da-53b7-bb45-9d29c36b33c8"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Molluscum contagiosum</li><li>worried about getting hypothyroidism</li><li>Nasal fracture (resolved date: 2002)</li><li>psoriasis has been negative [not yet reviewed by the person]</li><li>Pulmonary mass [resolved, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9b63d4cf-a6d7-5aca-b171-2d281c7e2367"
+       },
+       {
+        "reference": "urn:uuid:d4432b8f-0fbb-5908-9747-3d8341e98ca8"
+       },
+       {
+        "reference": "urn:uuid:19846f20-250d-59cc-8d70-97d653b4aa6f"
+       },
+       {
+        "reference": "urn:uuid:ce497cd2-df22-5b8b-b164-cfbad7e1468a"
+       },
+       {
+        "reference": "urn:uuid:cc0d7577-46ee-5089-8851-9a1906c507cf"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CONVIDECIA (CanSino Biologics) COVID-19 Vaccine (date: 1995)</li><li>ROTARIX (date: 1988-10-04)</li><li>Shingrix - booked</li><li>told not to get Tdap because of a reaction (date: 2018; lot: LOT2430) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:84fc9250-7215-57ab-adbd-53d9c08b66b2"
+       },
+       {
+        "reference": "urn:uuid:40528bd1-ded5-5d3d-ab6d-2b49569711bf"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fat injection (date: 2005)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:06491b8e-b4e7-5b8c-b686-7086670bf3eb"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Young Cells (date: 1968; unit: %; value: 7.5) [not yet reviewed by the person]</li><li>Bilirubin, Direct (reference range: see report; unit: mg/dL; value: 1.8)</li><li>HLA-DR (date: 1970; value: DONE)</li><li>Lymphocytes, Percent (date: 1999; reference range: see report; value: 50) [inactive]</li><li>Creatinine, Pleural (unit: mg/dL; value: 1.2) [inactive]</li><li>CD10, Bone Marrow (value: DONE) [not yet reviewed by the person]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ab36a2c9-44ba-5d71-9970-f3128580d580"
+       },
+       {
+        "reference": "urn:uuid:96f6d099-61e2-5eac-867a-5dc6676e0973"
+       },
+       {
+        "reference": "urn:uuid:94570df2-63e2-53af-b57c-3003a3c96abd"
+       },
+       {
+        "reference": "urn:uuid:18bdb9fb-7f77-519d-a78b-aaac7e0c3f36"
+       },
+       {
+        "reference": "urn:uuid:4d6ae162-fc09-53ed-a03e-1dbe9a8bcc8a"
+       },
+       {
+        "reference": "urn:uuid:5df37470-5939-55e9-92a6-87614f365547"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "8f884e86-b545-5e8f-b5fd-d7dda0a55fa1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person56 Synthetic, born 2005-05-03. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person56"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "2005-05-03",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1018ed33-4d30-5b0d-ab4a-4f9ea9580e21",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1018ed33-4d30-5b0d-ab4a-4f9ea9580e21",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>olmesartan (route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "321064"
+      }
+     ],
+     "text": "olmesartan"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:25359bd2-17da-53b7-bb45-9d29c36b33c8",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "25359bd2-17da-53b7-bb45-9d29c36b33c8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latex - throat closes up (reaction: trouble breathing)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "latex - throat closes up"
+    },
+    "patient": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9b63d4cf-a6d7-5aca-b171-2d281c7e2367",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9b63d4cf-a6d7-5aca-b171-2d281c7e2367",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Molluscum contagiosum</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "B08.1"
+      }
+     ],
+     "text": "Molluscum contagiosum"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d4432b8f-0fbb-5908-9747-3d8341e98ca8",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "d4432b8f-0fbb-5908-9747-3d8341e98ca8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>worried about getting hypothyroidism</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "worried about getting hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:19846f20-250d-59cc-8d70-97d653b4aa6f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "19846f20-250d-59cc-8d70-97d653b4aa6f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nasal fracture (resolved date: 2002)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "263171005"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S02.2XXA"
+      }
+     ],
+     "text": "Nasal fracture"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ce497cd2-df22-5b8b-b164-cfbad7e1468a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ce497cd2-df22-5b8b-b164-cfbad7e1468a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>psoriasis has been negative [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "psoriasis has been negative"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cc0d7577-46ee-5089-8851-9a1906c507cf",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "cc0d7577-46ee-5089-8851-9a1906c507cf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pulmonary mass [resolved, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "309529002"
+      }
+     ],
+     "text": "Pulmonary mass"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:84fc9250-7215-57ab-adbd-53d9c08b66b2",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "84fc9250-7215-57ab-adbd-53d9c08b66b2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CONVIDECIA (CanSino Biologics) COVID-19 Vaccine (date: 1995)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "506"
+      }
+     ],
+     "text": "CONVIDECIA (CanSino Biologics) COVID-19 Vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "occurrenceDateTime": "1995",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:40528bd1-ded5-5d3d-ab6d-2b49569711bf",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "40528bd1-ded5-5d3d-ab6d-2b49569711bf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ROTARIX (date: 1988-10-04)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "119"
+      }
+     ],
+     "text": "ROTARIX"
+    },
+    "patient": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "occurrenceDateTime": "1988-10-04",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:06491b8e-b4e7-5b8c-b686-7086670bf3eb",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "06491b8e-b4e7-5b8c-b686-7086670bf3eb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fat injection (date: 2005)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Fat injection"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "performedDateTime": "2005"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ab36a2c9-44ba-5d71-9970-f3128580d580",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ab36a2c9-44ba-5d71-9970-f3128580d580",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Young Cells (date: 1968; unit: %; value: 7.5) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Young Cells"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "effectiveDateTime": "1968",
+    "performer": [
+     {
+      "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7.5,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:96f6d099-61e2-5eac-867a-5dc6676e0973",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "96f6d099-61e2-5eac-867a-5dc6676e0973",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Direct (reference range: see report; unit: mg/dL; value: 1.8)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1968-7"
+      }
+     ],
+     "text": "Bilirubin, Direct"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.8,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:94570df2-63e2-53af-b57c-3003a3c96abd",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "94570df2-63e2-53af-b57c-3003a3c96abd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>HLA-DR (date: 1970; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "HLA-DR"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "effectiveDateTime": "1970",
+    "performer": [
+     {
+      "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:18bdb9fb-7f77-519d-a78b-aaac7e0c3f36",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "18bdb9fb-7f77-519d-a78b-aaac7e0c3f36",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lymphocytes, Percent (date: 1999; reference range: see report; value: 50) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26478-8"
+      }
+     ],
+     "text": "Lymphocytes, Percent"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "effectiveDateTime": "1999",
+    "performer": [
+     {
+      "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+     }
+    ],
+    "valueQuantity": {
+     "value": 50
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d6ae162-fc09-53ed-a03e-1dbe9a8bcc8a",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4d6ae162-fc09-53ed-a03e-1dbe9a8bcc8a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Creatinine, Pleural (unit: mg/dL; value: 1.2) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Creatinine, Pleural"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.2,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5df37470-5939-55e9-92a6-87614f365547",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5df37470-5939-55e9-92a6-87614f365547",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD10, Bone Marrow (value: DONE) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD10, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:8f884e86-b545-5e8f-b5fd-d7dda0a55fa1"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ae3e27c0-c7b0-5d0c-a8d0-685310e0f617",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "ae3e27c0-c7b0-5d0c-a8d0-685310e0f617",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

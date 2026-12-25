@@ -1,0 +1,709 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:59c1c1c0-1e40-5016-be65-fd67ccdbebfd"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:f0d3a3d4-938f-556c-ac66-08ab969e07fe",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "f0d3a3d4-938f-556c-ac66-08ab969e07fe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:df28c381-eba8-5400-b6ff-d396e58dcd7d"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levofloxacin 250 mg every morning (start date: 2004)</li><li>hydroxychlorroquine (dose: 5 mg; frequency: twice a day; reason: for mood; start date: 1974-04-24)</li><li>clindamycin 100 mg every morning</li><li>Celebrex (reason: for blood sugar)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:064fd6b1-7585-5953-afa0-aa37b20c6a6f"
+       },
+       {
+        "reference": "urn:uuid:9c2dd321-97fb-5dd9-aa33-23eca8d4557e"
+       },
+       {
+        "reference": "urn:uuid:32e49a6f-a681-5553-9686-947070557270"
+       },
+       {
+        "reference": "urn:uuid:33fab03c-df6f-50de-9af5-8cb055446b49"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>psoriasis, well controlled (onset date: 1983) [inactive]</li><li>mass neck (onset date: 1991-06) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:73ee7d41-0e00-5fc8-aba0-862aefd946c6"
+       },
+       {
+        "reference": "urn:uuid:ceafbaaa-97d9-5438-b20d-8c32addfcccb"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein, Total (date: 1981; value: 6.1) [inactive]</li><li>Myelocytes (date: 1964-11; reference range: see report; unit: %; value: 0)</li><li>Ferritin (reference range: see report; value: 330) [inactive]</li><li>Haptoglobin (unit: mg/dL; value: 192)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e7befcc8-6635-5143-812c-768956054235"
+       },
+       {
+        "reference": "urn:uuid:23354d2e-b02c-5cf0-a288-6da50aca67af"
+       },
+       {
+        "reference": "urn:uuid:29147156-fb5f-55e8-b3c0-3b1164a0d925"
+       },
+       {
+        "reference": "urn:uuid:2a8994cc-b1a0-53ef-8c8f-fd8160569c1f"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "ee01ac3d-2693-5476-b923-130595f8928a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person37 Synthetic, born 1984-12-27. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person37"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1984-12-27",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:064fd6b1-7585-5953-afa0-aa37b20c6a6f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "064fd6b1-7585-5953-afa0-aa37b20c6a6f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levofloxacin 250 mg every morning (start date: 2004)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "82122"
+      }
+     ],
+     "text": "levofloxacin 250 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "effectivePeriod": {
+     "start": "2004"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9c2dd321-97fb-5dd9-aa33-23eca8d4557e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9c2dd321-97fb-5dd9-aa33-23eca8d4557e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hydroxychlorroquine (dose: 5 mg; frequency: twice a day; reason: for mood; start date: 1974-04-24)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "5521"
+      }
+     ],
+     "text": "hydroxychlorroquine"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "effectivePeriod": {
+     "start": "1974-04-24"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:32e49a6f-a681-5553-9686-947070557270",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "32e49a6f-a681-5553-9686-947070557270",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>clindamycin 100 mg every morning</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2582"
+      }
+     ],
+     "text": "clindamycin 100 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:33fab03c-df6f-50de-9af5-8cb055446b49",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "33fab03c-df6f-50de-9af5-8cb055446b49",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Celebrex (reason: for blood sugar)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "215927"
+      }
+     ],
+     "text": "Celebrex"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:73ee7d41-0e00-5fc8-aba0-862aefd946c6",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "73ee7d41-0e00-5fc8-aba0-862aefd946c6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>psoriasis, well controlled (onset date: 1983) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "psoriasis, well controlled"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "onsetDateTime": "1983"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ceafbaaa-97d9-5438-b20d-8c32addfcccb",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ceafbaaa-97d9-5438-b20d-8c32addfcccb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mass neck (onset date: 1991-06) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "299703001"
+      }
+     ],
+     "text": "mass neck"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "onsetDateTime": "1991-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e7befcc8-6635-5143-812c-768956054235",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e7befcc8-6635-5143-812c-768956054235",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein, Total (date: 1981; value: 6.1) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2885-2"
+      }
+     ],
+     "text": "Protein, Total"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "effectiveDateTime": "1981",
+    "performer": [
+     {
+      "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 6.1
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:23354d2e-b02c-5cf0-a288-6da50aca67af",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "23354d2e-b02c-5cf0-a288-6da50aca67af",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Myelocytes (date: 1964-11; reference range: see report; unit: %; value: 0)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26498-6"
+      }
+     ],
+     "text": "Myelocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "effectiveDateTime": "1964-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:29147156-fb5f-55e8-b3c0-3b1164a0d925",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "29147156-fb5f-55e8-b3c0-3b1164a0d925",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ferritin (reference range: see report; value: 330) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Ferritin"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 330
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2a8994cc-b1a0-53ef-8c8f-fd8160569c1f",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2a8994cc-b1a0-53ef-8c8f-fd8160569c1f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Haptoglobin (unit: mg/dL; value: 192)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "4542-7"
+      }
+     ],
+     "text": "Haptoglobin"
+    },
+    "subject": {
+     "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ee01ac3d-2693-5476-b923-130595f8928a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 192,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:df28c381-eba8-5400-b6ff-d396e58dcd7d",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "df28c381-eba8-5400-b6ff-d396e58dcd7d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

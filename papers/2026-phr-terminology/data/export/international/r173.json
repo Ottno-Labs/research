@@ -1,0 +1,1092 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:d76ad50d-712c-5af2-87a0-b19b88c9936e"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:ab10e7db-84f8-5b4e-8da3-f86fd8c76b9e",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "ab10e7db-84f8-5b4e-8da3-f86fd8c76b9e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Piasky (reason: for nerve pain relief; route: oral; start date: 2007-09-11)</li><li>taking januvia every day (dose: 2 puffs; frequency: twice a day; start date: 1960-04-20) [inactive]</li><li>risperidone (end date: 2006-02-28) [inactive]</li><li>latanoprost once daily (reason: for mood; start date: 1984)</li><li>Atebrioz (reason: for stomach acid) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:22938789-7d93-536a-8dba-d9b990403bd4"
+       },
+       {
+        "reference": "urn:uuid:0a23dd0b-1c49-53ad-8cbd-449f3f5850a6"
+       },
+       {
+        "reference": "urn:uuid:66f75f84-9f72-5109-a0e1-bc5c5229c248"
+       },
+       {
+        "reference": "urn:uuid:513bca83-05bb-5dd3-bcc5-583fa1c492d9"
+       },
+       {
+        "reference": "urn:uuid:05b6c722-377d-5309-93f2-44a99ae0e9fa"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tested negative for codeine allergy (onset date: 1975-04; reaction: swelling; severity: Severe)</li><li>no latex allergy (onset date: 2026-09-02) [inactive]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ea4592d0-7fc5-53c2-aa56-b7f446d75eb6"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fx toe (onset date: 2011)</li><li>Hepatitis (onset date: 1965-08)</li><li>lisinopril \u202e10 mg\u202c daily</li><li>Recent Diagnoses: not complain of hypothyroidism (onset date: 1967-07-19; resolved date: 1997-08)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:72a4c18b-9344-56d8-9297-2c88b8e9bad2"
+       },
+       {
+        "reference": "urn:uuid:ac7034cd-48ff-5f56-a9e0-c4164c85f55f"
+       },
+       {
+        "reference": "urn:uuid:daa7aff2-1fdc-576c-8779-b1e8617245bb"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>kids all got Shingrix (date: 1993)</li><li>Pfizer-BioNTech COVID-19 Vaccine (EUA labeled) COMIRNATY (BLA labeled) (date: 2013; lot: LOT7258) [inactive]</li><li>had afluria quadrivalent, preservative free vaccine (date: 1964-10)</li><li>pneumococcal conjugate vaccine</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3ffaae65-6bc1-5582-899c-a40a72403c66"
+       },
+       {
+        "reference": "urn:uuid:37d2636e-3cd4-52f3-841d-f7894858d8b5"
+       },
+       {
+        "reference": "urn:uuid:4496141e-0a12-56b3-bd60-2e330186fa43"
+       },
+       {
+        "reference": "urn:uuid:d7652053-f7d1-5772-bf3d-6580aa3d9ddf"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Biopsy (date: 1999-01)</li><li>colostomy takedown (date: 1991; facility: Synthetic General Hospital)</li><li>Skin check by dermatology (date: 1968-04; result: normal)</li><li>Mammogram (date: 1974-01)</li><li>Surgical History: not sure if I had cesarean section (facility: Synthetic General Hospital)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:96cc89ee-5677-52cb-a077-68738b01590b"
+       },
+       {
+        "reference": "urn:uuid:99c56b19-dfa0-5696-bfa5-bf1ccaa41efd"
+       },
+       {
+        "reference": "urn:uuid:02cab6cd-16c5-5ec3-89e2-6dc4e5a60a80"
+       },
+       {
+        "reference": "urn:uuid:f7c014a3-c358-537d-86b6-93c11294fc74"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PT (unit: sec; value: 15.5)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:361d09ba-164e-5634-a00e-6f5cfaf7308f"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1991-08-27)</li><li>Hearing aids</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:95ebe68e-1c9d-58a8-a66f-a37cdf80b7cd"
+       },
+       {
+        "reference": "urn:uuid:fa9ac77a-7721-59d5-af9a-a6bbacafb586"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Morning pulse</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia [inactive]</li><li>Appendicitis</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Grandfather: stroke</li><li>Mother: breast cancer</li><li>Father: heart attack at 52</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "ad52bd64-b72b-55b1-bca6-69c0046f1cd3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person173 Synthetic, born 1950-04-24. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person173 Synthetic"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1950-04-24",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:22938789-7d93-536a-8dba-d9b990403bd4",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "22938789-7d93-536a-8dba-d9b990403bd4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Piasky (reason: for nerve pain relief; route: oral; start date: 2007-09-11)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Piasky"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "effectivePeriod": {
+     "start": "2007-09-11"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0a23dd0b-1c49-53ad-8cbd-449f3f5850a6",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0a23dd0b-1c49-53ad-8cbd-449f3f5850a6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking januvia every day (dose: 2 puffs; frequency: twice a day; start date: 1960-04-20) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "638596"
+      }
+     ],
+     "text": "taking januvia every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "effectivePeriod": {
+     "start": "1960-04-20",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:66f75f84-9f72-5109-a0e1-bc5c5229c248",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "66f75f84-9f72-5109-a0e1-bc5c5229c248",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>risperidone (end date: 2006-02-28) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "35636"
+      }
+     ],
+     "text": "risperidone"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "effectivePeriod": {
+     "end": "2006-02-28"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:513bca83-05bb-5dd3-bcc5-583fa1c492d9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "513bca83-05bb-5dd3-bcc5-583fa1c492d9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latanoprost once daily (reason: for mood; start date: 1984)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "43611"
+      }
+     ],
+     "text": "latanoprost once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "effectivePeriod": {
+     "start": "1984"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:05b6c722-377d-5309-93f2-44a99ae0e9fa",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "05b6c722-377d-5309-93f2-44a99ae0e9fa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Atebrioz (reason: for stomach acid) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Atebrioz"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ea4592d0-7fc5-53c2-aa56-b7f446d75eb6",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "ea4592d0-7fc5-53c2-aa56-b7f446d75eb6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tested negative for codeine allergy (onset date: 1975-04; reaction: swelling; severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "tested negative for codeine allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "onsetDateTime": "1975-04",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ],
+      "severity": "severe"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:72a4c18b-9344-56d8-9297-2c88b8e9bad2",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "72a4c18b-9344-56d8-9297-2c88b8e9bad2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fx toe (onset date: 2011)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Fx toe"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "onsetDateTime": "2011"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ac7034cd-48ff-5f56-a9e0-c4164c85f55f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ac7034cd-48ff-5f56-a9e0-c4164c85f55f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hepatitis (onset date: 1965-08)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Hepatitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "onsetDateTime": "1965-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:daa7aff2-1fdc-576c-8779-b1e8617245bb",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "daa7aff2-1fdc-576c-8779-b1e8617245bb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lisinopril \u202e10 mg\u202c daily</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "lisinopril \u202e10 mg\u202c daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3ffaae65-6bc1-5582-899c-a40a72403c66",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "3ffaae65-6bc1-5582-899c-a40a72403c66",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>kids all got Shingrix (date: 1993)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "kids all got Shingrix"
+    },
+    "patient": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "occurrenceDateTime": "1993",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:37d2636e-3cd4-52f3-841d-f7894858d8b5",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "37d2636e-3cd4-52f3-841d-f7894858d8b5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pfizer-BioNTech COVID-19 Vaccine (EUA labeled) COMIRNATY (BLA labeled) (date: 2013; lot: LOT7258) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Pfizer-BioNTech COVID-19 Vaccine (EUA labeled)  COMIRNATY (BLA labeled)"
+    },
+    "patient": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "occurrenceDateTime": "2013",
+    "lotNumber": "LOT7258",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4496141e-0a12-56b3-bd60-2e330186fa43",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "4496141e-0a12-56b3-bd60-2e330186fa43",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had afluria quadrivalent, preservative free vaccine (date: 1964-10)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "150"
+      }
+     ],
+     "text": "had afluria quadrivalent, preservative free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "occurrenceDateTime": "1964-10",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d7652053-f7d1-5772-bf3d-6580aa3d9ddf",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "d7652053-f7d1-5772-bf3d-6580aa3d9ddf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pneumococcal conjugate vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "152"
+      }
+     ],
+     "text": "pneumococcal conjugate vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:96cc89ee-5677-52cb-a077-68738b01590b",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "96cc89ee-5677-52cb-a077-68738b01590b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Biopsy (date: 1999-01)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "86273004"
+      }
+     ],
+     "text": "Biopsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "performedDateTime": "1999-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:99c56b19-dfa0-5696-bfa5-bf1ccaa41efd",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "99c56b19-dfa0-5696-bfa5-bf1ccaa41efd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>colostomy takedown (date: 1991; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "174140006"
+      }
+     ],
+     "text": "colostomy takedown"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "performedDateTime": "1991",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:02cab6cd-16c5-5ec3-89e2-6dc4e5a60a80",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "02cab6cd-16c5-5ec3-89e2-6dc4e5a60a80",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (date: 1968-04; result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "performedDateTime": "1968-04",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f7c014a3-c358-537d-86b6-93c11294fc74",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f7c014a3-c358-537d-86b6-93c11294fc74",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram (date: 1974-01)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "performedDateTime": "1974-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:361d09ba-164e-5634-a00e-6f5cfaf7308f",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "361d09ba-164e-5634-a00e-6f5cfaf7308f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PT (unit: sec; value: 15.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "5902-2"
+      }
+     ],
+     "text": "PT"
+    },
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 15.5,
+     "unit": "sec",
+     "system": "http://unitsofmeasure.org",
+     "code": "s"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bd1e51c2-d7fc-50e2-8bcb-ca6525d5855f",
+   "resource": {
+    "resourceType": "Device",
+    "id": "bd1e51c2-d7fc-50e2-8bcb-ca6525d5855f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:95ebe68e-1c9d-58a8-a66f-a37cdf80b7cd",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "95ebe68e-1c9d-58a8-a66f-a37cdf80b7cd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1991-08-27)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "timingDateTime": "1991-08-27",
+    "device": {
+     "reference": "urn:uuid:bd1e51c2-d7fc-50e2-8bcb-ca6525d5855f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:da4ac7be-0249-5c7d-b501-be03b9636f91",
+   "resource": {
+    "resourceType": "Device",
+    "id": "da4ac7be-0249-5c7d-b501-be03b9636f91",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fa9ac77a-7721-59d5-af9a-a6bbacafb586",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "fa9ac77a-7721-59d5-af9a-a6bbacafb586",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:ad52bd64-b72b-55b1-bca6-69c0046f1cd3"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:da4ac7be-0249-5c7d-b501-be03b9636f91"
+    }
+   }
+  }
+ ]
+}

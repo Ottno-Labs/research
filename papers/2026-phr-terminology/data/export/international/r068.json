@@ -1,0 +1,811 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:a72d611e-792c-539a-8ca8-f2a1ed8b5f0f"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:d8cb2b98-a5ee-531b-b03f-bd5a0ce4e4e1",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "d8cb2b98-a5ee-531b-b03f-bd5a0ce4e4e1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lipitor every day (reason: for cholesterol management; start date: 1990-09-17)</li><li>taking entresto every day [inactive]</li><li>rivaroxaban 10 mg twice a day (dose: 2 puffs; end date: 1967-10; frequency: twice a day) [inactive]</li><li>hydrochlorothiazide/triamterene (end date: 1968; reason: for thyroid replacement; route: oral) [inactive, not yet reviewed by the person]</li><li>carvedilol</li><li>topiramate (dose: 5 mg; frequency: daily; start date: 1971-08) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e9781aa4-b2d7-58fe-b8f1-a1f5415f086e"
+       },
+       {
+        "reference": "urn:uuid:1e3ff0b9-a3dd-5a59-a216-8802c6acaf3e"
+       },
+       {
+        "reference": "urn:uuid:43e2435b-a339-5e22-9506-46bd28ed97aa"
+       },
+       {
+        "reference": "urn:uuid:0d0ba9a4-35be-5979-8665-e85f975be669"
+       },
+       {
+        "reference": "urn:uuid:ebd2fb1a-9550-56d8-bce9-e09ddc04604c"
+       },
+       {
+        "reference": "urn:uuid:eea922dd-082f-5d62-97ba-0653a6d1b130"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>HPV vaccine at the pharmacy (date: 1977-12; lot: LOT7656) [inactive, not yet reviewed by the person]</li><li>DENGVAXIA (date: 1991-01-02) [inactive, not yet reviewed by the person]</li><li>dengue vaccine (date: 1991-11-17; lot: LOT2532) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:78813749-1e6d-5d31-829c-4ed6724d82bb"
+       },
+       {
+        "reference": "urn:uuid:71f999fb-3013-5152-914c-7deea0b31e98"
+       },
+       {
+        "reference": "urn:uuid:613c4396-ea87-577a-a2fb-2d57e8cac4a9"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ORIF (date: 1962-04-08; facility: Synthetic General Hospital)</li><li>Pap smear (date: 2004; result: normal)</li><li>Mammogram (date: 2010)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:003cb15e-295e-5939-a6e5-026fbe1fa44d"
+       },
+       {
+        "reference": "urn:uuid:acedc57a-8e4e-5975-a10d-55ac6b922c85"
+       },
+       {
+        "reference": "urn:uuid:42317970-5cfd-5d5b-a3d5-8a493d7d61f7"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1990-01)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:380dd315-e1e3-550c-9d18-aa8f2d596c7c"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Living will [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sister: type 1 diabetes</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology [not yet reviewed by the person]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "d774f241-07ff-5e6c-9174-2a7f8e24880f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person68 Synthetic, born 1987-10-12. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person68"
+      ]
+     }
+    ],
+    "birthDate": "1987-10-12",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e9781aa4-b2d7-58fe-b8f1-a1f5415f086e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "e9781aa4-b2d7-58fe-b8f1-a1f5415f086e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lipitor every day (reason: for cholesterol management; start date: 1990-09-17)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "153165"
+      }
+     ],
+     "text": "taking lipitor every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "effectivePeriod": {
+     "start": "1990-09-17"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1e3ff0b9-a3dd-5a59-a216-8802c6acaf3e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1e3ff0b9-a3dd-5a59-a216-8802c6acaf3e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking entresto every day [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1656341"
+      }
+     ],
+     "text": "taking entresto every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:43e2435b-a339-5e22-9506-46bd28ed97aa",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "43e2435b-a339-5e22-9506-46bd28ed97aa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rivaroxaban 10 mg twice a day (dose: 2 puffs; end date: 1967-10; frequency: twice a day) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1114195"
+      }
+     ],
+     "text": "rivaroxaban 10 mg twice a day"
+    },
+    "subject": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "effectivePeriod": {
+     "end": "1967-10"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0d0ba9a4-35be-5979-8665-e85f975be669",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0d0ba9a4-35be-5979-8665-e85f975be669",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hydrochlorothiazide/triamterene (end date: 1968; reason: for thyroid replacement; route: oral) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "258337"
+      }
+     ],
+     "text": "hydrochlorothiazide/triamterene"
+    },
+    "subject": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "effectivePeriod": {
+     "end": "1968"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ebd2fb1a-9550-56d8-bce9-e09ddc04604c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ebd2fb1a-9550-56d8-bce9-e09ddc04604c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>carvedilol</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "20352"
+      }
+     ],
+     "text": "carvedilol"
+    },
+    "subject": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eea922dd-082f-5d62-97ba-0653a6d1b130",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "eea922dd-082f-5d62-97ba-0653a6d1b130",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>topiramate (dose: 5 mg; frequency: daily; start date: 1971-08) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "38404"
+      }
+     ],
+     "text": "topiramate"
+    },
+    "subject": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "effectivePeriod": {
+     "start": "1971-08",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:78813749-1e6d-5d31-829c-4ed6724d82bb",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "78813749-1e6d-5d31-829c-4ed6724d82bb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>HPV vaccine at the pharmacy (date: 1977-12; lot: LOT7656) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "137"
+      }
+     ],
+     "text": "HPV vaccine at the pharmacy"
+    },
+    "patient": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "occurrenceDateTime": "1977-12",
+    "lotNumber": "LOT7656",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:71f999fb-3013-5152-914c-7deea0b31e98",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "71f999fb-3013-5152-914c-7deea0b31e98",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>DENGVAXIA (date: 1991-01-02) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "56"
+      }
+     ],
+     "text": "DENGVAXIA"
+    },
+    "patient": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "occurrenceDateTime": "1991-01-02",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:613c4396-ea87-577a-a2fb-2d57e8cac4a9",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "613c4396-ea87-577a-a2fb-2d57e8cac4a9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dengue vaccine (date: 1991-11-17; lot: LOT2532) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "330"
+      }
+     ],
+     "text": "dengue vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "occurrenceDateTime": "1991-11-17",
+    "lotNumber": "LOT2532",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:003cb15e-295e-5939-a6e5-026fbe1fa44d",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "003cb15e-295e-5939-a6e5-026fbe1fa44d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ORIF (date: 1962-04-08; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "ORIF"
+    },
+    "subject": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "performedDateTime": "1962-04-08",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:acedc57a-8e4e-5975-a10d-55ac6b922c85",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "acedc57a-8e4e-5975-a10d-55ac6b922c85",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 2004; result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "performedDateTime": "2004",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:42317970-5cfd-5d5b-a3d5-8a493d7d61f7",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "42317970-5cfd-5d5b-a3d5-8a493d7d61f7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram (date: 2010)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "performedDateTime": "2010"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1091ae42-a032-5f0a-a25d-a622966ce301",
+   "resource": {
+    "resourceType": "Device",
+    "id": "1091ae42-a032-5f0a-a25d-a622966ce301",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:380dd315-e1e3-550c-9d18-aa8f2d596c7c",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "380dd315-e1e3-550c-9d18-aa8f2d596c7c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1990-01)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:d774f241-07ff-5e6c-9174-2a7f8e24880f"
+    },
+    "timingDateTime": "1990-01",
+    "device": {
+     "reference": "urn:uuid:1091ae42-a032-5f0a-a25d-a622966ce301"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1376 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:f0298dec-0c7c-5e00-bce5-a5de4f5713c8"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:088a1cd9-885c-5d7d-99d2-543028a69923",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "088a1cd9-885c-5d7d-99d2-543028a69923",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:839d720d-4524-53ee-bd00-6a6c53ab5d42"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>albuterol 1 tablet at night (dose: 1 tablet; frequency: daily)</li><li>taking zovirax every day (dose: 5 mg; frequency: daily; reason: for cholesterol management; start date: 1997) [inactive]</li><li>oxybutynin every morning (dose: 5 mg; frequency: twice a day; reason: for thyroid replacement; start date: 1970-02-10)</li><li>hydroxychloroquine every morning (dose: 2 puffs; frequency: daily; start date: 1976-07-28)</li><li>Current Prescription Medications: came off omeprazole (dose: 2 puffs; frequency: daily; start date: 2005)</li><li>Over-the-Counter Medications: considering amlodipine (end date: 1990; reason: for mood) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:30f7fd3c-649e-5b55-bfea-4cc996f9a456"
+       },
+       {
+        "reference": "urn:uuid:d2e14224-98cf-5a58-98fd-bd69da48dbab"
+       },
+       {
+        "reference": "urn:uuid:319d100c-164a-5eba-9783-9add8f3287ed"
+       },
+       {
+        "reference": "urn:uuid:0fb350d9-fec2-5523-8043-203e9bdb3783"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>can't have penicillin (reaction: hives)</li><li>might be allergic to latex (reaction: swelling)</li><li>dad - sulfa drugs (onset date: 2003-09; reaction: hives; severity: Mild) [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:386f1a4e-e557-56b0-85af-f19004418612"
+       },
+       {
+        "reference": "urn:uuid:9380b0b3-b0cd-5466-917d-572dc03a17b8"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urinary frequency</li><li>tonsillitis acute (onset date: 2005)</li><li>atrial fibrillation (mild) (onset date: 1960-01)</li><li>Head &amp; neck cancer</li><li>metformin 500 mg</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6533ac8d-a8fe-5df5-9057-c13f4b1f4a10"
+       },
+       {
+        "reference": "urn:uuid:e3697663-0467-584b-b5b4-02828c06638a"
+       },
+       {
+        "reference": "urn:uuid:aae63317-ce5f-5c5d-b634-f15edb1df569"
+       },
+       {
+        "reference": "urn:uuid:7905f292-bf46-5024-9a19-628d2c764ff5"
+       },
+       {
+        "reference": "urn:uuid:5e1fc7e0-4c63-5ee1-9c9c-3d8053851ecf"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TWINRIX (date: 2019) [inactive]</li><li>MMR 2023 (date: 2025-08; lot: LOT9640)</li><li>had arexvy vaccine (date: 2025; lot: LOT2028) [inactive, not yet reviewed by the person]</li><li>rabies shots (date: 1984; lot: LOT3356)</li><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c626aa82-9d5f-5b7f-a451-77c07e0e9596"
+       },
+       {
+        "reference": "urn:uuid:cb030a45-b40a-5396-b413-a272862395b8"
+       },
+       {
+        "reference": "urn:uuid:4737f4f6-f769-5426-9820-c69da3d8e6e8"
+       },
+       {
+        "reference": "urn:uuid:55069567-9663-5a6c-852f-288727ce44b2"
+       },
+       {
+        "reference": "urn:uuid:55c93245-96cd-5c14-93a8-dc647ab80224"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Abdominal paracentesis (date: 1960) [inactive]</li><li>Thoracostomy (facility: Synthetic General Hospital)</li><li>Turbinectomy (date: 1975-12-21)</li><li>Colonoscopy (date: 1983)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:03856713-4608-54c2-9581-b328820cf5ca"
+       },
+       {
+        "reference": "urn:uuid:21e3adb4-b59c-5ff9-8d8c-0ab1e3dce40c"
+       },
+       {
+        "reference": "urn:uuid:16d7c3a4-2d3f-5bd2-987c-ff0228b174c5"
+       },
+       {
+        "reference": "urn:uuid:e7c53496-7055-5f3c-9a96-ff515a347d25"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Total, Pleural (date: 1994-06; value: 1.35)</li><li>Anti-Nuclear Antibody (value: POSITIVE)</li><li>Calculated Thyroxine (T4) Index (date: 1978-05; value: 3.1)</li><li>RBC, Joint Fluid (unit: #/uL; value: 7000) [not yet reviewed by the person]</li><li>Triiodothyronine (T3) (date: 1989-12-01; value: 72.5) [inactive]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4300d38e-ce3a-5e5d-91b7-d23fd72b7c59"
+       },
+       {
+        "reference": "urn:uuid:18f27498-33a1-549c-8512-e7ae24412553"
+       },
+       {
+        "reference": "urn:uuid:0ff00af4-d144-5f68-a03e-d927caada054"
+       },
+       {
+        "reference": "urn:uuid:b41551b9-845e-5eb1-90df-84e3d3649935"
+       },
+       {
+        "reference": "urn:uuid:4fe76fcf-8cf2-5a43-a2c0-518e3c5848ba"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:71daaec9-c02d-536d-a7e4-00bfefc22872"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "58a323cd-02ab-5e69-bca0-4734b5bf2f6a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person98 Synthetic, born 1984-05-06. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person98"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1984-05-06",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:30f7fd3c-649e-5b55-bfea-4cc996f9a456",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "30f7fd3c-649e-5b55-bfea-4cc996f9a456",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>albuterol 1 tablet at night (dose: 1 tablet; frequency: daily)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "435"
+      }
+     ],
+     "text": "albuterol 1 tablet at night"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d2e14224-98cf-5a58-98fd-bd69da48dbab",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d2e14224-98cf-5a58-98fd-bd69da48dbab",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking zovirax every day (dose: 5 mg; frequency: daily; reason: for cholesterol management; start date: 1997) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "152535"
+      }
+     ],
+     "text": "taking zovirax every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "effectivePeriod": {
+     "start": "1997",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:319d100c-164a-5eba-9783-9add8f3287ed",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "319d100c-164a-5eba-9783-9add8f3287ed",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>oxybutynin every morning (dose: 5 mg; frequency: twice a day; reason: for thyroid replacement; start date: 1970-02-10)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "32675"
+      }
+     ],
+     "text": "oxybutynin every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "effectivePeriod": {
+     "start": "1970-02-10"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0fb350d9-fec2-5523-8043-203e9bdb3783",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0fb350d9-fec2-5523-8043-203e9bdb3783",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hydroxychloroquine every morning (dose: 2 puffs; frequency: daily; start date: 1976-07-28)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "5521"
+      }
+     ],
+     "text": "hydroxychloroquine every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "effectivePeriod": {
+     "start": "1976-07-28"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:386f1a4e-e557-56b0-85af-f19004418612",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "386f1a4e-e557-56b0-85af-f19004418612",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>can't have penicillin (reaction: hives)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "can't have penicillin"
+    },
+    "patient": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9380b0b3-b0cd-5466-917d-572dc03a17b8",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "9380b0b3-b0cd-5466-917d-572dc03a17b8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>might be allergic to latex (reaction: swelling)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "might be allergic to latex"
+    },
+    "patient": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6533ac8d-a8fe-5df5-9057-c13f4b1f4a10",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "6533ac8d-a8fe-5df5-9057-c13f4b1f4a10",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urinary frequency</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "162116003"
+      }
+     ],
+     "text": "Urinary frequency"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e3697663-0467-584b-b5b4-02828c06638a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e3697663-0467-584b-b5b4-02828c06638a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tonsillitis acute (onset date: 2005)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "90176007"
+      }
+     ],
+     "text": "tonsillitis acute"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "onsetDateTime": "2005"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aae63317-ce5f-5c5d-b634-f15edb1df569",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "aae63317-ce5f-5c5d-b634-f15edb1df569",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>atrial fibrillation (mild) (onset date: 1960-01)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "atrial fibrillation (mild)"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "onsetDateTime": "1960-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7905f292-bf46-5024-9a19-628d2c764ff5",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "7905f292-bf46-5024-9a19-628d2c764ff5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Head &amp; neck cancer</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Head & neck cancer"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5e1fc7e0-4c63-5ee1-9c9c-3d8053851ecf",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "5e1fc7e0-4c63-5ee1-9c9c-3d8053851ecf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>metformin 500 mg</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "metformin 500 mg"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c626aa82-9d5f-5b7f-a451-77c07e0e9596",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c626aa82-9d5f-5b7f-a451-77c07e0e9596",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TWINRIX (date: 2019) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "104"
+      }
+     ],
+     "text": "TWINRIX"
+    },
+    "patient": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "occurrenceDateTime": "2019",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cb030a45-b40a-5396-b413-a272862395b8",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "cb030a45-b40a-5396-b413-a272862395b8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MMR 2023 (date: 2025-08; lot: LOT9640)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "03"
+      }
+     ],
+     "text": "MMR 2023"
+    },
+    "patient": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "occurrenceDateTime": "2025-08",
+    "lotNumber": "LOT9640",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4737f4f6-f769-5426-9820-c69da3d8e6e8",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "4737f4f6-f769-5426-9820-c69da3d8e6e8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had arexvy vaccine (date: 2025; lot: LOT2028) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "303"
+      }
+     ],
+     "text": "had arexvy vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "occurrenceDateTime": "2025",
+    "lotNumber": "LOT2028",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:55069567-9663-5a6c-852f-288727ce44b2",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "55069567-9663-5a6c-852f-288727ce44b2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rabies shots (date: 1984; lot: LOT3356)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "90"
+      }
+     ],
+     "text": "rabies shots"
+    },
+    "patient": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "occurrenceDateTime": "1984",
+    "lotNumber": "LOT3356",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:55c93245-96cd-5c14-93a8-dc647ab80224",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "55c93245-96cd-5c14-93a8-dc647ab80224",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Childhood shots all done"
+    },
+    "patient": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:03856713-4608-54c2-9581-b328820cf5ca",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "03856713-4608-54c2-9581-b328820cf5ca",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Abdominal paracentesis (date: 1960) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "89305009"
+      }
+     ],
+     "text": "Abdominal paracentesis"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "performedDateTime": "1960"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:21e3adb4-b59c-5ff9-8d8c-0ab1e3dce40c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "21e3adb4-b59c-5ff9-8d8c-0ab1e3dce40c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thoracostomy (facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Thoracostomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:16d7c3a4-2d3f-5bd2-987c-ff0228b174c5",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "16d7c3a4-2d3f-5bd2-987c-ff0228b174c5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Turbinectomy (date: 1975-12-21)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "51302004"
+      }
+     ],
+     "text": "Turbinectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "performedDateTime": "1975-12-21"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e7c53496-7055-5f3c-9a96-ff515a347d25",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "e7c53496-7055-5f3c-9a96-ff515a347d25",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1983)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "performedDateTime": "1983"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4300d38e-ce3a-5e5d-91b7-d23fd72b7c59",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4300d38e-ce3a-5e5d-91b7-d23fd72b7c59",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Total, Pleural (date: 1994-06; value: 1.35)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bilirubin, Total, Pleural"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "effectiveDateTime": "1994-06",
+    "performer": [
+     {
+      "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.35
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:18f27498-33a1-549c-8512-e7ae24412553",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "18f27498-33a1-549c-8512-e7ae24412553",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anti-Nuclear Antibody (value: POSITIVE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Anti-Nuclear Antibody"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+     }
+    ],
+    "valueString": "POSITIVE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0ff00af4-d144-5f68-a03e-d927caada054",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0ff00af4-d144-5f68-a03e-d927caada054",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Calculated Thyroxine (T4) Index (date: 1978-05; value: 3.1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "32215-6"
+      }
+     ],
+     "text": "Calculated Thyroxine (T4) Index"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "effectiveDateTime": "1978-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3.1
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b41551b9-845e-5eb1-90df-84e3d3649935",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b41551b9-845e-5eb1-90df-84e3d3649935",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, Joint Fluid (unit: #/uL; value: 7000) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "RBC, Joint Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7000,
+     "unit": "#/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4fe76fcf-8cf2-5a43-a2c0-518e3c5848ba",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4fe76fcf-8cf2-5a43-a2c0-518e3c5848ba",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Triiodothyronine (T3) (date: 1989-12-01; value: 72.5) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Triiodothyronine (T3)"
+    },
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "effectiveDateTime": "1989-12-01",
+    "performer": [
+     {
+      "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+     }
+    ],
+    "valueQuantity": {
+     "value": 72.5
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7ec437e9-ec7e-5f27-b081-3be54f39c5d6",
+   "resource": {
+    "resourceType": "Device",
+    "id": "7ec437e9-ec7e-5f27-b081-3be54f39c5d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:71daaec9-c02d-536d-a7e4-00bfefc22872",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "71daaec9-c02d-536d-a7e4-00bfefc22872",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:58a323cd-02ab-5e69-bca0-4734b5bf2f6a"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:7ec437e9-ec7e-5f27-b081-3be54f39c5d6"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:839d720d-4524-53ee-bd00-6a6c53ab5d42",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "839d720d-4524-53ee-bd00-6a6c53ab5d42",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

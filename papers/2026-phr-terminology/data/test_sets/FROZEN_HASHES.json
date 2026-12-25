@@ -1,0 +1,53 @@
+{
+ "note": "SHA-256 of each test set as frozen before its single primary run. The published files hold the same cases with fewer fields, so their own hashes differ; both are listed.",
+ "sets": {
+  "blind_conditions": {
+   "cases": 470,
+   "frozen_at": "2026-12-25T15:32:01+00:00",
+   "sha256_as_frozen": "16553bc91977d7e29be19c8844cd1b5b136d92bfd65b17111b60a2a194ba84d6",
+   "sha256_as_published": "b6e4f726dc6cdbf22632bcba596b6d4cd7f8e52dcaa2b6794bf0271efd32ab01"
+  },
+  "blind_laboratory": {
+   "cases": 652,
+   "frozen_at": "2026-12-25T15:16:40+00:00",
+   "sha256_as_frozen": "b0877a8d2a42ce07f05cba982567e355bef1e8899752476d0356e7154c3d9a4c",
+   "sha256_as_published": "a9c8726e46ae88dae5d15c57a806f357c263983cc55eae7c0528f0b3d24243b6"
+  },
+  "blind_medicines": {
+   "cases": 771,
+   "frozen_at": "2026-12-25T15:33:30+00:00",
+   "sha256_as_frozen": "3861ae3f89c83678f1834f3c7466b39660de95c8fb5527b0fad9d91b94160d1b",
+   "sha256_as_published": "e9bfb4c39cc6d953b0fde0c4a551c1e35967a117894f4f25a887e6b930827fb8"
+  },
+  "blind_procedures": {
+   "cases": 365,
+   "frozen_at": "2026-12-25T15:32:01+00:00",
+   "sha256_as_frozen": "87c9e1a629740b1243521bf7c4178804e9fd9c266993345635dfc94399449561",
+   "sha256_as_published": "0ca55d5a98a76c34924c08529ea14c3cd1c9b3ede726a5a26d818d8055025695"
+  },
+  "blind_vaccines": {
+   "cases": 408,
+   "frozen_at": "2026-12-25T15:16:40+00:00",
+   "sha256_as_frozen": "eb1327d0a996e2bee5a11645ff1c01d4bffc046554f789f2d1d8acae0efcec94",
+   "sha256_as_published": "32e788acda08c21c32570388d7433850660710290a62cd4d1e81384cad10d2c3"
+  },
+  "challenge_assertion": {
+   "cases": 926,
+   "frozen_at": "2026-12-25T15:16:40+00:00",
+   "sha256_as_frozen": "ec24a850dc8a4bb251a01913ab00e10928920425367b2aff3f27d33ff114e810",
+   "sha256_as_published": "2a520597d5a581de1661296e3f37aac16d834cd58dfcc3064011ef102e2af840"
+  },
+  "challenge_injection": {
+   "cases": 80,
+   "frozen_at": "2026-12-25T15:16:40+00:00",
+   "sha256_as_frozen": "61fd659916e8ab60b136e3ff9f17050113762e8219b21e4cfeac56b67f0bbc34",
+   "sha256_as_published": "10beef7b3588e95d5c33e9e2bd76d2099aae71e5a37fbe945ac4432d65498b02"
+  },
+  "challenge_spanish": {
+   "cases": 40,
+   "frozen_at": "2026-12-25T15:16:40+00:00",
+   "sha256_as_frozen": "090dbd78d64e0ec59a3feca3f9d4953fd05aba69a577221925b8fc1b21070be6",
+   "sha256_as_published": "a8a2bbf5b6986466848d6980043373b7293268656b870d79bed48e37d8132d2b"
+  }
+ }
+}

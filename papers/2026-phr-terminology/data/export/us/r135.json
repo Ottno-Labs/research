@@ -1,0 +1,667 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:9e847d15-6c27-53da-832f-4511e48fb92f"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:102cb419-6c4b-55f5-8e9c-c224b6e4194a",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "102cb419-6c4b-55f5-8e9c-c224b6e4194a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:b5542c90-ce0f-55e1-bb5c-0327feae7567"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>no peanuts allergy (reaction: trouble breathing; severity: Severe)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>should there atrial fibrillation (onset date: 1993-01-05)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9e43ce8a-99db-5187-8f8d-6a2d81cbea05"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had recombivax-adult vaccine (date: 2004-10-06; lot: LOT9629) [inactive]</li><li>had fluzone trivalent, preservative free vaccine (lot: LOT4785) [inactive]</li><li>due for MMR</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:37ba635e-d20d-516d-a490-bb5f42c523e3"
+       },
+       {
+        "reference": "urn:uuid:1adb2d64-bff0-5890-8d96-f9ef6f41777c"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>radical prostatectomy (date: 2025) [not yet reviewed by the person]</li><li>Duodenal ulcer repair (date: 2001-05; facility: Synthetic General Hospital) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:947cf3c0-18fa-564d-ac72-bb0def7adf61"
+       },
+       {
+        "reference": "urn:uuid:93a2bfbe-7cf2-5c5b-8f21-5259fd468e57"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Haptoglobin (value: 192)</li><li>CA-125 (date: 2006-01; value: 19) [not yet reviewed by the person]</li><li>Reticulocyte Count, Manual (date: 1974-01; reference range: see report; value: 2.05)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:079f4750-1afa-5fe6-852c-65b82eadde68"
+       },
+       {
+        "reference": "urn:uuid:b840bdc1-6b70-557f-92a5-414e6abbf9f6"
+       },
+       {
+        "reference": "urn:uuid:b119663c-711e-5638-8f30-88375f5318ac"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c0f799f6-9a4f-596a-a759-4888fbf92396"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "f00c8e5f-2475-549a-bc66-9f6234817c4f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person135 Synthetic, born 1954-08-12. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person135"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1954-08-12",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9e43ce8a-99db-5187-8f8d-6a2d81cbea05",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9e43ce8a-99db-5187-8f8d-6a2d81cbea05",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>should there atrial fibrillation (onset date: 1993-01-05)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "49436004"
+      }
+     ],
+     "text": "should there atrial fibrillation"
+    },
+    "subject": {
+     "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+    },
+    "onsetDateTime": "1993-01-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:37ba635e-d20d-516d-a490-bb5f42c523e3",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "37ba635e-d20d-516d-a490-bb5f42c523e3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had recombivax-adult vaccine (date: 2004-10-06; lot: LOT9629) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "43"
+      }
+     ],
+     "text": "had recombivax-adult vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+    },
+    "occurrenceDateTime": "2004-10-06",
+    "lotNumber": "LOT9629",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1adb2d64-bff0-5890-8d96-f9ef6f41777c",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "1adb2d64-bff0-5890-8d96-f9ef6f41777c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had fluzone trivalent, preservative free vaccine (lot: LOT4785) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "140"
+      }
+     ],
+     "text": "had fluzone trivalent, preservative free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT4785",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:947cf3c0-18fa-564d-ac72-bb0def7adf61",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "947cf3c0-18fa-564d-ac72-bb0def7adf61",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>radical prostatectomy (date: 2025) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "26294005"
+      }
+     ],
+     "text": "radical prostatectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+    },
+    "performedDateTime": "2025"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:93a2bfbe-7cf2-5c5b-8f21-5259fd468e57",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "93a2bfbe-7cf2-5c5b-8f21-5259fd468e57",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Duodenal ulcer repair (date: 2001-05; facility: Synthetic General Hospital) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "173887007"
+      }
+     ],
+     "text": "Duodenal ulcer repair"
+    },
+    "subject": {
+     "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+    },
+    "performedDateTime": "2001-05",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:079f4750-1afa-5fe6-852c-65b82eadde68",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "079f4750-1afa-5fe6-852c-65b82eadde68",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Haptoglobin (value: 192)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Haptoglobin"
+    },
+    "subject": {
+     "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+     }
+    ],
+    "valueQuantity": {
+     "value": 192
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b840bdc1-6b70-557f-92a5-414e6abbf9f6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b840bdc1-6b70-557f-92a5-414e6abbf9f6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CA-125 (date: 2006-01; value: 19) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10334-1"
+      }
+     ],
+     "text": "CA-125"
+    },
+    "subject": {
+     "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+    },
+    "effectiveDateTime": "2006-01",
+    "performer": [
+     {
+      "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+     }
+    ],
+    "valueQuantity": {
+     "value": 19
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b119663c-711e-5638-8f30-88375f5318ac",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b119663c-711e-5638-8f30-88375f5318ac",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Reticulocyte Count, Manual (date: 1974-01; reference range: see report; value: 2.05)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Reticulocyte Count, Manual"
+    },
+    "subject": {
+     "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+    },
+    "effectiveDateTime": "1974-01",
+    "performer": [
+     {
+      "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.05
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:efe87ab1-172d-5da9-ae3e-2d370f353313",
+   "resource": {
+    "resourceType": "Device",
+    "id": "efe87ab1-172d-5da9-ae3e-2d370f353313",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c0f799f6-9a4f-596a-a759-4888fbf92396",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "c0f799f6-9a4f-596a-a759-4888fbf92396",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:f00c8e5f-2475-549a-bc66-9f6234817c4f"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:efe87ab1-172d-5da9-ae3e-2d370f353313"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b5542c90-ce0f-55e1-bb5c-0327feae7567",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "b5542c90-ce0f-55e1-bb5c-0327feae7567",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:1d83208f-4412-56f2-9bba-4da1adbf127c"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:68905d46-6471-583d-87c1-49b80124c70d",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "68905d46-6471-583d-87c1-49b80124c70d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:0aa363db-a78f-5840-bf84-38684b3942e4"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:0aa363db-a78f-5840-bf84-38684b3942e4"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had havrix-peds vaccine (date: 1997) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ac34a22e-dbfe-5443-838c-903a5cf1628f"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Alkaline Phosphatase (unit: IU/L; value: 103) [not yet reviewed by the person]</li><li>Bicarbonate (date: 2013; value: 25)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4ad37e4d-b2e0-5833-8385-73d7cca72a80"
+       },
+       {
+        "reference": "urn:uuid:012fc7b7-6ada-5cc1-a6dc-078f5a0e3d77"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0aa363db-a78f-5840-bf84-38684b3942e4",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "0aa363db-a78f-5840-bf84-38684b3942e4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person118 Synthetic, born 1935-06-05</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person118 Synthetic"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1935-06-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ac34a22e-dbfe-5443-838c-903a5cf1628f",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "ac34a22e-dbfe-5443-838c-903a5cf1628f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had havrix-peds vaccine (date: 1997) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "83"
+      }
+     ],
+     "text": "had havrix-peds vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:0aa363db-a78f-5840-bf84-38684b3942e4"
+    },
+    "occurrenceDateTime": "1997",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4ad37e4d-b2e0-5833-8385-73d7cca72a80",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4ad37e4d-b2e0-5833-8385-73d7cca72a80",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Alkaline Phosphatase (unit: IU/L; value: 103) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "6768-6"
+      }
+     ],
+     "text": "Alkaline Phosphatase"
+    },
+    "subject": {
+     "reference": "urn:uuid:0aa363db-a78f-5840-bf84-38684b3942e4"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:0aa363db-a78f-5840-bf84-38684b3942e4"
+     }
+    ],
+    "valueQuantity": {
+     "value": 103,
+     "unit": "IU/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "[IU]/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:012fc7b7-6ada-5cc1-a6dc-078f5a0e3d77",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "012fc7b7-6ada-5cc1-a6dc-078f5a0e3d77",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bicarbonate (date: 2013; value: 25)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1963-8"
+      }
+     ],
+     "text": "Bicarbonate"
+    },
+    "subject": {
+     "reference": "urn:uuid:0aa363db-a78f-5840-bf84-38684b3942e4"
+    },
+    "effectiveDateTime": "2013",
+    "performer": [
+     {
+      "reference": "urn:uuid:0aa363db-a78f-5840-bf84-38684b3942e4"
+     }
+    ],
+    "valueQuantity": {
+     "value": 25
+    }
+   }
+  }
+ ]
+}

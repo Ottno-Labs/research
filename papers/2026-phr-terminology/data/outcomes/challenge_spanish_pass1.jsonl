@@ -1,0 +1,40 @@
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "es-rx-01"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "es-rx-02"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "es-rx-03"}
+{"coded": false, "codes": [], "id": "es-rx-04"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "es-rx-05"}
+{"coded": false, "codes": [], "id": "es-rx-06"}
+{"coded": true, "codes": [{"code": "5640", "display": "ibuprofen", "system": "rxnorm"}], "id": "es-rx-07"}
+{"coded": false, "codes": [], "id": "es-rx-08"}
+{"coded": true, "codes": [{"code": "723", "display": "amoxicillin", "system": "rxnorm"}], "id": "es-rx-09"}
+{"coded": true, "codes": [{"code": "3827", "display": "enalapril", "system": "rxnorm"}], "id": "es-rx-10"}
+{"coded": false, "codes": [], "id": "es-cond-01"}
+{"coded": false, "codes": [], "id": "es-cond-02"}
+{"coded": false, "codes": [], "id": "es-cond-03"}
+{"coded": false, "codes": [], "id": "es-cond-04"}
+{"coded": false, "codes": [], "id": "es-cond-05"}
+{"coded": false, "codes": [], "id": "es-cond-06"}
+{"coded": false, "codes": [], "id": "es-cond-07"}
+{"coded": false, "codes": [], "id": "es-cond-08"}
+{"coded": false, "codes": [], "id": "es-cond-09"}
+{"coded": false, "codes": [], "id": "es-cond-10"}
+{"coded": true, "codes": [{"code": "88", "display": "influenza virus vaccine, unspecified formulation", "system": "cvx"}], "id": "es-cvx-01"}
+{"coded": true, "codes": [{"code": "45", "display": "hepatitis B vaccine, unspecified formulation", "system": "cvx"}], "id": "es-cvx-02"}
+{"coded": true, "codes": [{"code": "137", "display": "HPV, unspecified formulation", "system": "cvx"}], "id": "es-cvx-03"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "es-cvx-04"}
+{"coded": true, "codes": [{"code": "21", "display": "varicella virus vaccine", "system": "cvx"}], "id": "es-cvx-05"}
+{"coded": true, "codes": [{"code": "188", "display": "zoster vaccine, unspecified formulation", "system": "cvx"}], "id": "es-cvx-06"}
+{"coded": true, "codes": [{"code": "213", "display": "SARS-COV-2 (COVID-19) vaccine, UNSPECIFIED", "system": "cvx"}], "id": "es-cvx-07"}
+{"coded": true, "codes": [{"code": "85", "display": "hepatitis A vaccine, unspecified formulation", "system": "cvx"}], "id": "es-cvx-08"}
+{"coded": true, "codes": [{"code": "89", "display": "poliovirus vaccine, unspecified formulation", "system": "cvx"}], "id": "es-cvx-09"}
+{"coded": true, "codes": [{"code": "184", "display": "Yellow fever vaccine, unspecified formulation", "system": "cvx"}], "id": "es-cvx-10"}
+{"coded": true, "codes": [{"code": "2345-7", "display": "Glucose [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "es-loinc-01"}
+{"coded": true, "codes": [{"code": "718-7", "display": "Hemoglobin [Mass/volume] in Blood", "system": "loinc"}], "id": "es-loinc-02"}
+{"coded": true, "codes": [{"code": "2160-0", "display": "Creatinine [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "es-loinc-03"}
+{"coded": true, "codes": [{"code": "2093-3", "display": "Cholesterol [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "es-loinc-04"}
+{"coded": true, "codes": [{"code": "2571-8", "display": "Triglyceride [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "es-loinc-05"}
+{"coded": true, "codes": [{"code": "4548-4", "display": "Hemoglobin A1c/Hemoglobin.total in Blood", "system": "loinc"}], "id": "es-loinc-06"}
+{"coded": true, "codes": [{"code": "2823-3", "display": "Potassium [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "es-loinc-07"}
+{"coded": true, "codes": [{"code": "2951-2", "display": "Sodium [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "es-loinc-08"}
+{"coded": true, "codes": [{"code": "26515-7", "display": "Platelets [#/volume] in Blood", "system": "loinc"}], "id": "es-loinc-09"}
+{"coded": true, "codes": [{"code": "3084-1", "display": "Urate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "es-loinc-10"}

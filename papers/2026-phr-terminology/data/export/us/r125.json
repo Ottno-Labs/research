@@ -1,0 +1,915 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:b86bb5e5-29f6-52e0-ac4e-0a990b25e8fe"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:b600aa4c-8e7a-5d05-a855-956ad80b26b5",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "b600aa4c-8e7a-5d05-a855-956ad80b26b5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:9953be8e-b8de-5d55-9841-eb3349c6859c"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>empagliflozin (dose: 5 mg; end date: 1995-12-12; frequency: daily) [inactive]</li><li>nysttain (route: oral; start date: 2023-10-26)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f4d15a78-e536-51f4-99c3-58938d416723"
+       },
+       {
+        "reference": "urn:uuid:1a335eae-f556-5e72-ac84-f58a1f58c616"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible aspirin allergy (reaction: rash)</li><li>daughter: penicillin (reaction: swelling; severity: Mild) [inactive]</li><li>husband can't have bee stings (severity: pretty bad) [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9af77a14-8609-5402-af03-e99d0f567f5b"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tinea corporis (onset date: 2009-10-28) [not yet reviewed by the person]</li><li>mixed bipolar disorder</li><li>Nosebleed (onset date: 1996-09)</li><li>can rule the patient out type 2 diabetes (onset date: 1970-07-09) [inactive, not yet reviewed by the person]</li><li>benign renovascular hypertension (onset date: 1977-06-20)</li><li>Medical Conditions: not known to have glaucoma (onset date: 2024)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1906ff19-3eb5-587f-8ab8-4dfcb46800df"
+       },
+       {
+        "reference": "urn:uuid:2ece38c4-1937-54fb-b788-4c8c17667a6f"
+       },
+       {
+        "reference": "urn:uuid:de6c64c7-44ee-5b97-b75d-31e9e8a3b35b"
+       },
+       {
+        "reference": "urn:uuid:d2011911-e508-5729-9d72-f91657e3ae6c"
+       },
+       {
+        "reference": "urn:uuid:9e254e98-d229-551e-81c7-e57dd4976721"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had convidecia (cansino biologics) covid-19 vaccine vaccine</li><li>had mycobax vaccine (date: 2006-08) [not yet reviewed by the person]</li><li>told not to get Tdap because of a reaction (date: 1982-08) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7cebbe3e-22de-5a94-ac53-02f09c3b2cb2"
+       },
+       {
+        "reference": "urn:uuid:445bfe60-2aa5-5baa-aa98-cfb000acf450"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Surgical History: didn't need hysterectomy after all (date: 1976)</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein/Creatinine Ratio, Urine (date: 1982; unit: Ratio; value: 0.6)</li><li>Glucose, Urine (unit: mg/dL; value: NEG) [not yet reviewed by the person]</li><li>Wright Giemsa, Bone Marrow (date: 2010-03; value: DONE)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:58ce63bf-9a9f-52fe-9c24-736f6503ed9c"
+       },
+       {
+        "reference": "urn:uuid:9cf9a46f-5952-5996-95ef-71e7450c0585"
+       },
+       {
+        "reference": "urn:uuid:067f7072-97f3-5fd2-b405-416ebf67bd6f"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump (implanted date: 1988-08) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3a762e26-c669-5717-beb7-6c08bd0e33cb"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "2adb93e4-6184-5e15-a6bd-36f8b45e70a2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person125 Synthetic, born 1971-07-20. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person125"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1971-07-20",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f4d15a78-e536-51f4-99c3-58938d416723",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f4d15a78-e536-51f4-99c3-58938d416723",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>empagliflozin (dose: 5 mg; end date: 1995-12-12; frequency: daily) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1545653"
+      }
+     ],
+     "text": "empagliflozin"
+    },
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "effectivePeriod": {
+     "end": "1995-12-12"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1a335eae-f556-5e72-ac84-f58a1f58c616",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1a335eae-f556-5e72-ac84-f58a1f58c616",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>nysttain (route: oral; start date: 2023-10-26)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7597"
+      }
+     ],
+     "text": "nysttain"
+    },
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "effectivePeriod": {
+     "start": "2023-10-26"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9af77a14-8609-5402-af03-e99d0f567f5b",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "9af77a14-8609-5402-af03-e99d0f567f5b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible aspirin allergy (reaction: rash)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "possible aspirin allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1906ff19-3eb5-587f-8ab8-4dfcb46800df",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "1906ff19-3eb5-587f-8ab8-4dfcb46800df",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tinea corporis (onset date: 2009-10-28) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "84849002"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "B35.4"
+      }
+     ],
+     "text": "Tinea corporis"
+    },
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "onsetDateTime": "2009-10-28"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2ece38c4-1937-54fb-b788-4c8c17667a6f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "2ece38c4-1937-54fb-b788-4c8c17667a6f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mixed bipolar disorder</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "16506000"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "F31.60"
+      }
+     ],
+     "text": "mixed bipolar disorder"
+    },
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:de6c64c7-44ee-5b97-b75d-31e9e8a3b35b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "de6c64c7-44ee-5b97-b75d-31e9e8a3b35b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nosebleed (onset date: 1996-09)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Nosebleed"
+    },
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "onsetDateTime": "1996-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d2011911-e508-5729-9d72-f91657e3ae6c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "d2011911-e508-5729-9d72-f91657e3ae6c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>can rule the patient out type 2 diabetes (onset date: 1970-07-09) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "can rule the patient out type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "onsetDateTime": "1970-07-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9e254e98-d229-551e-81c7-e57dd4976721",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9e254e98-d229-551e-81c7-e57dd4976721",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>benign renovascular hypertension (onset date: 1977-06-20)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "73410007"
+      }
+     ],
+     "text": "benign renovascular hypertension"
+    },
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "onsetDateTime": "1977-06-20"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7cebbe3e-22de-5a94-ac53-02f09c3b2cb2",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "7cebbe3e-22de-5a94-ac53-02f09c3b2cb2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had convidecia (cansino biologics) covid-19 vaccine vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "506"
+      }
+     ],
+     "text": "had convidecia (cansino biologics) covid-19 vaccine vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:445bfe60-2aa5-5baa-aa98-cfb000acf450",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "445bfe60-2aa5-5baa-aa98-cfb000acf450",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had mycobax vaccine (date: 2006-08) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "19"
+      }
+     ],
+     "text": "had mycobax vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "occurrenceDateTime": "2006-08",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:58ce63bf-9a9f-52fe-9c24-736f6503ed9c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "58ce63bf-9a9f-52fe-9c24-736f6503ed9c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Protein/Creatinine Ratio, Urine (date: 1982; unit: Ratio; value: 0.6)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Protein/Creatinine Ratio, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "effectiveDateTime": "1982",
+    "performer": [
+     {
+      "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.6,
+     "unit": "Ratio",
+     "system": "http://unitsofmeasure.org",
+     "code": "{ratio}"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9cf9a46f-5952-5996-95ef-71e7450c0585",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "9cf9a46f-5952-5996-95ef-71e7450c0585",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Urine (unit: mg/dL; value: NEG) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glucose, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+     }
+    ],
+    "valueString": "NEG mg/dL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:067f7072-97f3-5fd2-b405-416ebf67bd6f",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "067f7072-97f3-5fd2-b405-416ebf67bd6f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Wright Giemsa, Bone Marrow (date: 2010-03; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Wright Giemsa, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "effectiveDateTime": "2010-03",
+    "performer": [
+     {
+      "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0a29a267-77fd-5d8b-9bf9-7f51b4c63e5b",
+   "resource": {
+    "resourceType": "Device",
+    "id": "0a29a267-77fd-5d8b-9bf9-7f51b4c63e5b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3a762e26-c669-5717-beb7-6c08bd0e33cb",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "3a762e26-c669-5717-beb7-6c08bd0e33cb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump (implanted date: 1988-08) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:2adb93e4-6184-5e15-a6bd-36f8b45e70a2"
+    },
+    "timingDateTime": "1988-08",
+    "device": {
+     "reference": "urn:uuid:0a29a267-77fd-5d8b-9bf9-7f51b4c63e5b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9953be8e-b8de-5d55-9841-eb3349c6859c",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "9953be8e-b8de-5d55-9841-eb3349c6859c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Research from OttnoAI on personal health records and the standards they depend on. Each paper comes with its data and the code that recomputes every number in it.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ottno Research">
+  <meta property="og:title" content="Ottno Research">
+  <meta property="og:description" content="We test what we build, and publish what we find. Papers, data and the code that recomputes every number.">
+  <meta property="og:url" content="https://research.ottnoai.com/">
+  <link rel="canonical" href="https://research.ottnoai.com/">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Ottno Research</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="./" aria-label="Ottno Research home">
+        <picture>
+          <source srcset="assets/ottno-mark-light.svg" media="(prefers-color-scheme: dark)">
+          <img src="assets/ottno-mark.svg" width="28" height="28" alt="">
+        </picture>
+        <span>Ottno <span class="brand-secondary">Research</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="https://github.com/Ottno-Labs/research">GitHub <span class="external" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="eyebrow">OttnoAI Research</p>
+      <h1 id="hero-title">We test what we build, and publish what we find.</h1>
+      <p class="lede">Research on personal health records and the standards they depend on. Each paper comes with its data and the code that recomputes every number in it.</p>
+    </section>
+
+    <section id="publications" class="section wrap" aria-labelledby="publications-title">
+      <div class="section-head">
+        <p class="section-index">01</p>
+        <h2 id="publications-title">Publications</h2>
+      </div>
+      <div>
+        <article class="pub" aria-labelledby="pub-001-title">
+          <p class="pub-meta"><span>No. 001</span> <time datetime="2026-12-25">25 December 2026</time> <span>Preprint</span></p>
+          <h3 id="pub-001-title"><a href="papers/2026-phr-terminology/">Safe Where It Abstains? A Pre-specified Evaluation of Terminology Binding and FHIR Export in a Consumer Personal Health Record</a></h3>
+          <p class="pub-authors">Mike Ortiz</p>
+          <p class="pub-summary">Does a consumer health record turn what people type into the right standard codes, and export only what they said? We tested our own platform on 2,666 unseen entries and 404 exported documents. Its medicine and vaccine codes named no wrong entity, and nor did its laboratory codes once the reference was adjudicated. Typed statements that assert nothing were exported as fact four times in ten.</p>
+          <ul class="links">
+            <li><a href="papers/2026-phr-terminology/">Summary</a></li>
+            <li><a href="papers/2026-phr-terminology/safe-where-it-abstains.pdf">Paper (PDF)</a></li>
+            <li><a href="https://github.com/Ottno-Labs/research/tree/main/papers/2026-phr-terminology">Data and code <span class="external" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="approach" class="section wrap" aria-labelledby="approach-title">
+      <div class="section-head">
+        <p class="section-index">02</p>
+        <h2 id="approach-title">Approach</h2>
+      </div>
+      <ul class="principles">
+        <li>
+          <h3>Fixed in advance</h3>
+          <p>The questions and pass marks are fixed before the primary runs, and each test set is frozen before its primary run. Preliminary checks and later changes are logged.</p>
+        </li>
+        <li>
+          <h3>Open to checking</h3>
+          <p>The test cases, outcomes and judgments behind each reported result are published with the paper, with a list of what is withheld. One script recomputes each number from that data.</p>
+        </li>
+        <li>
+          <h3>A person answers for it</h3>
+          <p>Studies here may be planned and run by AI research agents. A named author reviews each paper and is accountable for it. No AI system is an author.</p>
+        </li>
+        <li>
+          <h3>Plain about limits</h3>
+          <p>We evaluate our own products. That is not independent evaluation, and each paper says so. We publish what our platform does, not how it is built.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about" class="section wrap" aria-labelledby="about-title">
+      <div class="section-head">
+        <p class="section-index">03</p>
+        <h2 id="about-title">About</h2>
+      </div>
+      <div class="prose">
+        <p>Ottno Research publishes research from OttnoAI Inc., the company behind <a href="https://ottnoai.com/">Ottno</a>. The work is about whether health technology that people use on their own is safe, reliable and ready.</p>
+        <p>Everything is in one <a href="https://github.com/Ottno-Labs/research">open repository</a>. If you find an error or want to ask a question, <a href="https://github.com/Ottno-Labs/research/issues">open an issue</a> there.</p>
+        <p>Nothing on this site is medical advice.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <p>© 2026 OttnoAI Inc.</p>
+        <ul>
+          <li><a href="https://github.com/Ottno-Labs/research#licences">Licences</a></li>
+          <li><a href="https://github.com/Ottno-Labs/research/blob/main/TRADEMARKS.md">Trademarks</a></li>
+          <li><a href="https://github.com/Ottno-Labs/research/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices</a></li>
+        </ul>
+      </div>
+      <p class="footer-note">Papers and text are licensed under CC BY 4.0 and code under Apache-2.0. This site sets no cookies, runs no analytics and loads nothing from other sites. It is hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+</body>
+</html>

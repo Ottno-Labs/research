@@ -1,0 +1,919 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:d6b1de48-3af0-5532-bd26-808a17aef0c6"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:97673612-fc11-57d9-9269-c742598b5ac6",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "97673612-fc11-57d9-9269-c742598b5ac6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:4ffdc4f9-8247-5f23-9c4f-6645bdadf72c"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pramipexole</li><li>finished my course of lisinopril (dose: 2 puffs; frequency: daily; route: oral) [inactive]</li><li>rivaroxaban (reason: for thyroid replacement)</li><li>Over-the-Counter Medications: I think it's amlodipine (route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5a39dcfc-2d51-5d15-b737-5d7df41bba32"
+       },
+       {
+        "reference": "urn:uuid:74de7abd-a0ad-5168-a139-04f1745c0fb2"
+       },
+       {
+        "reference": "urn:uuid:77a265c3-a549-5bca-b1b2-b510183470c5"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts allergy (onset date: 1991; reaction: rash) [resolved]</li><li>metformin 500 mg</li><li>daughter: bee stings (reaction: swelling)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0f6d2d0e-68f0-54a7-bbd7-2f4c9df4f67c"
+       },
+       {
+        "reference": "urn:uuid:bfe818ca-bf6b-51b3-aaaf-e601e02d1bdc"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>inconsistent with osteoporosis (onset date: 1983-11)</li><li>ASHD (onset date: 1967)</li><li>osteoporosis on my mom's side [inactive]</li><li>Condyloma acuminata (onset date: 1965-12)</li><li>Medical Conditions: atrial fibrillation was ruled out [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9da4b62d-0727-5663-995f-5be2e807d641"
+       },
+       {
+        "reference": "urn:uuid:54d6e6cd-4875-54c8-b395-386f71aab3d3"
+       },
+       {
+        "reference": "urn:uuid:3bd840b6-f2f1-5079-be70-772ba4df1707"
+       },
+       {
+        "reference": "urn:uuid:346493eb-9f3d-5749-8c4e-35652f8dfe94"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Coronary bypass (date: 2023-01)</li><li>Skin check by dermatology</li><li>Pap smear (date: 1974-07)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c1e96c1f-dad6-53e8-980c-c782fa9e4eeb"
+       },
+       {
+        "reference": "urn:uuid:a97214f0-3053-5e7a-83f3-fd5adfad9097"
+       },
+       {
+        "reference": "urn:uuid:642d1750-fd5e-5777-9228-92e6feeeb062"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hepatitis C Virus Antibody (date: 2019; value: NEGATIVE)</li><li>Potassium, Body Fluid (date: 1976-08; unit: mEq/L; value: 6.6)</li><li>Total Protein, Pleural (date: 2016; unit: g/dL; value: 3.15)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e2a29152-78dd-50c5-af0a-a369b42f8a26"
+       },
+       {
+        "reference": "urn:uuid:956e9cb8-cf98-5e0c-b50d-28cae8f545d4"
+       },
+       {
+        "reference": "urn:uuid:8a50ef42-c87e-50e9-994e-95f0bf635646"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1983-06)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:109e6712-226e-5c3a-a36c-ecb7340aea42"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "d0bc3220-9afd-5956-90aa-ae0c7ee94823",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person87 Synthetic, born 1932-03-20. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person87"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1932-03-20",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5a39dcfc-2d51-5d15-b737-5d7df41bba32",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "5a39dcfc-2d51-5d15-b737-5d7df41bba32",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pramipexole</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "746741"
+      }
+     ],
+     "text": "pramipexole"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:74de7abd-a0ad-5168-a139-04f1745c0fb2",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "74de7abd-a0ad-5168-a139-04f1745c0fb2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>finished my course of lisinopril (dose: 2 puffs; frequency: daily; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "29046"
+      }
+     ],
+     "text": "finished my course of lisinopril"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:77a265c3-a549-5bca-b1b2-b510183470c5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "77a265c3-a549-5bca-b1b2-b510183470c5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rivaroxaban (reason: for thyroid replacement)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1114195"
+      }
+     ],
+     "text": "rivaroxaban"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0f6d2d0e-68f0-54a7-bbd7-2f4c9df4f67c",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "0f6d2d0e-68f0-54a7-bbd7-2f4c9df4f67c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts allergy (onset date: 1991; reaction: rash) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "onsetDateTime": "1991",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bfe818ca-bf6b-51b3-aaaf-e601e02d1bdc",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "bfe818ca-bf6b-51b3-aaaf-e601e02d1bdc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>metformin 500 mg</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "metformin 500 mg"
+    },
+    "patient": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9da4b62d-0727-5663-995f-5be2e807d641",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9da4b62d-0727-5663-995f-5be2e807d641",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>inconsistent with osteoporosis (onset date: 1983-11)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "inconsistent with osteoporosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "onsetDateTime": "1983-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:54d6e6cd-4875-54c8-b395-386f71aab3d3",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "54d6e6cd-4875-54c8-b395-386f71aab3d3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ASHD (onset date: 1967)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "ASHD"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "onsetDateTime": "1967"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3bd840b6-f2f1-5079-be70-772ba4df1707",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "3bd840b6-f2f1-5079-be70-772ba4df1707",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>osteoporosis on my mom's side [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "osteoporosis on my mom's side"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:346493eb-9f3d-5749-8c4e-35652f8dfe94",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "346493eb-9f3d-5749-8c4e-35652f8dfe94",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Condyloma acuminata (onset date: 1965-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "419266001"
+      }
+     ],
+     "text": "Condyloma acuminata"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "onsetDateTime": "1965-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c1e96c1f-dad6-53e8-980c-c782fa9e4eeb",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "c1e96c1f-dad6-53e8-980c-c782fa9e4eeb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Coronary bypass (date: 2023-01)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "232717009"
+      }
+     ],
+     "text": "Coronary bypass"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "performedDateTime": "2023-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a97214f0-3053-5e7a-83f3-fd5adfad9097",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a97214f0-3053-5e7a-83f3-fd5adfad9097",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:642d1750-fd5e-5777-9228-92e6feeeb062",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "642d1750-fd5e-5777-9228-92e6feeeb062",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 1974-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "performedDateTime": "1974-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e2a29152-78dd-50c5-af0a-a369b42f8a26",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e2a29152-78dd-50c5-af0a-a369b42f8a26",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hepatitis C Virus Antibody (date: 2019; value: NEGATIVE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "16128-1"
+      }
+     ],
+     "text": "Hepatitis C Virus Antibody"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "effectiveDateTime": "2019",
+    "performer": [
+     {
+      "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+     }
+    ],
+    "valueString": "NEGATIVE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:956e9cb8-cf98-5e0c-b50d-28cae8f545d4",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "956e9cb8-cf98-5e0c-b50d-28cae8f545d4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Potassium, Body Fluid (date: 1976-08; unit: mEq/L; value: 6.6)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2821-7"
+      }
+     ],
+     "text": "Potassium, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "effectiveDateTime": "1976-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+     }
+    ],
+    "valueQuantity": {
+     "value": 6.6,
+     "unit": "mEq/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "meq/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8a50ef42-c87e-50e9-994e-95f0bf635646",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "8a50ef42-c87e-50e9-994e-95f0bf635646",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Total Protein, Pleural (date: 2016; unit: g/dL; value: 3.15)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Total Protein, Pleural"
+    },
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "effectiveDateTime": "2016",
+    "performer": [
+     {
+      "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3.15,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e46de941-6418-57e1-b9cd-fce28b53f704",
+   "resource": {
+    "resourceType": "Device",
+    "id": "e46de941-6418-57e1-b9cd-fce28b53f704",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:109e6712-226e-5c3a-a36c-ecb7340aea42",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "109e6712-226e-5c3a-a36c-ecb7340aea42",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1983-06)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:d0bc3220-9afd-5956-90aa-ae0c7ee94823"
+    },
+    "timingDateTime": "1983-06",
+    "device": {
+     "reference": "urn:uuid:e46de941-6418-57e1-b9cd-fce28b53f704"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4ffdc4f9-8247-5f23-9c4f-6645bdadf72c",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "4ffdc4f9-8247-5f23-9c4f-6645bdadf72c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

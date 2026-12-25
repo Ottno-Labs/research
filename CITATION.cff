@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this paper or its data, please cite the paper."
+title: "Ottno Research: papers, data and analysis code"
+type: dataset
+authors:
+  - family-names: Ortiz
+    given-names: Mike
+    affiliation: OttnoAI Research
+repository-code: "https://github.com/Ottno-Labs/research"
+url: "https://research.ottnoai.com/"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+  - ODbL-1.0
+version: "1.0.0"
+date-released: "2026-12-25"
+preferred-citation:
+  type: report
+  title: "Safe Where It Abstains? A Pre-specified Evaluation of Terminology Binding and FHIR Export in a Consumer Personal Health Record"
+  authors:
+    - family-names: Ortiz
+      given-names: Mike
+      affiliation: OttnoAI Research
+  institution:
+    name: OttnoAI Research
+  year: 2026
+  month: 12
+  url: "https://github.com/Ottno-Labs/research"

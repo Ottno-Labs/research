@@ -1,0 +1,992 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:35ba5721-84fd-5946-8896-32c811cdc92e"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:f721120b-31d1-5100-8e6b-6e2621dcc21a",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "f721120b-31d1-5100-8e6b-6e2621dcc21a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lotrel every day (start date: 1988) [inactive]</li><li>lisinopril made me very sick (reason: for blood pressure control; route: oral; start date: 1964-05-19)</li><li>anastrzole (dose: 5 mg; frequency: daily; reason: for cholesterol management; start date: 1993)</li><li>prednisolone (start date: 1961) [not yet reviewed by the person]</li><li>on omeprazole for years (dose: 10 mg; end date: 1998-08-06; frequency: twice a day) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2b6e61b9-2d59-5e54-810c-393d9c5dd904"
+       },
+       {
+        "reference": "urn:uuid:90caae08-1c56-53d2-b023-ed0cddb7d5cb"
+       },
+       {
+        "reference": "urn:uuid:f48596eb-bcd1-57d2-9ad5-05bf8746d966"
+       },
+       {
+        "reference": "urn:uuid:06b747bf-bafd-5325-9696-7586641f9ae6"
+       },
+       {
+        "reference": "urn:uuid:3a412597-c298-55b9-a5e3-37d615980e75"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not sure if it's epilepsy (onset date: 1963) [resolved]</li><li>postoperative wound infection</li><li>Swimmer's ear (onset date: 2020-09-13; resolved date: 1990) [resolved]</li><li>multinodular goiter (onset date: 1976; resolved date: 2005-07)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:795d6675-d97e-52d9-a161-96029d3a683a"
+       },
+       {
+        "reference": "urn:uuid:c598de07-881f-5c86-b9d0-8b96d4ff4735"
+       },
+       {
+        "reference": "urn:uuid:25ec17b2-0581-5fed-bb26-6ea652f0392a"
+       },
+       {
+        "reference": "urn:uuid:4b6c3e53-1a81-533c-8ad9-f5151df938e6"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Angiography (date: 2022) [inactive, not yet reviewed by the person]</li><li>Carpal tunnel release (date: 1994-04) [inactive]</li><li>Central nervous system shunt (date: 1985)</li><li>Colonoscopy (date: 1974)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c6957fa2-3377-5dee-8cf5-0036f4002e5c"
+       },
+       {
+        "reference": "urn:uuid:dc9d7d08-3c2f-521d-b2f7-cdcf1480e374"
+       },
+       {
+        "reference": "urn:uuid:16c5245c-a5ee-575d-9e3b-a13692c60de4"
+       },
+       {
+        "reference": "urn:uuid:6219c35e-13f1-5c80-9a6d-e0f9a7a53670"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Basophilic Stippling (date: 1975; reference range: see report; value: OCCASIONAL)</li><li>Urea Nitrogen, Urine (value: 503)</li><li>Cholesterol Ratio (Total/HDL) (date: 1986-02; unit: Ratio; value: 3.2)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:dae52f92-bf66-5a46-998d-6cc2b137e4e5"
+       },
+       {
+        "reference": "urn:uuid:b55fa92a-9047-578f-b6b5-a1af5108d976"
+       },
+       {
+        "reference": "urn:uuid:f8f479c3-025e-595e-84f2-3b2dc988136b"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:53225642-6be1-595c-a96b-625be9aa8756"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Temperature when sick</li><li>Morning pulse [inactive]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "43e83bf6-a02a-556b-b698-5df8c71556dc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person144 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person144 Synthetic"
+     }
+    ],
+    "gender": "female",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2b6e61b9-2d59-5e54-810c-393d9c5dd904",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2b6e61b9-2d59-5e54-810c-393d9c5dd904",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lotrel every day (start date: 1988) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "218090"
+      }
+     ],
+     "text": "taking lotrel every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "effectivePeriod": {
+     "start": "1988",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:90caae08-1c56-53d2-b023-ed0cddb7d5cb",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "90caae08-1c56-53d2-b023-ed0cddb7d5cb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lisinopril made me very sick (reason: for blood pressure control; route: oral; start date: 1964-05-19)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "29046"
+      }
+     ],
+     "text": "lisinopril made me very sick"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "effectivePeriod": {
+     "start": "1964-05-19"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f48596eb-bcd1-57d2-9ad5-05bf8746d966",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f48596eb-bcd1-57d2-9ad5-05bf8746d966",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>anastrzole (dose: 5 mg; frequency: daily; reason: for cholesterol management; start date: 1993)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "84857"
+      }
+     ],
+     "text": "anastrzole"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "effectivePeriod": {
+     "start": "1993"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:06b747bf-bafd-5325-9696-7586641f9ae6",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "06b747bf-bafd-5325-9696-7586641f9ae6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>prednisolone (start date: 1961) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "8638"
+      }
+     ],
+     "text": "prednisolone"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "effectivePeriod": {
+     "start": "1961"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3a412597-c298-55b9-a5e3-37d615980e75",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "3a412597-c298-55b9-a5e3-37d615980e75",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>on omeprazole for years (dose: 10 mg; end date: 1998-08-06; frequency: twice a day) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7646"
+      }
+     ],
+     "text": "on omeprazole for years"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "effectivePeriod": {
+     "end": "1998-08-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:795d6675-d97e-52d9-a161-96029d3a683a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "795d6675-d97e-52d9-a161-96029d3a683a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not sure if it's epilepsy (onset date: 1963) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "not sure if it's epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "onsetDateTime": "1963"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c598de07-881f-5c86-b9d0-8b96d4ff4735",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c598de07-881f-5c86-b9d0-8b96d4ff4735",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>postoperative wound infection</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "58126003"
+      }
+     ],
+     "text": "postoperative wound infection"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:25ec17b2-0581-5fed-bb26-6ea652f0392a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "25ec17b2-0581-5fed-bb26-6ea652f0392a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Swimmer's ear (onset date: 2020-09-13; resolved date: 1990) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "H60.339"
+      }
+     ],
+     "text": "Swimmer's ear"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "onsetDateTime": "2020-09-13",
+    "abatementDateTime": "1990"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4b6c3e53-1a81-533c-8ad9-f5151df938e6",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4b6c3e53-1a81-533c-8ad9-f5151df938e6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>multinodular goiter (onset date: 1976; resolved date: 2005-07)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "237570007"
+      }
+     ],
+     "text": "multinodular goiter"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "onsetDateTime": "1976"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c6957fa2-3377-5dee-8cf5-0036f4002e5c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "c6957fa2-3377-5dee-8cf5-0036f4002e5c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Angiography (date: 2022) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "77343006"
+      }
+     ],
+     "text": "Angiography"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "performedDateTime": "2022"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dc9d7d08-3c2f-521d-b2f7-cdcf1480e374",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "dc9d7d08-3c2f-521d-b2f7-cdcf1480e374",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Carpal tunnel release (date: 1994-04) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "171841007"
+      }
+     ],
+     "text": "Carpal tunnel release"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "performedDateTime": "1994-04"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:16c5245c-a5ee-575d-9e3b-a13692c60de4",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "16c5245c-a5ee-575d-9e3b-a13692c60de4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Central nervous system shunt (date: 1985)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Central nervous system shunt"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "performedDateTime": "1985"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6219c35e-13f1-5c80-9a6d-e0f9a7a53670",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "6219c35e-13f1-5c80-9a6d-e0f9a7a53670",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1974)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "performedDateTime": "1974"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dae52f92-bf66-5a46-998d-6cc2b137e4e5",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "dae52f92-bf66-5a46-998d-6cc2b137e4e5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Basophilic Stippling (date: 1975; reference range: see report; value: OCCASIONAL)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "104798-4"
+      }
+     ],
+     "text": "Basophilic Stippling"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "effectiveDateTime": "1975",
+    "performer": [
+     {
+      "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+     }
+    ],
+    "valueString": "OCCASIONAL",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b55fa92a-9047-578f-b6b5-a1af5108d976",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b55fa92a-9047-578f-b6b5-a1af5108d976",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urea Nitrogen, Urine (value: 503)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3095-7"
+      }
+     ],
+     "text": "Urea Nitrogen, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+     }
+    ],
+    "valueQuantity": {
+     "value": 503
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f8f479c3-025e-595e-84f2-3b2dc988136b",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f8f479c3-025e-595e-84f2-3b2dc988136b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cholesterol Ratio (Total/HDL) (date: 1986-02; unit: Ratio; value: 3.2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "9830-1"
+      }
+     ],
+     "text": "Cholesterol Ratio (Total/HDL)"
+    },
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "effectiveDateTime": "1986-02",
+    "performer": [
+     {
+      "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3.2,
+     "unit": "Ratio",
+     "system": "http://unitsofmeasure.org",
+     "code": "{ratio}"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1ee65bb4-8d66-5dcf-a9d4-03f299f78057",
+   "resource": {
+    "resourceType": "Device",
+    "id": "1ee65bb4-8d66-5dcf-a9d4-03f299f78057",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:53225642-6be1-595c-a96b-625be9aa8756",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "53225642-6be1-595c-a96b-625be9aa8756",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:43e83bf6-a02a-556b-b698-5df8c71556dc"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:1ee65bb4-8d66-5dcf-a9d4-03f299f78057"
+    }
+   }
+  }
+ ]
+}

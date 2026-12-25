@@ -1,0 +1,1253 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:d2777f54-a723-54ed-acab-d294897391eb"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:2b76baf6-8d70-5404-8291-c6036f68c8cb",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "2b76baf6-8d70-5404-8291-c6036f68c8cb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Solu-Medrol (dose: 2 puffs; end date: 1963; frequency: daily; reason: for thyroid replacement) [inactive, not yet reviewed by the person]</li><li>amlodipine twice a day with food (dose: 2 puffs; frequency: twice a day)</li><li>simvastatin (reason: for nerve pain relief; start date: 1998-10-22)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:28b67b75-ac10-5fcf-bb89-bea66e79c961"
+       },
+       {
+        "reference": "urn:uuid:c5dd1d70-aaa7-550b-922e-4af8a7231b2f"
+       },
+       {
+        "reference": "urn:uuid:c8424c0a-17a1-51e8-bf50-1a938b1d2912"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not allergic to sulfa drugs (onset date: 2023-05-23; reaction: hives) [inactive]</li><li>penicillin (reaction: swelling; severity: Moderate) [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:75e85528-48af-5054-8674-6ae4b115503e"
+       },
+       {
+        "reference": "urn:uuid:b4ff8308-bbd4-5627-b81b-6f6663d655d6"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Radius fracture</li><li>neck spasm (onset date: 1965-07) [inactive]</li><li>my kid has epilepsy (onset date: 1979-05)</li><li>can rule out asthma</li><li>absence of type 2 diabetes (onset date: 1967-06-01; resolved date: 1967-03) [resolved]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e948fbfa-2287-5386-ae08-78c9d8d236f5"
+       },
+       {
+        "reference": "urn:uuid:6088aeda-6787-5d49-903f-ff8ea60dabbe"
+       },
+       {
+        "reference": "urn:uuid:15c7043c-9c25-5f75-98ac-4483714622f7"
+       },
+       {
+        "reference": "urn:uuid:27f7f372-c911-50b3-a909-a9b62efe9939"
+       },
+       {
+        "reference": "urn:uuid:dea6f4dd-c894-56e6-9550-d4630dd52c00"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Afluria, preservative free (date: 1978-11-18; lot: LOT1544)</li><li>Moderna COVID-19 Vaccine (non-US Spikevax) (date: 1982; lot: LOT7190) [inactive]</li><li>HPV vaccine (daughter) (date: 2026)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5e3041ae-e0cd-5f5e-832d-d2a9e8b95158"
+       },
+       {
+        "reference": "urn:uuid:a818ea26-abf7-5058-a359-e413ce24d0bf"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram (date: 2009-07-05) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ffb816a2-a885-5082-863d-4e2835103bb6"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Albumin, Urine (date: 1987-03-07; reference range: see report; value: 1.2)</li><li>Albumin, Body Fluid (reference range: see report; unit: g/dL; value: 3)</li><li>Urine Mucous (date: 1987-10; value: RARE) [inactive]</li><li>Bilirubin, Total, Body Fluid (date: 2009; value: 0.3)</li><li>Spherocytes (date: 1993-04-05; value: 1+)</li><li>Lymphs, CSF (date: 1995; unit: %; value: 68)</li><li>Monos, Body Fluid (unit: %; value: 1)</li><li>WBC, Other Fluid (date: 2017; unit: #/uL; value: 87) [not yet reviewed by the person]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ef4b4d4e-cb64-595f-a4d2-be629cd55eeb"
+       },
+       {
+        "reference": "urn:uuid:5c4c9734-3d3d-54c8-882e-079711f92a35"
+       },
+       {
+        "reference": "urn:uuid:6313cc96-8562-507b-8334-7a2c4bdc6edf"
+       },
+       {
+        "reference": "urn:uuid:ff402d25-a663-50bc-8a91-3b9011ae71fe"
+       },
+       {
+        "reference": "urn:uuid:da7ed039-6157-5027-9d07-16b842a2e23d"
+       },
+       {
+        "reference": "urn:uuid:3a8d2642-d105-5cd4-b6ee-205b437164a1"
+       },
+       {
+        "reference": "urn:uuid:245b242b-da64-5e0d-a77e-0e51ba606aea"
+       },
+       {
+        "reference": "urn:uuid:16b745bb-ed95-5134-96c5-ed2e07c15fe7"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>POLST form</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Appendicitis</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Example, endocrinology</li><li>Dr. Synthetic, cardiology [inactive, not yet reviewed by the person]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "0768104b-3c79-5ff5-8f26-e49ed29da383",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person77 Synthetic, born 1977-05-23. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person77"
+      ]
+     }
+    ],
+    "birthDate": "1977-05-23",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:28b67b75-ac10-5fcf-bb89-bea66e79c961",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "28b67b75-ac10-5fcf-bb89-bea66e79c961",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Solu-Medrol (dose: 2 puffs; end date: 1963; frequency: daily; reason: for thyroid replacement) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "203856"
+      }
+     ],
+     "text": "Solu-Medrol"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "effectivePeriod": {
+     "end": "1963"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c5dd1d70-aaa7-550b-922e-4af8a7231b2f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c5dd1d70-aaa7-550b-922e-4af8a7231b2f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amlodipine twice a day with food (dose: 2 puffs; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "17767"
+      }
+     ],
+     "text": "amlodipine twice a day with food"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c8424c0a-17a1-51e8-bf50-1a938b1d2912",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c8424c0a-17a1-51e8-bf50-1a938b1d2912",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>simvastatin (reason: for nerve pain relief; start date: 1998-10-22)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "36567"
+      }
+     ],
+     "text": "simvastatin"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "effectivePeriod": {
+     "start": "1998-10-22"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:75e85528-48af-5054-8674-6ae4b115503e",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "75e85528-48af-5054-8674-6ae4b115503e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not allergic to sulfa drugs (onset date: 2023-05-23; reaction: hives) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "not allergic to sulfa drugs"
+    },
+    "patient": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "onsetDateTime": "2023-05-23",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b4ff8308-bbd4-5627-b81b-6f6663d655d6",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "b4ff8308-bbd4-5627-b81b-6f6663d655d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin (reaction: swelling; severity: Moderate) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin"
+    },
+    "patient": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e948fbfa-2287-5386-ae08-78c9d8d236f5",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e948fbfa-2287-5386-ae08-78c9d8d236f5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Radius fracture</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "12676007"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S52.309A"
+      }
+     ],
+     "text": "Radius fracture"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6088aeda-6787-5d49-903f-ff8ea60dabbe",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "6088aeda-6787-5d49-903f-ff8ea60dabbe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>neck spasm (onset date: 1965-07) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "neck spasm"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "onsetDateTime": "1965-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:15c7043c-9c25-5f75-98ac-4483714622f7",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "15c7043c-9c25-5f75-98ac-4483714622f7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>my kid has epilepsy (onset date: 1979-05)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "my kid has epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "onsetDateTime": "1979-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:27f7f372-c911-50b3-a909-a9b62efe9939",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "27f7f372-c911-50b3-a909-a9b62efe9939",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>can rule out asthma</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "can rule out asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dea6f4dd-c894-56e6-9550-d4630dd52c00",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "dea6f4dd-c894-56e6-9550-d4630dd52c00",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>absence of type 2 diabetes (onset date: 1967-06-01; resolved date: 1967-03) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "absence of type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "onsetDateTime": "1967-06-01",
+    "abatementDateTime": "1967-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5e3041ae-e0cd-5f5e-832d-d2a9e8b95158",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "5e3041ae-e0cd-5f5e-832d-d2a9e8b95158",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Afluria, preservative free (date: 1978-11-18; lot: LOT1544)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "140"
+      }
+     ],
+     "text": "Afluria, preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "occurrenceDateTime": "1978-11-18",
+    "lotNumber": "LOT1544",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a818ea26-abf7-5058-a359-e413ce24d0bf",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "a818ea26-abf7-5058-a359-e413ce24d0bf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Moderna COVID-19 Vaccine (non-US Spikevax) (date: 1982; lot: LOT7190) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Moderna COVID-19 Vaccine (non-US Spikevax)"
+    },
+    "patient": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "occurrenceDateTime": "1982",
+    "lotNumber": "LOT7190",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ffb816a2-a885-5082-863d-4e2835103bb6",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "ffb816a2-a885-5082-863d-4e2835103bb6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram (date: 2009-07-05) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "performedDateTime": "2009-07-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ef4b4d4e-cb64-595f-a4d2-be629cd55eeb",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ef4b4d4e-cb64-595f-a4d2-be629cd55eeb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Albumin, Urine (date: 1987-03-07; reference range: see report; value: 1.2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1754-1"
+      }
+     ],
+     "text": "Albumin, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "effectiveDateTime": "1987-03-07",
+    "performer": [
+     {
+      "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.2
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5c4c9734-3d3d-54c8-882e-079711f92a35",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5c4c9734-3d3d-54c8-882e-079711f92a35",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Albumin, Body Fluid (reference range: see report; unit: g/dL; value: 3)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1747-5"
+      }
+     ],
+     "text": "Albumin, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6313cc96-8562-507b-8334-7a2c4bdc6edf",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "6313cc96-8562-507b-8334-7a2c4bdc6edf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urine Mucous (date: 1987-10; value: RARE) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Urine Mucous"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "effectiveDateTime": "1987-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+     }
+    ],
+    "valueString": "RARE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ff402d25-a663-50bc-8a91-3b9011ae71fe",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ff402d25-a663-50bc-8a91-3b9011ae71fe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Total, Body Fluid (date: 2009; value: 0.3)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1974-5"
+      }
+     ],
+     "text": "Bilirubin, Total, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "effectiveDateTime": "2009",
+    "performer": [
+     {
+      "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.3
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:da7ed039-6157-5027-9d07-16b842a2e23d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "da7ed039-6157-5027-9d07-16b842a2e23d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Spherocytes (date: 1993-04-05; value: 1+)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "104800-8"
+      }
+     ],
+     "text": "Spherocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "effectiveDateTime": "1993-04-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+     }
+    ],
+    "valueString": "1+"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3a8d2642-d105-5cd4-b6ee-205b437164a1",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3a8d2642-d105-5cd4-b6ee-205b437164a1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lymphs, CSF (date: 1995; unit: %; value: 68)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26479-6"
+      }
+     ],
+     "text": "Lymphs, CSF"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "effectiveDateTime": "1995",
+    "performer": [
+     {
+      "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+     }
+    ],
+    "valueQuantity": {
+     "value": 68,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:245b242b-da64-5e0d-a77e-0e51ba606aea",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "245b242b-da64-5e0d-a77e-0e51ba606aea",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Monos, Body Fluid (unit: %; value: 1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26487-9"
+      }
+     ],
+     "text": "Monos, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:16b745bb-ed95-5134-96c5-ed2e07c15fe7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "16b745bb-ed95-5134-96c5-ed2e07c15fe7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC, Other Fluid (date: 2017; unit: #/uL; value: 87) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "WBC, Other Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+    },
+    "effectiveDateTime": "2017",
+    "performer": [
+     {
+      "reference": "urn:uuid:0768104b-3c79-5ff5-8f26-e49ed29da383"
+     }
+    ],
+    "valueQuantity": {
+     "value": 87,
+     "unit": "#/uL"
+    }
+   }
+  }
+ ]
+}

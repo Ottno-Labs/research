@@ -1,0 +1,555 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:549ede5a-056c-58e7-9f87-c145cc75e126"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:aa5ce99f-1e07-5935-88c9-8401bf09c6d6",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "aa5ce99f-1e07-5935-88c9-8401bf09c6d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>went off atorvastatin in June</li><li>losartan as needed (end date: 1972-05-03) [inactive]</li><li>esomeprazole 10 mg as needed (dose: 5 mg; end date: 2017-07; frequency: daily) [inactive]</li><li>donepezil</li><li>celecoxib 100 mg twice a day (dose: 2 puffs; frequency: daily; start date: 2010)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5b740b67-0b77-58fd-bb9f-038092177837"
+       },
+       {
+        "reference": "urn:uuid:a57d8bd7-d1cc-5060-9ef2-642a5f38a017"
+       },
+       {
+        "reference": "urn:uuid:29d7c1fc-60e2-5a24-8cb8-bd589e50e863"
+       },
+       {
+        "reference": "urn:uuid:3180a83b-6eb0-5428-8737-ce8ea688c1d3"
+       },
+       {
+        "reference": "urn:uuid:44290fbd-635a-5b2f-8766-7d08d265c7ed"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RSV vaccine (date: 1988-10-12)</li><li>Tdap booster done</li><li>PROHIBIT (date: 1967)</li><li>Afluria trivalent, with preservative (date: 1968) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d29b371d-4fc4-5580-b5bf-009c62f66fc3"
+       },
+       {
+        "reference": "urn:uuid:cc00fb5c-6913-571c-a26f-dd6f7ad9796c"
+       },
+       {
+        "reference": "urn:uuid:ff68a6b1-6e09-55b6-94b6-2a6e8013d1fa"
+       },
+       {
+        "reference": "urn:uuid:f52e3c2d-8459-5a21-9f45-357ee4321286"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: A-</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "5e5809f4-59ea-5f28-89b2-a81d85071260",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person188 Synthetic, born 1956-12-27. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person188"
+      ]
+     }
+    ],
+    "birthDate": "1956-12-27",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5b740b67-0b77-58fd-bb9f-038092177837",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "5b740b67-0b77-58fd-bb9f-038092177837",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>went off atorvastatin in June</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "83367"
+      }
+     ],
+     "text": "went off atorvastatin in June"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a57d8bd7-d1cc-5060-9ef2-642a5f38a017",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a57d8bd7-d1cc-5060-9ef2-642a5f38a017",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>losartan as needed (end date: 1972-05-03) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "52175"
+      }
+     ],
+     "text": "losartan as needed"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "effectivePeriod": {
+     "end": "1972-05-03"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:29d7c1fc-60e2-5a24-8cb8-bd589e50e863",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "29d7c1fc-60e2-5a24-8cb8-bd589e50e863",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>esomeprazole 10 mg as needed (dose: 5 mg; end date: 2017-07; frequency: daily) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "283742"
+      }
+     ],
+     "text": "esomeprazole 10 mg as needed"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "effectivePeriod": {
+     "end": "2017-07"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3180a83b-6eb0-5428-8737-ce8ea688c1d3",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "3180a83b-6eb0-5428-8737-ce8ea688c1d3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>donepezil</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "135447"
+      }
+     ],
+     "text": "donepezil"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:44290fbd-635a-5b2f-8766-7d08d265c7ed",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "44290fbd-635a-5b2f-8766-7d08d265c7ed",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>celecoxib 100 mg twice a day (dose: 2 puffs; frequency: daily; start date: 2010)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "140587"
+      }
+     ],
+     "text": "celecoxib 100 mg twice a day"
+    },
+    "subject": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "effectivePeriod": {
+     "start": "2010"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d29b371d-4fc4-5580-b5bf-009c62f66fc3",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "d29b371d-4fc4-5580-b5bf-009c62f66fc3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RSV vaccine (date: 1988-10-12)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "314"
+      }
+     ],
+     "text": "RSV vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "occurrenceDateTime": "1988-10-12",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cc00fb5c-6913-571c-a26f-dd6f7ad9796c",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "cc00fb5c-6913-571c-a26f-dd6f7ad9796c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tdap booster done</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "115"
+      }
+     ],
+     "text": "Tdap booster done"
+    },
+    "patient": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ff68a6b1-6e09-55b6-94b6-2a6e8013d1fa",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "ff68a6b1-6e09-55b6-94b6-2a6e8013d1fa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PROHIBIT (date: 1967)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "46"
+      }
+     ],
+     "text": "PROHIBIT"
+    },
+    "patient": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "occurrenceDateTime": "1967",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f52e3c2d-8459-5a21-9f45-357ee4321286",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "f52e3c2d-8459-5a21-9f45-357ee4321286",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Afluria trivalent, with preservative (date: 1968) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "141"
+      }
+     ],
+     "text": "Afluria trivalent, with preservative"
+    },
+    "patient": {
+     "reference": "urn:uuid:5e5809f4-59ea-5f28-89b2-a81d85071260"
+    },
+    "occurrenceDateTime": "1968",
+    "primarySource": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,935 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:0751b1e8-01d1-553e-a329-63b77326deb9"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:0a962c9d-c31a-58ee-a422-5c55daf2eb9c",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "0a962c9d-c31a-58ee-a422-5c55daf2eb9c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:b1934d25-79a5-5156-9ef5-dea56111a450"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>torrsemide (dose: 5 mg; frequency: daily; route: oral)</li><li>taking oxytrol every day (reason: for stomach acid; route: oral; start date: 1997-03)</li><li>diazepam (route: oral; start date: 1963-03) [inactive, not yet reviewed by the person]</li><li>albuterol - anaphylaxis (dose: 5 mg; end date: 1963-08-24; frequency: twice a day; route: oral) [inactive]</li><li>taking lyvispah every day (reason: for cholesterol management; start date: 1961)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:946d6aba-e2ba-5cc8-be26-e4abbdab97fb"
+       },
+       {
+        "reference": "urn:uuid:4322abbc-c883-55cd-ac47-c1f54727961e"
+       },
+       {
+        "reference": "urn:uuid:657e0f73-95c8-5bda-b6c8-d3d8ae4ff076"
+       },
+       {
+        "reference": "urn:uuid:892ad73e-9d20-52d7-a385-6b71aa80c11b"
+       },
+       {
+        "reference": "urn:uuid:019e47c4-fb99-5e34-89fb-cef5f7fab7e6"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>trouble walking</li><li>low platelets</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:bef062a6-6a0a-535a-b100-e25f1fd9fb0a"
+       },
+       {
+        "reference": "urn:uuid:e8f20187-270d-5ce2-83bb-540f16aad05d"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>anti-reflux surgery [inactive]</li><li>Lumboperitoneal shunt [inactive]</li><li>PSA blood test (result: normal) [not yet reviewed by the person]</li><li>Surgical History: tonsillectomy (sister) (date: 2013-06-26; facility: Synthetic General Hospital) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ecd1aaa7-f4aa-5461-8614-6a32b23ed874"
+       },
+       {
+        "reference": "urn:uuid:f66d57ea-e48a-5f31-a50a-4b8f4ea921e1"
+       },
+       {
+        "reference": "urn:uuid:07b75fb6-cde8-58bc-950c-36dfc051779b"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Uric Acid, Urine (reference range: see report; value: 29.7) [inactive]</li><li>MCH (date: 1969-06; reference range: see report; value: 29.5)</li><li>Amylase, Urine (date: 1964-10-13; value: 13)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:bec2f6bb-fed3-59fe-96d2-d56fa8ce8457"
+       },
+       {
+        "reference": "urn:uuid:e7e7fdc7-b2b7-594d-a8d6-3e674dda238d"
+       },
+       {
+        "reference": "urn:uuid:131f3fda-7f5d-57c3-8762-fa892de5f633"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1984-08-01) [inactive]</li><li>Left knee implant [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:920d435b-db0e-5513-ab69-41ee25f2b7e6"
+       },
+       {
+        "reference": "urn:uuid:1314c84e-8920-5c5e-80e6-914ceeb80bd8"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person54 Synthetic, born 1964-10-03. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person54"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1964-10-03",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:946d6aba-e2ba-5cc8-be26-e4abbdab97fb",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "946d6aba-e2ba-5cc8-be26-e4abbdab97fb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>torrsemide (dose: 5 mg; frequency: daily; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "38413"
+      }
+     ],
+     "text": "torrsemide"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4322abbc-c883-55cd-ac47-c1f54727961e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4322abbc-c883-55cd-ac47-c1f54727961e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking oxytrol every day (reason: for stomach acid; route: oral; start date: 1997-03)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "356886"
+      }
+     ],
+     "text": "taking oxytrol every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "effectivePeriod": {
+     "start": "1997-03"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:657e0f73-95c8-5bda-b6c8-d3d8ae4ff076",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "657e0f73-95c8-5bda-b6c8-d3d8ae4ff076",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>diazepam (route: oral; start date: 1963-03) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "3322"
+      }
+     ],
+     "text": "diazepam"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "effectivePeriod": {
+     "start": "1963-03",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:892ad73e-9d20-52d7-a385-6b71aa80c11b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "892ad73e-9d20-52d7-a385-6b71aa80c11b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>albuterol - anaphylaxis (dose: 5 mg; end date: 1963-08-24; frequency: twice a day; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "435"
+      }
+     ],
+     "text": "albuterol - anaphylaxis"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "effectivePeriod": {
+     "end": "1963-08-24"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:019e47c4-fb99-5e34-89fb-cef5f7fab7e6",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "019e47c4-fb99-5e34-89fb-cef5f7fab7e6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lyvispah every day (reason: for cholesterol management; start date: 1961)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2586590"
+      }
+     ],
+     "text": "taking lyvispah every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "effectivePeriod": {
+     "start": "1961"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bef062a6-6a0a-535a-b100-e25f1fd9fb0a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "bef062a6-6a0a-535a-b100-e25f1fd9fb0a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>trouble walking</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "719232003"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R26.2"
+      }
+     ],
+     "text": "trouble walking"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e8f20187-270d-5ce2-83bb-540f16aad05d",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e8f20187-270d-5ce2-83bb-540f16aad05d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>low platelets</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "low platelets"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ecd1aaa7-f4aa-5461-8614-6a32b23ed874",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "ecd1aaa7-f4aa-5461-8614-6a32b23ed874",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>anti-reflux surgery [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "anti-reflux surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f66d57ea-e48a-5f31-a50a-4b8f4ea921e1",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f66d57ea-e48a-5f31-a50a-4b8f4ea921e1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lumboperitoneal shunt [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "171757002"
+      }
+     ],
+     "text": "Lumboperitoneal shunt"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:07b75fb6-cde8-58bc-950c-36dfc051779b",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "07b75fb6-cde8-58bc-950c-36dfc051779b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test (result: normal) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bec2f6bb-fed3-59fe-96d2-d56fa8ce8457",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "bec2f6bb-fed3-59fe-96d2-d56fa8ce8457",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Uric Acid, Urine (reference range: see report; value: 29.7) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Uric Acid, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+     }
+    ],
+    "valueQuantity": {
+     "value": 29.7
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e7e7fdc7-b2b7-594d-a8d6-3e674dda238d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e7e7fdc7-b2b7-594d-a8d6-3e674dda238d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MCH (date: 1969-06; reference range: see report; value: 29.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "MCH"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "effectiveDateTime": "1969-06",
+    "performer": [
+     {
+      "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+     }
+    ],
+    "valueQuantity": {
+     "value": 29.5
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:131f3fda-7f5d-57c3-8762-fa892de5f633",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "131f3fda-7f5d-57c3-8762-fa892de5f633",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Amylase, Urine (date: 1964-10-13; value: 13)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Amylase, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "effectiveDateTime": "1964-10-13",
+    "performer": [
+     {
+      "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+     }
+    ],
+    "valueQuantity": {
+     "value": 13
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1caf019b-2a0b-5b8c-8821-71b7487fc79f",
+   "resource": {
+    "resourceType": "Device",
+    "id": "1caf019b-2a0b-5b8c-8821-71b7487fc79f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:920d435b-db0e-5513-ab69-41ee25f2b7e6",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "920d435b-db0e-5513-ab69-41ee25f2b7e6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1984-08-01) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "timingDateTime": "1984-08-01",
+    "device": {
+     "reference": "urn:uuid:1caf019b-2a0b-5b8c-8821-71b7487fc79f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c2a3501a-b5b7-567b-a68e-7f453c0aa59c",
+   "resource": {
+    "resourceType": "Device",
+    "id": "c2a3501a-b5b7-567b-a68e-7f453c0aa59c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1314c84e-8920-5c5e-80e6-914ceeb80bd8",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "1314c84e-8920-5c5e-80e6-914ceeb80bd8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:a1ed3ff3-8d6d-59ea-b6a2-d58aa26d0b86"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:c2a3501a-b5b7-567b-a68e-7f453c0aa59c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b1934d25-79a5-5156-9ef5-dea56111a450",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "b1934d25-79a5-5156-9ef5-dea56111a450",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

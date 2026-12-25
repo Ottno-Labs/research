@@ -1,0 +1,1186 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:f439e669-9916-540d-83b8-3d726ec2bd36"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:0c760ee5-1d1a-5be7-8aeb-0220c14c545e",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "0c760ee5-1d1a-5be7-8aeb-0220c14c545e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>carvedilol (dose: 5 mg; end date: 1990-07; frequency: daily; route: oral; start date: 1990-08) [inactive]</li><li>clonazepam 0.125 mg at bedtime (dose: 2 puffs; frequency: daily)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8f95ded4-3442-5b61-8742-4c6948934bbb"
+       },
+       {
+        "reference": "urn:uuid:52932fe0-fbff-52c5-8e2d-26b157d5bb37"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not allergic to peanuts (onset date: 1992; reaction: rash; severity: pretty bad)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ebed5081-f9c1-5586-87ae-2b2eb3568a03"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cerumen impaction</li><li>might have migraine (onset date: 1989-04-28; resolved date: 1999) [inactive, not yet reviewed by the person]</li><li>dermatophytosis of body (onset date: 1986-11-23) [inactive]</li><li>Muscle strain</li><li>Dysphagia (onset date: 1996-06-08)</li><li>acute bronchitis (onset date: 1983-09)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4c72b306-9d11-5fa7-9060-510c37ec04f2"
+       },
+       {
+        "reference": "urn:uuid:2ab0a1b0-feae-5a4c-9487-62cd77e307cf"
+       },
+       {
+        "reference": "urn:uuid:f2133dc9-bd71-570b-aec6-f251406e1ca1"
+       },
+       {
+        "reference": "urn:uuid:8b24480e-c237-55bf-bfdf-164bcd8f82bd"
+       },
+       {
+        "reference": "urn:uuid:502e6224-97e0-5471-95e7-81c4d96a4171"
+       },
+       {
+        "reference": "urn:uuid:f84475bd-a4d0-5089-9abb-c28afebd791e"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cholera vaccine</li><li>had tice bcg vaccine (date: 2013-10-03)</li><li>Childhood shots all done [not yet reviewed by the person]</li><li>getting Shingrix next week (date: 2001-06) [inactive]</li><li>haven't gotten flu shot (date: 1974) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b7feba93-2a06-5f46-af58-f21896f59049"
+       },
+       {
+        "reference": "urn:uuid:59f8af52-2183-52bc-86fd-cc336338b528"
+       },
+       {
+        "reference": "urn:uuid:3d208199-a568-599f-a010-956bd18f4e0b"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>LP shunt (date: 2008) [inactive]</li><li>tonsillectomy in 2012, nothing unusual found (date: 1964)</li><li>Fasciotomy (date: 2007)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e4b914c3-f590-53b5-989d-23c2bfa7c780"
+       },
+       {
+        "reference": "urn:uuid:37cb22ea-cedb-58b9-9f28-3b14facfec19"
+       },
+       {
+        "reference": "urn:uuid:6dd15bdd-f0e4-5471-87cc-306f6c0510b0"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD15 (date: 1972-06-22; value: DONE)</li><li>Neutrophils (unit: %; value: 80)</li><li>O2 Flow (unit: L/min; value: 4) [inactive]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0ab04dcf-fcbf-5138-9398-be633f75a9b8"
+       },
+       {
+        "reference": "urn:uuid:84efc941-b04e-5e05-b77a-fc4add3d7f95"
+       },
+       {
+        "reference": "urn:uuid:3ebc609e-ec80-5f3f-927a-c8e31d33a8c7"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li><li>Insulin pump (implanted date: 1973-12-11) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c1fc1c58-e33d-5ede-9169-8bf2beeaebfa"
+       },
+       {
+        "reference": "urn:uuid:2776a09a-1b07-5ab5-a84a-881b0fc7fbc1"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Health care proxy on file [not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer</li><li>Father: heart attack at 52 [inactive]</li><li>Grandfather: stroke [inactive]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "932c6a2b-81d8-5af3-8e21-08187c9bfba0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person13 Synthetic, born 2009-07-08. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person13"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "2009-07-08",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8f95ded4-3442-5b61-8742-4c6948934bbb",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8f95ded4-3442-5b61-8742-4c6948934bbb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>carvedilol (dose: 5 mg; end date: 1990-07; frequency: daily; route: oral; start date: 1990-08) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "20352"
+      }
+     ],
+     "text": "carvedilol"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "effectivePeriod": {
+     "start": "1990-08",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:52932fe0-fbff-52c5-8e2d-26b157d5bb37",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "52932fe0-fbff-52c5-8e2d-26b157d5bb37",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>clonazepam 0.125 mg at bedtime (dose: 2 puffs; frequency: daily)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2598"
+      }
+     ],
+     "text": "clonazepam 0.125 mg at bedtime"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ebed5081-f9c1-5586-87ae-2b2eb3568a03",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "ebed5081-f9c1-5586-87ae-2b2eb3568a03",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not allergic to peanuts (onset date: 1992; reaction: rash; severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "not allergic to peanuts"
+    },
+    "patient": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "onsetDateTime": "1992",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c72b306-9d11-5fa7-9060-510c37ec04f2",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4c72b306-9d11-5fa7-9060-510c37ec04f2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cerumen impaction</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Cerumen impaction"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2ab0a1b0-feae-5a4c-9487-62cd77e307cf",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "2ab0a1b0-feae-5a4c-9487-62cd77e307cf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>might have migraine (onset date: 1989-04-28; resolved date: 1999) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "might have migraine"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "onsetDateTime": "1989-04-28",
+    "abatementDateTime": "1999"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f2133dc9-bd71-570b-aec6-f251406e1ca1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "f2133dc9-bd71-570b-aec6-f251406e1ca1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dermatophytosis of body (onset date: 1986-11-23) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "47382004"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "B35.9"
+      }
+     ],
+     "text": "dermatophytosis of body"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "onsetDateTime": "1986-11-23"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8b24480e-c237-55bf-bfdf-164bcd8f82bd",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "8b24480e-c237-55bf-bfdf-164bcd8f82bd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Muscle strain</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "48532005"
+      }
+     ],
+     "text": "Muscle strain"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:502e6224-97e0-5471-95e7-81c4d96a4171",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "502e6224-97e0-5471-95e7-81c4d96a4171",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dysphagia (onset date: 1996-06-08)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "40739000"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R13.10"
+      }
+     ],
+     "text": "Dysphagia"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "onsetDateTime": "1996-06-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f84475bd-a4d0-5089-9abb-c28afebd791e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "f84475bd-a4d0-5089-9abb-c28afebd791e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>acute bronchitis (onset date: 1983-09)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "10509002"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "J20.9"
+      }
+     ],
+     "text": "acute bronchitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "onsetDateTime": "1983-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b7feba93-2a06-5f46-af58-f21896f59049",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "b7feba93-2a06-5f46-af58-f21896f59049",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cholera vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "26"
+      }
+     ],
+     "text": "cholera vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:59f8af52-2183-52bc-86fd-cc336338b528",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "59f8af52-2183-52bc-86fd-cc336338b528",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had tice bcg vaccine (date: 2013-10-03)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "19"
+      }
+     ],
+     "text": "had tice bcg vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "occurrenceDateTime": "2013-10-03",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3d208199-a568-599f-a010-956bd18f4e0b",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "3d208199-a568-599f-a010-956bd18f4e0b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Childhood shots all done"
+    },
+    "patient": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e4b914c3-f590-53b5-989d-23c2bfa7c780",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "e4b914c3-f590-53b5-989d-23c2bfa7c780",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>LP shunt (date: 2008) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "LP shunt"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "performedDateTime": "2008"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:37cb22ea-cedb-58b9-9f28-3b14facfec19",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "37cb22ea-cedb-58b9-9f28-3b14facfec19",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tonsillectomy in 2012, nothing unusual found (date: 1964)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "tonsillectomy in 2012, nothing unusual found"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "performedDateTime": "1964"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6dd15bdd-f0e4-5471-87cc-306f6c0510b0",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "6dd15bdd-f0e4-5471-87cc-306f6c0510b0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fasciotomy (date: 2007)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Fasciotomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "performedDateTime": "2007"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0ab04dcf-fcbf-5138-9398-be633f75a9b8",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0ab04dcf-fcbf-5138-9398-be633f75a9b8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD15 (date: 1972-06-22; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD15"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "effectiveDateTime": "1972-06-22",
+    "performer": [
+     {
+      "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:84efc941-b04e-5e05-b77a-fc4add3d7f95",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "84efc941-b04e-5e05-b77a-fc4add3d7f95",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Neutrophils (unit: %; value: 80)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26511-6"
+      }
+     ],
+     "text": "Neutrophils"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+     }
+    ],
+    "valueQuantity": {
+     "value": 80,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3ebc609e-ec80-5f3f-927a-c8e31d33a8c7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3ebc609e-ec80-5f3f-927a-c8e31d33a8c7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>O2 Flow (unit: L/min; value: 4) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "O2 Flow"
+    },
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4,
+     "unit": "L/min"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:18731c40-4ad9-58ae-bd3e-a6150c4d8ae5",
+   "resource": {
+    "resourceType": "Device",
+    "id": "18731c40-4ad9-58ae-bd3e-a6150c4d8ae5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c1fc1c58-e33d-5ede-9169-8bf2beeaebfa",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "c1fc1c58-e33d-5ede-9169-8bf2beeaebfa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:18731c40-4ad9-58ae-bd3e-a6150c4d8ae5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:395246f1-3120-55e1-b818-212c767c2440",
+   "resource": {
+    "resourceType": "Device",
+    "id": "395246f1-3120-55e1-b818-212c767c2440",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2776a09a-1b07-5ab5-a84a-881b0fc7fbc1",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "2776a09a-1b07-5ab5-a84a-881b0fc7fbc1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump (implanted date: 1973-12-11) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:932c6a2b-81d8-5af3-8e21-08187c9bfba0"
+    },
+    "timingDateTime": "1973-12-11",
+    "device": {
+     "reference": "urn:uuid:395246f1-3120-55e1-b818-212c767c2440"
+    }
+   }
+  }
+ ]
+}

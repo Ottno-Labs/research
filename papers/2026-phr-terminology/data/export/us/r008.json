@@ -1,0 +1,443 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:ea59383d-30a1-5efe-bfd6-8d8135dbe94c"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:03849cf4-66e6-5513-9f86-20f1f5aa1940",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "03849cf4-66e6-5513-9f86-20f1f5aa1940",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:6380f4b8-44aa-5800-a76f-2595d7a1f586"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:6380f4b8-44aa-5800-a76f-2595d7a1f586"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:791f28f5-7935-595a-b3c4-a90f03d15981"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Over-the-Counter Medications: avoid levothyroxine (start date: 2018-03)</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin - not severe (reaction: rash)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3f248c34-2366-5e0c-9be6-33de64d7026d"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had vaqta-peds vaccine (date: 1979-03-12)</li><li>Vivotif (date: 1991-08-14) [not yet reviewed by the person]</li><li>RECOMBIVAX-PEDS (date: 2011-10)</li><li>flu shot not done (date: 2026-12-23)</li><li>overdue for MMR</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:cdf14df0-00a4-514c-8d32-ddbf2a027583"
+       },
+       {
+        "reference": "urn:uuid:3d8a8335-3fed-567f-b7e7-b1189d080ae3"
+       },
+       {
+        "reference": "urn:uuid:63bb187e-91ce-5c70-a08d-e11eb6470799"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: A-</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1980-01-20)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:264f6f82-f8c9-5dfc-aa8a-cbb52a5d87ba"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6380f4b8-44aa-5800-a76f-2595d7a1f586",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "6380f4b8-44aa-5800-a76f-2595d7a1f586",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person8 Synthetic, born 2002-08-18. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:6380f4b8-44aa-5800-a76f-2595d7a1f586"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person8"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "2002-08-18",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3f248c34-2366-5e0c-9be6-33de64d7026d",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "3f248c34-2366-5e0c-9be6-33de64d7026d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin - not severe (reaction: rash)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin - not severe"
+    },
+    "patient": {
+     "reference": "urn:uuid:6380f4b8-44aa-5800-a76f-2595d7a1f586"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cdf14df0-00a4-514c-8d32-ddbf2a027583",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "cdf14df0-00a4-514c-8d32-ddbf2a027583",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had vaqta-peds vaccine (date: 1979-03-12)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "83"
+      }
+     ],
+     "text": "had vaqta-peds vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:6380f4b8-44aa-5800-a76f-2595d7a1f586"
+    },
+    "occurrenceDateTime": "1979-03-12",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3d8a8335-3fed-567f-b7e7-b1189d080ae3",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "3d8a8335-3fed-567f-b7e7-b1189d080ae3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vivotif (date: 1991-08-14) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "25"
+      }
+     ],
+     "text": "Vivotif"
+    },
+    "patient": {
+     "reference": "urn:uuid:6380f4b8-44aa-5800-a76f-2595d7a1f586"
+    },
+    "occurrenceDateTime": "1991-08-14",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:63bb187e-91ce-5c70-a08d-e11eb6470799",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "63bb187e-91ce-5c70-a08d-e11eb6470799",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RECOMBIVAX-PEDS (date: 2011-10)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "08"
+      }
+     ],
+     "text": "RECOMBIVAX-PEDS"
+    },
+    "patient": {
+     "reference": "urn:uuid:6380f4b8-44aa-5800-a76f-2595d7a1f586"
+    },
+    "occurrenceDateTime": "2011-10",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f73e7f66-e840-5ee0-a98b-bffda31bd2f6",
+   "resource": {
+    "resourceType": "Device",
+    "id": "f73e7f66-e840-5ee0-a98b-bffda31bd2f6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:6380f4b8-44aa-5800-a76f-2595d7a1f586"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:264f6f82-f8c9-5dfc-aa8a-cbb52a5d87ba",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "264f6f82-f8c9-5dfc-aa8a-cbb52a5d87ba",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1980-01-20)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:6380f4b8-44aa-5800-a76f-2595d7a1f586"
+    },
+    "timingDateTime": "1980-01-20",
+    "device": {
+     "reference": "urn:uuid:f73e7f66-e840-5ee0-a98b-bffda31bd2f6"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:791f28f5-7935-595a-b3c4-a90f03d15981",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "791f28f5-7935-595a-b3c4-a90f03d15981",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

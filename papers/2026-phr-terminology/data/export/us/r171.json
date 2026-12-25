@@ -1,0 +1,1109 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:56c21237-63cc-5d2e-b81e-7fd6f8039520"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:4f75f9e2-e806-561e-93b1-8a785454f689",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "4f75f9e2-e806-561e-93b1-8a785454f689",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:47683b30-70aa-5c25-b012-5bdb489484da"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>colchicine 0.5 mg every morning</li><li>acyclovir 1000 mg once daily (start date: 1961) [not yet reviewed by the person]</li><li>sertraline (dose: 1 tablet; frequency: daily; reason: for mood; start date: 1973-02-05)</li><li>amlodipine or something like it (reason: for blood pressure control)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a2542647-d3c6-54b0-975f-1aaf3e2f856f"
+       },
+       {
+        "reference": "urn:uuid:12469e16-4d31-5f2c-88a9-4f2717a8f6f1"
+       },
+       {
+        "reference": "urn:uuid:d47ee39d-63d3-5f00-a8f7-fc392be53d58"
+       },
+       {
+        "reference": "urn:uuid:00e95904-88fa-56d3-89a2-df24ea7a8bd1"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings, carry an EpiPen (reaction: hives) [not yet reviewed by the person]</li><li>codeine (rash) (onset date: 2004-06; reaction: trouble breathing; severity: Severe)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c1aa65fc-fb1a-5a78-a18b-2e542368e12f"
+       },
+       {
+        "reference": "urn:uuid:30b73180-cb00-5483-8fdf-70ea48e177b5"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>SLE (onset date: 2011-02)</li><li>levothyroxine 50 mcg every morning</li><li>Medical Conditions: not complain of hypothyroidism (onset date: 2013) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4c1f3836-ec46-5173-9097-9b60ceb6691f"
+       },
+       {
+        "reference": "urn:uuid:2525903b-45db-53d2-93d0-9ee824a5f841"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shingles vaccine (date: 1968) [inactive]</li><li>Fluzone trivalent, preservative free (date: 2000-11; lot: LOT6789) [inactive]</li><li>AS03 adjuvant (date: 1996-07) [inactive]</li><li>MMR (both doses) (date: 1981-10) [not yet reviewed by the person]</li><li>Menveo (date: 2009-02) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b523f98e-1950-546e-9a63-7cfe3a6962f8"
+       },
+       {
+        "reference": "urn:uuid:fbd5d014-6764-5c06-90df-e079faa8b52c"
+       },
+       {
+        "reference": "urn:uuid:c0e15e2b-8a5a-58f0-aa0b-984f7f583a7f"
+       },
+       {
+        "reference": "urn:uuid:b070c568-d542-53cd-8530-366dee70dca1"
+       },
+       {
+        "reference": "urn:uuid:8d64d357-bc68-56b7-b0a7-422dae4cd38d"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mastoidectomy (date: 1999)</li><li>Spine surgery (date: 2021)</li><li>PSA blood test (date: 1989-05-21)</li><li>Colonoscopy (date: 1990-01; result: normal) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ff076bf5-8c32-5e0b-926a-80dc5175fa76"
+       },
+       {
+        "reference": "urn:uuid:1cc19312-b648-5513-ab53-9004ee1c2e28"
+       },
+       {
+        "reference": "urn:uuid:0f8bae4e-d996-5d32-aa98-a429927d21c1"
+       },
+       {
+        "reference": "urn:uuid:80a54aec-d50c-57e2-8816-73fcc4844cec"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Factor V (value: 10)</li><li>CD71 (date: 1976-09-13; reference range: see report; value: DONE) [not yet reviewed by the person]</li><li>Amylase, Urine (date: 2014-12-15; reference range: see report; unit: U/L; value: 13)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:dfebd1f7-7acb-5000-82b1-b8cf25b8f864"
+       },
+       {
+        "reference": "urn:uuid:c3441d51-e355-54b5-9024-fe2e67c678f2"
+       },
+       {
+        "reference": "urn:uuid:759e2cf1-0ebb-53d2-a15b-5b19886881f7"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 1991-03)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1ff357b8-2b2c-5b63-83d5-6d7012f7ac43"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "e9c8685b-0029-5f6b-a4bb-a9dcda921377",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person171 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person171"
+      ]
+     }
+    ],
+    "gender": "male",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a2542647-d3c6-54b0-975f-1aaf3e2f856f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a2542647-d3c6-54b0-975f-1aaf3e2f856f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>colchicine 0.5 mg every morning</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2683"
+      }
+     ],
+     "text": "colchicine 0.5 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:12469e16-4d31-5f2c-88a9-4f2717a8f6f1",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "12469e16-4d31-5f2c-88a9-4f2717a8f6f1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>acyclovir 1000 mg once daily (start date: 1961) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "281"
+      }
+     ],
+     "text": "acyclovir 1000 mg once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "effectivePeriod": {
+     "start": "1961"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d47ee39d-63d3-5f00-a8f7-fc392be53d58",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d47ee39d-63d3-5f00-a8f7-fc392be53d58",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sertraline (dose: 1 tablet; frequency: daily; reason: for mood; start date: 1973-02-05)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "36437"
+      }
+     ],
+     "text": "sertraline"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "effectivePeriod": {
+     "start": "1973-02-05"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:00e95904-88fa-56d3-89a2-df24ea7a8bd1",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "00e95904-88fa-56d3-89a2-df24ea7a8bd1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amlodipine or something like it (reason: for blood pressure control)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "17767"
+      }
+     ],
+     "text": "amlodipine or something like it"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c1aa65fc-fb1a-5a78-a18b-2e542368e12f",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "c1aa65fc-fb1a-5a78-a18b-2e542368e12f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings, carry an EpiPen (reaction: hives) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings, carry an EpiPen"
+    },
+    "patient": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:30b73180-cb00-5483-8fdf-70ea48e177b5",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "30b73180-cb00-5483-8fdf-70ea48e177b5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>codeine (rash) (onset date: 2004-06; reaction: trouble breathing; severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "codeine (rash)"
+    },
+    "patient": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "onsetDateTime": "2004-06",
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ],
+      "severity": "severe"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c1f3836-ec46-5173-9097-9b60ceb6691f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4c1f3836-ec46-5173-9097-9b60ceb6691f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>SLE (onset date: 2011-02)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "SLE"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "onsetDateTime": "2011-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2525903b-45db-53d2-93d0-9ee824a5f841",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "2525903b-45db-53d2-93d0-9ee824a5f841",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levothyroxine 50 mcg every morning</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "levothyroxine\t50 mcg\r\nevery morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b523f98e-1950-546e-9a63-7cfe3a6962f8",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "b523f98e-1950-546e-9a63-7cfe3a6962f8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shingles vaccine (date: 1968) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "188"
+      }
+     ],
+     "text": "shingles vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "occurrenceDateTime": "1968",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fbd5d014-6764-5c06-90df-e079faa8b52c",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "fbd5d014-6764-5c06-90df-e079faa8b52c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone trivalent, preservative free (date: 2000-11; lot: LOT6789) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "140"
+      }
+     ],
+     "text": "Fluzone trivalent, preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "occurrenceDateTime": "2000-11",
+    "lotNumber": "LOT6789",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c0e15e2b-8a5a-58f0-aa0b-984f7f583a7f",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c0e15e2b-8a5a-58f0-aa0b-984f7f583a7f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>AS03 adjuvant (date: 1996-07) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "AS03 adjuvant"
+    },
+    "patient": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "occurrenceDateTime": "1996-07",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b070c568-d542-53cd-8530-366dee70dca1",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "b070c568-d542-53cd-8530-366dee70dca1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MMR (both doses) (date: 1981-10) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "03"
+      }
+     ],
+     "text": "MMR (both doses)"
+    },
+    "patient": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "occurrenceDateTime": "1981-10",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8d64d357-bc68-56b7-b0a7-422dae4cd38d",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "8d64d357-bc68-56b7-b0a7-422dae4cd38d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Menveo (date: 2009-02) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "136"
+      }
+     ],
+     "text": "Menveo"
+    },
+    "patient": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "occurrenceDateTime": "2009-02",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ff076bf5-8c32-5e0b-926a-80dc5175fa76",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "ff076bf5-8c32-5e0b-926a-80dc5175fa76",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mastoidectomy (date: 1999)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "50445001"
+      }
+     ],
+     "text": "Mastoidectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "performedDateTime": "1999"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1cc19312-b648-5513-ab53-9004ee1c2e28",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "1cc19312-b648-5513-ab53-9004ee1c2e28",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Spine surgery (date: 2021)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "238181003"
+      }
+     ],
+     "text": "Spine surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "performedDateTime": "2021"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0f8bae4e-d996-5d32-aa98-a429927d21c1",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "0f8bae4e-d996-5d32-aa98-a429927d21c1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test (date: 1989-05-21)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "performedDateTime": "1989-05-21"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:80a54aec-d50c-57e2-8816-73fcc4844cec",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "80a54aec-d50c-57e2-8816-73fcc4844cec",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1990-01; result: normal) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "performedDateTime": "1990-01",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dfebd1f7-7acb-5000-82b1-b8cf25b8f864",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "dfebd1f7-7acb-5000-82b1-b8cf25b8f864",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Factor V (value: 10)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3193-0"
+      }
+     ],
+     "text": "Factor V"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+     }
+    ],
+    "valueQuantity": {
+     "value": 10
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c3441d51-e355-54b5-9024-fe2e67c678f2",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c3441d51-e355-54b5-9024-fe2e67c678f2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD71 (date: 1976-09-13; reference range: see report; value: DONE) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD71"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "effectiveDateTime": "1976-09-13",
+    "performer": [
+     {
+      "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:759e2cf1-0ebb-53d2-a15b-5b19886881f7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "759e2cf1-0ebb-53d2-a15b-5b19886881f7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Amylase, Urine (date: 2014-12-15; reference range: see report; unit: U/L; value: 13)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Amylase, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "effectiveDateTime": "2014-12-15",
+    "performer": [
+     {
+      "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+     }
+    ],
+    "valueQuantity": {
+     "value": 13,
+     "unit": "U/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "U/L"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5aabeb9d-5bd1-5bb6-a980-114d2809af16",
+   "resource": {
+    "resourceType": "Device",
+    "id": "5aabeb9d-5bd1-5bb6-a980-114d2809af16",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1ff357b8-2b2c-5b63-83d5-6d7012f7ac43",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "1ff357b8-2b2c-5b63-83d5-6d7012f7ac43",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 1991-03)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:e9c8685b-0029-5f6b-a4bb-a9dcda921377"
+    },
+    "timingDateTime": "1991-03",
+    "device": {
+     "reference": "urn:uuid:5aabeb9d-5bd1-5bb6-a980-114d2809af16"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:47683b30-70aa-5c25-b012-5bdb489484da",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "47683b30-70aa-5c25-b012-5bdb489484da",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

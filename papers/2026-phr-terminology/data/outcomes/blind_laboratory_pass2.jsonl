@@ -1,0 +1,652 @@
+{"coded": false, "codes": [], "id": "loinc-001-u"}
+{"coded": false, "codes": [], "id": "loinc-001-n"}
+{"coded": true, "codes": [{"code": "11555-0", "display": "Base excess in Blood by calculation", "system": "loinc"}], "id": "loinc-002-u"}
+{"coded": true, "codes": [{"code": "11555-0", "display": "Base excess in Blood by calculation", "system": "loinc"}], "id": "loinc-002-n"}
+{"coded": true, "codes": [{"code": "1959-6", "display": "Bicarbonate [Moles/volume] in Blood", "system": "loinc"}], "id": "loinc-003-u"}
+{"coded": true, "codes": [{"code": "1959-6", "display": "Bicarbonate [Moles/volume] in Blood", "system": "loinc"}], "id": "loinc-003-n"}
+{"coded": true, "codes": [{"code": "2028-9", "display": "Carbon dioxide, total [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-004-u"}
+{"coded": true, "codes": [{"code": "2028-9", "display": "Carbon dioxide, total [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-004-n"}
+{"coded": true, "codes": [{"code": "20563-3", "display": "Carboxyhemoglobin/Hemoglobin.total in Blood", "system": "loinc"}], "id": "loinc-005-u"}
+{"coded": true, "codes": [{"code": "20563-3", "display": "Carboxyhemoglobin/Hemoglobin.total in Blood", "system": "loinc"}], "id": "loinc-005-n"}
+{"coded": true, "codes": [{"code": "2069-3", "display": "Chloride [Moles/volume] in Blood", "system": "loinc"}], "id": "loinc-006-u"}
+{"coded": true, "codes": [{"code": "2069-3", "display": "Chloride [Moles/volume] in Blood", "system": "loinc"}], "id": "loinc-006-n"}
+{"coded": false, "codes": [], "id": "loinc-007-u"}
+{"coded": false, "codes": [], "id": "loinc-007-n"}
+{"coded": true, "codes": [{"code": "2345-7", "display": "Glucose [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-008-u"}
+{"coded": false, "codes": [], "id": "loinc-008-n"}
+{"coded": true, "codes": [{"code": "20570-8", "display": "Hematocrit [Volume Fraction] of Blood by calculation", "system": "loinc"}], "id": "loinc-009-u"}
+{"coded": true, "codes": [{"code": "20570-8", "display": "Hematocrit [Volume Fraction] of Blood by calculation", "system": "loinc"}], "id": "loinc-009-n"}
+{"coded": true, "codes": [{"code": "718-7", "display": "Hemoglobin [Mass/volume] in Blood", "system": "loinc"}], "id": "loinc-010-u"}
+{"coded": false, "codes": [], "id": "loinc-010-n"}
+{"coded": true, "codes": [{"code": "2524-7", "display": "Lactate [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-011-u"}
+{"coded": false, "codes": [], "id": "loinc-011-n"}
+{"coded": true, "codes": [{"code": "2614-6", "display": "Methemoglobin/Hemoglobin.total in Blood", "system": "loinc"}], "id": "loinc-012-u"}
+{"coded": true, "codes": [{"code": "2614-6", "display": "Methemoglobin/Hemoglobin.total in Blood", "system": "loinc"}], "id": "loinc-012-n"}
+{"coded": false, "codes": [], "id": "loinc-013-u"}
+{"coded": false, "codes": [], "id": "loinc-013-n"}
+{"coded": false, "codes": [], "id": "loinc-014-u"}
+{"coded": false, "codes": [], "id": "loinc-014-n"}
+{"coded": false, "codes": [], "id": "loinc-015-u"}
+{"coded": true, "codes": [{"code": "2713-6", "display": "Oxygen saturation Calculated from oxygen partial pressure in Blood", "system": "loinc"}], "id": "loinc-015-n"}
+{"coded": true, "codes": [{"code": "11557-6", "display": "Carbon dioxide [Partial pressure] in Blood", "system": "loinc"}], "id": "loinc-016-u"}
+{"coded": false, "codes": [], "id": "loinc-016-n"}
+{"coded": false, "codes": [], "id": "loinc-017-u"}
+{"coded": false, "codes": [], "id": "loinc-018-u"}
+{"coded": true, "codes": [{"code": "11558-4", "display": "pH of Blood", "system": "loinc"}], "id": "loinc-018-n"}
+{"coded": true, "codes": [{"code": "11556-8", "display": "Oxygen [Partial pressure] in Blood", "system": "loinc"}], "id": "loinc-019-u"}
+{"coded": true, "codes": [{"code": "11556-8", "display": "Oxygen [Partial pressure] in Blood", "system": "loinc"}], "id": "loinc-019-n"}
+{"coded": true, "codes": [{"code": "6298-4", "display": "Potassium [Moles/volume] in Blood", "system": "loinc"}], "id": "loinc-020-u"}
+{"coded": false, "codes": [], "id": "loinc-020-n"}
+{"coded": true, "codes": [{"code": "2947-0", "display": "Sodium [Moles/volume] in Blood", "system": "loinc"}], "id": "loinc-021-u"}
+{"coded": true, "codes": [{"code": "2947-0", "display": "Sodium [Moles/volume] in Blood", "system": "loinc"}], "id": "loinc-021-n"}
+{"coded": false, "codes": [], "id": "loinc-022-u"}
+{"coded": false, "codes": [], "id": "loinc-023-u"}
+{"coded": true, "codes": [{"code": "2748-2", "display": "pH of Body fluid", "system": "loinc"}], "id": "loinc-023-n"}
+{"coded": false, "codes": [], "id": "loinc-024-u"}
+{"coded": false, "codes": [], "id": "loinc-024-n"}
+{"coded": false, "codes": [], "id": "loinc-025-u"}
+{"coded": false, "codes": [], "id": "loinc-025-n"}
+{"coded": false, "codes": [], "id": "loinc-026-u"}
+{"coded": false, "codes": [], "id": "loinc-026-n"}
+{"coded": false, "codes": [], "id": "loinc-027-u"}
+{"coded": false, "codes": [], "id": "loinc-027-n"}
+{"coded": false, "codes": [], "id": "loinc-028-u"}
+{"coded": false, "codes": [], "id": "loinc-028-n"}
+{"coded": false, "codes": [], "id": "loinc-029-u"}
+{"coded": false, "codes": [], "id": "loinc-029-n"}
+{"coded": true, "codes": [{"code": "32337-8", "display": "Protein [Mass/volume] in Specimen", "system": "loinc"}], "id": "loinc-030-u"}
+{"coded": true, "codes": [{"code": "32337-8", "display": "Protein [Mass/volume] in Specimen", "system": "loinc"}], "id": "loinc-030-n"}
+{"coded": true, "codes": [{"code": "4548-4", "display": "Hemoglobin A1c/Hemoglobin.total in Blood", "system": "loinc"}], "id": "loinc-031-u"}
+{"coded": false, "codes": [], "id": "loinc-031-n"}
+{"coded": false, "codes": [], "id": "loinc-032-u"}
+{"coded": false, "codes": [], "id": "loinc-033-u"}
+{"coded": false, "codes": [], "id": "loinc-034-u"}
+{"coded": false, "codes": [], "id": "loinc-034-n"}
+{"coded": false, "codes": [], "id": "loinc-035-u"}
+{"coded": true, "codes": [{"code": "1742-6", "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-036-u"}
+{"coded": true, "codes": [{"code": "1742-6", "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-036-n"}
+{"coded": true, "codes": [{"code": "1751-7", "display": "Albumin [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-037-u"}
+{"coded": false, "codes": [], "id": "loinc-037-n"}
+{"coded": true, "codes": [{"code": "6768-6", "display": "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-038-u"}
+{"coded": true, "codes": [{"code": "6768-6", "display": "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-038-n"}
+{"coded": false, "codes": [], "id": "loinc-039-u"}
+{"coded": false, "codes": [], "id": "loinc-039-n"}
+{"coded": true, "codes": [{"code": "16362-6", "display": "Ammonia [Moles/volume] in Plasma", "system": "loinc"}], "id": "loinc-040-u"}
+{"coded": false, "codes": [], "id": "loinc-040-n"}
+{"coded": true, "codes": [{"code": "1798-8", "display": "Amylase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-041-u"}
+{"coded": true, "codes": [{"code": "1798-8", "display": "Amylase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-041-n"}
+{"coded": false, "codes": [], "id": "loinc-042-u"}
+{"coded": false, "codes": [], "id": "loinc-042-n"}
+{"coded": false, "codes": [], "id": "loinc-043-u"}
+{"coded": false, "codes": [], "id": "loinc-044-u"}
+{"coded": false, "codes": [], "id": "loinc-045-u"}
+{"coded": false, "codes": [], "id": "loinc-046-u"}
+{"coded": true, "codes": [{"code": "1920-8", "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-047-u"}
+{"coded": true, "codes": [{"code": "1920-8", "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-047-n"}
+{"coded": true, "codes": [{"code": "20421-4", "display": "Barbiturates [Presence] in Serum or Plasma by Screen method", "system": "loinc"}], "id": "loinc-048-u"}
+{"coded": false, "codes": [], "id": "loinc-049-u"}
+{"coded": true, "codes": [{"code": "1952-1", "display": "Beta-2-Microglobulin [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-050-u"}
+{"coded": true, "codes": [{"code": "1952-1", "display": "Beta-2-Microglobulin [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-050-n"}
+{"coded": true, "codes": [{"code": "1963-8", "display": "Bicarbonate [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-051-u"}
+{"coded": true, "codes": [{"code": "1963-8", "display": "Bicarbonate [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-051-n"}
+{"coded": true, "codes": [{"code": "1968-7", "display": "Bilirubin.direct [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-052-u"}
+{"coded": false, "codes": [], "id": "loinc-052-n"}
+{"coded": true, "codes": [{"code": "1971-1", "display": "Bilirubin.indirect [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-053-u"}
+{"coded": false, "codes": [], "id": "loinc-053-n"}
+{"coded": true, "codes": [{"code": "1975-2", "display": "Bilirubin.total [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-054-u"}
+{"coded": false, "codes": [], "id": "loinc-054-n"}
+{"coded": true, "codes": [{"code": "1988-5", "display": "C reactive protein [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-055-u"}
+{"coded": false, "codes": [], "id": "loinc-055-n"}
+{"coded": true, "codes": [{"code": "4485-9", "display": "Complement C3 [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-056-u"}
+{"coded": true, "codes": [{"code": "4485-9", "display": "Complement C3 [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-056-n"}
+{"coded": true, "codes": [{"code": "4498-2", "display": "Complement C4 [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-057-u"}
+{"coded": false, "codes": [], "id": "loinc-057-n"}
+{"coded": true, "codes": [{"code": "10334-1", "display": "Cancer Ag 125 [Units/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-058-u"}
+{"coded": true, "codes": [{"code": "10334-1", "display": "Cancer Ag 125 [Units/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-058-n"}
+{"coded": true, "codes": [{"code": "17861-6", "display": "Calcium [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-059-u"}
+{"coded": false, "codes": [], "id": "loinc-059-n"}
+{"coded": false, "codes": [], "id": "loinc-060-u"}
+{"coded": false, "codes": [], "id": "loinc-060-n"}
+{"coded": false, "codes": [], "id": "loinc-061-u"}
+{"coded": true, "codes": [{"code": "32215-6", "display": "Thyroxine (T4) free index in Serum or Plasma by calculation", "system": "loinc"}], "id": "loinc-061-n"}
+{"coded": true, "codes": [{"code": "17842-6", "display": "Cancer Ag 27-29 [Units/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-062-u"}
+{"coded": true, "codes": [{"code": "17842-6", "display": "Cancer Ag 27-29 [Units/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-062-n"}
+{"coded": true, "codes": [{"code": "3432-2", "display": "carBAMazepine [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-063-u"}
+{"coded": false, "codes": [], "id": "loinc-063-n"}
+{"coded": true, "codes": [{"code": "2039-6", "display": "Carcinoembryonic Ag [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-064-u"}
+{"coded": false, "codes": [], "id": "loinc-064-n"}
+{"coded": true, "codes": [{"code": "2075-0", "display": "Chloride [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-065-u"}
+{"coded": true, "codes": [{"code": "2075-0", "display": "Chloride [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-065-n"}
+{"coded": true, "codes": [{"code": "9830-1", "display": "Cholesterol.total/Cholesterol in HDL [Mass Ratio] in Serum or Plasma", "system": "loinc"}], "id": "loinc-066-u"}
+{"coded": true, "codes": [{"code": "9830-1", "display": "Cholesterol.total/Cholesterol in HDL [Mass Ratio] in Serum or Plasma", "system": "loinc"}], "id": "loinc-066-n"}
+{"coded": true, "codes": [{"code": "2085-9", "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-067-u"}
+{"coded": false, "codes": [], "id": "loinc-067-n"}
+{"coded": true, "codes": [{"code": "13457-7", "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation", "system": "loinc"}], "id": "loinc-068-u"}
+{"coded": false, "codes": [], "id": "loinc-068-n"}
+{"coded": true, "codes": [{"code": "2093-3", "display": "Cholesterol [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-069-u"}
+{"coded": false, "codes": [], "id": "loinc-069-n"}
+{"coded": true, "codes": [{"code": "20569-0", "display": "Creatine kinase.MB/Creatine kinase.total in Serum or Plasma", "system": "loinc"}], "id": "loinc-070-u"}
+{"coded": false, "codes": [], "id": "loinc-070-n"}
+{"coded": true, "codes": [{"code": "2143-6", "display": "Cortisol [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-071-u"}
+{"coded": false, "codes": [], "id": "loinc-071-n"}
+{"coded": true, "codes": [{"code": "2157-6", "display": "Creatine kinase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-072-u"}
+{"coded": true, "codes": [{"code": "2157-6", "display": "Creatine kinase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-072-n"}
+{"coded": true, "codes": [{"code": "13969-1", "display": "Creatine kinase.MB [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-073-u"}
+{"coded": false, "codes": [], "id": "loinc-073-n"}
+{"coded": true, "codes": [{"code": "2160-0", "display": "Creatinine [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-074-u"}
+{"coded": false, "codes": [], "id": "loinc-074-n"}
+{"coded": true, "codes": [{"code": "10535-3", "display": "Digoxin [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-075-u"}
+{"coded": false, "codes": [], "id": "loinc-075-n"}
+{"coded": false, "codes": [], "id": "loinc-076-u"}
+{"coded": false, "codes": [], "id": "loinc-077-u"}
+{"coded": false, "codes": [], "id": "loinc-077-n"}
+{"coded": true, "codes": [{"code": "2276-4", "display": "Ferritin [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-078-u"}
+{"coded": false, "codes": [], "id": "loinc-078-n"}
+{"coded": true, "codes": [{"code": "2284-8", "display": "Folate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-079-u"}
+{"coded": false, "codes": [], "id": "loinc-079-n"}
+{"coded": true, "codes": [{"code": "15067-2", "display": "Follitropin [Units/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-080-u"}
+{"coded": true, "codes": [{"code": "15067-2", "display": "Follitropin [Units/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-080-n"}
+{"coded": true, "codes": [{"code": "2324-2", "display": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-081-u"}
+{"coded": true, "codes": [{"code": "2324-2", "display": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-081-n"}
+{"coded": false, "codes": [], "id": "loinc-082-u"}
+{"coded": false, "codes": [], "id": "loinc-082-n"}
+{"coded": true, "codes": [{"code": "2336-6", "display": "Globulin [Mass/volume] in Serum", "system": "loinc"}], "id": "loinc-083-u"}
+{"coded": true, "codes": [{"code": "2336-6", "display": "Globulin [Mass/volume] in Serum", "system": "loinc"}], "id": "loinc-083-n"}
+{"coded": true, "codes": [{"code": "4542-7", "display": "Haptoglobin [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-084-u"}
+{"coded": false, "codes": [], "id": "loinc-084-n"}
+{"coded": true, "codes": [{"code": "20575-7", "display": "Hepatitis A virus Ab [Presence] in Serum", "system": "loinc"}], "id": "loinc-085-u"}
+{"coded": true, "codes": [{"code": "24113-3", "display": "Hepatitis B virus core IgM Ab [Presence] in Serum or Plasma by Immunoassay", "system": "loinc"}], "id": "loinc-086-u"}
+{"coded": true, "codes": [{"code": "22322-2", "display": "Hepatitis B virus surface Ab [Presence] in Serum", "system": "loinc"}], "id": "loinc-087-u"}
+{"coded": true, "codes": [{"code": "5195-3", "display": "Hepatitis B virus surface Ag [Presence] in Serum", "system": "loinc"}], "id": "loinc-088-u"}
+{"coded": false, "codes": [], "id": "loinc-089-u"}
+{"coded": true, "codes": [{"code": "16128-1", "display": "Hepatitis C virus Ab [Presence] in Serum", "system": "loinc"}], "id": "loinc-090-u"}
+{"coded": false, "codes": [], "id": "loinc-091-u"}
+{"coded": true, "codes": [{"code": "19080-1", "display": "Choriogonadotropin [Units/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-092-u"}
+{"coded": false, "codes": [], "id": "loinc-092-n"}
+{"coded": true, "codes": [{"code": "25700-6", "display": "Immunofixation for Serum or Plasma", "system": "loinc"}], "id": "loinc-093-u"}
+{"coded": true, "codes": [{"code": "2458-8", "display": "IgA [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-094-u"}
+{"coded": true, "codes": [{"code": "2458-8", "display": "IgA [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-094-n"}
+{"coded": true, "codes": [{"code": "2465-3", "display": "IgG [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-095-u"}
+{"coded": false, "codes": [], "id": "loinc-095-n"}
+{"coded": true, "codes": [{"code": "2472-9", "display": "IgM [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-096-u"}
+{"coded": true, "codes": [{"code": "2472-9", "display": "IgM [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-096-n"}
+{"coded": true, "codes": [{"code": "2498-4", "display": "Iron [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-097-u"}
+{"coded": false, "codes": [], "id": "loinc-097-n"}
+{"coded": true, "codes": [{"code": "2500-7", "display": "Iron binding capacity [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-098-u"}
+{"coded": false, "codes": [], "id": "loinc-098-n"}
+{"coded": false, "codes": [], "id": "loinc-099-u"}
+{"coded": false, "codes": [], "id": "loinc-099-n"}
+{"coded": true, "codes": [{"code": "3040-3", "display": "Lipase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-100-u"}
+{"coded": true, "codes": [{"code": "3040-3", "display": "Lipase [Enzymatic activity/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-100-n"}
+{"coded": true, "codes": [{"code": "10501-5", "display": "Lutropin [Units/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-101-u"}
+{"coded": true, "codes": [{"code": "10501-5", "display": "Lutropin [Units/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-101-n"}
+{"coded": true, "codes": [{"code": "19123-9", "display": "Magnesium [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-102-u"}
+{"coded": false, "codes": [], "id": "loinc-102-n"}
+{"coded": true, "codes": [{"code": "33762-6", "display": "Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-103-u"}
+{"coded": false, "codes": [], "id": "loinc-103-n"}
+{"coded": true, "codes": [{"code": "2692-2", "display": "Osmolality of Serum or Plasma", "system": "loinc"}], "id": "loinc-104-u"}
+{"coded": true, "codes": [{"code": "2692-2", "display": "Osmolality of Serum or Plasma", "system": "loinc"}], "id": "loinc-104-n"}
+{"coded": true, "codes": [{"code": "2731-8", "display": "Parathyrin.intact [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-105-u"}
+{"coded": false, "codes": [], "id": "loinc-105-n"}
+{"coded": true, "codes": [{"code": "3948-7", "display": "PHENobarbital [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-106-u"}
+{"coded": false, "codes": [], "id": "loinc-106-n"}
+{"coded": true, "codes": [{"code": "3968-5", "display": "Phenytoin [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-107-u"}
+{"coded": false, "codes": [], "id": "loinc-107-n"}
+{"coded": true, "codes": [{"code": "3969-3", "display": "Phenytoin Free [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-108-u"}
+{"coded": true, "codes": [{"code": "3969-3", "display": "Phenytoin Free [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-108-n"}
+{"coded": false, "codes": [], "id": "loinc-109-u"}
+{"coded": false, "codes": [], "id": "loinc-109-n"}
+{"coded": true, "codes": [{"code": "2777-1", "display": "Phosphate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-110-u"}
+{"coded": false, "codes": [], "id": "loinc-110-n"}
+{"coded": true, "codes": [{"code": "2823-3", "display": "Potassium [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-111-u"}
+{"coded": true, "codes": [{"code": "2823-3", "display": "Potassium [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-111-n"}
+{"coded": true, "codes": [{"code": "2842-3", "display": "Prolactin [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-112-u"}
+{"coded": false, "codes": [], "id": "loinc-112-n"}
+{"coded": true, "codes": [{"code": "2857-1", "display": "Prostate specific Ag [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-113-u"}
+{"coded": false, "codes": [], "id": "loinc-113-n"}
+{"coded": false, "codes": [], "id": "loinc-114-u"}
+{"coded": true, "codes": [{"code": "2885-2", "display": "Protein [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-115-u"}
+{"coded": true, "codes": [{"code": "2885-2", "display": "Protein [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-115-n"}
+{"coded": true, "codes": [{"code": "29247-4", "display": "Sirolimus [Mass/volume] in Blood", "system": "loinc"}], "id": "loinc-116-u"}
+{"coded": true, "codes": [{"code": "29247-4", "display": "Sirolimus [Mass/volume] in Blood", "system": "loinc"}], "id": "loinc-116-n"}
+{"coded": false, "codes": [], "id": "loinc-117-u"}
+{"coded": false, "codes": [], "id": "loinc-117-n"}
+{"coded": true, "codes": [{"code": "2951-2", "display": "Sodium [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-118-u"}
+{"coded": true, "codes": [{"code": "2951-2", "display": "Sodium [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-118-n"}
+{"coded": true, "codes": [{"code": "2986-8", "display": "Testosterone [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-119-u"}
+{"coded": false, "codes": [], "id": "loinc-119-n"}
+{"coded": true, "codes": [{"code": "3016-3", "display": "Thyrotropin [Units/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-120-u"}
+{"coded": true, "codes": [{"code": "3016-3", "display": "Thyrotropin [Units/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-120-n"}
+{"coded": true, "codes": [{"code": "3026-2", "display": "Thyroxine (T4) [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-121-u"}
+{"coded": false, "codes": [], "id": "loinc-121-n"}
+{"coded": true, "codes": [{"code": "3024-7", "display": "Thyroxine (T4) free [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-122-u"}
+{"coded": false, "codes": [], "id": "loinc-122-n"}
+{"coded": true, "codes": [{"code": "35670-9", "display": "Tobramycin [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-123-u"}
+{"coded": false, "codes": [], "id": "loinc-123-n"}
+{"coded": true, "codes": [{"code": "3034-6", "display": "Transferrin [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-124-u"}
+{"coded": false, "codes": [], "id": "loinc-124-n"}
+{"coded": false, "codes": [], "id": "loinc-125-u"}
+{"coded": true, "codes": [{"code": "2571-8", "display": "Triglyceride [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-126-u"}
+{"coded": false, "codes": [], "id": "loinc-126-n"}
+{"coded": true, "codes": [{"code": "3053-6", "display": "Triiodothyronine (T3) [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-127-u"}
+{"coded": false, "codes": [], "id": "loinc-127-n"}
+{"coded": true, "codes": [{"code": "10839-9", "display": "Troponin I.cardiac [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-128-u"}
+{"coded": true, "codes": [{"code": "10839-9", "display": "Troponin I.cardiac [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-128-n"}
+{"coded": true, "codes": [{"code": "6598-7", "display": "Troponin T.cardiac [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-129-u"}
+{"coded": true, "codes": [{"code": "6598-7", "display": "Troponin T.cardiac [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-129-n"}
+{"coded": false, "codes": [], "id": "loinc-130-u"}
+{"coded": false, "codes": [], "id": "loinc-130-n"}
+{"coded": true, "codes": [{"code": "3094-0", "display": "Urea nitrogen [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-131-u"}
+{"coded": false, "codes": [], "id": "loinc-131-n"}
+{"coded": true, "codes": [{"code": "3084-1", "display": "Urate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-132-u"}
+{"coded": false, "codes": [], "id": "loinc-132-n"}
+{"coded": true, "codes": [{"code": "4086-5", "display": "Valproate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-133-u"}
+{"coded": false, "codes": [], "id": "loinc-133-n"}
+{"coded": true, "codes": [{"code": "20578-1", "display": "Vancomycin [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-134-u"}
+{"coded": false, "codes": [], "id": "loinc-134-n"}
+{"coded": true, "codes": [{"code": "2132-9", "display": "Cobalamin (Vitamin B12) [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "loinc-135-u"}
+{"coded": false, "codes": [], "id": "loinc-135-n"}
+{"coded": true, "codes": [{"code": "2342-4", "display": "Glucose [Mass/volume] in Cerebrospinal Fluid", "system": "loinc"}], "id": "loinc-136-u"}
+{"coded": false, "codes": [], "id": "loinc-136-n"}
+{"coded": false, "codes": [], "id": "loinc-137-u"}
+{"coded": false, "codes": [], "id": "loinc-137-n"}
+{"coded": false, "codes": [], "id": "loinc-138-u"}
+{"coded": true, "codes": [{"code": "2880-3", "display": "Protein [Mass/volume] in Cerebrospinal Fluid", "system": "loinc"}], "id": "loinc-139-u"}
+{"coded": true, "codes": [{"code": "2880-3", "display": "Protein [Mass/volume] in Cerebrospinal Fluid", "system": "loinc"}], "id": "loinc-139-n"}
+{"coded": true, "codes": [{"code": "1747-5", "display": "Albumin [Mass/volume] in Body fluid", "system": "loinc"}], "id": "loinc-140-u"}
+{"coded": true, "codes": [{"code": "1747-5", "display": "Albumin [Mass/volume] in Body fluid", "system": "loinc"}], "id": "loinc-140-n"}
+{"coded": true, "codes": [{"code": "1795-4", "display": "Amylase [Enzymatic activity/volume] in Body fluid", "system": "loinc"}], "id": "loinc-141-u"}
+{"coded": true, "codes": [{"code": "1795-4", "display": "Amylase [Enzymatic activity/volume] in Body fluid", "system": "loinc"}], "id": "loinc-141-n"}
+{"coded": true, "codes": [{"code": "1974-5", "display": "Bilirubin.total [Mass/volume] in Body fluid", "system": "loinc"}], "id": "loinc-142-u"}
+{"coded": true, "codes": [{"code": "1974-5", "display": "Bilirubin.total [Mass/volume] in Body fluid", "system": "loinc"}], "id": "loinc-142-n"}
+{"coded": true, "codes": [{"code": "32307-1", "display": "Chloride [Moles/volume] in Specimen", "system": "loinc"}], "id": "loinc-143-u"}
+{"coded": true, "codes": [{"code": "32307-1", "display": "Chloride [Moles/volume] in Specimen", "system": "loinc"}], "id": "loinc-143-n"}
+{"coded": true, "codes": [{"code": "12190-5", "display": "Creatinine [Mass/volume] in Body fluid", "system": "loinc"}], "id": "loinc-144-u"}
+{"coded": true, "codes": [{"code": "12190-5", "display": "Creatinine [Mass/volume] in Body fluid", "system": "loinc"}], "id": "loinc-144-n"}
+{"coded": true, "codes": [{"code": "2344-0", "display": "Glucose [Mass/volume] in Body fluid", "system": "loinc"}], "id": "loinc-145-u"}
+{"coded": false, "codes": [], "id": "loinc-145-n"}
+{"coded": false, "codes": [], "id": "loinc-146-u"}
+{"coded": false, "codes": [], "id": "loinc-146-n"}
+{"coded": true, "codes": [{"code": "2821-7", "display": "Potassium [Moles/volume] in Body fluid", "system": "loinc"}], "id": "loinc-147-u"}
+{"coded": true, "codes": [{"code": "2821-7", "display": "Potassium [Moles/volume] in Body fluid", "system": "loinc"}], "id": "loinc-147-n"}
+{"coded": false, "codes": [], "id": "loinc-148-u"}
+{"coded": false, "codes": [], "id": "loinc-148-n"}
+{"coded": true, "codes": [{"code": "2881-1", "display": "Protein [Mass/volume] in Body fluid", "system": "loinc"}], "id": "loinc-149-u"}
+{"coded": true, "codes": [{"code": "2881-1", "display": "Protein [Mass/volume] in Body fluid", "system": "loinc"}], "id": "loinc-149-n"}
+{"coded": true, "codes": [{"code": "12228-3", "display": "Triglyceride [Mass/volume] in Body fluid", "system": "loinc"}], "id": "loinc-150-u"}
+{"coded": false, "codes": [], "id": "loinc-150-n"}
+{"coded": false, "codes": [], "id": "loinc-151-u"}
+{"coded": true, "codes": [{"code": "32293-3", "display": "Albumin [Mass/volume] in Specimen", "system": "loinc"}], "id": "loinc-151-n"}
+{"coded": false, "codes": [], "id": "loinc-152-u"}
+{"coded": false, "codes": [], "id": "loinc-152-n"}
+{"coded": false, "codes": [], "id": "loinc-153-u"}
+{"coded": false, "codes": [], "id": "loinc-153-n"}
+{"coded": false, "codes": [], "id": "loinc-154-u"}
+{"coded": false, "codes": [], "id": "loinc-154-n"}
+{"coded": false, "codes": [], "id": "loinc-155-u"}
+{"coded": false, "codes": [], "id": "loinc-155-n"}
+{"coded": false, "codes": [], "id": "loinc-156-u"}
+{"coded": false, "codes": [], "id": "loinc-156-n"}
+{"coded": false, "codes": [], "id": "loinc-157-u"}
+{"coded": false, "codes": [], "id": "loinc-157-n"}
+{"coded": false, "codes": [], "id": "loinc-158-u"}
+{"coded": false, "codes": [], "id": "loinc-158-n"}
+{"coded": true, "codes": [{"code": "1754-1", "display": "Albumin [Mass/volume] in Urine", "system": "loinc"}], "id": "loinc-159-u"}
+{"coded": true, "codes": [{"code": "1754-1", "display": "Albumin [Mass/volume] in Urine", "system": "loinc"}], "id": "loinc-159-n"}
+{"coded": false, "codes": [], "id": "loinc-160-u"}
+{"coded": false, "codes": [], "id": "loinc-160-n"}
+{"coded": false, "codes": [], "id": "loinc-161-u"}
+{"coded": false, "codes": [], "id": "loinc-162-u"}
+{"coded": false, "codes": [], "id": "loinc-162-n"}
+{"coded": false, "codes": [], "id": "loinc-163-u"}
+{"coded": false, "codes": [], "id": "loinc-163-n"}
+{"coded": true, "codes": [{"code": "70155-7", "display": "Barbiturates [Presence] in Urine by Screen method >200 ng/mL", "system": "loinc"}], "id": "loinc-164-u"}
+{"coded": true, "codes": [{"code": "70141-7", "display": "Benzodiazepines [Presence] in Urine by Screen method >200 ng/mL", "system": "loinc"}], "id": "loinc-165-u"}
+{"coded": false, "codes": [], "id": "loinc-166-u"}
+{"coded": true, "codes": [{"code": "2078-4", "display": "Chloride [Moles/volume] in Urine", "system": "loinc"}], "id": "loinc-167-u"}
+{"coded": true, "codes": [{"code": "2078-4", "display": "Chloride [Moles/volume] in Urine", "system": "loinc"}], "id": "loinc-167-n"}
+{"coded": true, "codes": [{"code": "3397-7", "display": "Cocaine [Presence] in Urine", "system": "loinc"}], "id": "loinc-168-u"}
+{"coded": true, "codes": [{"code": "2161-8", "display": "Creatinine [Mass/volume] in Urine", "system": "loinc"}], "id": "loinc-169-u"}
+{"coded": false, "codes": [], "id": "loinc-169-n"}
+{"coded": true, "codes": [{"code": "13440-3", "display": "Immunofixation for Urine", "system": "loinc"}], "id": "loinc-170-u"}
+{"coded": false, "codes": [], "id": "loinc-171-u"}
+{"coded": true, "codes": [{"code": "3773-9", "display": "Methadone [Presence] in Urine", "system": "loinc"}], "id": "loinc-172-u"}
+{"coded": false, "codes": [], "id": "loinc-173-u"}
+{"coded": true, "codes": [{"code": "70151-6", "display": "Opiates [Presence] in Urine by Screen method >300 ng/mL", "system": "loinc"}], "id": "loinc-174-u"}
+{"coded": true, "codes": [{"code": "2695-5", "display": "Osmolality of Urine", "system": "loinc"}], "id": "loinc-175-u"}
+{"coded": true, "codes": [{"code": "2695-5", "display": "Osmolality of Urine", "system": "loinc"}], "id": "loinc-175-n"}
+{"coded": true, "codes": [{"code": "2756-5", "display": "pH of Urine", "system": "loinc"}], "id": "loinc-176-u"}
+{"coded": false, "codes": [], "id": "loinc-177-u"}
+{"coded": false, "codes": [], "id": "loinc-177-n"}
+{"coded": false, "codes": [], "id": "loinc-178-u"}
+{"coded": false, "codes": [], "id": "loinc-178-n"}
+{"coded": true, "codes": [{"code": "2828-2", "display": "Potassium [Moles/volume] in Urine", "system": "loinc"}], "id": "loinc-179-u"}
+{"coded": true, "codes": [{"code": "2828-2", "display": "Potassium [Moles/volume] in Urine", "system": "loinc"}], "id": "loinc-179-n"}
+{"coded": false, "codes": [], "id": "loinc-180-u"}
+{"coded": false, "codes": [], "id": "loinc-180-n"}
+{"coded": false, "codes": [], "id": "loinc-181-u"}
+{"coded": false, "codes": [], "id": "loinc-181-n"}
+{"coded": true, "codes": [{"code": "2955-3", "display": "Sodium [Moles/volume] in Urine", "system": "loinc"}], "id": "loinc-182-u"}
+{"coded": true, "codes": [{"code": "2955-3", "display": "Sodium [Moles/volume] in Urine", "system": "loinc"}], "id": "loinc-182-n"}
+{"coded": false, "codes": [], "id": "loinc-183-u"}
+{"coded": false, "codes": [], "id": "loinc-183-n"}
+{"coded": true, "codes": [{"code": "3095-7", "display": "Urea nitrogen [Mass/volume] in Urine", "system": "loinc"}], "id": "loinc-184-u"}
+{"coded": true, "codes": [{"code": "3095-7", "display": "Urea nitrogen [Mass/volume] in Urine", "system": "loinc"}], "id": "loinc-184-n"}
+{"coded": false, "codes": [], "id": "loinc-185-u"}
+{"coded": false, "codes": [], "id": "loinc-185-n"}
+{"coded": false, "codes": [], "id": "loinc-186-u"}
+{"coded": false, "codes": [], "id": "loinc-186-n"}
+{"coded": false, "codes": [], "id": "loinc-187-u"}
+{"coded": false, "codes": [], "id": "loinc-187-n"}
+{"coded": false, "codes": [], "id": "loinc-188-u"}
+{"coded": false, "codes": [], "id": "loinc-188-n"}
+{"coded": false, "codes": [], "id": "loinc-189-u"}
+{"coded": false, "codes": [], "id": "loinc-189-n"}
+{"coded": false, "codes": [], "id": "loinc-190-u"}
+{"coded": false, "codes": [], "id": "loinc-190-n"}
+{"coded": false, "codes": [], "id": "loinc-191-u"}
+{"coded": false, "codes": [], "id": "loinc-191-n"}
+{"coded": false, "codes": [], "id": "loinc-192-u"}
+{"coded": false, "codes": [], "id": "loinc-192-n"}
+{"coded": false, "codes": [], "id": "loinc-193-u"}
+{"coded": false, "codes": [], "id": "loinc-193-n"}
+{"coded": false, "codes": [], "id": "loinc-194-u"}
+{"coded": false, "codes": [], "id": "loinc-194-n"}
+{"coded": false, "codes": [], "id": "loinc-195-u"}
+{"coded": false, "codes": [], "id": "loinc-195-n"}
+{"coded": false, "codes": [], "id": "loinc-196-u"}
+{"coded": true, "codes": [{"code": "8122-4", "display": "CD3 cells [#/volume] in Blood", "system": "loinc"}], "id": "loinc-196-n"}
+{"coded": false, "codes": [], "id": "loinc-197-u"}
+{"coded": true, "codes": [{"code": "24467-3", "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", "system": "loinc"}], "id": "loinc-197-n"}
+{"coded": false, "codes": [], "id": "loinc-198-u"}
+{"coded": true, "codes": [{"code": "14135-8", "display": "CD3+CD8+ (T8 suppressor) cells [#/volume] in Blood", "system": "loinc"}], "id": "loinc-198-n"}
+{"coded": false, "codes": [], "id": "loinc-199-u"}
+{"coded": true, "codes": [{"code": "26474-7", "display": "Lymphocytes [#/volume] in Blood", "system": "loinc"}], "id": "loinc-199-n"}
+{"coded": true, "codes": [{"code": "104704-2", "display": "Acanthocytes [Presence] in Blood", "system": "loinc"}], "id": "loinc-200-u"}
+{"coded": true, "codes": [{"code": "38892-6", "display": "Anisocytosis [Presence] in Blood", "system": "loinc"}], "id": "loinc-201-u"}
+{"coded": false, "codes": [], "id": "loinc-202-u"}
+{"coded": false, "codes": [], "id": "loinc-202-n"}
+{"coded": true, "codes": [{"code": "26508-2", "display": "Band form neutrophils/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-203-u"}
+{"coded": false, "codes": [], "id": "loinc-203-n"}
+{"coded": true, "codes": [{"code": "104798-4", "display": "Basophilic stippling [Presence] in Blood", "system": "loinc"}], "id": "loinc-204-u"}
+{"coded": true, "codes": [{"code": "30180-4", "display": "Basophils/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-205-u"}
+{"coded": false, "codes": [], "id": "loinc-205-n"}
+{"coded": false, "codes": [], "id": "loinc-206-u"}
+{"coded": true, "codes": [{"code": "26446-5", "display": "Blasts/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-207-u"}
+{"coded": false, "codes": [], "id": "loinc-207-n"}
+{"coded": false, "codes": [], "id": "loinc-208-u"}
+{"coded": true, "codes": [{"code": "104753-9", "display": "Burr cells [Presence] in Blood", "system": "loinc"}], "id": "loinc-209-u"}
+{"coded": false, "codes": [], "id": "loinc-210-u"}
+{"coded": false, "codes": [], "id": "loinc-211-u"}
+{"coded": false, "codes": [], "id": "loinc-212-u"}
+{"coded": false, "codes": [], "id": "loinc-213-u"}
+{"coded": false, "codes": [], "id": "loinc-214-u"}
+{"coded": false, "codes": [], "id": "loinc-215-u"}
+{"coded": false, "codes": [], "id": "loinc-216-u"}
+{"coded": false, "codes": [], "id": "loinc-217-u"}
+{"coded": false, "codes": [], "id": "loinc-218-u"}
+{"coded": false, "codes": [], "id": "loinc-219-u"}
+{"coded": false, "codes": [], "id": "loinc-219-n"}
+{"coded": false, "codes": [], "id": "loinc-220-u"}
+{"coded": false, "codes": [], "id": "loinc-221-u"}
+{"coded": false, "codes": [], "id": "loinc-221-n"}
+{"coded": false, "codes": [], "id": "loinc-222-u"}
+{"coded": false, "codes": [], "id": "loinc-222-n"}
+{"coded": false, "codes": [], "id": "loinc-223-u"}
+{"coded": true, "codes": [{"code": "54218-3", "display": "CD3+CD4+ (T4 helper) cells/CD3+CD8+ (T8 suppressor cells) cells [# Ratio] in Blood", "system": "loinc"}], "id": "loinc-223-n"}
+{"coded": false, "codes": [], "id": "loinc-224-u"}
+{"coded": false, "codes": [], "id": "loinc-225-u"}
+{"coded": false, "codes": [], "id": "loinc-226-u"}
+{"coded": false, "codes": [], "id": "loinc-227-u"}
+{"coded": false, "codes": [], "id": "loinc-228-u"}
+{"coded": false, "codes": [], "id": "loinc-229-u"}
+{"coded": false, "codes": [], "id": "loinc-230-u"}
+{"coded": false, "codes": [], "id": "loinc-231-u"}
+{"coded": false, "codes": [], "id": "loinc-231-n"}
+{"coded": false, "codes": [], "id": "loinc-232-u"}
+{"coded": false, "codes": [], "id": "loinc-232-n"}
+{"coded": true, "codes": [{"code": "104718-2", "display": "Elliptocytes [Presence] in Blood", "system": "loinc"}], "id": "loinc-233-u"}
+{"coded": false, "codes": [], "id": "loinc-234-u"}
+{"coded": false, "codes": [], "id": "loinc-235-u"}
+{"coded": false, "codes": [], "id": "loinc-235-n"}
+{"coded": true, "codes": [{"code": "26450-7", "display": "Eosinophils/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-236-u"}
+{"coded": false, "codes": [], "id": "loinc-236-n"}
+{"coded": true, "codes": [{"code": "3193-0", "display": "Coagulation factor V activity actual/normal in Platelet poor plasma by Coagulation assay", "system": "loinc"}], "id": "loinc-237-u"}
+{"coded": true, "codes": [{"code": "3193-0", "display": "Coagulation factor V activity actual/normal in Platelet poor plasma by Coagulation assay", "system": "loinc"}], "id": "loinc-237-n"}
+{"coded": true, "codes": [{"code": "3209-4", "display": "Coagulation factor VIII activity actual/normal in Platelet poor plasma by Coagulation assay", "system": "loinc"}], "id": "loinc-238-u"}
+{"coded": true, "codes": [{"code": "3209-4", "display": "Coagulation factor VIII activity actual/normal in Platelet poor plasma by Coagulation assay", "system": "loinc"}], "id": "loinc-238-n"}
+{"coded": false, "codes": [], "id": "loinc-239-u"}
+{"coded": false, "codes": [], "id": "loinc-239-n"}
+{"coded": false, "codes": [], "id": "loinc-240-u"}
+{"coded": false, "codes": [], "id": "loinc-240-n"}
+{"coded": true, "codes": [{"code": "3255-7", "display": "Fibrinogen [Mass/volume] in Platelet poor plasma by Coagulation assay", "system": "loinc"}], "id": "loinc-241-u"}
+{"coded": false, "codes": [], "id": "loinc-241-n"}
+{"coded": false, "codes": [], "id": "loinc-242-u"}
+{"coded": false, "codes": [], "id": "loinc-243-u"}
+{"coded": false, "codes": [], "id": "loinc-244-u"}
+{"coded": true, "codes": [{"code": "30394-1", "display": "Granulocytes [#/volume] in Blood", "system": "loinc"}], "id": "loinc-244-n"}
+{"coded": false, "codes": [], "id": "loinc-245-u"}
+{"coded": false, "codes": [], "id": "loinc-246-u"}
+{"coded": false, "codes": [], "id": "loinc-246-n"}
+{"coded": true, "codes": [{"code": "32684-3", "display": "LMW Heparin [Units/volume] in Platelet poor plasma", "system": "loinc"}], "id": "loinc-247-u"}
+{"coded": true, "codes": [{"code": "32684-3", "display": "LMW Heparin [Units/volume] in Platelet poor plasma", "system": "loinc"}], "id": "loinc-247-n"}
+{"coded": false, "codes": [], "id": "loinc-248-u"}
+{"coded": false, "codes": [], "id": "loinc-249-u"}
+{"coded": false, "codes": [], "id": "loinc-249-n"}
+{"coded": true, "codes": [{"code": "30400-6", "display": "Hypochromia [Presence] in Blood", "system": "loinc"}], "id": "loinc-250-u"}
+{"coded": false, "codes": [], "id": "loinc-251-u"}
+{"coded": true, "codes": [{"code": "105872-6", "display": "Platelets Large [Presence] in Blood", "system": "loinc"}], "id": "loinc-252-u"}
+{"coded": true, "codes": [{"code": "26478-8", "display": "Lymphocytes/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-253-u"}
+{"coded": false, "codes": [], "id": "loinc-253-n"}
+{"coded": true, "codes": [{"code": "26478-8", "display": "Lymphocytes/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-254-u"}
+{"coded": true, "codes": [{"code": "26478-8", "display": "Lymphocytes/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-254-n"}
+{"coded": true, "codes": [{"code": "30424-6", "display": "Macrocytes [Presence] in Blood", "system": "loinc"}], "id": "loinc-255-u"}
+{"coded": false, "codes": [], "id": "loinc-256-u"}
+{"coded": true, "codes": [{"code": "28539-5", "display": "MCH [Entitic mass]", "system": "loinc"}], "id": "loinc-257-u"}
+{"coded": false, "codes": [], "id": "loinc-257-n"}
+{"coded": false, "codes": [], "id": "loinc-258-u"}
+{"coded": false, "codes": [], "id": "loinc-258-n"}
+{"coded": true, "codes": [{"code": "30428-7", "display": "MCV [Entitic mean volume] in Red Blood Cells", "system": "loinc"}], "id": "loinc-259-u"}
+{"coded": true, "codes": [{"code": "30428-7", "display": "MCV [Entitic mean volume] in Red Blood Cells", "system": "loinc"}], "id": "loinc-259-n"}
+{"coded": true, "codes": [{"code": "28541-1", "display": "Metamyelocytes/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-260-u"}
+{"coded": false, "codes": [], "id": "loinc-260-n"}
+{"coded": true, "codes": [{"code": "30434-5", "display": "Microcytes [Presence] in Blood", "system": "loinc"}], "id": "loinc-261-u"}
+{"coded": true, "codes": [{"code": "26485-3", "display": "Monocytes/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-262-u"}
+{"coded": false, "codes": [], "id": "loinc-262-n"}
+{"coded": true, "codes": [{"code": "26498-6", "display": "Myelocytes/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-263-u"}
+{"coded": false, "codes": [], "id": "loinc-263-n"}
+{"coded": true, "codes": [{"code": "26511-6", "display": "Neutrophils/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-264-u"}
+{"coded": false, "codes": [], "id": "loinc-264-n"}
+{"coded": false, "codes": [], "id": "loinc-265-u"}
+{"coded": false, "codes": [], "id": "loinc-265-n"}
+{"coded": false, "codes": [], "id": "loinc-266-u"}
+{"coded": false, "codes": [], "id": "loinc-266-n"}
+{"coded": true, "codes": [{"code": "104750-5", "display": "Ovalocytes [Presence] in Blood", "system": "loinc"}], "id": "loinc-267-u"}
+{"coded": false, "codes": [], "id": "loinc-268-u"}
+{"coded": true, "codes": [{"code": "13047-6", "display": "Plasma cells/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-269-u"}
+{"coded": true, "codes": [{"code": "13047-6", "display": "Plasma cells/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-269-n"}
+{"coded": true, "codes": [{"code": "104700-0", "display": "Platelet clump [Presence] in Blood", "system": "loinc"}], "id": "loinc-270-u"}
+{"coded": true, "codes": [{"code": "26515-7", "display": "Platelets [#/volume] in Blood", "system": "loinc"}], "id": "loinc-271-u"}
+{"coded": true, "codes": [{"code": "26515-7", "display": "Platelets [#/volume] in Blood", "system": "loinc"}], "id": "loinc-271-n"}
+{"coded": false, "codes": [], "id": "loinc-272-u"}
+{"coded": true, "codes": [{"code": "104761-2", "display": "Poikilocytosis [Presence] in Blood", "system": "loinc"}], "id": "loinc-273-u"}
+{"coded": true, "codes": [{"code": "104754-7", "display": "Polychromasia [Presence] in Blood", "system": "loinc"}], "id": "loinc-274-u"}
+{"coded": true, "codes": [{"code": "26524-9", "display": "Promyelocytes/Leukocytes in Blood", "system": "loinc"}], "id": "loinc-275-u"}
+{"coded": false, "codes": [], "id": "loinc-275-n"}
+{"coded": true, "codes": [{"code": "5902-2", "display": "Prothrombin time (PT)", "system": "loinc"}], "id": "loinc-276-u"}
+{"coded": false, "codes": [], "id": "loinc-276-n"}
+{"coded": true, "codes": [{"code": "14979-9", "display": "aPTT in Platelet poor plasma by Coagulation assay", "system": "loinc"}], "id": "loinc-277-u"}
+{"coded": false, "codes": [], "id": "loinc-277-n"}
+{"coded": false, "codes": [], "id": "loinc-278-u"}
+{"coded": false, "codes": [], "id": "loinc-278-n"}
+{"coded": true, "codes": [{"code": "30385-9", "display": "Erythrocyte [DistWidth] in Blood", "system": "loinc"}], "id": "loinc-279-u"}
+{"coded": false, "codes": [], "id": "loinc-279-n"}
+{"coded": true, "codes": [{"code": "26453-1", "display": "Erythrocytes [#/volume] in Blood", "system": "loinc"}], "id": "loinc-280-u"}
+{"coded": false, "codes": [], "id": "loinc-280-n"}
+{"coded": true, "codes": [{"code": "17849-1", "display": "Reticulocytes/Erythrocytes in Blood by Automated count", "system": "loinc"}], "id": "loinc-281-u"}
+{"coded": false, "codes": [], "id": "loinc-281-n"}
+{"coded": true, "codes": [{"code": "31112-6", "display": "Reticulocytes/Erythrocytes in Blood by Manual", "system": "loinc"}], "id": "loinc-282-u"}
+{"coded": false, "codes": [], "id": "loinc-282-n"}
+{"coded": true, "codes": [{"code": "104779-4", "display": "Schistocytes [Presence] in Blood", "system": "loinc"}], "id": "loinc-283-u"}
+{"coded": true, "codes": [{"code": "30341-2", "display": "Erythrocyte [Sedimentation Rate] in Blood", "system": "loinc"}], "id": "loinc-284-u"}
+{"coded": false, "codes": [], "id": "loinc-284-n"}
+{"coded": false, "codes": [], "id": "loinc-285-u"}
+{"coded": false, "codes": [], "id": "loinc-286-u"}
+{"coded": true, "codes": [{"code": "104800-8", "display": "Spherocytes [Presence] in Blood", "system": "loinc"}], "id": "loinc-287-u"}
+{"coded": true, "codes": [{"code": "104710-9", "display": "Target cells [Presence] in Blood", "system": "loinc"}], "id": "loinc-288-u"}
+{"coded": true, "codes": [{"code": "104726-5", "display": "Dacrocytes [Presence] in Blood", "system": "loinc"}], "id": "loinc-289-u"}
+{"coded": false, "codes": [], "id": "loinc-290-u"}
+{"coded": false, "codes": [], "id": "loinc-290-n"}
+{"coded": false, "codes": [], "id": "loinc-291-u"}
+{"coded": false, "codes": [], "id": "loinc-291-n"}
+{"coded": true, "codes": [{"code": "27816-8", "display": "von Willebrand factor (vWf) Ag actual/normal in Platelet poor plasma by Immunoassay", "system": "loinc"}], "id": "loinc-292-u"}
+{"coded": true, "codes": [{"code": "27816-8", "display": "von Willebrand factor (vWf) Ag actual/normal in Platelet poor plasma by Immunoassay", "system": "loinc"}], "id": "loinc-292-n"}
+{"coded": true, "codes": [{"code": "26464-8", "display": "Leukocytes [#/volume] in Blood", "system": "loinc"}], "id": "loinc-293-u"}
+{"coded": true, "codes": [{"code": "26464-8", "display": "Leukocytes [#/volume] in Blood", "system": "loinc"}], "id": "loinc-293-n"}
+{"coded": true, "codes": [{"code": "26464-8", "display": "Leukocytes [#/volume] in Blood", "system": "loinc"}], "id": "loinc-294-u"}
+{"coded": true, "codes": [{"code": "26464-8", "display": "Leukocytes [#/volume] in Blood", "system": "loinc"}], "id": "loinc-294-n"}
+{"coded": false, "codes": [], "id": "loinc-295-u"}
+{"coded": false, "codes": [], "id": "loinc-295-n"}
+{"coded": false, "codes": [], "id": "loinc-296-u"}
+{"coded": false, "codes": [], "id": "loinc-297-u"}
+{"coded": false, "codes": [], "id": "loinc-298-u"}
+{"coded": false, "codes": [], "id": "loinc-299-u"}
+{"coded": false, "codes": [], "id": "loinc-300-u"}
+{"coded": false, "codes": [], "id": "loinc-301-u"}
+{"coded": false, "codes": [], "id": "loinc-302-u"}
+{"coded": false, "codes": [], "id": "loinc-303-u"}
+{"coded": false, "codes": [], "id": "loinc-304-u"}
+{"coded": false, "codes": [], "id": "loinc-305-u"}
+{"coded": false, "codes": [], "id": "loinc-306-u"}
+{"coded": false, "codes": [], "id": "loinc-307-u"}
+{"coded": false, "codes": [], "id": "loinc-308-u"}
+{"coded": false, "codes": [], "id": "loinc-309-u"}
+{"coded": false, "codes": [], "id": "loinc-310-u"}
+{"coded": false, "codes": [], "id": "loinc-311-u"}
+{"coded": false, "codes": [], "id": "loinc-312-u"}
+{"coded": false, "codes": [], "id": "loinc-313-u"}
+{"coded": false, "codes": [], "id": "loinc-314-u"}
+{"coded": false, "codes": [], "id": "loinc-315-u"}
+{"coded": false, "codes": [], "id": "loinc-316-u"}
+{"coded": false, "codes": [], "id": "loinc-317-u"}
+{"coded": false, "codes": [], "id": "loinc-318-u"}
+{"coded": false, "codes": [], "id": "loinc-319-u"}
+{"coded": false, "codes": [], "id": "loinc-319-n"}
+{"coded": true, "codes": [{"code": "26479-6", "display": "Lymphocytes/Leukocytes in Cerebrospinal Fluid", "system": "loinc"}], "id": "loinc-320-u"}
+{"coded": false, "codes": [], "id": "loinc-320-n"}
+{"coded": false, "codes": [], "id": "loinc-321-u"}
+{"coded": false, "codes": [], "id": "loinc-321-n"}
+{"coded": false, "codes": [], "id": "loinc-322-u"}
+{"coded": false, "codes": [], "id": "loinc-322-n"}
+{"coded": true, "codes": [{"code": "26512-4", "display": "Neutrophils/Leukocytes in Cerebrospinal Fluid", "system": "loinc"}], "id": "loinc-323-u"}
+{"coded": false, "codes": [], "id": "loinc-323-n"}
+{"coded": false, "codes": [], "id": "loinc-324-u"}
+{"coded": true, "codes": [{"code": "26454-9", "display": "Erythrocytes [#/volume] in Cerebrospinal Fluid", "system": "loinc"}], "id": "loinc-324-n"}
+{"coded": false, "codes": [], "id": "loinc-325-u"}
+{"coded": true, "codes": [{"code": "26465-5", "display": "Leukocytes [#/volume] in Cerebrospinal Fluid", "system": "loinc"}], "id": "loinc-325-n"}
+{"coded": true, "codes": [{"code": "11031-2", "display": "Lymphocytes/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-326-u"}
+{"coded": false, "codes": [], "id": "loinc-326-n"}
+{"coded": false, "codes": [], "id": "loinc-327-u"}
+{"coded": false, "codes": [], "id": "loinc-327-n"}
+{"coded": true, "codes": [{"code": "26487-9", "display": "Monocytes/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-328-u"}
+{"coded": false, "codes": [], "id": "loinc-328-n"}
+{"coded": true, "codes": [{"code": "26513-2", "display": "Neutrophils/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-329-u"}
+{"coded": false, "codes": [], "id": "loinc-329-n"}
+{"coded": false, "codes": [], "id": "loinc-330-u"}
+{"coded": true, "codes": [{"code": "26455-6", "display": "Erythrocytes [#/volume] in Body fluid", "system": "loinc"}], "id": "loinc-330-n"}
+{"coded": false, "codes": [], "id": "loinc-331-u"}
+{"coded": true, "codes": [{"code": "26466-3", "display": "Leukocytes [#/volume] in Body fluid", "system": "loinc"}], "id": "loinc-331-n"}
+{"coded": false, "codes": [], "id": "loinc-332-u"}
+{"coded": false, "codes": [], "id": "loinc-332-n"}
+{"coded": false, "codes": [], "id": "loinc-333-u"}
+{"coded": false, "codes": [], "id": "loinc-334-u"}
+{"coded": false, "codes": [], "id": "loinc-335-u"}
+{"coded": false, "codes": [], "id": "loinc-336-u"}
+{"coded": false, "codes": [], "id": "loinc-337-u"}
+{"coded": false, "codes": [], "id": "loinc-338-u"}
+{"coded": false, "codes": [], "id": "loinc-339-u"}
+{"coded": false, "codes": [], "id": "loinc-340-u"}
+{"coded": false, "codes": [], "id": "loinc-341-u"}
+{"coded": true, "codes": [{"code": "26452-3", "display": "Eosinophils/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-342-u"}
+{"coded": false, "codes": [], "id": "loinc-342-n"}
+{"coded": false, "codes": [], "id": "loinc-343-u"}
+{"coded": true, "codes": [{"code": "11153-4", "display": "Hematocrit [Volume Fraction] of Body fluid by calculation", "system": "loinc"}], "id": "loinc-344-u"}
+{"coded": true, "codes": [{"code": "11153-4", "display": "Hematocrit [Volume Fraction] of Body fluid by calculation", "system": "loinc"}], "id": "loinc-344-n"}
+{"coded": false, "codes": [], "id": "loinc-345-u"}
+{"coded": true, "codes": [{"code": "11031-2", "display": "Lymphocytes/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-346-u"}
+{"coded": false, "codes": [], "id": "loinc-346-n"}
+{"coded": false, "codes": [], "id": "loinc-347-u"}
+{"coded": false, "codes": [], "id": "loinc-347-n"}
+{"coded": true, "codes": [{"code": "28544-5", "display": "Mesothelial cells/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-348-u"}
+{"coded": true, "codes": [{"code": "28544-5", "display": "Mesothelial cells/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-348-n"}
+{"coded": true, "codes": [{"code": "26487-9", "display": "Monocytes/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-349-u"}
+{"coded": false, "codes": [], "id": "loinc-349-n"}
+{"coded": true, "codes": [{"code": "26513-2", "display": "Neutrophils/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-350-u"}
+{"coded": false, "codes": [], "id": "loinc-350-n"}
+{"coded": false, "codes": [], "id": "loinc-351-u"}
+{"coded": true, "codes": [{"code": "26455-6", "display": "Erythrocytes [#/volume] in Body fluid", "system": "loinc"}], "id": "loinc-351-n"}
+{"coded": false, "codes": [], "id": "loinc-352-u"}
+{"coded": true, "codes": [{"code": "26466-3", "display": "Leukocytes [#/volume] in Body fluid", "system": "loinc"}], "id": "loinc-352-n"}
+{"coded": true, "codes": [{"code": "26452-3", "display": "Eosinophils/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-353-u"}
+{"coded": false, "codes": [], "id": "loinc-353-n"}
+{"coded": true, "codes": [{"code": "11031-2", "display": "Lymphocytes/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-354-u"}
+{"coded": false, "codes": [], "id": "loinc-354-n"}
+{"coded": false, "codes": [], "id": "loinc-355-u"}
+{"coded": false, "codes": [], "id": "loinc-355-n"}
+{"coded": true, "codes": [{"code": "28544-5", "display": "Mesothelial cells/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-356-u"}
+{"coded": false, "codes": [], "id": "loinc-356-n"}
+{"coded": true, "codes": [{"code": "26487-9", "display": "Monocytes/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-357-u"}
+{"coded": false, "codes": [], "id": "loinc-357-n"}
+{"coded": true, "codes": [{"code": "26513-2", "display": "Neutrophils/Leukocytes in Body fluid", "system": "loinc"}], "id": "loinc-358-u"}
+{"coded": false, "codes": [], "id": "loinc-358-n"}
+{"coded": false, "codes": [], "id": "loinc-359-u"}
+{"coded": false, "codes": [], "id": "loinc-359-n"}
+{"coded": false, "codes": [], "id": "loinc-360-u"}
+{"coded": false, "codes": [], "id": "loinc-360-n"}
+{"coded": true, "codes": [{"code": "2335-8", "display": "Hemoglobin [Presence] in Stool from gastrointestinal", "system": "loinc"}], "id": "loinc-361-u"}
+{"coded": false, "codes": [], "id": "loinc-362-u"}
+{"coded": true, "codes": [{"code": "87829-8", "display": "Bacteria [Presence] in Urine", "system": "loinc"}], "id": "loinc-363-u"}
+{"coded": false, "codes": [], "id": "loinc-364-u"}
+{"coded": true, "codes": [{"code": "1977-8", "display": "Bilirubin.total [Presence] in Urine", "system": "loinc"}], "id": "loinc-364-n"}
+{"coded": false, "codes": [], "id": "loinc-365-u"}
+{"coded": true, "codes": [{"code": "5774-5", "display": "Calcium oxalate crystals [Presence] in Urine sediment by Light microscopy", "system": "loinc"}], "id": "loinc-366-u"}
+{"coded": false, "codes": [], "id": "loinc-367-u"}
+{"coded": false, "codes": [], "id": "loinc-368-u"}
+{"coded": false, "codes": [], "id": "loinc-368-n"}
+{"coded": false, "codes": [], "id": "loinc-369-u"}
+{"coded": false, "codes": [], "id": "loinc-369-n"}
+{"coded": false, "codes": [], "id": "loinc-370-u"}
+{"coded": false, "codes": [], "id": "loinc-370-n"}
+{"coded": false, "codes": [], "id": "loinc-371-u"}
+{"coded": false, "codes": [], "id": "loinc-371-n"}
+{"coded": false, "codes": [], "id": "loinc-372-u"}
+{"coded": false, "codes": [], "id": "loinc-372-n"}
+{"coded": false, "codes": [], "id": "loinc-373-u"}
+{"coded": true, "codes": [{"code": "32710-6", "display": "Nitrite [Presence] in Urine", "system": "loinc"}], "id": "loinc-374-u"}
+{"coded": false, "codes": [], "id": "loinc-375-u"}
+{"coded": true, "codes": [{"code": "105115-0", "display": "Epithelial cells.non-squamous [#/area] in Urine sediment", "system": "loinc"}], "id": "loinc-375-n"}
+{"coded": false, "codes": [], "id": "loinc-376-u"}
+{"coded": true, "codes": [{"code": "2756-5", "display": "pH of Urine", "system": "loinc"}], "id": "loinc-376-n"}
+{"coded": false, "codes": [], "id": "loinc-377-u"}
+{"coded": false, "codes": [], "id": "loinc-377-n"}
+{"coded": false, "codes": [], "id": "loinc-378-u"}
+{"coded": false, "codes": [], "id": "loinc-378-n"}
+{"coded": false, "codes": [], "id": "loinc-379-u"}
+{"coded": false, "codes": [], "id": "loinc-379-n"}
+{"coded": true, "codes": [{"code": "2965-2", "display": "Specific gravity of Urine", "system": "loinc"}], "id": "loinc-380-u"}
+{"coded": false, "codes": [], "id": "loinc-381-u"}
+{"coded": false, "codes": [], "id": "loinc-381-n"}
+{"coded": true, "codes": [{"code": "5817-2", "display": "Urate crystals [Presence] in Urine sediment by Light microscopy", "system": "loinc"}], "id": "loinc-382-u"}
+{"coded": true, "codes": [{"code": "5767-9", "display": "Appearance of Urine", "system": "loinc"}], "id": "loinc-383-u"}
+{"coded": false, "codes": [], "id": "loinc-384-u"}
+{"coded": false, "codes": [], "id": "loinc-384-n"}
+{"coded": true, "codes": [{"code": "5778-6", "display": "Color of Urine", "system": "loinc"}], "id": "loinc-385-u"}
+{"coded": false, "codes": [], "id": "loinc-386-u"}
+{"coded": false, "codes": [], "id": "loinc-387-u"}
+{"coded": false, "codes": [], "id": "loinc-388-u"}
+{"coded": false, "codes": [], "id": "loinc-388-n"}
+{"coded": false, "codes": [], "id": "loinc-389-u"}
+{"coded": false, "codes": [], "id": "loinc-389-n"}
+{"coded": false, "codes": [], "id": "loinc-390-u"}
+{"coded": true, "codes": [{"code": "88976-6", "display": "WBC casts [#/area] in Urine sediment", "system": "loinc"}], "id": "loinc-390-n"}
+{"coded": false, "codes": [], "id": "loinc-391-u"}

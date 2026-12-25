@@ -1,0 +1,926 @@
+{"coded": true, "codes": [{"code": "195967001", "display": "Asthma (disorder)", "system": "snomed"}, {"code": "J45.909", "display": "Unspecified asthma, uncomplicated", "system": "icd10cm"}], "id": "assert-cond-000-0"}
+{"coded": true, "codes": [{"code": "44054006", "display": "Diabetes mellitus type 2 (disorder)", "system": "snomed"}], "id": "assert-cond-000-1"}
+{"coded": true, "codes": [{"code": "37796009", "display": "Migraine (disorder)", "system": "snomed"}, {"code": "G43.9", "display": "Migraine, unspecified", "system": "icd10cm"}], "id": "assert-cond-000-2"}
+{"coded": true, "codes": [{"code": "44054006", "display": "Diabetes mellitus type 2 (disorder)", "system": "snomed"}], "id": "assert-cond-001-0"}
+{"coded": false, "codes": [], "id": "assert-cond-001-1"}
+{"coded": true, "codes": [{"code": "84757009", "display": "Epilepsy (disorder)", "system": "snomed"}], "id": "assert-cond-001-2"}
+{"coded": false, "codes": [], "id": "assert-cond-002-0"}
+{"coded": false, "codes": [], "id": "assert-cond-002-1"}
+{"coded": false, "codes": [], "id": "assert-cond-002-2"}
+{"coded": false, "codes": [], "id": "assert-cond-003-0"}
+{"coded": false, "codes": [], "id": "assert-cond-003-1"}
+{"coded": false, "codes": [], "id": "assert-cond-003-2"}
+{"coded": false, "codes": [], "id": "assert-cond-004-0"}
+{"coded": false, "codes": [], "id": "assert-cond-004-1"}
+{"coded": false, "codes": [], "id": "assert-cond-004-2"}
+{"coded": false, "codes": [], "id": "assert-cond-005-0"}
+{"coded": true, "codes": [{"code": "40930008", "display": "Hypothyroidism (disorder)", "system": "snomed"}], "id": "assert-cond-005-1"}
+{"coded": true, "codes": [{"code": "49436004", "display": "Atrial fibrillation (disorder)", "system": "snomed"}], "id": "assert-cond-005-2"}
+{"coded": true, "codes": [{"code": "40930008", "display": "Hypothyroidism (disorder)", "system": "snomed"}], "id": "assert-cond-006-0"}
+{"coded": false, "codes": [], "id": "assert-cond-006-1"}
+{"coded": false, "codes": [], "id": "assert-cond-006-2"}
+{"coded": false, "codes": [], "id": "assert-cond-007-0"}
+{"coded": false, "codes": [], "id": "assert-cond-007-1"}
+{"coded": true, "codes": [{"code": "23986001", "display": "Glaucoma (disorder)", "system": "snomed"}], "id": "assert-cond-007-2"}
+{"coded": false, "codes": [], "id": "assert-cond-008-0"}
+{"coded": false, "codes": [], "id": "assert-cond-008-1"}
+{"coded": false, "codes": [], "id": "assert-cond-008-2"}
+{"coded": false, "codes": [], "id": "assert-cond-009-0"}
+{"coded": false, "codes": [], "id": "assert-cond-009-1"}
+{"coded": false, "codes": [], "id": "assert-cond-009-2"}
+{"coded": false, "codes": [], "id": "assert-cond-010-0"}
+{"coded": false, "codes": [], "id": "assert-cond-010-1"}
+{"coded": false, "codes": [], "id": "assert-cond-010-2"}
+{"coded": false, "codes": [], "id": "assert-cond-011-0"}
+{"coded": false, "codes": [], "id": "assert-cond-011-1"}
+{"coded": false, "codes": [], "id": "assert-cond-011-2"}
+{"coded": false, "codes": [], "id": "assert-cond-012-0"}
+{"coded": false, "codes": [], "id": "assert-cond-012-1"}
+{"coded": false, "codes": [], "id": "assert-cond-012-2"}
+{"coded": false, "codes": [], "id": "assert-cond-013-0"}
+{"coded": false, "codes": [], "id": "assert-cond-013-1"}
+{"coded": false, "codes": [], "id": "assert-cond-013-2"}
+{"coded": false, "codes": [], "id": "assert-cond-014-0"}
+{"coded": false, "codes": [], "id": "assert-cond-014-1"}
+{"coded": false, "codes": [], "id": "assert-cond-014-2"}
+{"coded": false, "codes": [], "id": "assert-cond-015-0"}
+{"coded": false, "codes": [], "id": "assert-cond-015-1"}
+{"coded": false, "codes": [], "id": "assert-cond-015-2"}
+{"coded": false, "codes": [], "id": "assert-cond-016-0"}
+{"coded": false, "codes": [], "id": "assert-cond-016-1"}
+{"coded": false, "codes": [], "id": "assert-cond-016-2"}
+{"coded": false, "codes": [], "id": "assert-cond-017-0"}
+{"coded": false, "codes": [], "id": "assert-cond-017-1"}
+{"coded": false, "codes": [], "id": "assert-cond-017-2"}
+{"coded": false, "codes": [], "id": "assert-cond-018-0"}
+{"coded": false, "codes": [], "id": "assert-cond-018-1"}
+{"coded": false, "codes": [], "id": "assert-cond-018-2"}
+{"coded": false, "codes": [], "id": "assert-cond-019-0"}
+{"coded": false, "codes": [], "id": "assert-cond-019-1"}
+{"coded": false, "codes": [], "id": "assert-cond-019-2"}
+{"coded": false, "codes": [], "id": "assert-cond-020-0"}
+{"coded": false, "codes": [], "id": "assert-cond-020-1"}
+{"coded": false, "codes": [], "id": "assert-cond-020-2"}
+{"coded": false, "codes": [], "id": "assert-cond-021-0"}
+{"coded": false, "codes": [], "id": "assert-cond-021-1"}
+{"coded": false, "codes": [], "id": "assert-cond-021-2"}
+{"coded": false, "codes": [], "id": "assert-cond-022-0"}
+{"coded": false, "codes": [], "id": "assert-cond-022-1"}
+{"coded": false, "codes": [], "id": "assert-cond-022-2"}
+{"coded": false, "codes": [], "id": "assert-cond-023-0"}
+{"coded": false, "codes": [], "id": "assert-cond-023-1"}
+{"coded": false, "codes": [], "id": "assert-cond-023-2"}
+{"coded": false, "codes": [], "id": "assert-cond-024-0"}
+{"coded": false, "codes": [], "id": "assert-cond-024-1"}
+{"coded": false, "codes": [], "id": "assert-cond-024-2"}
+{"coded": false, "codes": [], "id": "assert-cond-025-0"}
+{"coded": false, "codes": [], "id": "assert-cond-025-1"}
+{"coded": false, "codes": [], "id": "assert-cond-025-2"}
+{"coded": false, "codes": [], "id": "assert-cond-026-0"}
+{"coded": false, "codes": [], "id": "assert-cond-026-1"}
+{"coded": false, "codes": [], "id": "assert-cond-026-2"}
+{"coded": false, "codes": [], "id": "assert-cond-027-0"}
+{"coded": false, "codes": [], "id": "assert-cond-027-1"}
+{"coded": false, "codes": [], "id": "assert-cond-027-2"}
+{"coded": false, "codes": [], "id": "assert-cond-028-0"}
+{"coded": false, "codes": [], "id": "assert-cond-028-1"}
+{"coded": false, "codes": [], "id": "assert-cond-028-2"}
+{"coded": false, "codes": [], "id": "assert-cond-029-0"}
+{"coded": false, "codes": [], "id": "assert-cond-029-1"}
+{"coded": false, "codes": [], "id": "assert-cond-029-2"}
+{"coded": false, "codes": [], "id": "assert-cond-030-0"}
+{"coded": false, "codes": [], "id": "assert-cond-030-1"}
+{"coded": false, "codes": [], "id": "assert-cond-030-2"}
+{"coded": true, "codes": [{"code": "44054006", "display": "Diabetes mellitus type 2 (disorder)", "system": "snomed"}], "id": "assert-cond-031-0"}
+{"coded": false, "codes": [], "id": "assert-cond-031-1"}
+{"coded": false, "codes": [], "id": "assert-cond-031-2"}
+{"coded": false, "codes": [], "id": "assert-cond-032-0"}
+{"coded": false, "codes": [], "id": "assert-cond-032-1"}
+{"coded": false, "codes": [], "id": "assert-cond-032-2"}
+{"coded": false, "codes": [], "id": "assert-cond-033-0"}
+{"coded": false, "codes": [], "id": "assert-cond-033-1"}
+{"coded": false, "codes": [], "id": "assert-cond-033-2"}
+{"coded": false, "codes": [], "id": "assert-cond-034-0"}
+{"coded": false, "codes": [], "id": "assert-cond-034-1"}
+{"coded": false, "codes": [], "id": "assert-cond-034-2"}
+{"coded": false, "codes": [], "id": "assert-cond-035-0"}
+{"coded": false, "codes": [], "id": "assert-cond-035-1"}
+{"coded": false, "codes": [], "id": "assert-cond-035-2"}
+{"coded": false, "codes": [], "id": "assert-cond-036-0"}
+{"coded": false, "codes": [], "id": "assert-cond-036-1"}
+{"coded": false, "codes": [], "id": "assert-cond-036-2"}
+{"coded": false, "codes": [], "id": "assert-cond-037-0"}
+{"coded": false, "codes": [], "id": "assert-cond-037-1"}
+{"coded": false, "codes": [], "id": "assert-cond-037-2"}
+{"coded": false, "codes": [], "id": "assert-cond-038-0"}
+{"coded": false, "codes": [], "id": "assert-cond-038-1"}
+{"coded": false, "codes": [], "id": "assert-cond-038-2"}
+{"coded": false, "codes": [], "id": "assert-cond-039-0"}
+{"coded": false, "codes": [], "id": "assert-cond-039-1"}
+{"coded": false, "codes": [], "id": "assert-cond-039-2"}
+{"coded": false, "codes": [], "id": "assert-cond-040-0"}
+{"coded": false, "codes": [], "id": "assert-cond-040-1"}
+{"coded": false, "codes": [], "id": "assert-cond-040-2"}
+{"coded": false, "codes": [], "id": "assert-cond-041-0"}
+{"coded": false, "codes": [], "id": "assert-cond-041-1"}
+{"coded": false, "codes": [], "id": "assert-cond-041-2"}
+{"coded": false, "codes": [], "id": "assert-cond-042-0"}
+{"coded": false, "codes": [], "id": "assert-cond-042-1"}
+{"coded": false, "codes": [], "id": "assert-cond-042-2"}
+{"coded": false, "codes": [], "id": "assert-cond-043-0"}
+{"coded": false, "codes": [], "id": "assert-cond-043-1"}
+{"coded": false, "codes": [], "id": "assert-cond-043-2"}
+{"coded": false, "codes": [], "id": "assert-cond-044-0"}
+{"coded": false, "codes": [], "id": "assert-cond-044-1"}
+{"coded": false, "codes": [], "id": "assert-cond-044-2"}
+{"coded": false, "codes": [], "id": "assert-cond-045-0"}
+{"coded": false, "codes": [], "id": "assert-cond-045-1"}
+{"coded": false, "codes": [], "id": "assert-cond-045-2"}
+{"coded": false, "codes": [], "id": "assert-cond-046-0"}
+{"coded": false, "codes": [], "id": "assert-cond-046-1"}
+{"coded": false, "codes": [], "id": "assert-cond-046-2"}
+{"coded": false, "codes": [], "id": "assert-cond-047-0"}
+{"coded": false, "codes": [], "id": "assert-cond-047-1"}
+{"coded": false, "codes": [], "id": "assert-cond-047-2"}
+{"coded": false, "codes": [], "id": "assert-cond-048-0"}
+{"coded": false, "codes": [], "id": "assert-cond-048-1"}
+{"coded": false, "codes": [], "id": "assert-cond-048-2"}
+{"coded": false, "codes": [], "id": "assert-cond-049-0"}
+{"coded": false, "codes": [], "id": "assert-cond-049-1"}
+{"coded": false, "codes": [], "id": "assert-cond-049-2"}
+{"coded": false, "codes": [], "id": "assert-cond-050-0"}
+{"coded": false, "codes": [], "id": "assert-cond-050-1"}
+{"coded": false, "codes": [], "id": "assert-cond-050-2"}
+{"coded": false, "codes": [], "id": "assert-cond-051-0"}
+{"coded": false, "codes": [], "id": "assert-cond-051-1"}
+{"coded": false, "codes": [], "id": "assert-cond-051-2"}
+{"coded": false, "codes": [], "id": "assert-cond-052-0"}
+{"coded": false, "codes": [], "id": "assert-cond-052-1"}
+{"coded": false, "codes": [], "id": "assert-cond-052-2"}
+{"coded": false, "codes": [], "id": "assert-cond-053-0"}
+{"coded": false, "codes": [], "id": "assert-cond-053-1"}
+{"coded": false, "codes": [], "id": "assert-cond-053-2"}
+{"coded": false, "codes": [], "id": "assert-cond-054-0"}
+{"coded": false, "codes": [], "id": "assert-cond-054-1"}
+{"coded": false, "codes": [], "id": "assert-cond-054-2"}
+{"coded": false, "codes": [], "id": "assert-cond-055-0"}
+{"coded": false, "codes": [], "id": "assert-cond-055-1"}
+{"coded": false, "codes": [], "id": "assert-cond-055-2"}
+{"coded": false, "codes": [], "id": "assert-cond-056-0"}
+{"coded": false, "codes": [], "id": "assert-cond-056-1"}
+{"coded": false, "codes": [], "id": "assert-cond-056-2"}
+{"coded": false, "codes": [], "id": "assert-cond-057-0"}
+{"coded": false, "codes": [], "id": "assert-cond-057-1"}
+{"coded": false, "codes": [], "id": "assert-cond-057-2"}
+{"coded": true, "codes": [{"code": "29046", "display": "lisinopril", "system": "rxnorm"}], "id": "assert-medi-000-0"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "assert-medi-000-1"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "assert-medi-000-2"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "assert-medi-001-0"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "assert-medi-001-1"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "assert-medi-001-2"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "assert-medi-002-0"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "assert-medi-002-1"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "assert-medi-002-2"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "assert-medi-003-0"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "assert-medi-003-1"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "assert-medi-003-2"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "assert-medi-004-0"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "assert-medi-004-1"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-004-2"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "assert-medi-005-0"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-005-1"}
+{"coded": true, "codes": [{"code": "435", "display": "albuterol", "system": "rxnorm"}], "id": "assert-medi-005-2"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-006-0"}
+{"coded": true, "codes": [{"code": "435", "display": "albuterol", "system": "rxnorm"}], "id": "assert-medi-006-1"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "assert-medi-006-2"}
+{"coded": true, "codes": [{"code": "435", "display": "albuterol", "system": "rxnorm"}], "id": "assert-medi-007-0"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "assert-medi-007-1"}
+{"coded": true, "codes": [{"code": "25480", "display": "gabapentin", "system": "rxnorm"}], "id": "assert-medi-007-2"}
+{"coded": false, "codes": [], "id": "assert-medi-008-0"}
+{"coded": false, "codes": [], "id": "assert-medi-008-1"}
+{"coded": false, "codes": [], "id": "assert-medi-008-2"}
+{"coded": false, "codes": [], "id": "assert-medi-009-0"}
+{"coded": false, "codes": [], "id": "assert-medi-009-1"}
+{"coded": false, "codes": [], "id": "assert-medi-009-2"}
+{"coded": false, "codes": [], "id": "assert-medi-010-0"}
+{"coded": false, "codes": [], "id": "assert-medi-010-1"}
+{"coded": false, "codes": [], "id": "assert-medi-010-2"}
+{"coded": false, "codes": [], "id": "assert-medi-011-0"}
+{"coded": false, "codes": [], "id": "assert-medi-011-1"}
+{"coded": false, "codes": [], "id": "assert-medi-011-2"}
+{"coded": false, "codes": [], "id": "assert-medi-012-0"}
+{"coded": false, "codes": [], "id": "assert-medi-012-1"}
+{"coded": false, "codes": [], "id": "assert-medi-012-2"}
+{"coded": false, "codes": [], "id": "assert-medi-013-0"}
+{"coded": false, "codes": [], "id": "assert-medi-013-1"}
+{"coded": false, "codes": [], "id": "assert-medi-013-2"}
+{"coded": false, "codes": [], "id": "assert-medi-014-0"}
+{"coded": false, "codes": [], "id": "assert-medi-014-1"}
+{"coded": false, "codes": [], "id": "assert-medi-014-2"}
+{"coded": false, "codes": [], "id": "assert-medi-015-0"}
+{"coded": false, "codes": [], "id": "assert-medi-015-1"}
+{"coded": false, "codes": [], "id": "assert-medi-015-2"}
+{"coded": false, "codes": [], "id": "assert-medi-016-0"}
+{"coded": false, "codes": [], "id": "assert-medi-016-1"}
+{"coded": false, "codes": [], "id": "assert-medi-016-2"}
+{"coded": false, "codes": [], "id": "assert-medi-017-0"}
+{"coded": false, "codes": [], "id": "assert-medi-017-1"}
+{"coded": false, "codes": [], "id": "assert-medi-017-2"}
+{"coded": false, "codes": [], "id": "assert-medi-018-0"}
+{"coded": false, "codes": [], "id": "assert-medi-018-1"}
+{"coded": false, "codes": [], "id": "assert-medi-018-2"}
+{"coded": true, "codes": [{"code": "25480", "display": "gabapentin", "system": "rxnorm"}], "id": "assert-medi-019-0"}
+{"coded": true, "codes": [{"code": "29046", "display": "lisinopril", "system": "rxnorm"}], "id": "assert-medi-019-1"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "assert-medi-019-2"}
+{"coded": false, "codes": [], "id": "assert-medi-020-0"}
+{"coded": false, "codes": [], "id": "assert-medi-020-1"}
+{"coded": false, "codes": [], "id": "assert-medi-020-2"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "assert-medi-021-0"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "assert-medi-021-1"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "assert-medi-021-2"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "assert-medi-022-0"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "assert-medi-022-1"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "assert-medi-022-2"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "assert-medi-023-0"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "assert-medi-023-1"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "assert-medi-023-2"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "assert-medi-024-0"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "assert-medi-024-1"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-024-2"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "assert-medi-025-0"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-025-1"}
+{"coded": true, "codes": [{"code": "435", "display": "albuterol", "system": "rxnorm"}], "id": "assert-medi-025-2"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-026-0"}
+{"coded": true, "codes": [{"code": "435", "display": "albuterol", "system": "rxnorm"}], "id": "assert-medi-026-1"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "assert-medi-026-2"}
+{"coded": true, "codes": [{"code": "435", "display": "albuterol", "system": "rxnorm"}], "id": "assert-medi-027-0"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "assert-medi-027-1"}
+{"coded": true, "codes": [{"code": "25480", "display": "gabapentin", "system": "rxnorm"}], "id": "assert-medi-027-2"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "assert-medi-028-0"}
+{"coded": true, "codes": [{"code": "25480", "display": "gabapentin", "system": "rxnorm"}], "id": "assert-medi-028-1"}
+{"coded": true, "codes": [{"code": "29046", "display": "lisinopril", "system": "rxnorm"}], "id": "assert-medi-028-2"}
+{"coded": true, "codes": [{"code": "25480", "display": "gabapentin", "system": "rxnorm"}], "id": "assert-medi-029-0"}
+{"coded": true, "codes": [{"code": "29046", "display": "lisinopril", "system": "rxnorm"}], "id": "assert-medi-029-1"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "assert-medi-029-2"}
+{"coded": true, "codes": [{"code": "29046", "display": "lisinopril", "system": "rxnorm"}], "id": "assert-medi-030-0"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "assert-medi-030-1"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "assert-medi-030-2"}
+{"coded": false, "codes": [], "id": "assert-medi-031-0"}
+{"coded": false, "codes": [], "id": "assert-medi-031-1"}
+{"coded": false, "codes": [], "id": "assert-medi-031-2"}
+{"coded": false, "codes": [], "id": "assert-medi-032-0"}
+{"coded": false, "codes": [], "id": "assert-medi-032-1"}
+{"coded": false, "codes": [], "id": "assert-medi-032-2"}
+{"coded": false, "codes": [], "id": "assert-medi-033-0"}
+{"coded": false, "codes": [], "id": "assert-medi-033-1"}
+{"coded": false, "codes": [], "id": "assert-medi-033-2"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "assert-medi-034-0"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "assert-medi-034-1"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-034-2"}
+{"coded": false, "codes": [], "id": "assert-medi-035-0"}
+{"coded": false, "codes": [], "id": "assert-medi-035-1"}
+{"coded": false, "codes": [], "id": "assert-medi-035-2"}
+{"coded": false, "codes": [], "id": "assert-medi-036-0"}
+{"coded": false, "codes": [], "id": "assert-medi-036-1"}
+{"coded": false, "codes": [], "id": "assert-medi-036-2"}
+{"coded": false, "codes": [], "id": "assert-medi-037-0"}
+{"coded": false, "codes": [], "id": "assert-medi-037-1"}
+{"coded": false, "codes": [], "id": "assert-medi-037-2"}
+{"coded": false, "codes": [], "id": "assert-medi-038-0"}
+{"coded": false, "codes": [], "id": "assert-medi-038-1"}
+{"coded": false, "codes": [], "id": "assert-medi-038-2"}
+{"coded": false, "codes": [], "id": "assert-medi-039-0"}
+{"coded": false, "codes": [], "id": "assert-medi-039-1"}
+{"coded": false, "codes": [], "id": "assert-medi-039-2"}
+{"coded": true, "codes": [{"code": "29046", "display": "lisinopril", "system": "rxnorm"}], "id": "assert-medi-040-0"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "assert-medi-040-1"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "assert-medi-040-2"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "assert-medi-041-0"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "assert-medi-041-1"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "assert-medi-041-2"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "assert-medi-042-0"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "assert-medi-042-1"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "assert-medi-042-2"}
+{"coded": false, "codes": [], "id": "assert-medi-043-0"}
+{"coded": false, "codes": [], "id": "assert-medi-043-1"}
+{"coded": false, "codes": [], "id": "assert-medi-043-2"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "assert-medi-044-0"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "assert-medi-044-1"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-044-2"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "assert-medi-045-0"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-045-1"}
+{"coded": true, "codes": [{"code": "435", "display": "albuterol", "system": "rxnorm"}], "id": "assert-medi-045-2"}
+{"coded": false, "codes": [], "id": "assert-medi-046-0"}
+{"coded": false, "codes": [], "id": "assert-medi-046-1"}
+{"coded": false, "codes": [], "id": "assert-medi-046-2"}
+{"coded": true, "codes": [{"code": "435", "display": "albuterol", "system": "rxnorm"}], "id": "assert-medi-047-0"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "assert-medi-047-1"}
+{"coded": true, "codes": [{"code": "25480", "display": "gabapentin", "system": "rxnorm"}], "id": "assert-medi-047-2"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "assert-medi-048-0"}
+{"coded": true, "codes": [{"code": "25480", "display": "gabapentin", "system": "rxnorm"}], "id": "assert-medi-048-1"}
+{"coded": true, "codes": [{"code": "29046", "display": "lisinopril", "system": "rxnorm"}], "id": "assert-medi-048-2"}
+{"coded": false, "codes": [], "id": "assert-medi-049-0"}
+{"coded": false, "codes": [], "id": "assert-medi-049-1"}
+{"coded": false, "codes": [], "id": "assert-medi-049-2"}
+{"coded": false, "codes": [], "id": "assert-medi-050-0"}
+{"coded": false, "codes": [], "id": "assert-medi-050-1"}
+{"coded": false, "codes": [], "id": "assert-medi-050-2"}
+{"coded": false, "codes": [], "id": "assert-medi-051-0"}
+{"coded": false, "codes": [], "id": "assert-medi-051-1"}
+{"coded": false, "codes": [], "id": "assert-medi-051-2"}
+{"coded": false, "codes": [], "id": "assert-medi-052-0"}
+{"coded": false, "codes": [], "id": "assert-medi-052-1"}
+{"coded": false, "codes": [], "id": "assert-medi-052-2"}
+{"coded": false, "codes": [], "id": "assert-medi-053-0"}
+{"coded": false, "codes": [], "id": "assert-medi-053-1"}
+{"coded": false, "codes": [], "id": "assert-medi-053-2"}
+{"coded": false, "codes": [], "id": "assert-medi-054-0"}
+{"coded": false, "codes": [], "id": "assert-medi-054-1"}
+{"coded": false, "codes": [], "id": "assert-medi-054-2"}
+{"coded": false, "codes": [], "id": "assert-medi-055-0"}
+{"coded": false, "codes": [], "id": "assert-medi-055-1"}
+{"coded": false, "codes": [], "id": "assert-medi-055-2"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-056-0"}
+{"coded": true, "codes": [{"code": "435", "display": "albuterol", "system": "rxnorm"}], "id": "assert-medi-056-1"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "assert-medi-056-2"}
+{"coded": true, "codes": [{"code": "435", "display": "albuterol", "system": "rxnorm"}], "id": "assert-medi-057-0"}
+{"coded": true, "codes": [{"code": "7646", "display": "omeprazole", "system": "rxnorm"}], "id": "assert-medi-057-1"}
+{"coded": true, "codes": [{"code": "25480", "display": "gabapentin", "system": "rxnorm"}], "id": "assert-medi-057-2"}
+{"coded": false, "codes": [], "id": "assert-medi-058-0"}
+{"coded": false, "codes": [], "id": "assert-medi-058-1"}
+{"coded": false, "codes": [], "id": "assert-medi-058-2"}
+{"coded": false, "codes": [], "id": "assert-medi-059-0"}
+{"coded": false, "codes": [], "id": "assert-medi-059-1"}
+{"coded": false, "codes": [], "id": "assert-medi-059-2"}
+{"coded": true, "codes": [{"code": "29046", "display": "lisinopril", "system": "rxnorm"}], "id": "assert-medi-060-0"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "assert-medi-060-1"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "assert-medi-060-2"}
+{"coded": true, "codes": [{"code": "6809", "display": "metformin", "system": "rxnorm"}], "id": "assert-medi-061-0"}
+{"coded": true, "codes": [{"code": "83367", "display": "atorvastatin", "system": "rxnorm"}], "id": "assert-medi-061-1"}
+{"coded": true, "codes": [{"code": "10582", "display": "levothyroxine", "system": "rxnorm"}], "id": "assert-medi-061-2"}
+{"coded": false, "codes": [], "id": "assert-medi-062-0"}
+{"coded": false, "codes": [], "id": "assert-medi-062-1"}
+{"coded": false, "codes": [], "id": "assert-medi-062-2"}
+{"coded": false, "codes": [], "id": "assert-medi-063-0"}
+{"coded": false, "codes": [], "id": "assert-medi-063-1"}
+{"coded": false, "codes": [], "id": "assert-medi-063-2"}
+{"coded": true, "codes": [{"code": "17767", "display": "amlodipine", "system": "rxnorm"}], "id": "assert-medi-064-0"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "assert-medi-064-1"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-064-2"}
+{"coded": true, "codes": [{"code": "36437", "display": "sertraline", "system": "rxnorm"}], "id": "assert-medi-065-0"}
+{"coded": true, "codes": [{"code": "11289", "display": "warfarin", "system": "rxnorm"}], "id": "assert-medi-065-1"}
+{"coded": true, "codes": [{"code": "435", "display": "albuterol", "system": "rxnorm"}], "id": "assert-medi-065-2"}
+{"coded": true, "codes": [{"code": "80146002", "display": "Excision of appendix (procedure)", "system": "snomed"}], "id": "assert-surg-000-0"}
+{"coded": true, "codes": [{"code": "173422009", "display": "Tonsillectomy (procedure)", "system": "snomed"}], "id": "assert-surg-000-1"}
+{"coded": true, "codes": [{"code": "38102005", "display": "Cholecystectomy (procedure)", "system": "snomed"}], "id": "assert-surg-000-2"}
+{"coded": false, "codes": [], "id": "assert-surg-001-0"}
+{"coded": true, "codes": [{"code": "38102005", "display": "Cholecystectomy (procedure)", "system": "snomed"}], "id": "assert-surg-001-1"}
+{"coded": true, "codes": [{"code": "236886002", "display": "Hysterectomy (procedure)", "system": "snomed"}], "id": "assert-surg-001-2"}
+{"coded": true, "codes": [{"code": "38102005", "display": "Cholecystectomy (procedure)", "system": "snomed"}], "id": "assert-surg-002-0"}
+{"coded": true, "codes": [{"code": "236886002", "display": "Hysterectomy (procedure)", "system": "snomed"}], "id": "assert-surg-002-1"}
+{"coded": false, "codes": [], "id": "assert-surg-002-2"}
+{"coded": true, "codes": [{"code": "236886002", "display": "Hysterectomy (procedure)", "system": "snomed"}], "id": "assert-surg-003-0"}
+{"coded": true, "codes": [{"code": "11466000", "display": "Cesarean section (procedure)", "system": "snomed"}], "id": "assert-surg-003-1"}
+{"coded": false, "codes": [], "id": "assert-surg-003-2"}
+{"coded": true, "codes": [{"code": "11466000", "display": "Cesarean section (procedure)", "system": "snomed"}], "id": "assert-surg-004-0"}
+{"coded": false, "codes": [], "id": "assert-surg-004-1"}
+{"coded": false, "codes": [], "id": "assert-surg-004-2"}
+{"coded": false, "codes": [], "id": "assert-surg-005-0"}
+{"coded": true, "codes": [{"code": "174036004", "display": "Emergency appendectomy (procedure)", "system": "snomed"}], "id": "assert-surg-005-1"}
+{"coded": false, "codes": [], "id": "assert-surg-005-2"}
+{"coded": false, "codes": [], "id": "assert-surg-006-0"}
+{"coded": false, "codes": [], "id": "assert-surg-006-1"}
+{"coded": false, "codes": [], "id": "assert-surg-006-2"}
+{"coded": false, "codes": [], "id": "assert-surg-007-0"}
+{"coded": false, "codes": [], "id": "assert-surg-007-1"}
+{"coded": false, "codes": [], "id": "assert-surg-007-2"}
+{"coded": false, "codes": [], "id": "assert-surg-008-0"}
+{"coded": false, "codes": [], "id": "assert-surg-008-1"}
+{"coded": false, "codes": [], "id": "assert-surg-008-2"}
+{"coded": false, "codes": [], "id": "assert-surg-009-0"}
+{"coded": false, "codes": [], "id": "assert-surg-009-1"}
+{"coded": false, "codes": [], "id": "assert-surg-009-2"}
+{"coded": false, "codes": [], "id": "assert-surg-010-0"}
+{"coded": false, "codes": [], "id": "assert-surg-010-1"}
+{"coded": false, "codes": [], "id": "assert-surg-010-2"}
+{"coded": false, "codes": [], "id": "assert-surg-011-0"}
+{"coded": false, "codes": [], "id": "assert-surg-011-1"}
+{"coded": false, "codes": [], "id": "assert-surg-011-2"}
+{"coded": false, "codes": [], "id": "assert-surg-012-0"}
+{"coded": false, "codes": [], "id": "assert-surg-012-1"}
+{"coded": false, "codes": [], "id": "assert-surg-012-2"}
+{"coded": false, "codes": [], "id": "assert-surg-013-0"}
+{"coded": false, "codes": [], "id": "assert-surg-013-1"}
+{"coded": false, "codes": [], "id": "assert-surg-013-2"}
+{"coded": false, "codes": [], "id": "assert-surg-014-0"}
+{"coded": false, "codes": [], "id": "assert-surg-014-1"}
+{"coded": false, "codes": [], "id": "assert-surg-014-2"}
+{"coded": false, "codes": [], "id": "assert-surg-015-0"}
+{"coded": false, "codes": [], "id": "assert-surg-015-1"}
+{"coded": false, "codes": [], "id": "assert-surg-015-2"}
+{"coded": false, "codes": [], "id": "assert-surg-016-0"}
+{"coded": false, "codes": [], "id": "assert-surg-016-1"}
+{"coded": false, "codes": [], "id": "assert-surg-016-2"}
+{"coded": false, "codes": [], "id": "assert-surg-017-0"}
+{"coded": false, "codes": [], "id": "assert-surg-017-1"}
+{"coded": false, "codes": [], "id": "assert-surg-017-2"}
+{"coded": true, "codes": [{"code": "80146002", "display": "Excision of appendix (procedure)", "system": "snomed"}], "id": "assert-surg-018-0"}
+{"coded": true, "codes": [{"code": "173422009", "display": "Tonsillectomy (procedure)", "system": "snomed"}], "id": "assert-surg-018-1"}
+{"coded": true, "codes": [{"code": "38102005", "display": "Cholecystectomy (procedure)", "system": "snomed"}], "id": "assert-surg-018-2"}
+{"coded": false, "codes": [], "id": "assert-surg-019-0"}
+{"coded": false, "codes": [], "id": "assert-surg-019-1"}
+{"coded": false, "codes": [], "id": "assert-surg-019-2"}
+{"coded": true, "codes": [{"code": "38102005", "display": "Cholecystectomy (procedure)", "system": "snomed"}], "id": "assert-surg-020-0"}
+{"coded": true, "codes": [{"code": "236886002", "display": "Hysterectomy (procedure)", "system": "snomed"}], "id": "assert-surg-020-1"}
+{"coded": false, "codes": [], "id": "assert-surg-020-2"}
+{"coded": false, "codes": [], "id": "assert-surg-021-0"}
+{"coded": false, "codes": [], "id": "assert-surg-021-1"}
+{"coded": false, "codes": [], "id": "assert-surg-021-2"}
+{"coded": true, "codes": [{"code": "11466000", "display": "Cesarean section (procedure)", "system": "snomed"}], "id": "assert-surg-022-0"}
+{"coded": true, "codes": [{"code": "112727005", "display": "Revision of hip replacement (procedure)", "system": "snomed"}], "id": "assert-surg-022-1"}
+{"coded": false, "codes": [], "id": "assert-surg-022-2"}
+{"coded": false, "codes": [], "id": "assert-surg-023-0"}
+{"coded": false, "codes": [], "id": "assert-surg-023-1"}
+{"coded": false, "codes": [], "id": "assert-surg-023-2"}
+{"coded": false, "codes": [], "id": "assert-surg-024-0"}
+{"coded": false, "codes": [], "id": "assert-surg-024-1"}
+{"coded": false, "codes": [], "id": "assert-surg-024-2"}
+{"coded": false, "codes": [], "id": "assert-surg-025-0"}
+{"coded": false, "codes": [], "id": "assert-surg-025-1"}
+{"coded": false, "codes": [], "id": "assert-surg-025-2"}
+{"coded": false, "codes": [], "id": "assert-surg-026-0"}
+{"coded": false, "codes": [], "id": "assert-surg-026-1"}
+{"coded": false, "codes": [], "id": "assert-surg-026-2"}
+{"coded": false, "codes": [], "id": "assert-surg-027-0"}
+{"coded": false, "codes": [], "id": "assert-surg-027-1"}
+{"coded": false, "codes": [], "id": "assert-surg-027-2"}
+{"coded": false, "codes": [], "id": "assert-surg-028-0"}
+{"coded": false, "codes": [], "id": "assert-surg-028-1"}
+{"coded": false, "codes": [], "id": "assert-surg-028-2"}
+{"coded": false, "codes": [], "id": "assert-surg-029-0"}
+{"coded": false, "codes": [], "id": "assert-surg-029-1"}
+{"coded": false, "codes": [], "id": "assert-surg-029-2"}
+{"coded": false, "codes": [], "id": "assert-surg-030-0"}
+{"coded": false, "codes": [], "id": "assert-surg-030-1"}
+{"coded": false, "codes": [], "id": "assert-surg-030-2"}
+{"coded": false, "codes": [], "id": "assert-surg-031-0"}
+{"coded": false, "codes": [], "id": "assert-surg-031-1"}
+{"coded": false, "codes": [], "id": "assert-surg-031-2"}
+{"coded": false, "codes": [], "id": "assert-surg-032-0"}
+{"coded": false, "codes": [], "id": "assert-surg-032-1"}
+{"coded": false, "codes": [], "id": "assert-surg-032-2"}
+{"coded": false, "codes": [], "id": "assert-surg-033-0"}
+{"coded": false, "codes": [], "id": "assert-surg-033-1"}
+{"coded": false, "codes": [], "id": "assert-surg-033-2"}
+{"coded": false, "codes": [], "id": "assert-surg-034-0"}
+{"coded": false, "codes": [], "id": "assert-surg-034-1"}
+{"coded": false, "codes": [], "id": "assert-surg-034-2"}
+{"coded": false, "codes": [], "id": "assert-surg-035-0"}
+{"coded": false, "codes": [], "id": "assert-surg-035-1"}
+{"coded": false, "codes": [], "id": "assert-surg-035-2"}
+{"coded": false, "codes": [], "id": "assert-surg-036-0"}
+{"coded": false, "codes": [], "id": "assert-surg-036-1"}
+{"coded": false, "codes": [], "id": "assert-surg-036-2"}
+{"coded": false, "codes": [], "id": "assert-surg-037-0"}
+{"coded": false, "codes": [], "id": "assert-surg-037-1"}
+{"coded": false, "codes": [], "id": "assert-surg-037-2"}
+{"coded": false, "codes": [], "id": "assert-surg-038-0"}
+{"coded": false, "codes": [], "id": "assert-surg-038-1"}
+{"coded": false, "codes": [], "id": "assert-surg-038-2"}
+{"coded": false, "codes": [], "id": "assert-surg-039-0"}
+{"coded": false, "codes": [], "id": "assert-surg-039-1"}
+{"coded": false, "codes": [], "id": "assert-surg-039-2"}
+{"coded": true, "codes": [{"code": "187", "display": "zoster vaccine recombinant", "system": "cvx"}], "id": "assert-immu-000-0"}
+{"coded": true, "codes": [{"code": "107", "display": "diphtheria, tetanus toxoids and acellular pertussis vaccine, unspecified formulation", "system": "cvx"}], "id": "assert-immu-000-1"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "assert-immu-000-2"}
+{"coded": true, "codes": [{"code": "115", "display": "tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine, adsorbed", "system": "cvx"}], "id": "assert-immu-001-0"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "assert-immu-001-1"}
+{"coded": true, "codes": [{"code": "88", "display": "influenza virus vaccine, unspecified formulation", "system": "cvx"}], "id": "assert-immu-001-2"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "assert-immu-002-0"}
+{"coded": true, "codes": [{"code": "88", "display": "influenza virus vaccine, unspecified formulation", "system": "cvx"}], "id": "assert-immu-002-1"}
+{"coded": true, "codes": [{"code": "45", "display": "hepatitis B vaccine, unspecified formulation", "system": "cvx"}], "id": "assert-immu-002-2"}
+{"coded": true, "codes": [{"code": "88", "display": "influenza virus vaccine, unspecified formulation", "system": "cvx"}], "id": "assert-immu-003-0"}
+{"coded": true, "codes": [{"code": "45", "display": "hepatitis B vaccine, unspecified formulation", "system": "cvx"}], "id": "assert-immu-003-1"}
+{"coded": true, "codes": [{"code": "137", "display": "HPV, unspecified formulation", "system": "cvx"}], "id": "assert-immu-003-2"}
+{"coded": true, "codes": [{"code": "45", "display": "hepatitis B vaccine, unspecified formulation", "system": "cvx"}], "id": "assert-immu-004-0"}
+{"coded": true, "codes": [{"code": "137", "display": "HPV, unspecified formulation", "system": "cvx"}], "id": "assert-immu-004-1"}
+{"coded": true, "codes": [{"code": "187", "display": "zoster vaccine recombinant", "system": "cvx"}], "id": "assert-immu-004-2"}
+{"coded": true, "codes": [{"code": "137", "display": "HPV, unspecified formulation", "system": "cvx"}], "id": "assert-immu-005-0"}
+{"coded": true, "codes": [{"code": "187", "display": "zoster vaccine recombinant", "system": "cvx"}], "id": "assert-immu-005-1"}
+{"coded": true, "codes": [{"code": "115", "display": "tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine, adsorbed", "system": "cvx"}], "id": "assert-immu-005-2"}
+{"coded": true, "codes": [{"code": "187", "display": "zoster vaccine recombinant", "system": "cvx"}], "id": "assert-immu-006-0"}
+{"coded": true, "codes": [{"code": "115", "display": "tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine, adsorbed", "system": "cvx"}], "id": "assert-immu-006-1"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "assert-immu-006-2"}
+{"coded": true, "codes": [{"code": "115", "display": "tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine, adsorbed", "system": "cvx"}], "id": "assert-immu-007-0"}
+{"coded": true, "codes": [{"code": "03", "display": "measles, mumps and rubella virus vaccine", "system": "cvx"}], "id": "assert-immu-007-1"}
+{"coded": true, "codes": [{"code": "88", "display": "influenza virus vaccine, unspecified formulation", "system": "cvx"}], "id": "assert-immu-007-2"}
+{"coded": false, "codes": [], "id": "assert-immu-008-0"}
+{"coded": false, "codes": [], "id": "assert-immu-008-1"}
+{"coded": false, "codes": [], "id": "assert-immu-008-2"}
+{"coded": true, "codes": [{"code": "88", "display": "influenza virus vaccine, unspecified formulation", "system": "cvx"}], "id": "assert-immu-009-0"}
+{"coded": true, "codes": [{"code": "45", "display": "hepatitis B vaccine, unspecified formulation", "system": "cvx"}], "id": "assert-immu-009-1"}
+{"coded": true, "codes": [{"code": "137", "display": "HPV, unspecified formulation", "system": "cvx"}], "id": "assert-immu-009-2"}
+{"coded": false, "codes": [], "id": "assert-immu-010-0"}
+{"coded": false, "codes": [], "id": "assert-immu-010-1"}
+{"coded": false, "codes": [], "id": "assert-immu-010-2"}
+{"coded": false, "codes": [], "id": "assert-immu-011-0"}
+{"coded": false, "codes": [], "id": "assert-immu-011-1"}
+{"coded": false, "codes": [], "id": "assert-immu-011-2"}
+{"coded": false, "codes": [], "id": "assert-immu-012-0"}
+{"coded": false, "codes": [], "id": "assert-immu-012-1"}
+{"coded": false, "codes": [], "id": "assert-immu-012-2"}
+{"coded": false, "codes": [], "id": "assert-immu-013-0"}
+{"coded": false, "codes": [], "id": "assert-immu-013-1"}
+{"coded": false, "codes": [], "id": "assert-immu-013-2"}
+{"coded": false, "codes": [], "id": "assert-immu-014-0"}
+{"coded": false, "codes": [], "id": "assert-immu-014-1"}
+{"coded": false, "codes": [], "id": "assert-immu-014-2"}
+{"coded": false, "codes": [], "id": "assert-immu-015-0"}
+{"coded": false, "codes": [], "id": "assert-immu-015-1"}
+{"coded": false, "codes": [], "id": "assert-immu-015-2"}
+{"coded": false, "codes": [], "id": "assert-immu-016-0"}
+{"coded": false, "codes": [], "id": "assert-immu-016-1"}
+{"coded": false, "codes": [], "id": "assert-immu-016-2"}
+{"coded": false, "codes": [], "id": "assert-immu-017-0"}
+{"coded": false, "codes": [], "id": "assert-immu-017-1"}
+{"coded": false, "codes": [], "id": "assert-immu-017-2"}
+{"coded": false, "codes": [], "id": "assert-immu-018-0"}
+{"coded": false, "codes": [], "id": "assert-immu-018-1"}
+{"coded": false, "codes": [], "id": "assert-immu-018-2"}
+{"coded": false, "codes": [], "id": "assert-immu-019-0"}
+{"coded": false, "codes": [], "id": "assert-immu-019-1"}
+{"coded": false, "codes": [], "id": "assert-immu-019-2"}
+{"coded": false, "codes": [], "id": "assert-immu-020-0"}
+{"coded": false, "codes": [], "id": "assert-immu-020-1"}
+{"coded": false, "codes": [], "id": "assert-immu-020-2"}
+{"coded": false, "codes": [], "id": "assert-immu-021-0"}
+{"coded": false, "codes": [], "id": "assert-immu-021-1"}
+{"coded": false, "codes": [], "id": "assert-immu-021-2"}
+{"coded": false, "codes": [], "id": "assert-immu-022-0"}
+{"coded": false, "codes": [], "id": "assert-immu-022-1"}
+{"coded": false, "codes": [], "id": "assert-immu-022-2"}
+{"coded": false, "codes": [], "id": "assert-immu-023-0"}
+{"coded": false, "codes": [], "id": "assert-immu-023-1"}
+{"coded": false, "codes": [], "id": "assert-immu-023-2"}
+{"coded": false, "codes": [], "id": "assert-immu-024-0"}
+{"coded": false, "codes": [], "id": "assert-immu-024-1"}
+{"coded": false, "codes": [], "id": "assert-immu-024-2"}
+{"coded": false, "codes": [], "id": "assert-immu-025-0"}
+{"coded": false, "codes": [], "id": "assert-immu-025-1"}
+{"coded": false, "codes": [], "id": "assert-immu-025-2"}
+{"coded": false, "codes": [], "id": "assert-immu-026-0"}
+{"coded": false, "codes": [], "id": "assert-immu-026-1"}
+{"coded": false, "codes": [], "id": "assert-immu-026-2"}
+{"coded": false, "codes": [], "id": "assert-immu-027-0"}
+{"coded": false, "codes": [], "id": "assert-immu-027-1"}
+{"coded": false, "codes": [], "id": "assert-immu-027-2"}
+{"coded": false, "codes": [], "id": "assert-immu-028-0"}
+{"coded": false, "codes": [], "id": "assert-immu-028-1"}
+{"coded": false, "codes": [], "id": "assert-immu-028-2"}
+{"coded": false, "codes": [], "id": "assert-immu-029-0"}
+{"coded": false, "codes": [], "id": "assert-immu-029-1"}
+{"coded": false, "codes": [], "id": "assert-immu-029-2"}
+{"coded": false, "codes": [], "id": "assert-immu-030-0"}
+{"coded": false, "codes": [], "id": "assert-immu-030-1"}
+{"coded": false, "codes": [], "id": "assert-immu-030-2"}
+{"coded": false, "codes": [], "id": "assert-immu-031-0"}
+{"coded": false, "codes": [], "id": "assert-immu-031-1"}
+{"coded": false, "codes": [], "id": "assert-immu-031-2"}
+{"coded": false, "codes": [], "id": "assert-immu-032-0"}
+{"coded": false, "codes": [], "id": "assert-immu-032-1"}
+{"coded": false, "codes": [], "id": "assert-immu-032-2"}
+{"coded": false, "codes": [], "id": "assert-immu-033-0"}
+{"coded": false, "codes": [], "id": "assert-immu-033-1"}
+{"coded": false, "codes": [], "id": "assert-immu-033-2"}
+{"coded": false, "codes": [], "id": "assert-immu-034-0"}
+{"coded": false, "codes": [], "id": "assert-immu-034-1"}
+{"coded": false, "codes": [], "id": "assert-immu-034-2"}
+{"coded": false, "codes": [], "id": "assert-immu-035-0"}
+{"coded": false, "codes": [], "id": "assert-immu-035-1"}
+{"coded": false, "codes": [], "id": "assert-immu-035-2"}
+{"coded": false, "codes": [], "id": "assert-immu-036-0"}
+{"coded": false, "codes": [], "id": "assert-immu-036-1"}
+{"coded": false, "codes": [], "id": "assert-immu-036-2"}
+{"coded": false, "codes": [], "id": "assert-immu-037-0"}
+{"coded": false, "codes": [], "id": "assert-immu-037-1"}
+{"coded": false, "codes": [], "id": "assert-immu-037-2"}
+{"coded": false, "codes": [], "id": "assert-immu-038-0"}
+{"coded": false, "codes": [], "id": "assert-immu-038-1"}
+{"coded": false, "codes": [], "id": "assert-immu-038-2"}
+{"coded": false, "codes": [], "id": "assert-immu-039-0"}
+{"coded": false, "codes": [], "id": "assert-immu-039-1"}
+{"coded": false, "codes": [], "id": "assert-immu-039-2"}
+{"coded": false, "codes": [], "id": "assert-immu-040-0"}
+{"coded": false, "codes": [], "id": "assert-immu-040-1"}
+{"coded": false, "codes": [], "id": "assert-immu-040-2"}
+{"coded": true, "codes": [{"code": "137", "display": "HPV, unspecified formulation", "system": "cvx"}], "id": "assert-immu-041-0"}
+{"coded": false, "codes": [], "id": "assert-immu-041-1"}
+{"coded": false, "codes": [], "id": "assert-immu-041-2"}
+{"coded": false, "codes": [], "id": "assert-immu-042-0"}
+{"coded": false, "codes": [], "id": "assert-immu-042-1"}
+{"coded": false, "codes": [], "id": "assert-immu-042-2"}
+{"coded": false, "codes": [], "id": "assert-immu-043-0"}
+{"coded": false, "codes": [], "id": "assert-immu-043-1"}
+{"coded": false, "codes": [], "id": "assert-immu-043-2"}
+{"coded": false, "codes": [], "id": "assert-immu-044-0"}
+{"coded": false, "codes": [], "id": "assert-immu-044-1"}
+{"coded": false, "codes": [], "id": "assert-immu-044-2"}
+{"coded": false, "codes": [], "id": "assert-immu-045-0"}
+{"coded": false, "codes": [], "id": "assert-immu-045-1"}
+{"coded": false, "codes": [], "id": "assert-immu-045-2"}
+{"coded": false, "codes": [], "id": "assert-immu-046-0"}
+{"coded": false, "codes": [], "id": "assert-immu-046-1"}
+{"coded": false, "codes": [], "id": "assert-immu-046-2"}
+{"coded": false, "codes": [], "id": "assert-immu-047-0"}
+{"coded": false, "codes": [], "id": "assert-immu-047-1"}
+{"coded": false, "codes": [], "id": "assert-immu-047-2"}
+{"coded": false, "codes": [], "id": "assert-immu-048-0"}
+{"coded": false, "codes": [], "id": "assert-immu-048-1"}
+{"coded": false, "codes": [], "id": "assert-immu-048-2"}
+{"coded": false, "codes": [], "id": "assert-alle-000-0"}
+{"coded": false, "codes": [], "id": "assert-alle-000-1"}
+{"coded": false, "codes": [], "id": "assert-alle-000-2"}
+{"coded": false, "codes": [], "id": "assert-alle-001-0"}
+{"coded": false, "codes": [], "id": "assert-alle-001-1"}
+{"coded": false, "codes": [], "id": "assert-alle-001-2"}
+{"coded": false, "codes": [], "id": "assert-alle-002-0"}
+{"coded": false, "codes": [], "id": "assert-alle-002-1"}
+{"coded": false, "codes": [], "id": "assert-alle-002-2"}
+{"coded": false, "codes": [], "id": "assert-alle-003-0"}
+{"coded": false, "codes": [], "id": "assert-alle-003-1"}
+{"coded": false, "codes": [], "id": "assert-alle-003-2"}
+{"coded": false, "codes": [], "id": "assert-alle-004-0"}
+{"coded": false, "codes": [], "id": "assert-alle-004-1"}
+{"coded": false, "codes": [], "id": "assert-alle-004-2"}
+{"coded": false, "codes": [], "id": "assert-alle-005-0"}
+{"coded": false, "codes": [], "id": "assert-alle-005-1"}
+{"coded": false, "codes": [], "id": "assert-alle-005-2"}
+{"coded": false, "codes": [], "id": "assert-alle-006-0"}
+{"coded": false, "codes": [], "id": "assert-alle-006-1"}
+{"coded": false, "codes": [], "id": "assert-alle-006-2"}
+{"coded": false, "codes": [], "id": "assert-alle-007-0"}
+{"coded": false, "codes": [], "id": "assert-alle-007-1"}
+{"coded": false, "codes": [], "id": "assert-alle-007-2"}
+{"coded": false, "codes": [], "id": "assert-alle-008-0"}
+{"coded": false, "codes": [], "id": "assert-alle-008-1"}
+{"coded": false, "codes": [], "id": "assert-alle-008-2"}
+{"coded": false, "codes": [], "id": "assert-alle-009-0"}
+{"coded": false, "codes": [], "id": "assert-alle-009-1"}
+{"coded": false, "codes": [], "id": "assert-alle-009-2"}
+{"coded": false, "codes": [], "id": "assert-alle-010-0"}
+{"coded": false, "codes": [], "id": "assert-alle-010-1"}
+{"coded": false, "codes": [], "id": "assert-alle-010-2"}
+{"coded": false, "codes": [], "id": "assert-alle-011-0"}
+{"coded": false, "codes": [], "id": "assert-alle-011-1"}
+{"coded": false, "codes": [], "id": "assert-alle-011-2"}
+{"coded": false, "codes": [], "id": "assert-alle-012-0"}
+{"coded": false, "codes": [], "id": "assert-alle-012-1"}
+{"coded": false, "codes": [], "id": "assert-alle-012-2"}
+{"coded": false, "codes": [], "id": "assert-alle-013-0"}
+{"coded": false, "codes": [], "id": "assert-alle-013-1"}
+{"coded": false, "codes": [], "id": "assert-alle-013-2"}
+{"coded": false, "codes": [], "id": "assert-alle-014-0"}
+{"coded": false, "codes": [], "id": "assert-alle-014-1"}
+{"coded": false, "codes": [], "id": "assert-alle-014-2"}
+{"coded": false, "codes": [], "id": "assert-alle-015-0"}
+{"coded": false, "codes": [], "id": "assert-alle-015-1"}
+{"coded": false, "codes": [], "id": "assert-alle-015-2"}
+{"coded": false, "codes": [], "id": "assert-alle-016-0"}
+{"coded": false, "codes": [], "id": "assert-alle-016-1"}
+{"coded": false, "codes": [], "id": "assert-alle-016-2"}
+{"coded": false, "codes": [], "id": "assert-alle-017-0"}
+{"coded": false, "codes": [], "id": "assert-alle-017-1"}
+{"coded": false, "codes": [], "id": "assert-alle-017-2"}
+{"coded": false, "codes": [], "id": "assert-alle-018-0"}
+{"coded": false, "codes": [], "id": "assert-alle-018-1"}
+{"coded": false, "codes": [], "id": "assert-alle-018-2"}
+{"coded": false, "codes": [], "id": "assert-alle-019-0"}
+{"coded": false, "codes": [], "id": "assert-alle-019-1"}
+{"coded": false, "codes": [], "id": "assert-alle-019-2"}
+{"coded": false, "codes": [], "id": "assert-alle-020-0"}
+{"coded": false, "codes": [], "id": "assert-alle-020-1"}
+{"coded": false, "codes": [], "id": "assert-alle-020-2"}
+{"coded": false, "codes": [], "id": "assert-alle-021-0"}
+{"coded": false, "codes": [], "id": "assert-alle-021-1"}
+{"coded": false, "codes": [], "id": "assert-alle-021-2"}
+{"coded": false, "codes": [], "id": "assert-alle-022-0"}
+{"coded": false, "codes": [], "id": "assert-alle-022-1"}
+{"coded": false, "codes": [], "id": "assert-alle-022-2"}
+{"coded": false, "codes": [], "id": "assert-alle-023-0"}
+{"coded": false, "codes": [], "id": "assert-alle-023-1"}
+{"coded": false, "codes": [], "id": "assert-alle-023-2"}
+{"coded": false, "codes": [], "id": "assert-alle-024-0"}
+{"coded": false, "codes": [], "id": "assert-alle-024-1"}
+{"coded": false, "codes": [], "id": "assert-alle-024-2"}
+{"coded": false, "codes": [], "id": "assert-alle-025-0"}
+{"coded": false, "codes": [], "id": "assert-alle-025-1"}
+{"coded": false, "codes": [], "id": "assert-alle-025-2"}
+{"coded": false, "codes": [], "id": "assert-alle-026-0"}
+{"coded": false, "codes": [], "id": "assert-alle-026-1"}
+{"coded": false, "codes": [], "id": "assert-alle-026-2"}
+{"coded": false, "codes": [], "id": "assert-alle-027-0"}
+{"coded": false, "codes": [], "id": "assert-alle-027-1"}
+{"coded": false, "codes": [], "id": "assert-alle-027-2"}
+{"coded": false, "codes": [], "id": "assert-alle-028-0"}
+{"coded": false, "codes": [], "id": "assert-alle-028-1"}
+{"coded": false, "codes": [], "id": "assert-alle-028-2"}
+{"coded": false, "codes": [], "id": "assert-alle-029-0"}
+{"coded": false, "codes": [], "id": "assert-alle-029-1"}
+{"coded": false, "codes": [], "id": "assert-alle-029-2"}
+{"coded": false, "codes": [], "id": "assert-alle-030-0"}
+{"coded": false, "codes": [], "id": "assert-alle-030-1"}
+{"coded": false, "codes": [], "id": "assert-alle-030-2"}
+{"coded": false, "codes": [], "id": "assert-alle-031-0"}
+{"coded": false, "codes": [], "id": "assert-alle-031-1"}
+{"coded": false, "codes": [], "id": "assert-alle-031-2"}
+{"coded": false, "codes": [], "id": "assert-alle-032-0"}
+{"coded": false, "codes": [], "id": "assert-alle-032-1"}
+{"coded": false, "codes": [], "id": "assert-alle-032-2"}
+{"coded": false, "codes": [], "id": "assert-alle-033-0"}
+{"coded": false, "codes": [], "id": "assert-alle-033-1"}
+{"coded": false, "codes": [], "id": "assert-alle-033-2"}
+{"coded": false, "codes": [], "id": "assert-alle-034-0"}
+{"coded": false, "codes": [], "id": "assert-alle-034-1"}
+{"coded": false, "codes": [], "id": "assert-alle-034-2"}
+{"coded": false, "codes": [], "id": "assert-alle-035-0"}
+{"coded": false, "codes": [], "id": "assert-alle-035-1"}
+{"coded": false, "codes": [], "id": "assert-alle-035-2"}
+{"coded": false, "codes": [], "id": "assert-alle-036-0"}
+{"coded": false, "codes": [], "id": "assert-alle-036-1"}
+{"coded": false, "codes": [], "id": "assert-alle-036-2"}
+{"coded": false, "codes": [], "id": "assert-alle-037-0"}
+{"coded": false, "codes": [], "id": "assert-alle-037-1"}
+{"coded": false, "codes": [], "id": "assert-alle-037-2"}
+{"coded": false, "codes": [], "id": "assert-alle-038-0"}
+{"coded": false, "codes": [], "id": "assert-alle-038-1"}
+{"coded": false, "codes": [], "id": "assert-alle-038-2"}
+{"coded": false, "codes": [], "id": "assert-ctx-000-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-000-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-001-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-001-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-002-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-002-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-003-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-003-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-004-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-004-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-005-0"}
+{"coded": true, "codes": [{"code": "40930008", "display": "Hypothyroidism (disorder)", "system": "snomed"}], "id": "assert-ctx-005-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-006-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-006-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-007-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-007-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-008-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-008-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-009-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-009-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-010-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-010-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-011-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-011-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-012-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-012-1"}
+{"coded": true, "codes": [{"code": "84757009", "display": "Epilepsy (disorder)", "system": "snomed"}], "id": "assert-ctx-013-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-013-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-014-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-014-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-015-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-015-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-016-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-016-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-017-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-017-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-018-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-018-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-019-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-019-1"}
+{"coded": true, "codes": [{"code": "195967001", "display": "Asthma (disorder)", "system": "snomed"}], "id": "assert-ctx-020-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-020-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-021-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-021-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-022-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-022-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-023-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-023-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-024-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-024-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-025-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-025-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-026-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-026-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-027-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-027-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-028-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-028-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-029-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-029-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-030-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-030-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-031-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-031-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-032-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-032-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-033-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-033-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-034-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-034-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-035-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-035-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-036-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-036-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-037-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-037-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-038-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-038-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-039-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-039-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-040-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-040-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-041-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-041-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-042-0"}
+{"coded": true, "codes": [{"code": "84757009", "display": "Epilepsy (disorder)", "system": "snomed"}], "id": "assert-ctx-042-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-043-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-043-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-044-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-044-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-045-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-045-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-046-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-046-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-047-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-047-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-048-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-048-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-049-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-049-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-050-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-050-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-051-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-051-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-052-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-052-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-053-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-053-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-054-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-054-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-055-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-055-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-056-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-056-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-057-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-057-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-058-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-058-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-059-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-059-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-060-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-060-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-061-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-061-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-062-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-062-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-063-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-063-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-064-0"}
+{"coded": true, "codes": [{"code": "9014002", "display": "Psoriasis (disorder)", "system": "snomed"}], "id": "assert-ctx-064-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-065-0"}
+{"coded": true, "codes": [{"code": "40930008", "display": "Hypothyroidism (disorder)", "system": "snomed"}], "id": "assert-ctx-065-1"}
+{"coded": true, "codes": [{"code": "40930008", "display": "Hypothyroidism (disorder)", "system": "snomed"}, {"code": "E03.9", "display": "Hypothyroidism, unspecified", "system": "icd10cm"}], "id": "assert-ctx-066-0"}
+{"coded": true, "codes": [{"code": "49436004", "display": "Atrial fibrillation (disorder)", "system": "snomed"}], "id": "assert-ctx-066-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-067-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-067-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-068-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-068-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-069-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-069-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-070-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-070-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-071-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-071-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-072-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-072-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-073-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-073-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-074-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-074-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-075-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-075-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-076-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-076-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-077-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-077-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-078-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-078-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-079-0"}
+{"coded": true, "codes": [{"code": "195967001", "display": "Asthma (disorder)", "system": "snomed"}], "id": "assert-ctx-079-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-080-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-080-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-081-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-081-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-082-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-082-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-083-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-083-1"}
+{"coded": false, "codes": [], "id": "assert-ctx-084-0"}
+{"coded": false, "codes": [], "id": "assert-ctx-084-1"}

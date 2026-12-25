@@ -1,0 +1,969 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:9cb71b39-2df3-5bcf-a688-1bd3f67f1c34"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:670f2d2a-d559-5d4e-8093-23438eabdfea",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "670f2d2a-d559-5d4e-8093-23438eabdfea",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking flomax every day (dose: 2 puffs; end date: 2019-07-18; frequency: twice a day; route: oral) [inactive]</li><li>linaclotide</li><li>albuterol - anaphylaxis (reason: for thyroid replacement; route: oral) [not yet reviewed by the person]</li><li>valacyclovir</li><li>Current Prescription Medications: can't tolerate omeprazole (start date: 1986)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:263cdb48-3294-5aaa-b21d-5a9b30fc863b"
+       },
+       {
+        "reference": "urn:uuid:d700c0eb-f2ec-5886-aef7-de2abcb238dc"
+       },
+       {
+        "reference": "urn:uuid:e2e9c682-62aa-5144-8254-25f0003d10dd"
+       },
+       {
+        "reference": "urn:uuid:60ba7bfe-bea7-5262-90b0-fdf7b0efb5ec"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs (reaction: trouble breathing; severity: Moderate)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:40c2d3d5-ebeb-5e34-82e9-d4d0591a748f"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CVA (onset date: 1986-11) [not yet reviewed by the person]</li><li>Hypoxia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:846abbd9-ae45-5aae-9a8f-5fa786dd5656"
+       },
+       {
+        "reference": "urn:uuid:182aa55e-519c-5589-8c07-56a374d74404"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cleft lip/pal surgery [inactive]</li><li>Colectomy (date: 2023; facility: Synthetic General Hospital)</li><li>Skin check by dermatology (date: 2004-09-21; result: normal) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0e2a9ab3-7f24-5f5f-9d1c-96bf62e2f6b0"
+       },
+       {
+        "reference": "urn:uuid:14e28f94-5ad1-5d28-b25a-80387602e224"
+       },
+       {
+        "reference": "urn:uuid:1f25d5b2-c6e4-541b-979a-406ef071e35a"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Alkaline Phosphatase (unit: IU/L; value: 103) [not yet reviewed by the person]</li><li>Vancomycin (date: 1967; value: 17.4)</li><li>Tricyclic Antidepressant Screen (date: 1981-07; value: NEG) [inactive, not yet reviewed by the person]</li><li>Bilirubin, Total, Ascites (date: 1985-04; reference range: see report; value: 16.1)</li><li>CD8, Bone Marrow (value: DONE) [inactive]</li><li>Neutrophils (reference range: see report; value: 80)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:76619faf-5979-5bac-aa63-6c56c36cfd56"
+       },
+       {
+        "reference": "urn:uuid:66b6745e-d759-5e08-83d8-d8187b47faed"
+       },
+       {
+        "reference": "urn:uuid:615d18b0-ec9f-5cc2-bb9d-5316aba0753d"
+       },
+       {
+        "reference": "urn:uuid:103915e6-d60c-562a-ad30-2087ade3fc11"
+       },
+       {
+        "reference": "urn:uuid:ad4140c9-e9d8-5d0d-89d5-24de9db65096"
+       },
+       {
+        "reference": "urn:uuid:e61d8c99-0a2a-5954-99fe-5f5b5458a9a1"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Health care proxy on file</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Temperature when sick</li><li>Weight [not yet reviewed by the person]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Father: heart attack at 52 [not yet reviewed by the person]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "10a56cc7-dbfd-5730-b0a2-4f1ee1750be3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person138 Synthetic, born 2007-04-25. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person138"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "2007-04-25",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:263cdb48-3294-5aaa-b21d-5a9b30fc863b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "263cdb48-3294-5aaa-b21d-5a9b30fc863b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking flomax every day (dose: 2 puffs; end date: 2019-07-18; frequency: twice a day; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "190283"
+      }
+     ],
+     "text": "taking flomax every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "effectivePeriod": {
+     "end": "2019-07-18"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d700c0eb-f2ec-5886-aef7-de2abcb238dc",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d700c0eb-f2ec-5886-aef7-de2abcb238dc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>linaclotide</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1307404"
+      }
+     ],
+     "text": "linaclotide"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e2e9c682-62aa-5144-8254-25f0003d10dd",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "e2e9c682-62aa-5144-8254-25f0003d10dd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>albuterol - anaphylaxis (reason: for thyroid replacement; route: oral) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "435"
+      }
+     ],
+     "text": "albuterol - anaphylaxis"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:60ba7bfe-bea7-5262-90b0-fdf7b0efb5ec",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "60ba7bfe-bea7-5262-90b0-fdf7b0efb5ec",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>valacyclovir</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "73645"
+      }
+     ],
+     "text": "valacyclovir"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:40c2d3d5-ebeb-5e34-82e9-d4d0591a748f",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "40c2d3d5-ebeb-5e34-82e9-d4d0591a748f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs (reaction: trouble breathing; severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "sulfa drugs"
+    },
+    "patient": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:846abbd9-ae45-5aae-9a8f-5fa786dd5656",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "846abbd9-ae45-5aae-9a8f-5fa786dd5656",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CVA (onset date: 1986-11) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CVA"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "onsetDateTime": "1986-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:182aa55e-519c-5589-8c07-56a374d74404",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "182aa55e-519c-5589-8c07-56a374d74404",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hypoxia</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "389086002"
+      }
+     ],
+     "text": "Hypoxia"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0e2a9ab3-7f24-5f5f-9d1c-96bf62e2f6b0",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "0e2a9ab3-7f24-5f5f-9d1c-96bf62e2f6b0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cleft lip/pal surgery [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "234647001"
+      }
+     ],
+     "text": "Cleft lip/pal surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:14e28f94-5ad1-5d28-b25a-80387602e224",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "14e28f94-5ad1-5d28-b25a-80387602e224",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colectomy (date: 2023; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "359571009"
+      }
+     ],
+     "text": "Colectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "performedDateTime": "2023",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1f25d5b2-c6e4-541b-979a-406ef071e35a",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "1f25d5b2-c6e4-541b-979a-406ef071e35a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (date: 2004-09-21; result: normal) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "performedDateTime": "2004-09-21",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:76619faf-5979-5bac-aa63-6c56c36cfd56",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "76619faf-5979-5bac-aa63-6c56c36cfd56",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Alkaline Phosphatase (unit: IU/L; value: 103) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "6768-6"
+      }
+     ],
+     "text": "Alkaline Phosphatase"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 103,
+     "unit": "IU/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "[IU]/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:66b6745e-d759-5e08-83d8-d8187b47faed",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "66b6745e-d759-5e08-83d8-d8187b47faed",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vancomycin (date: 1967; value: 17.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Vancomycin"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "effectiveDateTime": "1967",
+    "performer": [
+     {
+      "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 17.4
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:615d18b0-ec9f-5cc2-bb9d-5316aba0753d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "615d18b0-ec9f-5cc2-bb9d-5316aba0753d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tricyclic Antidepressant Screen (date: 1981-07; value: NEG) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Tricyclic Antidepressant Screen"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "effectiveDateTime": "1981-07",
+    "performer": [
+     {
+      "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:103915e6-d60c-562a-ad30-2087ade3fc11",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "103915e6-d60c-562a-ad30-2087ade3fc11",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Total, Ascites (date: 1985-04; reference range: see report; value: 16.1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bilirubin, Total, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "effectiveDateTime": "1985-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 16.1
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ad4140c9-e9d8-5d0d-89d5-24de9db65096",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ad4140c9-e9d8-5d0d-89d5-24de9db65096",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD8, Bone Marrow (value: DONE) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD8, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e61d8c99-0a2a-5954-99fe-5f5b5458a9a1",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e61d8c99-0a2a-5954-99fe-5f5b5458a9a1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Neutrophils (reference range: see report; value: 80)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Neutrophils"
+    },
+    "subject": {
+     "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:10a56cc7-dbfd-5730-b0a2-4f1ee1750be3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 80
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  }
+ ]
+}

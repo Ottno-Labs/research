@@ -1,0 +1,1176 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:247c0258-76ed-5a56-aff1-ba42fafec5e0"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:7c1b7998-1a69-57be-a0c3-602442c4a70c",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "7c1b7998-1a69-57be-a0c3-602442c4a70c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:5f98a38a-c902-50b1-b389-7563142a7ad7"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>paroxetine every morning (dose: 10 mg; end date: 1986-07-08; frequency: daily; start date: 2014-11) [inactive]</li><li>Enflonsia (route: oral; start date: 2000-09-14)</li><li>olmesartan once daily (dose: 2 puffs; frequency: daily; start date: 2002-01)</li><li>Oxytrol (reason: for stomach acid)</li><li>furosemiide (dose: 5 mg; frequency: twice a day; start date: 2011-03)</li><li>irbesartan 150 mg twice a day (end date: 1985-09-17; start date: 2006) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a269c944-0e6d-5345-abd8-12d1fd7461e9"
+       },
+       {
+        "reference": "urn:uuid:8a289142-1776-509a-95fa-6640b2e1aeb1"
+       },
+       {
+        "reference": "urn:uuid:932c0cdc-59ca-5743-adce-f1cc97055627"
+       },
+       {
+        "reference": "urn:uuid:0d7ddbd3-01f2-5843-9aca-97f8841849cb"
+       },
+       {
+        "reference": "urn:uuid:1cc0f258-7380-53d3-8629-e9166c43517e"
+       },
+       {
+        "reference": "urn:uuid:9df1c5d7-cb2e-5a05-8dab-df0f5285f30a"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>aspirin - hives [resolved]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:71a1af61-9693-579e-91fc-22609db91c48"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dysphonia (onset date: 1984) [inactive]</li><li>Sexually transmitted disease (onset date: 1998-01)</li><li>acute bronchitis (onset date: 1977-03-12) [inactive]</li><li>Head &amp; Neck CA</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7c25abbf-143c-5c0f-824f-b7332be8bd66"
+       },
+       {
+        "reference": "urn:uuid:c189dcbb-0f7d-5917-8458-63a67114e53b"
+       },
+       {
+        "reference": "urn:uuid:04f4c335-39b5-59a3-8001-d704d64cfd05"
+       },
+       {
+        "reference": "urn:uuid:11430b28-dd32-53a6-a088-3136f894085a"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CONVIDECIA (CanSino Biologics) COVID-19 Vaccine</li><li>TYPHIM VI</li><li>maybe MMR? (lot: LOT6015)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a9f883ec-0e07-5ffc-aab6-472c7df3ee22"
+       },
+       {
+        "reference": "urn:uuid:2f522ef7-2d48-5dcc-b1d6-05b7bd26d8e3"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>chest tube (date: 2020)</li><li>Cosmetic surgery (date: 1999-09-22) [inactive]</li><li>Duodenal surgery</li><li>Mammogram (date: 1962-11-27)</li><li>Low-dose chest CT [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:eb06fb5c-4cd6-5479-b0e3-c80024d70cfc"
+       },
+       {
+        "reference": "urn:uuid:50772cce-9ee0-5371-b059-a8738086f07b"
+       },
+       {
+        "reference": "urn:uuid:3da08d14-6a3e-542f-a3ae-09e8e217e966"
+       },
+       {
+        "reference": "urn:uuid:9ec79be1-6cea-5a8d-bdda-78f97c00ccd8"
+       },
+       {
+        "reference": "urn:uuid:a2fb3c15-e0a6-51ab-baf2-ab044d0574ee"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD11c (value: DONE)</li><li>Monocytes (date: 1980-07-15; value: 4.9)</li><li>Urine Appearance (date: 1990-11; value: Clear)</li><li>Triglycer, Body Fluid (date: 2011-04; unit: mg/dL; value: 36)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:39180dd0-4fa6-5457-b6ee-666a585f0e63"
+       },
+       {
+        "reference": "urn:uuid:c4f84300-919e-5569-987e-10c914616611"
+       },
+       {
+        "reference": "urn:uuid:0fa2327f-32b7-5d4a-830e-e9972f3a60f1"
+       },
+       {
+        "reference": "urn:uuid:3b91b358-0edb-5343-a4a8-c0bd9e1e2216"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "1a6c5605-c16d-52a5-9c7e-e802c64a1e1e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person73 Synthetic, born 1971-02-25. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person73"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "1971-02-25",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a269c944-0e6d-5345-abd8-12d1fd7461e9",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a269c944-0e6d-5345-abd8-12d1fd7461e9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>paroxetine every morning (dose: 10 mg; end date: 1986-07-08; frequency: daily; start date: 2014-11) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "32937"
+      }
+     ],
+     "text": "paroxetine every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "effectivePeriod": {
+     "start": "2014-11",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8a289142-1776-509a-95fa-6640b2e1aeb1",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8a289142-1776-509a-95fa-6640b2e1aeb1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Enflonsia (route: oral; start date: 2000-09-14)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Enflonsia"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "effectivePeriod": {
+     "start": "2000-09-14"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:932c0cdc-59ca-5743-adce-f1cc97055627",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "932c0cdc-59ca-5743-adce-f1cc97055627",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>olmesartan once daily (dose: 2 puffs; frequency: daily; start date: 2002-01)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "321064"
+      }
+     ],
+     "text": "olmesartan once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "effectivePeriod": {
+     "start": "2002-01"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0d7ddbd3-01f2-5843-9aca-97f8841849cb",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0d7ddbd3-01f2-5843-9aca-97f8841849cb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Oxytrol (reason: for stomach acid)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "356886"
+      }
+     ],
+     "text": "Oxytrol"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1cc0f258-7380-53d3-8629-e9166c43517e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1cc0f258-7380-53d3-8629-e9166c43517e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>furosemiide (dose: 5 mg; frequency: twice a day; start date: 2011-03)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "4603"
+      }
+     ],
+     "text": "furosemiide"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "effectivePeriod": {
+     "start": "2011-03"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9df1c5d7-cb2e-5a05-8dab-df0f5285f30a",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9df1c5d7-cb2e-5a05-8dab-df0f5285f30a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>irbesartan 150 mg twice a day (end date: 1985-09-17; start date: 2006) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "83818"
+      }
+     ],
+     "text": "irbesartan 150 mg twice a day"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "effectivePeriod": {
+     "start": "2006",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:71a1af61-9693-579e-91fc-22609db91c48",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "71a1af61-9693-579e-91fc-22609db91c48",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>aspirin - hives [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "aspirin - hives"
+    },
+    "patient": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7c25abbf-143c-5c0f-824f-b7332be8bd66",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "7c25abbf-143c-5c0f-824f-b7332be8bd66",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dysphonia (onset date: 1984) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "16617009"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R49.0"
+      }
+     ],
+     "text": "dysphonia"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "onsetDateTime": "1984"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c189dcbb-0f7d-5917-8458-63a67114e53b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c189dcbb-0f7d-5917-8458-63a67114e53b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sexually transmitted disease (onset date: 1998-01)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "8098009"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "A64"
+      }
+     ],
+     "text": "Sexually transmitted disease"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "onsetDateTime": "1998-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:04f4c335-39b5-59a3-8001-d704d64cfd05",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "04f4c335-39b5-59a3-8001-d704d64cfd05",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>acute bronchitis (onset date: 1977-03-12) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "10509002"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "J20.9"
+      }
+     ],
+     "text": "acute bronchitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "onsetDateTime": "1977-03-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:11430b28-dd32-53a6-a088-3136f894085a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "11430b28-dd32-53a6-a088-3136f894085a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Head &amp; Neck CA</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Head & Neck CA"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a9f883ec-0e07-5ffc-aab6-472c7df3ee22",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "a9f883ec-0e07-5ffc-aab6-472c7df3ee22",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CONVIDECIA (CanSino Biologics) COVID-19 Vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "506"
+      }
+     ],
+     "text": "CONVIDECIA (CanSino Biologics) COVID-19 Vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2f522ef7-2d48-5dcc-b1d6-05b7bd26d8e3",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "2f522ef7-2d48-5dcc-b1d6-05b7bd26d8e3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>TYPHIM VI</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "101"
+      }
+     ],
+     "text": "TYPHIM VI"
+    },
+    "patient": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eb06fb5c-4cd6-5479-b0e3-c80024d70cfc",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "eb06fb5c-4cd6-5479-b0e3-c80024d70cfc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>chest tube (date: 2020)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "chest tube"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "performedDateTime": "2020"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:50772cce-9ee0-5371-b059-a8738086f07b",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "50772cce-9ee0-5371-b059-a8738086f07b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cosmetic surgery (date: 1999-09-22) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "56306000"
+      }
+     ],
+     "text": "Cosmetic surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "performedDateTime": "1999-09-22"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3da08d14-6a3e-542f-a3ae-09e8e217e966",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "3da08d14-6a3e-542f-a3ae-09e8e217e966",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Duodenal surgery</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "82764005"
+      }
+     ],
+     "text": "Duodenal surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9ec79be1-6cea-5a8d-bdda-78f97c00ccd8",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "9ec79be1-6cea-5a8d-bdda-78f97c00ccd8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mammogram (date: 1962-11-27)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Mammogram"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "performedDateTime": "1962-11-27"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a2fb3c15-e0a6-51ab-baf2-ab044d0574ee",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a2fb3c15-e0a6-51ab-baf2-ab044d0574ee",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:39180dd0-4fa6-5457-b6ee-666a585f0e63",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "39180dd0-4fa6-5457-b6ee-666a585f0e63",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD11c (value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD11c"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c4f84300-919e-5569-987e-10c914616611",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c4f84300-919e-5569-987e-10c914616611",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Monocytes (date: 1980-07-15; value: 4.9)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Monocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "effectiveDateTime": "1980-07-15",
+    "performer": [
+     {
+      "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.9
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0fa2327f-32b7-5d4a-830e-e9972f3a60f1",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0fa2327f-32b7-5d4a-830e-e9972f3a60f1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urine Appearance (date: 1990-11; value: Clear)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "5767-9"
+      }
+     ],
+     "text": "Urine Appearance"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "effectiveDateTime": "1990-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+     }
+    ],
+    "valueString": "Clear"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3b91b358-0edb-5343-a4a8-c0bd9e1e2216",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3b91b358-0edb-5343-a4a8-c0bd9e1e2216",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Triglycer, Body Fluid (date: 2011-04; unit: mg/dL; value: 36)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "12228-3"
+      }
+     ],
+     "text": "Triglycer, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+    },
+    "effectiveDateTime": "2011-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:1a6c5605-c16d-52a5-9c7e-e802c64a1e1e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 36,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5f98a38a-c902-50b1-b389-7563142a7ad7",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "5f98a38a-c902-50b1-b389-7563142a7ad7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

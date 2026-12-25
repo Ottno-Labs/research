@@ -1,0 +1,615 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:25344faa-62f9-5ba5-94a2-2e58e623d608"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:e408b043-5c89-5a81-b6cd-8390f7010124",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "e408b043-5c89-5a81-b6cd-8390f7010124",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>baclogen (dose: 5 mg; frequency: twice a day; route: oral) [not yet reviewed by the person]</li><li>gabaprntin (reason: for nerve pain relief; route: oral; start date: 1990-05)</li><li>off warfarin now (start date: 2009-12)</li><li>broke out in a rash from warfarin (start date: 1961-03-24)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ef074dac-a4b7-5c7a-99be-53b1673a9044"
+       },
+       {
+        "reference": "urn:uuid:2b306150-5d67-5d21-899c-164a36e35ad8"
+       },
+       {
+        "reference": "urn:uuid:4b312d5b-107c-5fd4-9ee3-2087c7e733bc"
+       },
+       {
+        "reference": "urn:uuid:3031987c-4614-5755-b7f5-4d7b147087a5"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>my sister has a penicillin allergy (reaction: swelling; severity: pretty bad)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gallstone colic (onset date: 1983-07)</li><li>stepfather has glaucoma (onset date: 2023-01-26; resolved date: 1995) [resolved]</li><li>Esophagitis (onset date: 1976-11-19) [inactive]</li><li>cyclic hemorrhage</li><li>Medical Conditions: my brother was diagnosed with migraine</li><li>Medical Conditions: glaucoma (father) (onset date: 1983-03-08) [not yet reviewed by the person]</li><li>Medical Conditions: type 2 diabetes : none (onset date: 1970; resolved date: 1980-12)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:df0e9c4b-6626-5fb4-b9e6-d6bdd1dcdcde"
+       },
+       {
+        "reference": "urn:uuid:ad2cecb9-fc9d-51e7-816f-25d32ee930b3"
+       },
+       {
+        "reference": "urn:uuid:4dd0276d-c2cb-5318-828a-e727e1cc57b1"
+       },
+       {
+        "reference": "urn:uuid:c771bae9-b920-5eae-b27a-443dc0ebc24e"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: A-</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Health care proxy on file</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Temperature when sick</li><li>Morning pulse [inactive]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Appendicitis</li><li>Chest pain observation</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer [inactive]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "d1681465-1fcf-578a-9e3d-86e69aed46da",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person199 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person199 Synthetic"
+     }
+    ],
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ef074dac-a4b7-5c7a-99be-53b1673a9044",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ef074dac-a4b7-5c7a-99be-53b1673a9044",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>baclogen (dose: 5 mg; frequency: twice a day; route: oral) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1292"
+      }
+     ],
+     "text": "baclogen"
+    },
+    "subject": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2b306150-5d67-5d21-899c-164a36e35ad8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2b306150-5d67-5d21-899c-164a36e35ad8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gabaprntin (reason: for nerve pain relief; route: oral; start date: 1990-05)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "25480"
+      }
+     ],
+     "text": "gabaprntin"
+    },
+    "subject": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    },
+    "effectivePeriod": {
+     "start": "1990-05"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4b312d5b-107c-5fd4-9ee3-2087c7e733bc",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4b312d5b-107c-5fd4-9ee3-2087c7e733bc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>off warfarin now (start date: 2009-12)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "11289"
+      }
+     ],
+     "text": "off warfarin now"
+    },
+    "subject": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    },
+    "effectivePeriod": {
+     "start": "2009-12"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3031987c-4614-5755-b7f5-4d7b147087a5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "3031987c-4614-5755-b7f5-4d7b147087a5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>broke out in a rash from warfarin (start date: 1961-03-24)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "11289"
+      }
+     ],
+     "text": "broke out in a rash from warfarin"
+    },
+    "subject": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    },
+    "effectivePeriod": {
+     "start": "1961-03-24"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:df0e9c4b-6626-5fb4-b9e6-d6bdd1dcdcde",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "df0e9c4b-6626-5fb4-b9e6-d6bdd1dcdcde",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>gallstone colic (onset date: 1983-07)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "gallstone colic"
+    },
+    "subject": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    },
+    "onsetDateTime": "1983-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ad2cecb9-fc9d-51e7-816f-25d32ee930b3",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ad2cecb9-fc9d-51e7-816f-25d32ee930b3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>stepfather has glaucoma (onset date: 2023-01-26; resolved date: 1995) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "stepfather has glaucoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    },
+    "onsetDateTime": "2023-01-26",
+    "abatementDateTime": "1995"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4dd0276d-c2cb-5318-828a-e727e1cc57b1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4dd0276d-c2cb-5318-828a-e727e1cc57b1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Esophagitis (onset date: 1976-11-19) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "16761005"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "K20.90"
+      }
+     ],
+     "text": "Esophagitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    },
+    "onsetDateTime": "1976-11-19"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c771bae9-b920-5eae-b27a-443dc0ebc24e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c771bae9-b920-5eae-b27a-443dc0ebc24e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cyclic hemorrhage</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "cyclic hemorrhage"
+    },
+    "subject": {
+     "reference": "urn:uuid:d1681465-1fcf-578a-9e3d-86e69aed46da"
+    }
+   }
+  }
+ ]
+}

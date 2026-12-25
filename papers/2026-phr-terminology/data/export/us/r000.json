@@ -1,0 +1,1144 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:58961faa-ec69-5b1c-a3bd-25ad15f5c512"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:beaf9880-8772-5241-a043-5216a5311b1f",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "beaf9880-8772-5241-a043-5216a5311b1f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:06a87db8-56b1-5fbf-bcf6-6b0c9c4967a9"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>metformin causes swelling (start date: 1960-07)</li><li>momelotinib (end date: 1974-06-24; reason: for thyroid replacement) [inactive]</li><li>amoxicillin very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very long note</li><li>baclogen (end date: 1965-05-15) [inactive]</li><li>Current Prescription Medications: may need omeprazole (dose: 2 puffs; end date: 1996-12; frequency: twice a day; start date: 1961-10) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:57a400d8-c539-5c0d-98a2-66a51704a789"
+       },
+       {
+        "reference": "urn:uuid:69ab2d01-1862-5044-809e-b12e47919f7b"
+       },
+       {
+        "reference": "urn:uuid:4f072f8c-70fe-573b-83a9-5983e6173d47"
+       },
+       {
+        "reference": "urn:uuid:9883088f-1969-5247-85b5-ac29394a404c"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts allergy (severity: Moderate)</li><li>codeine: no (onset date: 2002-03-26; severity: Mild)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1d52cd99-abd7-5442-9e2b-a71e59150403"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>knife wound (onset date: 2013-04-13)</li><li>Migraine</li><li>free of epilepsy (onset date: 1963-07-09) [not yet reviewed by the person]</li><li>with no atrial fibrillation (onset date: 2023-12)</li><li>cystic ovaries (onset date: 1990-12)</li><li>Rib Fx</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:89be3858-7692-5b51-92b5-89b5dd4bde8a"
+       },
+       {
+        "reference": "urn:uuid:22afbceb-c61c-5648-9ee2-73e20cdc3a3e"
+       },
+       {
+        "reference": "urn:uuid:37e6ed9d-b47b-57db-a5da-7bd937e9e61e"
+       },
+       {
+        "reference": "urn:uuid:b986637a-5262-56e2-87cd-41791afcab0f"
+       },
+       {
+        "reference": "urn:uuid:a09c737e-ea3a-5b69-b504-a4ef6631f2fe"
+       },
+       {
+        "reference": "urn:uuid:1520db23-86b7-5edb-93f5-c12f3b1196b3"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had twinrix vaccine (date: 2020-01)</li><li>PREVNAR 20 (date: 1973-11-12)</li><li>had typhoid-akd vaccine [inactive, not yet reviewed by the person]</li><li>Shingrix recommended</li><li>hepatitis B vaccine - can't remember (date: 1980-11-20; lot: LOT2196)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ee8d602d-8c7a-5d2b-ae04-f0ebead0a791"
+       },
+       {
+        "reference": "urn:uuid:9d433b73-9d0a-5442-a367-8ceb09487034"
+       },
+       {
+        "reference": "urn:uuid:6c92bfd3-7233-5378-ae6e-03a2852580fc"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pre-op for cesarean section on Friday (date: 2006-11; facility: Synthetic General Hospital) [not yet reviewed by the person]</li><li>vagotomy-pyloroplasty (date: 1975-10) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:077f372e-140a-5cc2-be8a-f78416bcce15"
+       },
+       {
+        "reference": "urn:uuid:2761a688-f487-52c7-8973-4ad4127dd275"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Creatinine (date: 2014; reference range: see report; unit: mg/dL; value: 0.9)</li><li>Gentamicin (date: 1990; unit: ug/mL; value: 2.15) [inactive]</li><li>Glucose, Urine (date: 2019; value: NEG)</li><li>Spherocytes (value: 1+)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:31f5b044-e1fd-5b49-bd47-2b964694c452"
+       },
+       {
+        "reference": "urn:uuid:10a96bd1-9372-5913-90d5-f5e159251a70"
+       },
+       {
+        "reference": "urn:uuid:98e9f769-58d3-5e17-8abd-5f4a603978ea"
+       },
+       {
+        "reference": "urn:uuid:ae935b6a-2920-5cd7-bfe0-87f90b02b1d2"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 2009-03-23)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0eb60ed4-4422-5acf-8baa-e4b38312be36"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "3ee221f7-1ece-53e6-ab8c-10f5438d8328",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person0 Synthetic, born 1942-03-05. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person0"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1942-03-05",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:57a400d8-c539-5c0d-98a2-66a51704a789",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "57a400d8-c539-5c0d-98a2-66a51704a789",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>metformin causes swelling (start date: 1960-07)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6809"
+      }
+     ],
+     "text": "metformin causes swelling"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "effectivePeriod": {
+     "start": "1960-07"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:69ab2d01-1862-5044-809e-b12e47919f7b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "69ab2d01-1862-5044-809e-b12e47919f7b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>momelotinib (end date: 1974-06-24; reason: for thyroid replacement) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "momelotinib"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "effectivePeriod": {
+     "end": "1974-06-24"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4f072f8c-70fe-573b-83a9-5983e6173d47",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4f072f8c-70fe-573b-83a9-5983e6173d47",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amoxicillin very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very long note</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "amoxicillin very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very long note"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9883088f-1969-5247-85b5-ac29394a404c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9883088f-1969-5247-85b5-ac29394a404c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>baclogen (end date: 1965-05-15) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1292"
+      }
+     ],
+     "text": "baclogen"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "effectivePeriod": {
+     "end": "1965-05-15"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1d52cd99-abd7-5442-9e2b-a71e59150403",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "1d52cd99-abd7-5442-9e2b-a71e59150403",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts allergy (severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:89be3858-7692-5b51-92b5-89b5dd4bde8a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "89be3858-7692-5b51-92b5-89b5dd4bde8a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>knife wound (onset date: 2013-04-13)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "425265006"
+      }
+     ],
+     "text": "knife wound"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "onsetDateTime": "2013-04-13"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:22afbceb-c61c-5648-9ee2-73e20cdc3a3e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "22afbceb-c61c-5648-9ee2-73e20cdc3a3e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Migraine</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "37796009"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "G43.9"
+      }
+     ],
+     "text": "Migraine"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:37e6ed9d-b47b-57db-a5da-7bd937e9e61e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "37e6ed9d-b47b-57db-a5da-7bd937e9e61e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>free of epilepsy (onset date: 1963-07-09) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "free of epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "onsetDateTime": "1963-07-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b986637a-5262-56e2-87cd-41791afcab0f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b986637a-5262-56e2-87cd-41791afcab0f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>with no atrial fibrillation (onset date: 2023-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "with no atrial fibrillation"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "onsetDateTime": "2023-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a09c737e-ea3a-5b69-b504-a4ef6631f2fe",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "a09c737e-ea3a-5b69-b504-a4ef6631f2fe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cystic ovaries (onset date: 1990-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "cystic ovaries"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "onsetDateTime": "1990-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1520db23-86b7-5edb-93f5-c12f3b1196b3",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "1520db23-86b7-5edb-93f5-c12f3b1196b3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Rib Fx</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Rib Fx"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ee8d602d-8c7a-5d2b-ae04-f0ebead0a791",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "ee8d602d-8c7a-5d2b-ae04-f0ebead0a791",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had twinrix vaccine (date: 2020-01)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "104"
+      }
+     ],
+     "text": "had twinrix vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "occurrenceDateTime": "2020-01",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9d433b73-9d0a-5442-a367-8ceb09487034",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "9d433b73-9d0a-5442-a367-8ceb09487034",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PREVNAR 20 (date: 1973-11-12)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "216"
+      }
+     ],
+     "text": "PREVNAR 20"
+    },
+    "patient": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "occurrenceDateTime": "1973-11-12",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6c92bfd3-7233-5378-ae6e-03a2852580fc",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "6c92bfd3-7233-5378-ae6e-03a2852580fc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had typhoid-akd vaccine [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "53"
+      }
+     ],
+     "text": "had typhoid-akd vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:077f372e-140a-5cc2-be8a-f78416bcce15",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "077f372e-140a-5cc2-be8a-f78416bcce15",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pre-op for cesarean section on Friday (date: 2006-11; facility: Synthetic General Hospital) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "pre-op for cesarean section on Friday"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "performedDateTime": "2006-11",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2761a688-f487-52c7-8973-4ad4127dd275",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "2761a688-f487-52c7-8973-4ad4127dd275",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>vagotomy-pyloroplasty (date: 1975-10) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "81569000"
+      }
+     ],
+     "text": "vagotomy-pyloroplasty"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "performedDateTime": "1975-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:31f5b044-e1fd-5b49-bd47-2b964694c452",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "31f5b044-e1fd-5b49-bd47-2b964694c452",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Creatinine (date: 2014; reference range: see report; unit: mg/dL; value: 0.9)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2160-0"
+      }
+     ],
+     "text": "Creatinine"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "effectiveDateTime": "2014",
+    "performer": [
+     {
+      "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.9,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:10a96bd1-9372-5913-90d5-f5e159251a70",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "10a96bd1-9372-5913-90d5-f5e159251a70",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gentamicin (date: 1990; unit: ug/mL; value: 2.15) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Gentamicin"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "effectiveDateTime": "1990",
+    "performer": [
+     {
+      "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.15,
+     "unit": "ug/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ug/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:98e9f769-58d3-5e17-8abd-5f4a603978ea",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "98e9f769-58d3-5e17-8abd-5f4a603978ea",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Urine (date: 2019; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glucose, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "effectiveDateTime": "2019",
+    "performer": [
+     {
+      "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ae935b6a-2920-5cd7-bfe0-87f90b02b1d2",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ae935b6a-2920-5cd7-bfe0-87f90b02b1d2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Spherocytes (value: 1+)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "104800-8"
+      }
+     ],
+     "text": "Spherocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+     }
+    ],
+    "valueString": "1+"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b7d710a3-a651-5bf7-8a9d-cdb538e50f6b",
+   "resource": {
+    "resourceType": "Device",
+    "id": "b7d710a3-a651-5bf7-8a9d-cdb538e50f6b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0eb60ed4-4422-5acf-8baa-e4b38312be36",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "0eb60ed4-4422-5acf-8baa-e4b38312be36",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids (implanted date: 2009-03-23)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:3ee221f7-1ece-53e6-ab8c-10f5438d8328"
+    },
+    "timingDateTime": "2009-03-23",
+    "device": {
+     "reference": "urn:uuid:b7d710a3-a651-5bf7-8a9d-cdb538e50f6b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:06a87db8-56b1-5fbf-bcf6-6b0c9c4967a9",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "06a87db8-56b1-5fbf-bcf6-6b0c9c4967a9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

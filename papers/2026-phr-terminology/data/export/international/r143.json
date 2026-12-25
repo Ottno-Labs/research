@@ -1,0 +1,610 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:dd7f78d0-d6c0-545d-a75d-3bad8b09246e"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:c89185b7-e6c9-523b-b310-96a3eb7ce28a",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "c89185b7-e6c9-523b-b310-96a3eb7ce28a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amloipine (route: oral; start date: 2026-05) [inactive]</li><li>apixaban 0.15 mg every morning (dose: 10 mg; frequency: twice a day) [not yet reviewed by the person]</li><li>taking lotrel every day (start date: 1985-12) [inactive]</li><li>glimepiride 1 mg as needed (dose: 10 mg; end date: 1988; frequency: twice a day; route: oral) [inactive, not yet reviewed by the person]</li><li>olmesarrtan (dose: 5 mg; frequency: twice a day)</li><li>Benicar (start date: 2007-01-27)</li><li>Current Prescription Medications: no longer taking lisinopril</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:354c6a5e-97b0-5399-b5e3-ac61e52f2cdf"
+       },
+       {
+        "reference": "urn:uuid:238f918a-4dce-5b80-856d-7027872fc73b"
+       },
+       {
+        "reference": "urn:uuid:0fc72c8d-5d28-57e6-900d-d7c40d125eca"
+       },
+       {
+        "reference": "urn:uuid:cdcce6e5-d49f-5a7e-851f-74c8f0f004e5"
+       },
+       {
+        "reference": "urn:uuid:375080c2-473c-5cf8-830e-3b8eb7ac429f"
+       },
+       {
+        "reference": "urn:uuid:62ee8ce8-9a7d-5a51-b9bf-4868eeb74e67"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dad - latex (severity: Mild)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Direct (date: 2023-05-17; value: 1.8)</li><li>Estimated GFR (MDRD equation) (date: 2024; value: See Comments) [inactive, not yet reviewed by the person]</li><li>Phenytoin (date: 1984-02-26; value: 8.25) [inactive, not yet reviewed by the person]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f574e5e7-5c39-55be-afd0-60849da7b0e8"
+       },
+       {
+        "reference": "urn:uuid:30ef83a1-cd56-5bcd-b88e-5c696209d563"
+       },
+       {
+        "reference": "urn:uuid:34757a35-82a9-535b-a879-1e3e3aebf52c"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood pressure at home</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Example, endocrinology</li><li>Physical therapist [inactive]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "ef460c4a-9a4b-5122-90d4-601e1884453b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person143 Synthetic, born 1987-02-11. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person143"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1987-02-11",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:354c6a5e-97b0-5399-b5e3-ac61e52f2cdf",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "354c6a5e-97b0-5399-b5e3-ac61e52f2cdf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amloipine (route: oral; start date: 2026-05) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "amloipine"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "effectivePeriod": {
+     "start": "2026-05",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:238f918a-4dce-5b80-856d-7027872fc73b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "238f918a-4dce-5b80-856d-7027872fc73b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>apixaban 0.15 mg every morning (dose: 10 mg; frequency: twice a day) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1364430"
+      }
+     ],
+     "text": "apixaban 0.15 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0fc72c8d-5d28-57e6-900d-d7c40d125eca",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0fc72c8d-5d28-57e6-900d-d7c40d125eca",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lotrel every day (start date: 1985-12) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "218090"
+      }
+     ],
+     "text": "taking lotrel every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "effectivePeriod": {
+     "start": "1985-12",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cdcce6e5-d49f-5a7e-851f-74c8f0f004e5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "cdcce6e5-d49f-5a7e-851f-74c8f0f004e5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>glimepiride 1 mg as needed (dose: 10 mg; end date: 1988; frequency: twice a day; route: oral) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "25789"
+      }
+     ],
+     "text": "glimepiride 1 mg as needed"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "effectivePeriod": {
+     "end": "1988"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "dosage": [
+     {
+      "text": "10 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:375080c2-473c-5cf8-830e-3b8eb7ac429f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "375080c2-473c-5cf8-830e-3b8eb7ac429f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>olmesarrtan (dose: 5 mg; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "321064"
+      }
+     ],
+     "text": "olmesarrtan"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:62ee8ce8-9a7d-5a51-b9bf-4868eeb74e67",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "62ee8ce8-9a7d-5a51-b9bf-4868eeb74e67",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Benicar (start date: 2007-01-27)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "327503"
+      }
+     ],
+     "text": "Benicar"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "effectivePeriod": {
+     "start": "2007-01-27"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f574e5e7-5c39-55be-afd0-60849da7b0e8",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f574e5e7-5c39-55be-afd0-60849da7b0e8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Direct (date: 2023-05-17; value: 1.8)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bilirubin, Direct"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "effectiveDateTime": "2023-05-17",
+    "performer": [
+     {
+      "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.8
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:30ef83a1-cd56-5bcd-b88e-5c696209d563",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "30ef83a1-cd56-5bcd-b88e-5c696209d563",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Estimated GFR (MDRD equation) (date: 2024; value: See Comments) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Estimated GFR (MDRD equation)"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "effectiveDateTime": "2024",
+    "performer": [
+     {
+      "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+     }
+    ],
+    "valueString": "See Comments"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:34757a35-82a9-535b-a879-1e3e3aebf52c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "34757a35-82a9-535b-a879-1e3e3aebf52c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Phenytoin (date: 1984-02-26; value: 8.25) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Phenytoin"
+    },
+    "subject": {
+     "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+    },
+    "effectiveDateTime": "1984-02-26",
+    "performer": [
+     {
+      "reference": "urn:uuid:ef460c4a-9a4b-5122-90d4-601e1884453b"
+     }
+    ],
+    "valueQuantity": {
+     "value": 8.25
+    }
+   }
+  }
+ ]
+}

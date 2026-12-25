@@ -1,0 +1,870 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:b3fd3245-0024-5c63-a0e5-c4332015a61e"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:55f42419-0541-502a-8198-c36430930f4d",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "55f42419-0541-502a-8198-c36430930f4d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:32a8a50a-f17b-5b61-bb66-56466e8c4161"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>doctor wants me to start atorvastatin (dose: 1 tablet; end date: 1998-01; frequency: daily; reason: for nerve pain relief) [inactive]</li><li>meclizine (dose: 10 mg; frequency: daily; reason: for mood; route: oral; start date: 1981-12-27)</li><li>dulagluide (dose: 2 puffs; frequency: twice a day)</li><li>diclofenac 18 mg every morning (end date: 2011-12; reason: for thyroid replacement; route: oral; start date: 1980-11) [inactive, not yet reviewed by the person]</li><li>levothyroxine 50 mcg every morning</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ec1fca33-8320-5495-be63-74084c4b1f27"
+       },
+       {
+        "reference": "urn:uuid:14a9ec32-a800-52a8-8834-d64e939e4a51"
+       },
+       {
+        "reference": "urn:uuid:033c2884-1689-5e05-9ed5-aba316aac105"
+       },
+       {
+        "reference": "urn:uuid:5bc52d30-6420-5fab-8edd-65793b3a6817"
+       },
+       {
+        "reference": "urn:uuid:b24c5d19-452f-51d0-ad20-9754df17f9f1"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>COM (onset date: 1989-03-21)</li><li>STD</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e647d3d5-684f-5b9a-9c21-8981028f66e8"
+       },
+       {
+        "reference": "urn:uuid:75e35b2e-be8d-5fa2-99c3-5431429602e4"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MYCOBAX (lot: LOT5899)</li><li>had mumpsvax vaccine (date: 2017)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:fa5d4988-2076-53bc-bd31-6502eb4f34fe"
+       },
+       {
+        "reference": "urn:uuid:0e7f90e9-98eb-5bf1-b8f7-46ce0c4975d9"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Urine (date: 1990-02-21; value: NEG)</li><li>Eosinophil Count (reference range: see report; value: 190)</li><li>White Blood Cells (date: 1978-12; value: 8.1) [inactive]</li><li>Cortisol (date: 2007-03-03; value: 25.15)</li><li>LD, Body Fluid (value: 752)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:bf17300a-66a3-57d2-8000-6f1aa5de392f"
+       },
+       {
+        "reference": "urn:uuid:81e5986e-e5e2-56e8-97b6-a6e27e55bf28"
+       },
+       {
+        "reference": "urn:uuid:dd328f97-5891-5b22-ba17-50a43ee131e1"
+       },
+       {
+        "reference": "urn:uuid:8ef0a35a-f28d-5c90-a6d0-4ad61bdf52c4"
+       },
+       {
+        "reference": "urn:uuid:749dfe15-f385-5398-a53d-54de66469892"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "c5e9db23-7828-543c-a9bb-f98627c27009",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person3 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person3 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ec1fca33-8320-5495-be63-74084c4b1f27",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ec1fca33-8320-5495-be63-74084c4b1f27",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>doctor wants me to start atorvastatin (dose: 1 tablet; end date: 1998-01; frequency: daily; reason: for nerve pain relief) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "83367"
+      }
+     ],
+     "text": "doctor wants me to start atorvastatin"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "effectivePeriod": {
+     "end": "1998-01"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:14a9ec32-a800-52a8-8834-d64e939e4a51",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "14a9ec32-a800-52a8-8834-d64e939e4a51",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>meclizine (dose: 10 mg; frequency: daily; reason: for mood; route: oral; start date: 1981-12-27)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6676"
+      }
+     ],
+     "text": "meclizine"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "effectivePeriod": {
+     "start": "1981-12-27"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:033c2884-1689-5e05-9ed5-aba316aac105",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "033c2884-1689-5e05-9ed5-aba316aac105",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dulagluide (dose: 2 puffs; frequency: twice a day)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1551291"
+      }
+     ],
+     "text": "dulagluide"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5bc52d30-6420-5fab-8edd-65793b3a6817",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "5bc52d30-6420-5fab-8edd-65793b3a6817",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>diclofenac 18 mg every morning (end date: 2011-12; reason: for thyroid replacement; route: oral; start date: 1980-11) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "3355"
+      }
+     ],
+     "text": "diclofenac 18 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "effectivePeriod": {
+     "start": "1980-11",
+     "end": "2011-12"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b24c5d19-452f-51d0-ad20-9754df17f9f1",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b24c5d19-452f-51d0-ad20-9754df17f9f1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levothyroxine 50 mcg every morning</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "levothyroxine\t50 mcg\r\nevery morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e647d3d5-684f-5b9a-9c21-8981028f66e8",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e647d3d5-684f-5b9a-9c21-8981028f66e8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>COM (onset date: 1989-03-21)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "COM"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "onsetDateTime": "1989-03-21"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:75e35b2e-be8d-5fa2-99c3-5431429602e4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "75e35b2e-be8d-5fa2-99c3-5431429602e4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>STD</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "STD"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fa5d4988-2076-53bc-bd31-6502eb4f34fe",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "fa5d4988-2076-53bc-bd31-6502eb4f34fe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>MYCOBAX (lot: LOT5899)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "19"
+      }
+     ],
+     "text": "MYCOBAX"
+    },
+    "patient": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT5899",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0e7f90e9-98eb-5bf1-b8f7-46ce0c4975d9",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "0e7f90e9-98eb-5bf1-b8f7-46ce0c4975d9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had mumpsvax vaccine (date: 2017)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "07"
+      }
+     ],
+     "text": "had mumpsvax vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "occurrenceDateTime": "2017",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bf17300a-66a3-57d2-8000-6f1aa5de392f",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "bf17300a-66a3-57d2-8000-6f1aa5de392f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Urine (date: 1990-02-21; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bilirubin, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "effectiveDateTime": "1990-02-21",
+    "performer": [
+     {
+      "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:81e5986e-e5e2-56e8-97b6-a6e27e55bf28",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "81e5986e-e5e2-56e8-97b6-a6e27e55bf28",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Eosinophil Count (reference range: see report; value: 190)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Eosinophil Count"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+     }
+    ],
+    "valueQuantity": {
+     "value": 190
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dd328f97-5891-5b22-ba17-50a43ee131e1",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "dd328f97-5891-5b22-ba17-50a43ee131e1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>White Blood Cells (date: 1978-12; value: 8.1) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26464-8"
+      }
+     ],
+     "text": "White Blood Cells"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "effectiveDateTime": "1978-12",
+    "performer": [
+     {
+      "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+     }
+    ],
+    "valueQuantity": {
+     "value": 8.1
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8ef0a35a-f28d-5c90-a6d0-4ad61bdf52c4",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "8ef0a35a-f28d-5c90-a6d0-4ad61bdf52c4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cortisol (date: 2007-03-03; value: 25.15)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Cortisol"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "effectiveDateTime": "2007-03-03",
+    "performer": [
+     {
+      "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+     }
+    ],
+    "valueQuantity": {
+     "value": 25.15
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:749dfe15-f385-5398-a53d-54de66469892",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "749dfe15-f385-5398-a53d-54de66469892",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>LD, Body Fluid (value: 752)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "LD, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:c5e9db23-7828-543c-a9bb-f98627c27009"
+     }
+    ],
+    "valueQuantity": {
+     "value": 752
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:32a8a50a-f17b-5b61-bb66-56466e8c4161",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "32a8a50a-f17b-5b61-bb66-56466e8c4161",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

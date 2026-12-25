@@ -1,0 +1,1251 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:8b4dce90-5bd0-51aa-b073-afa520766044"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:70e3d189-2870-55bc-b3e5-1f272a7da4ec",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "70e3d189-2870-55bc-b3e5-1f272a7da4ec",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:90482899-0fca-5220-bd0d-a9b4d85be5ef"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Rhapsido (dose: 1 tablet; frequency: daily; start date: 1969-05-14)</li><li>taking benicar every day (dose: 1 tablet; frequency: twice a day; start date: 2024-08)</li><li>metformin 10 mg daily</li><li>diclofenac (dose: 2 puffs; frequency: twice a day; reason: for stomach acid; route: oral)</li><li>spironolactone 100 mg every morning (end date: 1979-02; start date: 1982-06-19) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2717dfff-821d-5677-ba6b-ed41f3351e5f"
+       },
+       {
+        "reference": "urn:uuid:c449473b-f2df-57b6-b4f4-a2f280c3f4a3"
+       },
+       {
+        "reference": "urn:uuid:fb7374e2-99da-500a-b8a7-f8b3e781c925"
+       },
+       {
+        "reference": "urn:uuid:b69c4991-e29b-5dec-b455-9468429780ed"
+       },
+       {
+        "reference": "urn:uuid:f2f86ef5-1695-565c-9a15-910f444dee34"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tolerates bee stings fine [not yet reviewed by the person]</li><li>might be allergic to peanuts [not yet reviewed by the person]</li><li>my sister has a penicillin allergy (severity: Severe)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:81c8ffee-b956-592d-bfa9-28afcb0ae19a"
+       },
+       {
+        "reference": "urn:uuid:3c3dd7ef-d5a6-5909-9d3a-8870725b2f0b"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>chest pain pleuritic (onset date: 1962-06)</li><li>head ache (onset date: 1998-12-21)</li><li>Medical Conditions: I don't have psoriasis (onset date: 1994) [resolved, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0ed2a858-c11c-5e34-bc3e-2d10f6a1968b"
+       },
+       {
+        "reference": "urn:uuid:6f5bf777-f658-556f-b709-d00e613e0ea2"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had recombivax-peds vaccine</li><li>had novavax covid-19 vaccine, adjuvanted (us only) vaccine (date: 1995-08-01)</li><li>unvaccinated for Shingrix (date: 1978-04)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d5336287-b963-5719-ac4f-89db827b6639"
+       },
+       {
+        "reference": "urn:uuid:a6a1c836-555b-555d-83e4-e0ec700488a7"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PCI</li><li>Skin check by dermatology [inactive]</li><li>Colonoscopy (date: 1987-08-15) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7d372667-4af1-5567-8f6c-e900257818a8"
+       },
+       {
+        "reference": "urn:uuid:4c55cda0-eb69-5e3e-b223-7439be88c979"
+       },
+       {
+        "reference": "urn:uuid:7dc77603-b1f6-58e7-a0a8-9eb8eb61c11d"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lymphocytes, Percent (date: 1961-01-09; unit: %; value: 50)</li><li>Schistocytes (date: 1986-08-24; reference range: see report; value: OCCASIONAL)</li><li>WBC, Joint Fluid (date: 2011-02-11; value: 2033.5)</li><li>Monocytes (unit: %; value: 4.9)</li><li>Bilirubin, Direct (date: 1990-06-17; reference range: see report; unit: mg/dL; value: 1.8) [not yet reviewed by the person]</li><li>Osmolality, Urine (date: 1990-05; reference range: see report; value: 410) [inactive, not yet reviewed by the person]</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c3c552bd-8686-5641-a893-31a1b850364c"
+       },
+       {
+        "reference": "urn:uuid:388b6544-6b5d-5814-91f6-d1bb3ffffd97"
+       },
+       {
+        "reference": "urn:uuid:2eeff43f-6ceb-51bd-9306-1be0df18af34"
+       },
+       {
+        "reference": "urn:uuid:75e0b8af-0447-5cd5-922f-41f616446aae"
+       },
+       {
+        "reference": "urn:uuid:4b4296b2-08a0-5a93-99de-593087ccddc3"
+       },
+       {
+        "reference": "urn:uuid:5e1fde2f-62d8-56af-8e51-8c7c4ccb8df5"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1981)</li><li>Pacemaker</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:487f6786-2f8c-5e80-80a6-b10fafea081a"
+       },
+       {
+        "reference": "urn:uuid:208fcdb5-ec1e-5829-a39a-e744b9cfff7e"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "d36b1de8-9efd-5cd4-8fe6-3b5dc1075389",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person65 Synthetic, born 1991-09-22. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person65 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1991-09-22",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2717dfff-821d-5677-ba6b-ed41f3351e5f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "2717dfff-821d-5677-ba6b-ed41f3351e5f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Rhapsido (dose: 1 tablet; frequency: daily; start date: 1969-05-14)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Rhapsido"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "effectivePeriod": {
+     "start": "1969-05-14"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c449473b-f2df-57b6-b4f4-a2f280c3f4a3",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c449473b-f2df-57b6-b4f4-a2f280c3f4a3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking benicar every day (dose: 1 tablet; frequency: twice a day; start date: 2024-08)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "327503"
+      }
+     ],
+     "text": "taking benicar every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "effectivePeriod": {
+     "start": "2024-08"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fb7374e2-99da-500a-b8a7-f8b3e781c925",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "fb7374e2-99da-500a-b8a7-f8b3e781c925",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>metformin 10 mg daily</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6809"
+      }
+     ],
+     "text": "metformin 10 mg daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b69c4991-e29b-5dec-b455-9468429780ed",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b69c4991-e29b-5dec-b455-9468429780ed",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>diclofenac (dose: 2 puffs; frequency: twice a day; reason: for stomach acid; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "3355"
+      }
+     ],
+     "text": "diclofenac"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f2f86ef5-1695-565c-9a15-910f444dee34",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f2f86ef5-1695-565c-9a15-910f444dee34",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>spironolactone 100 mg every morning (end date: 1979-02; start date: 1982-06-19) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "9997"
+      }
+     ],
+     "text": "spironolactone 100 mg every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "effectivePeriod": {
+     "start": "1982-06-19",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:81c8ffee-b956-592d-bfa9-28afcb0ae19a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "81c8ffee-b956-592d-bfa9-28afcb0ae19a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tolerates bee stings fine [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "tolerates bee stings fine"
+    },
+    "patient": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3c3dd7ef-d5a6-5909-9d3a-8870725b2f0b",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "3c3dd7ef-d5a6-5909-9d3a-8870725b2f0b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>might be allergic to peanuts [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "might be allergic to peanuts"
+    },
+    "patient": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0ed2a858-c11c-5e34-bc3e-2d10f6a1968b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "0ed2a858-c11c-5e34-bc3e-2d10f6a1968b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>chest pain pleuritic (onset date: 1962-06)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "chest pain pleuritic"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "onsetDateTime": "1962-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6f5bf777-f658-556f-b709-d00e613e0ea2",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "6f5bf777-f658-556f-b709-d00e613e0ea2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>head ache (onset date: 1998-12-21)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "head ache"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "onsetDateTime": "1998-12-21"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d5336287-b963-5719-ac4f-89db827b6639",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "d5336287-b963-5719-ac4f-89db827b6639",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had recombivax-peds vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "08"
+      }
+     ],
+     "text": "had recombivax-peds vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a6a1c836-555b-555d-83e4-e0ec700488a7",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "a6a1c836-555b-555d-83e4-e0ec700488a7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had novavax covid-19 vaccine, adjuvanted (us only) vaccine (date: 1995-08-01)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "313"
+      }
+     ],
+     "text": "had novavax covid-19 vaccine, adjuvanted (us only) vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "occurrenceDateTime": "1995-08-01",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7d372667-4af1-5567-8f6c-e900257818a8",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "7d372667-4af1-5567-8f6c-e900257818a8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PCI</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PCI"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4c55cda0-eb69-5e3e-b223-7439be88c979",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "4c55cda0-eb69-5e3e-b223-7439be88c979",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7dc77603-b1f6-58e7-a0a8-9eb8eb61c11d",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "7dc77603-b1f6-58e7-a0a8-9eb8eb61c11d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1987-08-15) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "performedDateTime": "1987-08-15"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c3c552bd-8686-5641-a893-31a1b850364c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c3c552bd-8686-5641-a893-31a1b850364c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lymphocytes, Percent (date: 1961-01-09; unit: %; value: 50)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26478-8"
+      }
+     ],
+     "text": "Lymphocytes, Percent"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "effectiveDateTime": "1961-01-09",
+    "performer": [
+     {
+      "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+     }
+    ],
+    "valueQuantity": {
+     "value": 50,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:388b6544-6b5d-5814-91f6-d1bb3ffffd97",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "388b6544-6b5d-5814-91f6-d1bb3ffffd97",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Schistocytes (date: 1986-08-24; reference range: see report; value: OCCASIONAL)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "104779-4"
+      }
+     ],
+     "text": "Schistocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "effectiveDateTime": "1986-08-24",
+    "performer": [
+     {
+      "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+     }
+    ],
+    "valueString": "OCCASIONAL",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2eeff43f-6ceb-51bd-9306-1be0df18af34",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2eeff43f-6ceb-51bd-9306-1be0df18af34",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC, Joint Fluid (date: 2011-02-11; value: 2033.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26466-3"
+      }
+     ],
+     "text": "WBC, Joint Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "effectiveDateTime": "2011-02-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2033.5
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:75e0b8af-0447-5cd5-922f-41f616446aae",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "75e0b8af-0447-5cd5-922f-41f616446aae",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Monocytes (unit: %; value: 4.9)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26485-3"
+      }
+     ],
+     "text": "Monocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4.9,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4b4296b2-08a0-5a93-99de-593087ccddc3",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4b4296b2-08a0-5a93-99de-593087ccddc3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Direct (date: 1990-06-17; reference range: see report; unit: mg/dL; value: 1.8) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1968-7"
+      }
+     ],
+     "text": "Bilirubin, Direct"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "effectiveDateTime": "1990-06-17",
+    "performer": [
+     {
+      "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.8,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5e1fde2f-62d8-56af-8e51-8c7c4ccb8df5",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5e1fde2f-62d8-56af-8e51-8c7c4ccb8df5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Osmolality, Urine (date: 1990-05; reference range: see report; value: 410) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2695-5"
+      }
+     ],
+     "text": "Osmolality, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "effectiveDateTime": "1990-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+     }
+    ],
+    "valueQuantity": {
+     "value": 410
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:af7d45b5-924b-5213-86d4-f20d1e90bc8f",
+   "resource": {
+    "resourceType": "Device",
+    "id": "af7d45b5-924b-5213-86d4-f20d1e90bc8f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:487f6786-2f8c-5e80-80a6-b10fafea081a",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "487f6786-2f8c-5e80-80a6-b10fafea081a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1981)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "timingDateTime": "1981",
+    "device": {
+     "reference": "urn:uuid:af7d45b5-924b-5213-86d4-f20d1e90bc8f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3fe5c44a-fc1f-5cfd-8a61-55c83031ac0c",
+   "resource": {
+    "resourceType": "Device",
+    "id": "3fe5c44a-fc1f-5cfd-8a61-55c83031ac0c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:208fcdb5-ec1e-5829-a39a-e744b9cfff7e",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "208fcdb5-ec1e-5829-a39a-e744b9cfff7e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:d36b1de8-9efd-5cd4-8fe6-3b5dc1075389"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:3fe5c44a-fc1f-5cfd-8a61-55c83031ac0c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:90482899-0fca-5220-bd0d-a9b4d85be5ef",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "90482899-0fca-5220-bd0d-a9b4d85be5ef",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

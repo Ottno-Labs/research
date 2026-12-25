@@ -1,0 +1,1098 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:53e1dcb9-badb-523a-8699-0b5ff2c330d3"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:8694935e-0ab9-5350-9931-91162b05afe8",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "8694935e-0ab9-5350-9931-91162b05afe8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:bfec0624-2498-5b50-a8a1-46aeb1b22881"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking abilify every day (dose: 1 tablet; frequency: daily) [inactive, not yet reviewed by the person]</li><li>Cardura (dose: 5 mg; frequency: twice a day; route: oral)</li><li>hydrochlorothiazide/valsartan (dose: 5 mg; frequency: daily; reason: for blood sugar; route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0dacc1df-a424-5099-9558-6ed13d256a27"
+       },
+       {
+        "reference": "urn:uuid:1ad9d5ac-56cf-591c-af67-2c12c1f6a333"
+       },
+       {
+        "reference": "urn:uuid:acdc6aba-8a96-5047-911c-a3d3fc4c1a95"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>&amp;lt;already escaped&amp;gt; omeprazole</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:24587624-fbda-5609-92b1-f887b5da761d"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>abnormal loss of weight (onset date: 2001)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e73fce3e-25bc-52ee-95bb-bca4fe020d7a"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>BOOSTRIX (date: 1967-07-03)</li><li>had kinrix vaccine (lot: LOT8474)</li><li>FLUZONE High-Dose Trivalent Southern Hemisphere (date: 2000-06)</li><li>RECOMBIVAX-PEDS (lot: LOT1704)</li><li>my son got MMR</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e870501d-5fdb-54d5-9a05-b2ad642b9531"
+       },
+       {
+        "reference": "urn:uuid:6b425cb7-1815-528d-8388-ec2404fa394c"
+       },
+       {
+        "reference": "urn:uuid:45d82251-4c60-53ef-a9ff-131c218dbed4"
+       },
+       {
+        "reference": "urn:uuid:d0571fa7-6bcf-51f4-afae-5c1d866edd7d"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Injection of botulinum toxin (date: 2017-01-03) [inactive]</li><li>Castration (date: 1971)</li><li>Gastrectomy (date: 1961-05-23; facility: Synthetic General Hospital)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:551b076f-9d69-5dd6-8ca4-5d6d1643b4d4"
+       },
+       {
+        "reference": "urn:uuid:9f2fbf77-0795-5e73-86b7-ad5d30f8d23a"
+       },
+       {
+        "reference": "urn:uuid:7822f7e3-3d48-5872-bde6-8bd76168fb06"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Albumin, Body Fluid (unit: g/dL; value: 3)</li><li>Hepatitis B Virus Core Antibody (date: 2017-02; reference range: see report; value: NEGATIVE) [not yet reviewed by the person]</li><li>Parathyroid Hormone (date: 1969; value: 59.5)</li><li>Uric Acid (date: 2011-08-01; value: 2.4) [inactive]</li><li>WBC Casts, Urine (value: 0-2)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e79bf991-0986-592d-8909-52f0a4bce1f6"
+       },
+       {
+        "reference": "urn:uuid:0761dda6-5e06-53e9-a285-1902ae51827d"
+       },
+       {
+        "reference": "urn:uuid:ca04db34-8d73-58bc-bbdb-10c89c09a70f"
+       },
+       {
+        "reference": "urn:uuid:2b0a8b66-3681-53cb-b5e3-3c234c250385"
+       },
+       {
+        "reference": "urn:uuid:f9e9bb5a-c152-54d7-bbad-6f1062a40557"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1982-08-20) [inactive]</li><li>Left knee implant</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d81f532e-70ef-59eb-a294-109a0cb5499d"
+       },
+       {
+        "reference": "urn:uuid:6c62e08b-9a01-5bac-aae9-59f9ab8111fa"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "89b5babf-5ca9-570a-9e64-d6ea68dd4af8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person12 Synthetic, born 1990-06-22. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person12"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1990-06-22",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0dacc1df-a424-5099-9558-6ed13d256a27",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0dacc1df-a424-5099-9558-6ed13d256a27",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking abilify every day (dose: 1 tablet; frequency: daily) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "352393"
+      }
+     ],
+     "text": "taking abilify every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1ad9d5ac-56cf-591c-af67-2c12c1f6a333",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1ad9d5ac-56cf-591c-af67-2c12c1f6a333",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cardura (dose: 5 mg; frequency: twice a day; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "196468"
+      }
+     ],
+     "text": "Cardura"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:acdc6aba-8a96-5047-911c-a3d3fc4c1a95",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "acdc6aba-8a96-5047-911c-a3d3fc4c1a95",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hydrochlorothiazide/valsartan (dose: 5 mg; frequency: daily; reason: for blood sugar; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "214626"
+      }
+     ],
+     "text": "hydrochlorothiazide/valsartan"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:24587624-fbda-5609-92b1-f887b5da761d",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "24587624-fbda-5609-92b1-f887b5da761d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>&amp;lt;already escaped&amp;gt; omeprazole</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "&lt;already escaped&gt; omeprazole"
+    },
+    "patient": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e73fce3e-25bc-52ee-95bb-bca4fe020d7a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e73fce3e-25bc-52ee-95bb-bca4fe020d7a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>abnormal loss of weight (onset date: 2001)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "267024001"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R63.4"
+      }
+     ],
+     "text": "abnormal loss of weight"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "onsetDateTime": "2001"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e870501d-5fdb-54d5-9a05-b2ad642b9531",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "e870501d-5fdb-54d5-9a05-b2ad642b9531",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>BOOSTRIX (date: 1967-07-03)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "115"
+      }
+     ],
+     "text": "BOOSTRIX"
+    },
+    "patient": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "occurrenceDateTime": "1967-07-03",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6b425cb7-1815-528d-8388-ec2404fa394c",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "6b425cb7-1815-528d-8388-ec2404fa394c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had kinrix vaccine (lot: LOT8474)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "130"
+      }
+     ],
+     "text": "had kinrix vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT8474",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:45d82251-4c60-53ef-a9ff-131c218dbed4",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "45d82251-4c60-53ef-a9ff-131c218dbed4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FLUZONE High-Dose Trivalent Southern Hemisphere (date: 2000-06)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "337"
+      }
+     ],
+     "text": "FLUZONE High-Dose Trivalent Southern Hemisphere"
+    },
+    "patient": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "occurrenceDateTime": "2000-06",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d0571fa7-6bcf-51f4-afae-5c1d866edd7d",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "d0571fa7-6bcf-51f4-afae-5c1d866edd7d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RECOMBIVAX-PEDS (lot: LOT1704)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "08"
+      }
+     ],
+     "text": "RECOMBIVAX-PEDS"
+    },
+    "patient": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT1704",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:551b076f-9d69-5dd6-8ca4-5d6d1643b4d4",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "551b076f-9d69-5dd6-8ca4-5d6d1643b4d4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Injection of botulinum toxin (date: 2017-01-03) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Injection of botulinum toxin"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "performedDateTime": "2017-01-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9f2fbf77-0795-5e73-86b7-ad5d30f8d23a",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "9f2fbf77-0795-5e73-86b7-ad5d30f8d23a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Castration (date: 1971)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "274480009"
+      }
+     ],
+     "text": "Castration"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "performedDateTime": "1971"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7822f7e3-3d48-5872-bde6-8bd76168fb06",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "7822f7e3-3d48-5872-bde6-8bd76168fb06",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gastrectomy (date: 1961-05-23; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "26452005"
+      }
+     ],
+     "text": "Gastrectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "performedDateTime": "1961-05-23",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e79bf991-0986-592d-8909-52f0a4bce1f6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e79bf991-0986-592d-8909-52f0a4bce1f6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Albumin, Body Fluid (unit: g/dL; value: 3)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1747-5"
+      }
+     ],
+     "text": "Albumin, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0761dda6-5e06-53e9-a285-1902ae51827d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "0761dda6-5e06-53e9-a285-1902ae51827d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hepatitis B Virus Core Antibody (date: 2017-02; reference range: see report; value: NEGATIVE) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "16933-4"
+      }
+     ],
+     "text": "Hepatitis B Virus Core Antibody"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "effectiveDateTime": "2017-02",
+    "performer": [
+     {
+      "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+     }
+    ],
+    "valueString": "NEGATIVE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ca04db34-8d73-58bc-bbdb-10c89c09a70f",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ca04db34-8d73-58bc-bbdb-10c89c09a70f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Parathyroid Hormone (date: 1969; value: 59.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Parathyroid Hormone"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "effectiveDateTime": "1969",
+    "performer": [
+     {
+      "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+     }
+    ],
+    "valueQuantity": {
+     "value": 59.5
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2b0a8b66-3681-53cb-b5e3-3c234c250385",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2b0a8b66-3681-53cb-b5e3-3c234c250385",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Uric Acid (date: 2011-08-01; value: 2.4) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Uric Acid"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "effectiveDateTime": "2011-08-01",
+    "performer": [
+     {
+      "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.4
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f9e9bb5a-c152-54d7-bbad-6f1062a40557",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f9e9bb5a-c152-54d7-bbad-6f1062a40557",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC Casts, Urine (value: 0-2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "88976-6"
+      }
+     ],
+     "text": "WBC Casts, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+     }
+    ],
+    "valueString": "0-2"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5bdfd65d-2fdd-544c-86e9-698467222ffe",
+   "resource": {
+    "resourceType": "Device",
+    "id": "5bdfd65d-2fdd-544c-86e9-698467222ffe",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d81f532e-70ef-59eb-a294-109a0cb5499d",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "d81f532e-70ef-59eb-a294-109a0cb5499d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1982-08-20) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "timingDateTime": "1982-08-20",
+    "device": {
+     "reference": "urn:uuid:5bdfd65d-2fdd-544c-86e9-698467222ffe"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:db603488-cb88-5770-ad27-0bb0a69a5b58",
+   "resource": {
+    "resourceType": "Device",
+    "id": "db603488-cb88-5770-ad27-0bb0a69a5b58",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6c62e08b-9a01-5bac-aae9-59f9ab8111fa",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "6c62e08b-9a01-5bac-aae9-59f9ab8111fa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:89b5babf-5ca9-570a-9e64-d6ea68dd4af8"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:db603488-cb88-5770-ad27-0bb0a69a5b58"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bfec0624-2498-5b50-a8a1-46aeb1b22881",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "bfec0624-2498-5b50-a8a1-46aeb1b22881",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

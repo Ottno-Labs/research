@@ -1,0 +1,658 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:9ed6afb1-3e49-5b7a-a39b-d6a2be469de3"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:9af2a9ca-9847-5585-bdd9-65b5c1cb73e5",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "9af2a9ca-9847-5585-bdd9-65b5c1cb73e5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:5275e06c-51b4-5fe2-9804-bff15eee2886"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lopressor (dose: 10 mg; frequency: twice a day; reason: for cholesterol management; start date: 1964-01) [inactive]</li><li>taking cozaar every day (route: oral)</li><li>albuterol 1 tablet at night (route: oral; start date: 1976)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:991287ea-d2b6-51ae-93f6-40820181f821"
+       },
+       {
+        "reference": "urn:uuid:91d14770-e583-58d5-b027-8c3389549479"
+       },
+       {
+        "reference": "urn:uuid:b8c5e003-5472-5d53-839a-009be5e34fae"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings (rash) (reaction: swelling)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7ab8ed52-78d8-5f27-8341-2dde7b20ee5d"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>should he gout (resolved date: 2011) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a0372e39-773b-5937-b03e-7efbd0c755d6"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Flucelvax trivalent, preservative free (date: 1966; lot: LOT2766)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8c980016-9a42-51cf-a377-07a18edde253"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Macrophage, CSF (date: 2002-05; reference range: see report; unit: %; value: 12)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4fce42b7-bbf4-57e7-b453-c26303223d1d"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 2009)</li><li>Contact lenses (implanted date: 2001-04)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b79f21aa-df9c-5f0e-8a36-62960e99885a"
+       },
+       {
+        "reference": "urn:uuid:54ee2de8-8da8-5afe-b982-123ed8ad8998"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "1943bfe9-0eb3-5038-b7f3-b0e17438ed6d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person31 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person31 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "male",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:991287ea-d2b6-51ae-93f6-40820181f821",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "991287ea-d2b6-51ae-93f6-40820181f821",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lopressor (dose: 10 mg; frequency: twice a day; reason: for cholesterol management; start date: 1964-01) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "203344"
+      }
+     ],
+     "text": "Lopressor"
+    },
+    "subject": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "effectivePeriod": {
+     "start": "1964-01",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:91d14770-e583-58d5-b027-8c3389549479",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "91d14770-e583-58d5-b027-8c3389549479",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking cozaar every day (route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "151558"
+      }
+     ],
+     "text": "taking cozaar every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b8c5e003-5472-5d53-839a-009be5e34fae",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b8c5e003-5472-5d53-839a-009be5e34fae",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>albuterol 1 tablet at night (route: oral; start date: 1976)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "435"
+      }
+     ],
+     "text": "albuterol 1 tablet at night"
+    },
+    "subject": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "effectivePeriod": {
+     "start": "1976"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7ab8ed52-78d8-5f27-8341-2dde7b20ee5d",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "7ab8ed52-78d8-5f27-8341-2dde7b20ee5d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings (rash) (reaction: swelling)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings (rash)"
+    },
+    "patient": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a0372e39-773b-5937-b03e-7efbd0c755d6",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "a0372e39-773b-5937-b03e-7efbd0c755d6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>should he gout (resolved date: 2011) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "should he gout"
+    },
+    "subject": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "abatementDateTime": "2011"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8c980016-9a42-51cf-a377-07a18edde253",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "8c980016-9a42-51cf-a377-07a18edde253",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Flucelvax trivalent, preservative free (date: 1966; lot: LOT2766)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "153"
+      }
+     ],
+     "text": "Flucelvax trivalent, preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "occurrenceDateTime": "1966",
+    "lotNumber": "LOT2766",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4fce42b7-bbf4-57e7-b453-c26303223d1d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4fce42b7-bbf4-57e7-b453-c26303223d1d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Macrophage, CSF (date: 2002-05; reference range: see report; unit: %; value: 12)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Macrophage, CSF"
+    },
+    "subject": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "effectiveDateTime": "2002-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+     }
+    ],
+    "valueQuantity": {
+     "value": 12,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:35c231d6-f049-5892-a5f0-145848818ba0",
+   "resource": {
+    "resourceType": "Device",
+    "id": "35c231d6-f049-5892-a5f0-145848818ba0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b79f21aa-df9c-5f0e-8a36-62960e99885a",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "b79f21aa-df9c-5f0e-8a36-62960e99885a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 2009)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "timingDateTime": "2009",
+    "device": {
+     "reference": "urn:uuid:35c231d6-f049-5892-a5f0-145848818ba0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7a15a5f8-38d5-5ee0-87a5-ad28bca3dbe3",
+   "resource": {
+    "resourceType": "Device",
+    "id": "7a15a5f8-38d5-5ee0-87a5-ad28bca3dbe3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:54ee2de8-8da8-5afe-b982-123ed8ad8998",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "54ee2de8-8da8-5afe-b982-123ed8ad8998",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses (implanted date: 2001-04)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:1943bfe9-0eb3-5038-b7f3-b0e17438ed6d"
+    },
+    "timingDateTime": "2001-04",
+    "device": {
+     "reference": "urn:uuid:7a15a5f8-38d5-5ee0-87a5-ad28bca3dbe3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5275e06c-51b4-5fe2-9804-bff15eee2886",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "5275e06c-51b4-5fe2-9804-bff15eee2886",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

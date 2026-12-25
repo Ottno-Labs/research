@@ -1,0 +1,749 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:f7010fd4-2f67-54b2-a018-b9b036e87299"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:ee920da9-53e6-5a7e-8d82-6b6ea50347bf",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "ee920da9-53e6-5a7e-8d82-6b6ea50347bf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:42c01cb8-6c49-5dd1-b316-bca673c08bb6"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking zanaflex every day (dose: 1 tablet; frequency: twice a day; reason: for blood pressure control)</li><li>lisinopril, never miss a dose (dose: 2 puffs; frequency: twice a day; reason: for thyroid replacement; start date: 2019-03) [not yet reviewed by the person]</li><li>taking thalitone every day</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7ee66745-101f-5c88-a927-5e58eededc3d"
+       },
+       {
+        "reference": "urn:uuid:af80c5e3-6d99-5792-b84a-6abcd6a48c3f"
+       },
+       {
+        "reference": "urn:uuid:c98d1e29-76bd-5762-abeb-95f79f8e04e6"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latex intolerance (severity: pretty bad)</li><li>not allergic to latex (reaction: hives) [resolved, not yet reviewed by the person]</li><li>codeine: no</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:062f0556-d095-5601-8b84-bd13e45941d0"
+       },
+       {
+        "reference": "urn:uuid:05d8609a-606a-5d93-af32-24e523ffc714"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>type 2 diabetes unlikely (onset date: 1972-01-17; resolved date: 1977-03) [inactive]</li><li>DVT (onset date: 2000-01-26)</li><li>Medical Conditions: not to be glaucoma (onset date: 1960-09)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:fa2dfa70-133b-5ce4-9d94-8071e4a75893"
+       },
+       {
+        "reference": "urn:uuid:747a3bce-21c7-595d-bfbe-16adb610251c"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>flu shot (date: 1960-02)</li><li>Childhood shots all done [not yet reviewed by the person]</li><li>MMR, no reaction [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9c852f7c-b3fa-590c-980f-55315d6266e1"
+       },
+       {
+        "reference": "urn:uuid:d31a8ef6-967a-55f7-b87f-75b103457614"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Monocytes, CSF (date: 1983-04; reference range: see report; unit: %; value: 3)</li><li>Mesothelial Cell, Ascites (value: 2)</li><li>Glucose (date: 2000; value: 130.5)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:347adfef-cded-5796-b473-5bed14b5fb8d"
+       },
+       {
+        "reference": "urn:uuid:17544d07-16b1-59f7-bb6e-7255a009e283"
+       },
+       {
+        "reference": "urn:uuid:b2f88247-49aa-5cb1-905c-af04c3f58ad6"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "e7c11bc8-bdf7-5d10-84a2-82b42364315e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person112 Synthetic, born 2001-05-01. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person112"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "2001-05-01",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7ee66745-101f-5c88-a927-5e58eededc3d",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7ee66745-101f-5c88-a927-5e58eededc3d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking zanaflex every day (dose: 1 tablet; frequency: twice a day; reason: for blood pressure control)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "153736"
+      }
+     ],
+     "text": "taking zanaflex every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood pressure control"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:af80c5e3-6d99-5792-b84a-6abcd6a48c3f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "af80c5e3-6d99-5792-b84a-6abcd6a48c3f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lisinopril, never miss a dose (dose: 2 puffs; frequency: twice a day; reason: for thyroid replacement; start date: 2019-03) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "lisinopril, never miss a dose"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "effectivePeriod": {
+     "start": "2019-03"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c98d1e29-76bd-5762-abeb-95f79f8e04e6",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c98d1e29-76bd-5762-abeb-95f79f8e04e6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking thalitone every day</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "203477"
+      }
+     ],
+     "text": "taking thalitone every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:062f0556-d095-5601-8b84-bd13e45941d0",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "062f0556-d095-5601-8b84-bd13e45941d0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latex intolerance (severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "latex intolerance"
+    },
+    "patient": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:05d8609a-606a-5d93-af32-24e523ffc714",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "05d8609a-606a-5d93-af32-24e523ffc714",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>not allergic to latex (reaction: hives) [resolved, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "not allergic to latex"
+    },
+    "patient": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fa2dfa70-133b-5ce4-9d94-8071e4a75893",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "fa2dfa70-133b-5ce4-9d94-8071e4a75893",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>type 2 diabetes unlikely (onset date: 1972-01-17; resolved date: 1977-03) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "type 2 diabetes unlikely"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "onsetDateTime": "1972-01-17",
+    "abatementDateTime": "1977-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:747a3bce-21c7-595d-bfbe-16adb610251c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "747a3bce-21c7-595d-bfbe-16adb610251c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>DVT (onset date: 2000-01-26)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "DVT"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "onsetDateTime": "2000-01-26"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9c852f7c-b3fa-590c-980f-55315d6266e1",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "9c852f7c-b3fa-590c-980f-55315d6266e1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>flu shot (date: 1960-02)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "88"
+      }
+     ],
+     "text": "flu shot"
+    },
+    "patient": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "occurrenceDateTime": "1960-02",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d31a8ef6-967a-55f7-b87f-75b103457614",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "d31a8ef6-967a-55f7-b87f-75b103457614",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Childhood shots all done [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "Childhood shots all done"
+    },
+    "patient": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:347adfef-cded-5796-b473-5bed14b5fb8d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "347adfef-cded-5796-b473-5bed14b5fb8d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Monocytes, CSF (date: 1983-04; reference range: see report; unit: %; value: 3)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Monocytes, CSF"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "effectiveDateTime": "1983-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:17544d07-16b1-59f7-bb6e-7255a009e283",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "17544d07-16b1-59f7-bb6e-7255a009e283",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mesothelial Cell, Ascites (value: 2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Mesothelial Cell, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b2f88247-49aa-5cb1-905c-af04c3f58ad6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b2f88247-49aa-5cb1-905c-af04c3f58ad6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose (date: 2000; value: 130.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glucose"
+    },
+    "subject": {
+     "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+    },
+    "effectiveDateTime": "2000",
+    "performer": [
+     {
+      "reference": "urn:uuid:e7c11bc8-bdf7-5d10-84a2-82b42364315e"
+     }
+    ],
+    "valueQuantity": {
+     "value": 130.5
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:42c01cb8-6c49-5dd1-b316-bca673c08bb6",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "42c01cb8-6c49-5dd1-b316-bca673c08bb6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

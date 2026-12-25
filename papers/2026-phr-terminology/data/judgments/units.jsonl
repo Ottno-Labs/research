@@ -1,0 +1,245 @@
+{"input": "hospital", "platform": "mg/dL", "reference": "mg/dL", "results_in_the_data_set": 14922, "unit": "mg/dL", "verdict": "correct"}
+{"input": "hospital", "platform": "meq/L", "reference": "meq/L", "results_in_the_data_set": 13851, "unit": "mEq/L", "verdict": "correct"}
+{"input": "hospital", "platform": "%", "reference": "%", "results_in_the_data_set": 10988, "unit": "%", "verdict": "correct"}
+{"input": "hospital", "platform": null, "reference": null, "results_in_the_data_set": 9706, "unit": "", "verdict": "rightly not mapped"}
+{"input": "hospital", "platform": "10*3/uL", "reference": "10*3/uL", "results_in_the_data_set": 4110, "unit": "K/uL", "verdict": "correct"}
+{"input": "hospital", "platform": "[IU]/L", "reference": "[IU]/L", "results_in_the_data_set": 2871, "unit": "IU/L", "verdict": "correct"}
+{"input": "hospital", "platform": "s", "reference": "s", "results_in_the_data_set": 2711, "unit": "sec", "verdict": "correct"}
+{"input": "hospital", "platform": "g/dL", "reference": "g/dL", "results_in_the_data_set": 2641, "unit": "g/dL", "verdict": "correct"}
+{"input": "hospital", "platform": "mm[Hg]", "reference": "mm[Hg]", "results_in_the_data_set": 2381, "unit": "mm Hg", "verdict": "correct"}
+{"input": "hospital", "platform": "pg", "reference": "pg", "results_in_the_data_set": 2007, "unit": "pg", "verdict": "correct"}
+{"input": "hospital", "platform": "fL", "reference": "fL", "results_in_the_data_set": 2007, "unit": "fL", "verdict": "correct"}
+{"input": "hospital", "platform": "10*6/uL", "reference": "10*6/uL", "results_in_the_data_set": 2007, "unit": "m/uL", "verdict": "correct"}
+{"input": "hospital", "platform": null, "reference": null, "results_in_the_data_set": 1527, "unit": "units", "verdict": "rightly not mapped"}
+{"input": "hospital", "platform": "mmol/L", "reference": "mmol/L", "results_in_the_data_set": 1136, "unit": "mmol/L", "verdict": "correct"}
+{"input": "hospital", "platform": "ng/mL", "reference": "ng/mL", "results_in_the_data_set": 806, "unit": "ng/mL", "verdict": "correct"}
+{"input": "hospital", "platform": null, "reference": "/[HPF]", "results_in_the_data_set": 710, "unit": "#/hpf", "verdict": "not mapped"}
+{"input": "hospital", "platform": "ug/mL", "reference": "ug/mL", "results_in_the_data_set": 348, "unit": "ug/mL", "verdict": "correct"}
+{"input": "hospital", "platform": null, "reference": "[EU]/dL", "results_in_the_data_set": 241, "unit": "EU/dL", "verdict": "not mapped"}
+{"input": "hospital", "platform": null, "reference": "/uL", "results_in_the_data_set": 210, "unit": "#/uL", "verdict": "not mapped"}
+{"input": "hospital", "platform": "ug/dL", "reference": "ug/dL", "results_in_the_data_set": 177, "unit": "ug/dL", "verdict": "correct"}
+{"input": "hospital", "platform": "mosm/kg", "reference": "mosm/kg", "results_in_the_data_set": 101, "unit": "mOsm/kg", "verdict": "correct"}
+{"input": "hospital", "platform": "s", "reference": "s", "results_in_the_data_set": 89, "unit": "SECONDS", "verdict": "correct"}
+{"input": "hospital", "platform": "pg/mL", "reference": "pg/mL", "results_in_the_data_set": 81, "unit": "pg/mL", "verdict": "correct"}
+{"input": "hospital", "platform": "u[IU]/mL", "reference": "u[IU]/mL", "results_in_the_data_set": 66, "unit": "uIU/mL", "verdict": "correct"}
+{"input": "hospital", "platform": null, "reference": "/[LPF]", "results_in_the_data_set": 60, "unit": "#/lpf", "verdict": "not mapped"}
+{"input": "hospital", "platform": "umol/L", "reference": "umol/L", "results_in_the_data_set": 59, "unit": "umol/L", "verdict": "correct"}
+{"input": "hospital", "platform": "{ratio}", "reference": "{ratio}", "results_in_the_data_set": 44, "unit": "Ratio", "verdict": "correct"}
+{"input": "hospital", "platform": null, "reference": "L/min", "results_in_the_data_set": 44, "unit": "L/min", "verdict": "not mapped"}
+{"input": "hospital", "platform": "ng/mL", "reference": "ng/mL", "results_in_the_data_set": 40, "unit": "ng/ml", "verdict": "correct"}
+{"input": "hospital", "platform": "ng/dL", "reference": "ng/dL", "results_in_the_data_set": 34, "unit": "ng/dL", "verdict": "correct"}
+{"input": "hospital", "platform": "U/mL", "reference": "U/mL", "results_in_the_data_set": 14, "unit": "U/mL", "verdict": "correct"}
+{"input": "hospital", "platform": "mosm/kg", "reference": "mosm/kg", "results_in_the_data_set": 13, "unit": "MOSM/KG", "verdict": "correct"}
+{"input": "hospital", "platform": "mg/dL", "reference": "mg/dL", "results_in_the_data_set": 11, "unit": "MG/DL", "verdict": "correct"}
+{"input": "hospital", "platform": "m[IU]/mL", "reference": "m[IU]/mL", "results_in_the_data_set": 11, "unit": "mIU/mL", "verdict": "correct"}
+{"input": "hospital", "platform": "mm[Hg]", "reference": "mm[Hg]", "results_in_the_data_set": 10, "unit": "MM HG", "verdict": "correct"}
+{"input": "hospital", "platform": null, "reference": "u[IU]/mL", "results_in_the_data_set": 7, "unit": "uU/ML", "verdict": "not mapped"}
+{"input": "hospital", "platform": "mL", "reference": "mL", "results_in_the_data_set": 5, "unit": "mL", "verdict": "correct"}
+{"input": "hospital", "platform": null, "reference": null, "results_in_the_data_set": 5, "unit": "+/-", "verdict": "rightly not mapped"}
+{"input": "hospital", "platform": "meq/L", "reference": "meq/L", "results_in_the_data_set": 5, "unit": "MEQ/L", "verdict": "correct"}
+{"input": "hospital", "platform": null, "reference": null, "results_in_the_data_set": 5, "unit": "UNITS", "verdict": "rightly not mapped"}
+{"input": "hospital", "platform": "mg/L", "reference": "mg/L", "results_in_the_data_set": 4, "unit": "mg/L", "verdict": "correct"}
+{"input": "hospital", "platform": "mm/h", "reference": "mm/h", "results_in_the_data_set": 3, "unit": "mm/hr", "verdict": "correct"}
+{"input": "hospital", "platform": "mg/g", "reference": "mg/g", "results_in_the_data_set": 3, "unit": "mg/g", "verdict": "correct"}
+{"input": "hospital", "platform": null, "reference": null, "results_in_the_data_set": 1, "unit": "Pos/Neg", "verdict": "rightly not mapped"}
+{"input": "hospital", "platform": "U/L", "reference": "U/L", "results_in_the_data_set": 1, "unit": "U/L", "verdict": "correct"}
+{"input": "hospital", "platform": null, "reference": "U/g{Hb}", "results_in_the_data_set": 1, "unit": "U/g/Hb", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": "mg/dL", "reference": "mg/dL", "unit": " mg/dL ", "variant_of": "mg/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mg/dL", "reference": "mg/dL", "unit": "MG/DL", "variant_of": "mg/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mg/dL", "reference": "mg/dL", "unit": "mg / dL", "variant_of": "mg/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mg/dL", "reference": "mg/dL", "unit": "mg per dL", "variant_of": "mg/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mg/dL", "reference": "mg/dL", "unit": "mg/dl", "variant_of": "mg/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "meq/L", "reference": "meq/L", "unit": " mEq/L ", "variant_of": "mEq/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "meq/L", "reference": "meq/L", "unit": "MEQ/L", "variant_of": "mEq/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "meq/L", "reference": "meq/L", "unit": "mEq / L", "variant_of": "mEq/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "meq/L", "reference": "meq/L", "unit": "mEq per L", "variant_of": "mEq/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "meq/L", "reference": "meq/L", "unit": "meq/l", "variant_of": "mEq/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "%", "reference": "%", "unit": " % ", "variant_of": "%", "verdict": "correct"}
+{"input": "spelling variant", "platform": "10*3/uL", "reference": "10*3/uL", "unit": " K/uL ", "variant_of": "K/uL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "10*3/uL", "reference": "10*3/uL", "unit": "K / uL", "variant_of": "K/uL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "10*3/uL", "reference": "10*3/uL", "unit": "K per uL", "variant_of": "K/uL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "10*3/uL", "reference": "10*3/uL", "unit": "K/UL", "variant_of": "K/uL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "10*3/uL", "reference": "10*3/uL", "unit": "k/ul", "variant_of": "K/uL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "[IU]/L", "reference": "[IU]/L", "unit": " IU/L ", "variant_of": "IU/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "[IU]/L", "reference": "[IU]/L", "unit": "IU / L", "variant_of": "IU/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "[IU]/L", "reference": "[IU]/L", "unit": "IU per L", "variant_of": "IU/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "[IU]/L", "reference": "[IU]/L", "unit": "iu/l", "variant_of": "IU/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "s", "reference": "s", "unit": " sec ", "variant_of": "sec", "verdict": "correct"}
+{"input": "spelling variant", "platform": "s", "reference": "s", "unit": "SEC", "variant_of": "sec", "verdict": "correct"}
+{"input": "spelling variant", "platform": "g/dL", "reference": "g/dL", "unit": " g/dL ", "variant_of": "g/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "g/dL", "reference": "g/dL", "unit": "G/DL", "variant_of": "g/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "g/dL", "reference": "g/dL", "unit": "g / dL", "variant_of": "g/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "g/dL", "reference": "g/dL", "unit": "g per dL", "variant_of": "g/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "g/dL", "reference": "g/dL", "unit": "g/dl", "variant_of": "g/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mm[Hg]", "reference": "mm[Hg]", "unit": " mm Hg ", "variant_of": "mm Hg", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mm[Hg]", "reference": "mm[Hg]", "unit": "MM HG", "variant_of": "mm Hg", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mm[Hg]", "reference": "mm[Hg]", "unit": "mm hg", "variant_of": "mm Hg", "verdict": "correct"}
+{"input": "spelling variant", "platform": "pg", "reference": "pg", "unit": " pg ", "variant_of": "pg", "verdict": "correct"}
+{"input": "spelling variant", "platform": "pg", "reference": "pg", "unit": "PG", "variant_of": "pg", "verdict": "correct"}
+{"input": "spelling variant", "platform": "fL", "reference": "fL", "unit": " fL ", "variant_of": "fL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "fL", "reference": "fL", "unit": "FL", "variant_of": "fL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "fL", "reference": "fL", "unit": "fl", "variant_of": "fL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "10*6/uL", "reference": "10*6/uL", "unit": " m/uL ", "variant_of": "m/uL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "10*6/uL", "reference": "10*6/uL", "unit": "M/UL", "variant_of": "m/uL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "10*6/uL", "reference": "10*6/uL", "unit": "m / uL", "variant_of": "m/uL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "10*6/uL", "reference": "10*6/uL", "unit": "m per uL", "variant_of": "m/uL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "10*6/uL", "reference": "10*6/uL", "unit": "m/ul", "variant_of": "m/uL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mmol/L", "reference": "mmol/L", "unit": " mmol/L ", "variant_of": "mmol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mmol/L", "reference": "mmol/L", "unit": "MMOL/L", "variant_of": "mmol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mmol/L", "reference": "mmol/L", "unit": "mmol / L", "variant_of": "mmol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mmol/L", "reference": "mmol/L", "unit": "mmol per L", "variant_of": "mmol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mmol/L", "reference": "mmol/L", "unit": "mmol/l", "variant_of": "mmol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ng/mL", "reference": "ng/mL", "unit": " ng/mL ", "variant_of": "ng/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ng/mL", "reference": "ng/mL", "unit": "NG/ML", "variant_of": "ng/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ng/mL", "reference": "ng/mL", "unit": "ng / mL", "variant_of": "ng/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ng/mL", "reference": "ng/mL", "unit": "ng per mL", "variant_of": "ng/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ng/mL", "reference": "ng/mL", "unit": "ng/ml", "variant_of": "ng/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": null, "reference": "/[HPF]", "unit": " #/hpf ", "variant_of": "#/hpf", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "/[HPF]", "unit": "# / hpf", "variant_of": "#/hpf", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "/[HPF]", "unit": "# per hpf", "variant_of": "#/hpf", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "/[HPF]", "unit": "#/HPF", "variant_of": "#/hpf", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": "ug/mL", "reference": "ug/mL", "unit": " ug/mL ", "variant_of": "ug/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/mL", "reference": "ug/mL", "unit": "UG/ML", "variant_of": "ug/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/mL", "reference": "ug/mL", "unit": "mcg/mL", "variant_of": "ug/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/mL", "reference": "ug/mL", "unit": "ug / mL", "variant_of": "ug/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/mL", "reference": "ug/mL", "unit": "ug per mL", "variant_of": "ug/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/mL", "reference": "ug/mL", "unit": "ug/ml", "variant_of": "ug/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/mL", "reference": "ug/mL", "unit": "µg/mL", "variant_of": "ug/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/mL", "reference": "ug/mL", "unit": "μg/mL", "variant_of": "ug/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": null, "reference": "[EU]/dL", "unit": " EU/dL ", "variant_of": "EU/dL", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "[EU]/dL", "unit": "EU / dL", "variant_of": "EU/dL", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "[EU]/dL", "unit": "EU per dL", "variant_of": "EU/dL", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "[EU]/dL", "unit": "EU/DL", "variant_of": "EU/dL", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "[EU]/dL", "unit": "eu/dl", "variant_of": "EU/dL", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "/uL", "unit": " #/uL ", "variant_of": "#/uL", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "/uL", "unit": "# / uL", "variant_of": "#/uL", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "/uL", "unit": "# per uL", "variant_of": "#/uL", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "/uL", "unit": "#/UL", "variant_of": "#/uL", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "/uL", "unit": "#/ul", "variant_of": "#/uL", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": "ug/dL", "reference": "ug/dL", "unit": " ug/dL ", "variant_of": "ug/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/dL", "reference": "ug/dL", "unit": "UG/DL", "variant_of": "ug/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/dL", "reference": "ug/dL", "unit": "mcg/dL", "variant_of": "ug/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/dL", "reference": "ug/dL", "unit": "ug / dL", "variant_of": "ug/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/dL", "reference": "ug/dL", "unit": "ug per dL", "variant_of": "ug/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/dL", "reference": "ug/dL", "unit": "ug/dl", "variant_of": "ug/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/dL", "reference": "ug/dL", "unit": "µg/dL", "variant_of": "ug/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "ug/dL", "reference": "ug/dL", "unit": "μg/dL", "variant_of": "ug/dL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mosm/kg", "reference": "mosm/kg", "unit": " mOsm/kg ", "variant_of": "mOsm/kg", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mosm/kg", "reference": "mosm/kg", "unit": "MOSM/KG", "variant_of": "mOsm/kg", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mosm/kg", "reference": "mosm/kg", "unit": "mOsm / kg", "variant_of": "mOsm/kg", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mosm/kg", "reference": "mosm/kg", "unit": "mOsm per kg", "variant_of": "mOsm/kg", "verdict": "correct"}
+{"input": "spelling variant", "platform": "mosm/kg", "reference": "mosm/kg", "unit": "mosm/kg", "variant_of": "mOsm/kg", "verdict": "correct"}
+{"input": "spelling variant", "platform": "s", "reference": "s", "unit": " SECONDS ", "variant_of": "SECONDS", "verdict": "correct"}
+{"input": "spelling variant", "platform": "s", "reference": "s", "unit": "seconds", "variant_of": "SECONDS", "verdict": "correct"}
+{"input": "spelling variant", "platform": "pg/mL", "reference": "pg/mL", "unit": " pg/mL ", "variant_of": "pg/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "pg/mL", "reference": "pg/mL", "unit": "PG/ML", "variant_of": "pg/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "pg/mL", "reference": "pg/mL", "unit": "pg / mL", "variant_of": "pg/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "pg/mL", "reference": "pg/mL", "unit": "pg per mL", "variant_of": "pg/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "pg/mL", "reference": "pg/mL", "unit": "pg/ml", "variant_of": "pg/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "u[IU]/mL", "reference": "u[IU]/mL", "unit": " uIU/mL ", "variant_of": "uIU/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "u[IU]/mL", "reference": "u[IU]/mL", "unit": "UIU/ML", "variant_of": "uIU/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "u[IU]/mL", "reference": "u[IU]/mL", "unit": "mcIU/mL", "variant_of": "uIU/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "u[IU]/mL", "reference": "u[IU]/mL", "unit": "uIU / mL", "variant_of": "uIU/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "u[IU]/mL", "reference": "u[IU]/mL", "unit": "uIU per mL", "variant_of": "uIU/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "u[IU]/mL", "reference": "u[IU]/mL", "unit": "uiu/ml", "variant_of": "uIU/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "u[IU]/mL", "reference": "u[IU]/mL", "unit": "µIU/mL", "variant_of": "uIU/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": "u[IU]/mL", "reference": "u[IU]/mL", "unit": "μIU/mL", "variant_of": "uIU/mL", "verdict": "correct"}
+{"input": "spelling variant", "platform": null, "reference": "/[LPF]", "unit": " #/lpf ", "variant_of": "#/lpf", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "/[LPF]", "unit": "# / lpf", "variant_of": "#/lpf", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "/[LPF]", "unit": "# per lpf", "variant_of": "#/lpf", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": null, "reference": "/[LPF]", "unit": "#/LPF", "variant_of": "#/lpf", "verdict": "not mapped"}
+{"input": "spelling variant", "platform": "umol/L", "reference": "umol/L", "unit": " umol/L ", "variant_of": "umol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "umol/L", "reference": "umol/L", "unit": "UMOL/L", "variant_of": "umol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "umol/L", "reference": "umol/L", "unit": "mcmol/L", "variant_of": "umol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "umol/L", "reference": "umol/L", "unit": "umol / L", "variant_of": "umol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "umol/L", "reference": "umol/L", "unit": "umol per L", "variant_of": "umol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "umol/L", "reference": "umol/L", "unit": "umol/l", "variant_of": "umol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "umol/L", "reference": "umol/L", "unit": "µmol/L", "variant_of": "umol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "umol/L", "reference": "umol/L", "unit": "μmol/L", "variant_of": "umol/L", "verdict": "correct"}
+{"input": "spelling variant", "platform": "{ratio}", "reference": "{ratio}", "unit": " Ratio ", "variant_of": "Ratio", "verdict": "correct"}
+{"input": "spelling variant", "platform": "{ratio}", "reference": "{ratio}", "unit": "RATIO", "variant_of": "Ratio", "verdict": "correct"}
+{"input": "spelling variant", "platform": "{ratio}", "reference": "{ratio}", "unit": "ratio", "variant_of": "Ratio", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "%", "reference": "%", "unit": "%", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "/100{WBCs}", "unit": "/100{WBCs}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "/[HPF]", "unit": "/[HPF]", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "/[LPF]", "unit": "/[LPF]", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "/mL", "unit": "/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "/uL", "reference": "/uL", "unit": "/uL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "10*3/uL", "reference": "10*3/uL", "unit": "10*3/uL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "10*6/uL", "reference": "10*6/uL", "unit": "10*6/uL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "Ao", "unit": "Ao", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "U/L", "reference": "U/L", "unit": "U/L", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "U/U", "unit": "U/U", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "[APL'U]", "unit": "[APL'U]", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "[GPL'U]", "unit": "[GPL'U]", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "[IU]/L", "unit": "[IU]/L", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "[IU]/mL", "unit": "[IU]/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "[MPL'U]", "unit": "[MPL'U]", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "[arb'U]", "unit": "[arb'U]", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "[arb'U]/L", "unit": "[arb'U]/L", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "[arb'U]/mL", "unit": "[arb'U]/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "[pH]", "unit": "[pH]", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "fL", "reference": "fL", "unit": "fL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "g/(24.h)", "unit": "g/(24.h)", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "g/L", "reference": "g/L", "unit": "g/L", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "g/dL", "reference": "g/dL", "unit": "g/dL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "g/g{creat}", "unit": "g/g{creat}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "g/mmol{creat}", "unit": "g/mmol{creat}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "k[IU]/L", "unit": "k[IU]/L", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "k[IU]/mL", "unit": "k[IU]/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "mL", "reference": "mL", "unit": "mL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "mL/dL", "unit": "mL/dL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "mL/min", "reference": "mL/min", "unit": "mL/min", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "mL/min/{1.73_m2}", "unit": "mL/min/{1.73_m2}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "mU/mL", "unit": "mU/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "m[IU]/L", "unit": "m[IU]/L", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "m[IU]/mL", "unit": "m[IU]/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "mg/(24.h)", "unit": "mg/(24.h)", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "mg/L", "reference": "mg/L", "unit": "mg/L", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "mg/dL", "reference": "mg/dL", "unit": "mg/dL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "mg/g{creat}", "unit": "mg/g{creat}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "mg/mL", "reference": "mg/mL", "unit": "mg/mL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "mg/mg{creat}", "unit": "mg/mg{creat}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "mg/mmol{creat}", "unit": "mg/mmol{creat}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "mg{FEU}/L", "unit": "mg{FEU}/L", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "min", "unit": "min", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "mm", "reference": "mm", "unit": "mm", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "mm/h", "reference": "mm/h", "unit": "mm/h", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "mm[Hg]", "unit": "mm[Hg]", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "mmol/L", "reference": "mmol/L", "unit": "mmol/L", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "mol/L", "unit": "mol/L", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "mosm/kg", "reference": "mosm/kg", "unit": "mosm/kg", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "ng/L", "reference": "ng/L", "unit": "ng/L", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "ng/dL", "reference": "ng/dL", "unit": "ng/dL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "ng/mL", "reference": "ng/mL", "unit": "ng/mL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "ng/mL/h", "unit": "ng/mL/h", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "ng{FEU}/mL", "unit": "ng{FEU}/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "nm", "unit": "nm", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "nmol/L", "reference": "nmol/L", "unit": "nmol/L", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "pg", "reference": "pg", "unit": "pg", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "pg/L", "unit": "pg/L", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "pg/mL", "reference": "pg/mL", "unit": "pg/mL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "s", "reference": "s", "unit": "s", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "u[IU]/mL", "unit": "u[IU]/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "ug/L", "reference": "ug/L", "unit": "ug/L", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "ug/L{DDU}", "unit": "ug/L{DDU}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "ug/dL", "reference": "ug/dL", "unit": "ug/dL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": "ug/g", "reference": "ug/g", "unit": "ug/g", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "ug/g{creat}", "unit": "ug/g{creat}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "ug/mL", "reference": "ug/mL", "unit": "ug/mL", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "ug/mg{creat}", "unit": "ug/mg{creat}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": "umol/L", "reference": "umol/L", "unit": "umol/L", "verdict": "correct"}
+{"input": "UCUM expression", "platform": null, "reference": "{#}", "unit": "{#}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{Ehrlich'U}/dL", "unit": "{Ehrlich'U}/dL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{INR}", "unit": "{INR}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{Index_val}", "unit": "{Index_val}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{Log_IU}/mL", "unit": "{Log_IU}/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{Log_copies}/mL", "unit": "{Log_copies}/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{M.o.M}", "unit": "{M.o.M}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{Spec_grav}", "unit": "{Spec_grav}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{Z-score}", "unit": "{Z-score}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{copies}/mL", "unit": "{copies}/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{index_val}", "unit": "{index_val}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{log_copies}/mL", "unit": "{log_copies}/mL", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{ratio}", "unit": "{ratio}", "verdict": "not mapped"}
+{"input": "UCUM expression", "platform": null, "reference": "{titer}", "unit": "{titer}", "verdict": "not mapped"}

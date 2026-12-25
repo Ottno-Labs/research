@@ -1,0 +1,1144 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:a099ecf5-05f5-5dda-80f3-08c36a01c286"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:ac9eafd6-a868-58d1-8137-e00be807c7e4",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "ac9eafd6-a868-58d1-8137-e00be807c7e4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>doxazosin</li><li>Zanaflex (start date: 1984)</li><li>mirabegron (dose: 1 tablet; frequency: daily; start date: 2004-01)</li><li>valsatran (dose: 1 tablet; frequency: daily)</li><li>trazpdone [not yet reviewed by the person]</li><li>Current Prescription Medications: may need omeprazole (dose: 10 mg; frequency: daily)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:dfbe3d90-7a19-5784-9d1c-6e64523ee7bc"
+       },
+       {
+        "reference": "urn:uuid:29df8b90-f3e9-5264-8b01-33198c747486"
+       },
+       {
+        "reference": "urn:uuid:00dfdaa7-748a-5e20-af7a-f6d0ea730f2c"
+       },
+       {
+        "reference": "urn:uuid:99d1ec25-72b7-575b-b8cc-aeba0b934638"
+       },
+       {
+        "reference": "urn:uuid:84f8bf9c-2a6f-5fbb-9631-b8673651a498"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings - not severe (severity: Moderate)</li><li>warfarin &lt;!-- comment --&gt; 5 mg</li><li>daughter: penicillin (onset date: 1972; reaction: swelling; severity: Moderate)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:440bcad1-0c7e-5876-bd0b-7f3b471dec48"
+       },
+       {
+        "reference": "urn:uuid:f5bcbc8c-4de1-5e72-83d4-e17ad095c8d9"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Impetigo</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:32a4ee82-b569-5a74-b7ac-b6365fae12dd"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>AAA repair</li><li>Low-dose chest CT [not yet reviewed by the person]</li><li>Colonoscopy (date: 1985; result: normal)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:43665be6-4ff8-5795-9ced-6f7820e76856"
+       },
+       {
+        "reference": "urn:uuid:bcea219c-b3ee-52b3-8905-f55eb3683aa6"
+       },
+       {
+        "reference": "urn:uuid:70b3b496-2300-538f-8838-b9285df237e6"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, Urine (reference range: see report; value: 0-2)</li><li>Cholesterol, Total (date: 2003; unit: mg/dL; value: 154)</li><li>Amylase, Pleural (unit: IU/L; value: 2406)</li><li>Thyroid Stimulating Hormone (value: 1.65)</li><li>RBC, CSF (date: 1971-09-18; value: 15)</li><li>CD20 (date: 2026; value: DONE)</li><li>Glucose, Urine (date: 1998-08; unit: mg/dL; value: NEG)</li><li>Mesothelial Cell, Ascites (date: 1980-12-22; value: 2) [not yet reviewed by the person]</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:53aad896-fc45-551a-ab9e-45d14f79011c"
+       },
+       {
+        "reference": "urn:uuid:f64c5732-a8b3-5702-ac89-d679a30c5987"
+       },
+       {
+        "reference": "urn:uuid:668d7fb7-e856-5c43-ad7c-fd01532c67bb"
+       },
+       {
+        "reference": "urn:uuid:d170d43c-9ff4-53d9-84b2-e70bbb99046a"
+       },
+       {
+        "reference": "urn:uuid:52ddebf1-8951-5b69-b392-c155b6b154c1"
+       },
+       {
+        "reference": "urn:uuid:972a60b3-e07e-5866-9c22-dd113d91ddc5"
+       },
+       {
+        "reference": "urn:uuid:e491930a-e8e9-5e30-9078-59364df6b62f"
+       },
+       {
+        "reference": "urn:uuid:85880419-95a8-55cd-a2a3-4b4e87e9b8b0"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6ee02c1e-4e90-5395-9946-62b8bdf30d94"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chest pain observation</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist [inactive]</li><li>Dr. Example, endocrinology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "48261c45-0a6b-5266-b15c-7d45089c15a3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person114 Synthetic, born 1998-06-26. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person114"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1998-06-26",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dfbe3d90-7a19-5784-9d1c-6e64523ee7bc",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "dfbe3d90-7a19-5784-9d1c-6e64523ee7bc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>doxazosin</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "49276"
+      }
+     ],
+     "text": "doxazosin"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:29df8b90-f3e9-5264-8b01-33198c747486",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "29df8b90-f3e9-5264-8b01-33198c747486",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Zanaflex (start date: 1984)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "153736"
+      }
+     ],
+     "text": "Zanaflex"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "effectivePeriod": {
+     "start": "1984"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:00dfdaa7-748a-5e20-af7a-f6d0ea730f2c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "00dfdaa7-748a-5e20-af7a-f6d0ea730f2c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mirabegron (dose: 1 tablet; frequency: daily; start date: 2004-01)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1300786"
+      }
+     ],
+     "text": "mirabegron"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "effectivePeriod": {
+     "start": "2004-01"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:99d1ec25-72b7-575b-b8cc-aeba0b934638",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "99d1ec25-72b7-575b-b8cc-aeba0b934638",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>valsatran (dose: 1 tablet; frequency: daily)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "69749"
+      }
+     ],
+     "text": "valsatran"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:84f8bf9c-2a6f-5fbb-9631-b8673651a498",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "84f8bf9c-2a6f-5fbb-9631-b8673651a498",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>trazpdone [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10737"
+      }
+     ],
+     "text": "trazpdone"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:440bcad1-0c7e-5876-bd0b-7f3b471dec48",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "440bcad1-0c7e-5876-bd0b-7f3b471dec48",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings - not severe (severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings - not severe"
+    },
+    "patient": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f5bcbc8c-4de1-5e72-83d4-e17ad095c8d9",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "f5bcbc8c-4de1-5e72-83d4-e17ad095c8d9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>warfarin &lt;!-- comment --&gt; 5 mg</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "warfarin <!-- comment --> 5 mg"
+    },
+    "patient": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:32a4ee82-b569-5a74-b7ac-b6365fae12dd",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "32a4ee82-b569-5a74-b7ac-b6365fae12dd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Impetigo</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "48277006"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "L01.00"
+      }
+     ],
+     "text": "Impetigo"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:43665be6-4ff8-5795-9ced-6f7820e76856",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "43665be6-4ff8-5795-9ced-6f7820e76856",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>AAA repair</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "AAA repair"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bcea219c-b3ee-52b3-8905-f55eb3683aa6",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "bcea219c-b3ee-52b3-8905-f55eb3683aa6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:70b3b496-2300-538f-8838-b9285df237e6",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "70b3b496-2300-538f-8838-b9285df237e6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1985; result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "performedDateTime": "1985",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:53aad896-fc45-551a-ab9e-45d14f79011c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "53aad896-fc45-551a-ab9e-45d14f79011c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, Urine (reference range: see report; value: 0-2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "30391-7"
+      }
+     ],
+     "text": "RBC, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+     }
+    ],
+    "valueString": "0-2",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f64c5732-a8b3-5702-ac89-d679a30c5987",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f64c5732-a8b3-5702-ac89-d679a30c5987",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cholesterol, Total (date: 2003; unit: mg/dL; value: 154)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2093-3"
+      }
+     ],
+     "text": "Cholesterol, Total"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "effectiveDateTime": "2003",
+    "performer": [
+     {
+      "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 154,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:668d7fb7-e856-5c43-ad7c-fd01532c67bb",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "668d7fb7-e856-5c43-ad7c-fd01532c67bb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Amylase, Pleural (unit: IU/L; value: 2406)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Amylase, Pleural"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2406,
+     "unit": "IU/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "[IU]/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d170d43c-9ff4-53d9-84b2-e70bbb99046a",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d170d43c-9ff4-53d9-84b2-e70bbb99046a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thyroid Stimulating Hormone (value: 1.65)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3016-3"
+      }
+     ],
+     "text": "Thyroid Stimulating Hormone"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.65
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:52ddebf1-8951-5b69-b392-c155b6b154c1",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "52ddebf1-8951-5b69-b392-c155b6b154c1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, CSF (date: 1971-09-18; value: 15)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26454-9"
+      }
+     ],
+     "text": "RBC, CSF"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "effectiveDateTime": "1971-09-18",
+    "performer": [
+     {
+      "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 15
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:972a60b3-e07e-5866-9c22-dd113d91ddc5",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "972a60b3-e07e-5866-9c22-dd113d91ddc5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD20 (date: 2026; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD20"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "effectiveDateTime": "2026",
+    "performer": [
+     {
+      "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e491930a-e8e9-5e30-9078-59364df6b62f",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e491930a-e8e9-5e30-9078-59364df6b62f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Urine (date: 1998-08; unit: mg/dL; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glucose, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "effectiveDateTime": "1998-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+     }
+    ],
+    "valueString": "NEG mg/dL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:85880419-95a8-55cd-a2a3-4b4e87e9b8b0",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "85880419-95a8-55cd-a2a3-4b4e87e9b8b0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mesothelial Cell, Ascites (date: 1980-12-22; value: 2) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Mesothelial Cell, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "effectiveDateTime": "1980-12-22",
+    "performer": [
+     {
+      "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f64d83f5-94ba-57e3-ba59-42048847b617",
+   "resource": {
+    "resourceType": "Device",
+    "id": "f64d83f5-94ba-57e3-ba59-42048847b617",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6ee02c1e-4e90-5395-9946-62b8bdf30d94",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "6ee02c1e-4e90-5395-9946-62b8bdf30d94",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:48261c45-0a6b-5266-b15c-7d45089c15a3"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:f64d83f5-94ba-57e3-ba59-42048847b617"
+    }
+   }
+  }
+ ]
+}

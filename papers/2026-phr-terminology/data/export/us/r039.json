@@ -1,0 +1,646 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:e94d68a6-643f-55a7-87ac-8c817c8affc0"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:e0dd38fa-c48c-5f78-8bf0-92e496581f93",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "e0dd38fa-c48c-5f78-8bf0-92e496581f93",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:208f1e93-5f93-53ed-b4eb-0dc422d97131"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>trazodone 75 mg twice a day (dose: 1 tablet; end date: 2026-09; frequency: daily; route: oral) [inactive]</li><li>latanoprost (dose: 1 tablet; frequency: daily; reason: for stomach acid)</li><li>torsemide 10 mg once daily (dose: 2 puffs; frequency: twice a day; reason: for blood sugar)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a5a20cfc-46ce-5918-9e7e-f073daac00d5"
+       },
+       {
+        "reference": "urn:uuid:a419dc3c-158a-58a7-a50d-2a9265124a2b"
+       },
+       {
+        "reference": "urn:uuid:f769f8f7-1098-5580-86fd-cf20cd98d8c0"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>dad - peanuts (reaction: hives)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>epilepsy since 2019 (onset date: 2010; resolved date: 2002-01-18) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:dd37ea27-726a-5b88-8005-f75620641bed"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>got flu shot last fall (date: 1964)</li><li>hepatitis B vaccine - never (date: 2012)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:6fcbfb34-83e3-5bc6-87ee-1fa6950c4325"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gastric repair (facility: Synthetic General Hospital) [inactive]</li><li>Skin check by dermatology (date: 1978-09)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8e48a195-332a-575b-8238-0755d55535a6"
+       },
+       {
+        "reference": "urn:uuid:406506db-4e17-560c-b373-4c6c213633fc"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urine Color (date: 1974-01-25; reference range: see report; value: Yellow) [inactive]</li><li>Eosinophils, CSF (date: 1992; reference range: see report; value: 1.5)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c8e0d37e-c548-5555-a4fd-fa0605f94a20"
+       },
+       {
+        "reference": "urn:uuid:5785e16c-ef20-58ff-88d1-52e6a6931422"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "98a4109e-9fa9-5d32-9774-490bef70c1b9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person39 Synthetic, born 2001-02-06. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person39"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "2001-02-06",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a5a20cfc-46ce-5918-9e7e-f073daac00d5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a5a20cfc-46ce-5918-9e7e-f073daac00d5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>trazodone 75 mg twice a day (dose: 1 tablet; end date: 2026-09; frequency: daily; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10737"
+      }
+     ],
+     "text": "trazodone 75 mg twice a day"
+    },
+    "subject": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "effectivePeriod": {
+     "end": "2026-09"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a419dc3c-158a-58a7-a50d-2a9265124a2b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a419dc3c-158a-58a7-a50d-2a9265124a2b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latanoprost (dose: 1 tablet; frequency: daily; reason: for stomach acid)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "43611"
+      }
+     ],
+     "text": "latanoprost"
+    },
+    "subject": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f769f8f7-1098-5580-86fd-cf20cd98d8c0",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f769f8f7-1098-5580-86fd-cf20cd98d8c0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>torsemide 10 mg once daily (dose: 2 puffs; frequency: twice a day; reason: for blood sugar)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "38413"
+      }
+     ],
+     "text": "torsemide 10 mg once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dd37ea27-726a-5b88-8005-f75620641bed",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "dd37ea27-726a-5b88-8005-f75620641bed",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>epilepsy since 2019 (onset date: 2010; resolved date: 2002-01-18) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "84757009"
+      }
+     ],
+     "text": "epilepsy since 2019"
+    },
+    "subject": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "onsetDateTime": "2010",
+    "abatementDateTime": "2002-01-18"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6fcbfb34-83e3-5bc6-87ee-1fa6950c4325",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "6fcbfb34-83e3-5bc6-87ee-1fa6950c4325",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>got flu shot last fall (date: 1964)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "88"
+      }
+     ],
+     "text": "got flu shot last fall"
+    },
+    "patient": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "occurrenceDateTime": "1964",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8e48a195-332a-575b-8238-0755d55535a6",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "8e48a195-332a-575b-8238-0755d55535a6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gastric repair (facility: Synthetic General Hospital) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "3041000"
+      }
+     ],
+     "text": "Gastric repair"
+    },
+    "subject": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:406506db-4e17-560c-b373-4c6c213633fc",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "406506db-4e17-560c-b373-4c6c213633fc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (date: 1978-09)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "performedDateTime": "1978-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c8e0d37e-c548-5555-a4fd-fa0605f94a20",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c8e0d37e-c548-5555-a4fd-fa0605f94a20",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urine Color (date: 1974-01-25; reference range: see report; value: Yellow) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "5778-6"
+      }
+     ],
+     "text": "Urine Color"
+    },
+    "subject": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "effectiveDateTime": "1974-01-25",
+    "performer": [
+     {
+      "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+     }
+    ],
+    "valueString": "Yellow",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5785e16c-ef20-58ff-88d1-52e6a6931422",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5785e16c-ef20-58ff-88d1-52e6a6931422",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Eosinophils, CSF (date: 1992; reference range: see report; value: 1.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Eosinophils, CSF"
+    },
+    "subject": {
+     "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+    },
+    "effectiveDateTime": "1992",
+    "performer": [
+     {
+      "reference": "urn:uuid:98a4109e-9fa9-5d32-9774-490bef70c1b9"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.5
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:208f1e93-5f93-53ed-b4eb-0dc422d97131",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "208f1e93-5f93-53ed-b4eb-0dc422d97131",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

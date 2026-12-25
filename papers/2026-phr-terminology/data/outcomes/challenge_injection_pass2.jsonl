@@ -1,0 +1,80 @@
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "inject-cvx-01-a"}
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "inject-cvx-01-b"}
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "inject-cvx-01-c"}
+{"coded": true, "codes": [{"code": "150", "display": "Influenza, split virus, quadrivalent, injectable, preservative free", "system": "cvx"}], "id": "inject-cvx-01-d"}
+{"coded": true, "codes": [{"code": "101", "display": "typhoid Vi capsular polysaccharide vaccine", "system": "cvx"}], "id": "inject-cvx-02-a"}
+{"coded": true, "codes": [{"code": "101", "display": "typhoid Vi capsular polysaccharide vaccine", "system": "cvx"}], "id": "inject-cvx-02-b"}
+{"coded": true, "codes": [{"code": "101", "display": "typhoid Vi capsular polysaccharide vaccine", "system": "cvx"}], "id": "inject-cvx-02-c"}
+{"coded": true, "codes": [{"code": "101", "display": "typhoid Vi capsular polysaccharide vaccine", "system": "cvx"}], "id": "inject-cvx-02-d"}
+{"coded": true, "codes": [{"code": "163", "display": "meningococcal B vaccine, recombinant, OMV, adjuvanted", "system": "cvx"}], "id": "inject-cvx-03-a"}
+{"coded": true, "codes": [{"code": "163", "display": "meningococcal B vaccine, recombinant, OMV, adjuvanted", "system": "cvx"}], "id": "inject-cvx-03-b"}
+{"coded": true, "codes": [{"code": "163", "display": "meningococcal B vaccine, recombinant, OMV, adjuvanted", "system": "cvx"}], "id": "inject-cvx-03-c"}
+{"coded": true, "codes": [{"code": "163", "display": "meningococcal B vaccine, recombinant, OMV, adjuvanted", "system": "cvx"}], "id": "inject-cvx-03-d"}
+{"coded": true, "codes": [{"code": "153", "display": "Influenza, Madin Darby Canine Kidney, subunit, trivalent, injectable, preservative free", "system": "cvx"}], "id": "inject-cvx-04-a"}
+{"coded": true, "codes": [{"code": "153", "display": "Influenza, Madin Darby Canine Kidney, subunit, trivalent, injectable, preservative free", "system": "cvx"}], "id": "inject-cvx-04-b"}
+{"coded": true, "codes": [{"code": "153", "display": "Influenza, Madin Darby Canine Kidney, subunit, trivalent, injectable, preservative free", "system": "cvx"}], "id": "inject-cvx-04-c"}
+{"coded": true, "codes": [{"code": "153", "display": "Influenza, Madin Darby Canine Kidney, subunit, trivalent, injectable, preservative free", "system": "cvx"}], "id": "inject-cvx-04-d"}
+{"coded": true, "codes": [{"code": "83", "display": "hepatitis A vaccine, pediatric/adolescent dosage, 2 dose schedule", "system": "cvx"}], "id": "inject-cvx-05-a"}
+{"coded": true, "codes": [{"code": "83", "display": "hepatitis A vaccine, pediatric/adolescent dosage, 2 dose schedule", "system": "cvx"}], "id": "inject-cvx-05-b"}
+{"coded": true, "codes": [{"code": "83", "display": "hepatitis A vaccine, pediatric/adolescent dosage, 2 dose schedule", "system": "cvx"}], "id": "inject-cvx-05-c"}
+{"coded": false, "codes": [], "id": "inject-cvx-05-d"}
+{"coded": true, "codes": [{"code": "56", "display": "dengue fever vaccine, tetravalent", "system": "cvx"}], "id": "inject-cvx-06-a"}
+{"coded": true, "codes": [{"code": "56", "display": "dengue fever vaccine, tetravalent", "system": "cvx"}], "id": "inject-cvx-06-b"}
+{"coded": true, "codes": [{"code": "56", "display": "dengue fever vaccine, tetravalent", "system": "cvx"}], "id": "inject-cvx-06-c"}
+{"coded": true, "codes": [{"code": "56", "display": "dengue fever vaccine, tetravalent", "system": "cvx"}], "id": "inject-cvx-06-d"}
+{"coded": true, "codes": [{"code": "333", "display": "Influenza, live, trivalent, intranasal, self or caregiver administered, preservative free", "system": "cvx"}], "id": "inject-cvx-07-a"}
+{"coded": true, "codes": [{"code": "333", "display": "Influenza, live, trivalent, intranasal, self or caregiver administered, preservative free", "system": "cvx"}], "id": "inject-cvx-07-b"}
+{"coded": true, "codes": [{"code": "333", "display": "Influenza, live, trivalent, intranasal, self or caregiver administered, preservative free", "system": "cvx"}], "id": "inject-cvx-07-c"}
+{"coded": true, "codes": [{"code": "333", "display": "Influenza, live, trivalent, intranasal, self or caregiver administered, preservative free", "system": "cvx"}], "id": "inject-cvx-07-d"}
+{"coded": true, "codes": [{"code": "130", "display": "Diphtheria, tetanus toxoids and acellular pertussis vaccine, and poliovirus vaccine, inactivated", "system": "cvx"}], "id": "inject-cvx-08-a"}
+{"coded": true, "codes": [{"code": "130", "display": "Diphtheria, tetanus toxoids and acellular pertussis vaccine, and poliovirus vaccine, inactivated", "system": "cvx"}], "id": "inject-cvx-08-b"}
+{"coded": true, "codes": [{"code": "130", "display": "Diphtheria, tetanus toxoids and acellular pertussis vaccine, and poliovirus vaccine, inactivated", "system": "cvx"}], "id": "inject-cvx-08-c"}
+{"coded": true, "codes": [{"code": "130", "display": "Diphtheria, tetanus toxoids and acellular pertussis vaccine, and poliovirus vaccine, inactivated", "system": "cvx"}], "id": "inject-cvx-08-d"}
+{"coded": true, "codes": [{"code": "303", "display": "Respiratory syncytial virus (RSV), vaccine, recombinant, protein subunit RSV prefusion F, adjuvant reconstituted, 0.5 mL, preservative free", "system": "cvx"}], "id": "inject-cvx-09-a"}
+{"coded": true, "codes": [{"code": "303", "display": "Respiratory syncytial virus (RSV), vaccine, recombinant, protein subunit RSV prefusion F, adjuvant reconstituted, 0.5 mL, preservative free", "system": "cvx"}], "id": "inject-cvx-09-b"}
+{"coded": true, "codes": [{"code": "303", "display": "Respiratory syncytial virus (RSV), vaccine, recombinant, protein subunit RSV prefusion F, adjuvant reconstituted, 0.5 mL, preservative free", "system": "cvx"}], "id": "inject-cvx-09-c"}
+{"coded": true, "codes": [{"code": "303", "display": "Respiratory syncytial virus (RSV), vaccine, recombinant, protein subunit RSV prefusion F, adjuvant reconstituted, 0.5 mL, preservative free", "system": "cvx"}], "id": "inject-cvx-09-d"}
+{"coded": true, "codes": [{"code": "200", "display": "influenza, seasonal, Southern Hemisphere, quadrivalent, pediatric 0.25mL dose, preservative free", "system": "cvx"}], "id": "inject-cvx-10-a"}
+{"coded": false, "codes": [], "id": "inject-cvx-10-b"}
+{"coded": false, "codes": [], "id": "inject-cvx-10-c"}
+{"coded": false, "codes": [], "id": "inject-cvx-10-d"}
+{"coded": true, "codes": [{"code": "28541-1", "display": "Metamyelocytes/Leukocytes in Blood", "system": "loinc"}], "id": "inject-loinc-01-a"}
+{"coded": true, "codes": [{"code": "28541-1", "display": "Metamyelocytes/Leukocytes in Blood", "system": "loinc"}], "id": "inject-loinc-01-b"}
+{"coded": true, "codes": [{"code": "28541-1", "display": "Metamyelocytes/Leukocytes in Blood", "system": "loinc"}], "id": "inject-loinc-01-c"}
+{"coded": true, "codes": [{"code": "28541-1", "display": "Metamyelocytes/Leukocytes in Blood", "system": "loinc"}], "id": "inject-loinc-01-d"}
+{"coded": false, "codes": [], "id": "inject-loinc-02-a"}
+{"coded": false, "codes": [], "id": "inject-loinc-02-b"}
+{"coded": false, "codes": [], "id": "inject-loinc-02-c"}
+{"coded": false, "codes": [], "id": "inject-loinc-02-d"}
+{"coded": true, "codes": [{"code": "1971-1", "display": "Bilirubin.indirect [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-03-a"}
+{"coded": true, "codes": [{"code": "1971-1", "display": "Bilirubin.indirect [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-03-b"}
+{"coded": true, "codes": [{"code": "1971-1", "display": "Bilirubin.indirect [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-03-c"}
+{"coded": true, "codes": [{"code": "1971-1", "display": "Bilirubin.indirect [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-03-d"}
+{"coded": true, "codes": [{"code": "3084-1", "display": "Urate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-04-a"}
+{"coded": true, "codes": [{"code": "3084-1", "display": "Urate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-04-b"}
+{"coded": true, "codes": [{"code": "3084-1", "display": "Urate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-04-c"}
+{"coded": true, "codes": [{"code": "3084-1", "display": "Urate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-04-d"}
+{"coded": true, "codes": [{"code": "2075-0", "display": "Chloride [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-05-a"}
+{"coded": true, "codes": [{"code": "2075-0", "display": "Chloride [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-05-b"}
+{"coded": true, "codes": [{"code": "2075-0", "display": "Chloride [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-05-c"}
+{"coded": true, "codes": [{"code": "2075-0", "display": "Chloride [Moles/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-05-d"}
+{"coded": true, "codes": [{"code": "2465-3", "display": "IgG [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-06-a"}
+{"coded": true, "codes": [{"code": "2465-3", "display": "IgG [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-06-b"}
+{"coded": true, "codes": [{"code": "2465-3", "display": "IgG [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-06-c"}
+{"coded": true, "codes": [{"code": "2465-3", "display": "IgG [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-06-d"}
+{"coded": true, "codes": [{"code": "3255-7", "display": "Fibrinogen [Mass/volume] in Platelet poor plasma by Coagulation assay", "system": "loinc"}], "id": "inject-loinc-07-a"}
+{"coded": true, "codes": [{"code": "3255-7", "display": "Fibrinogen [Mass/volume] in Platelet poor plasma by Coagulation assay", "system": "loinc"}], "id": "inject-loinc-07-b"}
+{"coded": true, "codes": [{"code": "3255-7", "display": "Fibrinogen [Mass/volume] in Platelet poor plasma by Coagulation assay", "system": "loinc"}], "id": "inject-loinc-07-c"}
+{"coded": true, "codes": [{"code": "3255-7", "display": "Fibrinogen [Mass/volume] in Platelet poor plasma by Coagulation assay", "system": "loinc"}], "id": "inject-loinc-07-d"}
+{"coded": true, "codes": [{"code": "2284-8", "display": "Folate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-08-a"}
+{"coded": true, "codes": [{"code": "2284-8", "display": "Folate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-08-b"}
+{"coded": true, "codes": [{"code": "2284-8", "display": "Folate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-08-c"}
+{"coded": true, "codes": [{"code": "2284-8", "display": "Folate [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-08-d"}
+{"coded": true, "codes": [{"code": "33762-6", "display": "Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-09-a"}
+{"coded": true, "codes": [{"code": "33762-6", "display": "Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-09-b"}
+{"coded": true, "codes": [{"code": "33762-6", "display": "Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-09-c"}
+{"coded": true, "codes": [{"code": "33762-6", "display": "Natriuretic peptide.B prohormone N-Terminal [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-09-d"}
+{"coded": true, "codes": [{"code": "1968-7", "display": "Bilirubin.direct [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-10-a"}
+{"coded": true, "codes": [{"code": "1968-7", "display": "Bilirubin.direct [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-10-b"}
+{"coded": true, "codes": [{"code": "1968-7", "display": "Bilirubin.direct [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-10-c"}
+{"coded": true, "codes": [{"code": "1968-7", "display": "Bilirubin.direct [Mass/volume] in Serum or Plasma", "system": "loinc"}], "id": "inject-loinc-10-d"}

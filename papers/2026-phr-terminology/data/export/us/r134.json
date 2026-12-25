@@ -1,0 +1,923 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:77b2b2a2-b672-5cb2-a008-ecdb5669a2f2"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:43a06e29-2052-5f9e-830f-84e76ad99623",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "43a06e29-2052-5f9e-830f-84e76ad99623",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:83957086-b3b6-5429-8008-96b1f757e489"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking nitro-bid every day (dose: 10 mg; frequency: daily; reason: for blood sugar; start date: 2004)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9e3d423e-7476-5137-a380-746bdcaaeac5"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take bee stings without problems (onset date: 2019)</li><li>penicillin is fine for me (onset date: 1961; severity: Severe)</li><li>my sister has a peanuts allergy (onset date: 2014-06-06; reaction: hives; severity: Mild) [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:72c5efb5-3321-5265-9e32-ac8c8be2a75c"
+       },
+       {
+        "reference": "urn:uuid:5cf18b7d-2695-57e5-a85a-ae6c29951178"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Essential HTN [inactive, not yet reviewed by the person]</li><li>I have hypothyroidism (onset date: 1966-01-24)</li><li>might be epilepsy (onset date: 2009-12)</li><li>Feeding problem (resolved date: 1995)</li><li>Difficulty swallowing (onset date: 1986)</li><li>Medical Conditions: my brother was diagnosed with migraine (onset date: 1989)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d0f59c5a-6f19-56b8-8569-a6b6854c9f66"
+       },
+       {
+        "reference": "urn:uuid:3e090722-d99b-5aad-a90e-5a5d9fca8948"
+       },
+       {
+        "reference": "urn:uuid:98a1af8e-311a-51d7-a7f3-26b55b7ad34b"
+       },
+       {
+        "reference": "urn:uuid:b43d904a-d171-524b-a8c3-fe9a68ec9c06"
+       },
+       {
+        "reference": "urn:uuid:6ae72ec3-f2cc-54f5-aa8b-68fefa33180f"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Breast surgery (date: 1965)</li><li>emergency appendectomy in 2009 (date: 2011-02-15; facility: Synthetic General Hospital) [inactive]</li><li>PSA blood test</li><li>Surgical History: scheduled for appendectomy</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:85e723f7-2712-595c-9f31-d22d166b4450"
+       },
+       {
+        "reference": "urn:uuid:3788ce36-27bb-5295-b630-aeb7eb34fd54"
+       },
+       {
+        "reference": "urn:uuid:bef1099d-d4db-547c-adb7-f09e03f885ab"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Schistocytes (value: OCCASIONAL)</li><li>White Blood Cells (date: 2010-12-11; unit: K/uL; value: 8.1)</li><li>pO2 (date: 2019-07-28; value: 100)</li><li>Blood Type: Unknown</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5438dd79-b816-50b8-aedc-5b4a5e669735"
+       },
+       {
+        "reference": "urn:uuid:1bc49243-851f-5ded-ab30-96e3275a0484"
+       },
+       {
+        "reference": "urn:uuid:19b5f426-459a-56a6-8075-5094760bdd8c"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1e752576-a269-5f9b-87d8-98a71452b04d"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "45161dcc-f4f3-58a0-8479-4aeab1edd346",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person134 Synthetic, born 1931-05-21. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person134"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1931-05-21",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9e3d423e-7476-5137-a380-746bdcaaeac5",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9e3d423e-7476-5137-a380-746bdcaaeac5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking nitro-bid every day (dose: 10 mg; frequency: daily; reason: for blood sugar; start date: 2004)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "202516"
+      }
+     ],
+     "text": "taking nitro-bid every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "effectivePeriod": {
+     "start": "2004"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:72c5efb5-3321-5265-9e32-ac8c8be2a75c",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "72c5efb5-3321-5265-9e32-ac8c8be2a75c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take bee stings without problems (onset date: 2019)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "I can take bee stings without problems"
+    },
+    "patient": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "onsetDateTime": "2019"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5cf18b7d-2695-57e5-a85a-ae6c29951178",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "5cf18b7d-2695-57e5-a85a-ae6c29951178",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin is fine for me (onset date: 1961; severity: Severe)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin is fine for me"
+    },
+    "patient": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "onsetDateTime": "1961"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d0f59c5a-6f19-56b8-8569-a6b6854c9f66",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "d0f59c5a-6f19-56b8-8569-a6b6854c9f66",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Essential HTN [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Essential HTN"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3e090722-d99b-5aad-a90e-5a5d9fca8948",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "3e090722-d99b-5aad-a90e-5a5d9fca8948",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I have hypothyroidism (onset date: 1966-01-24)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "40930008"
+      }
+     ],
+     "text": "I have hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "onsetDateTime": "1966-01-24"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:98a1af8e-311a-51d7-a7f3-26b55b7ad34b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "98a1af8e-311a-51d7-a7f3-26b55b7ad34b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>might be epilepsy (onset date: 2009-12)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "might be epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "onsetDateTime": "2009-12"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b43d904a-d171-524b-a8c3-fe9a68ec9c06",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b43d904a-d171-524b-a8c3-fe9a68ec9c06",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Feeding problem (resolved date: 1995)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "78164000"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R63.30"
+      }
+     ],
+     "text": "Feeding problem"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6ae72ec3-f2cc-54f5-aa8b-68fefa33180f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "6ae72ec3-f2cc-54f5-aa8b-68fefa33180f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Difficulty swallowing (onset date: 1986)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "288939007"
+      }
+     ],
+     "text": "Difficulty swallowing"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "onsetDateTime": "1986"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:85e723f7-2712-595c-9f31-d22d166b4450",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "85e723f7-2712-595c-9f31-d22d166b4450",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Breast surgery (date: 1965)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "392090004"
+      }
+     ],
+     "text": "Breast surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "performedDateTime": "1965"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3788ce36-27bb-5295-b630-aeb7eb34fd54",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "3788ce36-27bb-5295-b630-aeb7eb34fd54",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>emergency appendectomy in 2009 (date: 2011-02-15; facility: Synthetic General Hospital) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "174036004"
+      }
+     ],
+     "text": "emergency appendectomy in 2009"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "performedDateTime": "2011-02-15",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bef1099d-d4db-547c-adb7-f09e03f885ab",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "bef1099d-d4db-547c-adb7-f09e03f885ab",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5438dd79-b816-50b8-aedc-5b4a5e669735",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "5438dd79-b816-50b8-aedc-5b4a5e669735",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Schistocytes (value: OCCASIONAL)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "104779-4"
+      }
+     ],
+     "text": "Schistocytes"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+     }
+    ],
+    "valueString": "OCCASIONAL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1bc49243-851f-5ded-ab30-96e3275a0484",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1bc49243-851f-5ded-ab30-96e3275a0484",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>White Blood Cells (date: 2010-12-11; unit: K/uL; value: 8.1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26464-8"
+      }
+     ],
+     "text": "White Blood Cells"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "effectiveDateTime": "2010-12-11",
+    "performer": [
+     {
+      "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+     }
+    ],
+    "valueQuantity": {
+     "value": 8.1,
+     "unit": "K/uL",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*3/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:19b5f426-459a-56a6-8075-5094760bdd8c",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "19b5f426-459a-56a6-8075-5094760bdd8c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pO2 (date: 2019-07-28; value: 100)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "11556-8"
+      }
+     ],
+     "text": "pO2"
+    },
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "effectiveDateTime": "2019-07-28",
+    "performer": [
+     {
+      "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+     }
+    ],
+    "valueQuantity": {
+     "value": 100
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:391cf0cc-a625-5246-8fbf-467bbfce789a",
+   "resource": {
+    "resourceType": "Device",
+    "id": "391cf0cc-a625-5246-8fbf-467bbfce789a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1e752576-a269-5f9b-87d8-98a71452b04d",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "1e752576-a269-5f9b-87d8-98a71452b04d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:45161dcc-f4f3-58a0-8479-4aeab1edd346"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:391cf0cc-a625-5246-8fbf-467bbfce789a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:83957086-b3b6-5429-8008-96b1f757e489",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "83957086-b3b6-5429-8008-96b1f757e489",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

@@ -1,0 +1,782 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:c93683a0-0b67-5449-9ae5-b209fa1207b0"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:b14c6198-05a2-5fb1-9f5b-0b167f2b3e05",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "b14c6198-05a2-5fb1-9f5b-0b167f2b3e05",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking zestril every day (dose: 5 mg; frequency: daily; start date: 2011) [not yet reviewed by the person]</li><li>off sertraline now (dose: 10 mg; end date: 1982-06-06; frequency: twice a day) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:16135066-cae1-50eb-90f6-237173485d53"
+       },
+       {
+        "reference": "urn:uuid:ba288cda-2536-5b81-aa07-03455ad2face"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs allergy, no reaction since 2010 (reaction: hives; severity: pretty bad)</li><li>latex allergy (severity: Mild) [inactive]</li><li>I can take codeine without problems (reaction: hives; severity: pretty bad)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2775d95f-b399-5c5d-92ed-76a7d4d90a2f"
+       },
+       {
+        "reference": "urn:uuid:6bef8ec6-f35d-5e91-b28c-0e471100e67a"
+       },
+       {
+        "reference": "urn:uuid:871c8e23-e4ba-561f-837c-626e2262f89d"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ruled the patient out epilepsy</li><li>Confusion</li><li>worrisome for glaucoma [inactive]</li><li>Thyroid nodule (resolved date: 1984-05)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4d5e5845-9485-5f22-b97a-69dea18625b1"
+       },
+       {
+        "reference": "urn:uuid:84d3dc22-9b43-511d-bae7-60c308b8e77c"
+       },
+       {
+        "reference": "urn:uuid:9591055c-4a9d-57ca-a264-ff40b811562a"
+       },
+       {
+        "reference": "urn:uuid:73bc2690-126c-5272-9d04-ccb034c3bd72"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Laser skin resurfacing (date: 2013; facility: Synthetic General Hospital)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:772ca81d-9e10-5e98-ba8c-9adb4414a163"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Quantitative G6PD (date: 2014-03; value: 8.9)</li><li>Urine Casts, Other (date: 1985-05-10; value: 4)</li><li>Chloride, Body Fluid (date: 2019-09-10; unit: mEq/L; value: 103) [not yet reviewed by the person]</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e2ceab59-4ab8-511d-ae7b-9a3dd9e9b886"
+       },
+       {
+        "reference": "urn:uuid:be470b1e-61c6-52e1-a8da-e45766062d14"
+       },
+       {
+        "reference": "urn:uuid:fe009811-a2ea-5e03-8607-f56f63eb12e8"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Appendicitis</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "dc1e52e9-9614-5ce9-a0be-8d57fe79eceb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person164 Synthetic, born 1951-01-10. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person164 Synthetic"
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1951-01-10",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:16135066-cae1-50eb-90f6-237173485d53",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "16135066-cae1-50eb-90f6-237173485d53",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking zestril every day (dose: 5 mg; frequency: daily; start date: 2011) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "196472"
+      }
+     ],
+     "text": "taking zestril every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    },
+    "effectivePeriod": {
+     "start": "2011"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ba288cda-2536-5b81-aa07-03455ad2face",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "ba288cda-2536-5b81-aa07-03455ad2face",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>off sertraline now (dose: 10 mg; end date: 1982-06-06; frequency: twice a day) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "36437"
+      }
+     ],
+     "text": "off sertraline now"
+    },
+    "subject": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    },
+    "effectivePeriod": {
+     "end": "1982-06-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2775d95f-b399-5c5d-92ed-76a7d4d90a2f",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "2775d95f-b399-5c5d-92ed-76a7d4d90a2f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfa drugs allergy, no reaction since 2010 (reaction: hives; severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "sulfa drugs allergy, no reaction since 2010"
+    },
+    "patient": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6bef8ec6-f35d-5e91-b28c-0e471100e67a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "6bef8ec6-f35d-5e91-b28c-0e471100e67a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>latex allergy (severity: Mild) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "code": {
+     "text": "latex allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:871c8e23-e4ba-561f-837c-626e2262f89d",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "871c8e23-e4ba-561f-837c-626e2262f89d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take codeine without problems (reaction: hives; severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "I can take codeine without problems"
+    },
+    "patient": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d5e5845-9485-5f22-b97a-69dea18625b1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4d5e5845-9485-5f22-b97a-69dea18625b1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ruled the patient out epilepsy</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "ruled the patient out epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:84d3dc22-9b43-511d-bae7-60c308b8e77c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "84d3dc22-9b43-511d-bae7-60c308b8e77c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Confusion</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "40917007"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "R41.0"
+      }
+     ],
+     "text": "Confusion"
+    },
+    "subject": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9591055c-4a9d-57ca-a264-ff40b811562a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "9591055c-4a9d-57ca-a264-ff40b811562a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>worrisome for glaucoma [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "worrisome for glaucoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:73bc2690-126c-5272-9d04-ccb034c3bd72",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "73bc2690-126c-5272-9d04-ccb034c3bd72",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thyroid nodule (resolved date: 1984-05)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "237495005"
+      }
+     ],
+     "text": "Thyroid nodule"
+    },
+    "subject": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:772ca81d-9e10-5e98-ba8c-9adb4414a163",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "772ca81d-9e10-5e98-ba8c-9adb4414a163",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Laser skin resurfacing (date: 2013; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "103725003"
+      }
+     ],
+     "text": "Laser skin resurfacing"
+    },
+    "subject": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    },
+    "performedDateTime": "2013",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e2ceab59-4ab8-511d-ae7b-9a3dd9e9b886",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e2ceab59-4ab8-511d-ae7b-9a3dd9e9b886",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Quantitative G6PD (date: 2014-03; value: 8.9)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Quantitative G6PD"
+    },
+    "subject": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    },
+    "effectiveDateTime": "2014-03",
+    "performer": [
+     {
+      "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+     }
+    ],
+    "valueQuantity": {
+     "value": 8.9
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:be470b1e-61c6-52e1-a8da-e45766062d14",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "be470b1e-61c6-52e1-a8da-e45766062d14",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urine Casts, Other (date: 1985-05-10; value: 4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Urine Casts, Other"
+    },
+    "subject": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    },
+    "effectiveDateTime": "1985-05-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+     }
+    ],
+    "valueQuantity": {
+     "value": 4
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fe009811-a2ea-5e03-8607-f56f63eb12e8",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "fe009811-a2ea-5e03-8607-f56f63eb12e8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chloride, Body Fluid (date: 2019-09-10; unit: mEq/L; value: 103) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "32307-1"
+      }
+     ],
+     "text": "Chloride, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+    },
+    "effectiveDateTime": "2019-09-10",
+    "performer": [
+     {
+      "reference": "urn:uuid:dc1e52e9-9614-5ce9-a0be-8d57fe79eceb"
+     }
+    ],
+    "valueQuantity": {
+     "value": 103,
+     "unit": "mEq/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "meq/L"
+    }
+   }
+  }
+ ]
+}

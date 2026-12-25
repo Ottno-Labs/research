@@ -1,0 +1,1103 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:2627958c-df79-5ba6-adca-60b8e5ae05fb"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:3fe0f7d6-ff65-59ac-8d32-be26ac437753",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "3fe0f7d6-ff65-59ac-8d32-be26ac437753",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tenormin</li><li>nedosiran (dose: 2 puffs; frequency: twice a day) [not yet reviewed by the person]</li><li>Current Prescription Medications: maybe atorvastatin?</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:486bfbd4-24ee-5012-8178-5dd70c266cf3"
+       },
+       {
+        "reference": "urn:uuid:354a72e4-3231-54d4-9db5-7739c0ce8e57"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin (reaction: hives; severity: pretty bad)</li><li>allergic to sulfa drugs (reaction: rash) [resolved]</li><li>my son is allergic to codeine</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b07bd284-4547-5941-b8ee-95fb94f74171"
+       },
+       {
+        "reference": "urn:uuid:ff5b01ef-dcbd-5cca-9db2-04e4c97054da"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>r/o hypothyroidism</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:bfa22eb6-b822-5b0d-bc23-93025973a70b"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>IXCHIQ (date: 1979-06-24; lot: LOT3932) [inactive]</li><li>had novel influenza-h1n1-09, preservative-free vaccine (date: 1990-12-07)</li><li>Tdap appointment on Friday (date: 1991) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:16a8ee33-85b6-560c-afb3-89c6710d07d9"
+       },
+       {
+        "reference": "urn:uuid:2fbb30ee-2c88-555f-ac22-1aac2696a13d"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gastrectomy (date: 2026; facility: Synthetic General Hospital)</li><li>Fasciectomy (date: 2000-09)</li><li>pre-op for hysterectomy on Friday (facility: Synthetic General Hospital) [inactive]</li><li>Colonoscopy (date: 1962)</li><li>Skin check by dermatology (date: 1964-02) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a709bb78-9f02-5912-9f40-54fb5ec723ec"
+       },
+       {
+        "reference": "urn:uuid:c79c6753-c6de-5ff0-8da0-24372a20f998"
+       },
+       {
+        "reference": "urn:uuid:759ea669-70c6-5bb9-b421-e2d9a158edbc"
+       },
+       {
+        "reference": "urn:uuid:f555044a-89ca-5ac3-bb66-b8b30dabdeb4"
+       },
+       {
+        "reference": "urn:uuid:6319640f-2999-50b5-95bd-fd1da8f36043"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, Joint Fluid (value: 7000)</li><li>Phenytoin, Percent Free (value: 18) [inactive]</li><li>Lipase (date: 1990; unit: IU/L; value: 49.5) [inactive]</li><li>Epithelial Cells, Urine (date: 1973; value: 0)</li><li>Plasma Cells (unit: %; value: 2.5) [inactive, not yet reviewed by the person]</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:82b9b9f9-68c0-5be7-b806-93daa18b0354"
+       },
+       {
+        "reference": "urn:uuid:b8e9c206-8aa8-5b51-9600-da4c31a2bd62"
+       },
+       {
+        "reference": "urn:uuid:f63e4bad-01fb-5ec1-8724-f7deee3b20d9"
+       },
+       {
+        "reference": "urn:uuid:8e45e19d-9075-5336-a057-b20a08cf9ab6"
+       },
+       {
+        "reference": "urn:uuid:a14a2334-4fa2-530d-a953-66928d91c7f6"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li><li>Hearing aids</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5b2b1f02-6fac-5d8e-94e8-c9e0f39e99f1"
+       },
+       {
+        "reference": "urn:uuid:943753a6-1949-5f8a-b77a-d0983e0e23e8"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Living will</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood pressure at home</li><li>Morning pulse [inactive]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia</li><li>Appendicitis</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:176ba669-b935-5616-acc7-481271172155",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "176ba669-b935-5616-acc7-481271172155",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person153 Synthetic, born 1996-02-12. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person153"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1996-02-12",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:486bfbd4-24ee-5012-8178-5dd70c266cf3",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "486bfbd4-24ee-5012-8178-5dd70c266cf3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tenormin</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "152413"
+      }
+     ],
+     "text": "Tenormin"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:354a72e4-3231-54d4-9db5-7739c0ce8e57",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "354a72e4-3231-54d4-9db5-7739c0ce8e57",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>nedosiran (dose: 2 puffs; frequency: twice a day) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "nedosiran"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b07bd284-4547-5941-b8ee-95fb94f74171",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "b07bd284-4547-5941-b8ee-95fb94f74171",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>penicillin (reaction: hives; severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "penicillin"
+    },
+    "patient": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ff5b01ef-dcbd-5cca-9db2-04e4c97054da",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "ff5b01ef-dcbd-5cca-9db2-04e4c97054da",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>allergic to sulfa drugs (reaction: rash) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "allergic to sulfa drugs"
+    },
+    "patient": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bfa22eb6-b822-5b0d-bc23-93025973a70b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "bfa22eb6-b822-5b0d-bc23-93025973a70b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>r/o hypothyroidism</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "r/o hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:16a8ee33-85b6-560c-afb3-89c6710d07d9",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "16a8ee33-85b6-560c-afb3-89c6710d07d9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>IXCHIQ (date: 1979-06-24; lot: LOT3932) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "317"
+      }
+     ],
+     "text": "IXCHIQ"
+    },
+    "patient": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "occurrenceDateTime": "1979-06-24",
+    "lotNumber": "LOT3932",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2fbb30ee-2c88-555f-ac22-1aac2696a13d",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "2fbb30ee-2c88-555f-ac22-1aac2696a13d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had novel influenza-h1n1-09, preservative-free vaccine (date: 1990-12-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "126"
+      }
+     ],
+     "text": "had novel influenza-h1n1-09, preservative-free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "occurrenceDateTime": "1990-12-07",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a709bb78-9f02-5912-9f40-54fb5ec723ec",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a709bb78-9f02-5912-9f40-54fb5ec723ec",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gastrectomy (date: 2026; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "26452005"
+      }
+     ],
+     "text": "Gastrectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "performedDateTime": "2026",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c79c6753-c6de-5ff0-8da0-24372a20f998",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "c79c6753-c6de-5ff0-8da0-24372a20f998",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fasciectomy (date: 2000-09)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "74422001"
+      }
+     ],
+     "text": "Fasciectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "performedDateTime": "2000-09"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:759ea669-70c6-5bb9-b421-e2d9a158edbc",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "759ea669-70c6-5bb9-b421-e2d9a158edbc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pre-op for hysterectomy on Friday (facility: Synthetic General Hospital) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "pre-op for hysterectomy on Friday"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f555044a-89ca-5ac3-bb66-b8b30dabdeb4",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "f555044a-89ca-5ac3-bb66-b8b30dabdeb4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 1962)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "performedDateTime": "1962"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6319640f-2999-50b5-95bd-fd1da8f36043",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "6319640f-2999-50b5-95bd-fd1da8f36043",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (date: 1964-02) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "performedDateTime": "1964-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:82b9b9f9-68c0-5be7-b806-93daa18b0354",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "82b9b9f9-68c0-5be7-b806-93daa18b0354",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RBC, Joint Fluid (value: 7000)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26455-6"
+      }
+     ],
+     "text": "RBC, Joint Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7000
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b8e9c206-8aa8-5b51-9600-da4c31a2bd62",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b8e9c206-8aa8-5b51-9600-da4c31a2bd62",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Phenytoin, Percent Free (value: 18) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Phenytoin, Percent Free"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+     }
+    ],
+    "valueQuantity": {
+     "value": 18
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f63e4bad-01fb-5ec1-8724-f7deee3b20d9",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f63e4bad-01fb-5ec1-8724-f7deee3b20d9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lipase (date: 1990; unit: IU/L; value: 49.5) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3040-3"
+      }
+     ],
+     "text": "Lipase"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "effectiveDateTime": "1990",
+    "performer": [
+     {
+      "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+     }
+    ],
+    "valueQuantity": {
+     "value": 49.5,
+     "unit": "IU/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "[IU]/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8e45e19d-9075-5336-a057-b20a08cf9ab6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "8e45e19d-9075-5336-a057-b20a08cf9ab6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Epithelial Cells, Urine (date: 1973; value: 0)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Epithelial Cells, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "effectiveDateTime": "1973",
+    "performer": [
+     {
+      "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a14a2334-4fa2-530d-a953-66928d91c7f6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a14a2334-4fa2-530d-a953-66928d91c7f6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Plasma Cells (unit: %; value: 2.5) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "13047-6"
+      }
+     ],
+     "text": "Plasma Cells"
+    },
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.5,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1e0db97b-940b-5c7c-85e8-956aaad3b771",
+   "resource": {
+    "resourceType": "Device",
+    "id": "1e0db97b-940b-5c7c-85e8-956aaad3b771",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5b2b1f02-6fac-5d8e-94e8-c9e0f39e99f1",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "5b2b1f02-6fac-5d8e-94e8-c9e0f39e99f1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:1e0db97b-940b-5c7c-85e8-956aaad3b771"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:916d0088-23d7-5201-950e-f4e48a613a95",
+   "resource": {
+    "resourceType": "Device",
+    "id": "916d0088-23d7-5201-950e-f4e48a613a95",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:943753a6-1949-5f8a-b77a-d0983e0e23e8",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "943753a6-1949-5f8a-b77a-d0983e0e23e8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:176ba669-b935-5616-acc7-481271172155"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:916d0088-23d7-5201-950e-f4e48a613a95"
+    }
+   }
+  }
+ ]
+}

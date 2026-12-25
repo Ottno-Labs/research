@@ -1,0 +1,1240 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:35c884b3-bf2b-5c95-80d3-52fee2f7f3dd"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:14ad5ff3-d904-57ab-8fe8-458a4cfd92a3",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "14ad5ff3-d904-57ab-8fe8-458a4cfd92a3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nexium (end date: 2002-12; start date: 1974) [inactive]</li><li>Tevimbra</li><li>said no to levothyroxine (end date: 1972; reason: for cholesterol management; route: oral) [inactive, not yet reviewed by the person]</li><li>sulfamethoxazole/trimethoprim (dose: 2 puffs; frequency: daily; start date: 1982)</li><li>Over-the-Counter Medications: came off gabapentin (dose: 1 tablet; frequency: daily)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4f5f3f7b-85f1-50a6-a541-63c773a31c25"
+       },
+       {
+        "reference": "urn:uuid:4a05b37a-3d23-55c3-abe1-13b53555fd74"
+       },
+       {
+        "reference": "urn:uuid:a0b7a3b1-b4f8-5c6c-9903-8bae66811369"
+       },
+       {
+        "reference": "urn:uuid:1994e4d5-7c76-51e7-8f49-1dc95c377f70"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings, carry an EpiPen (reaction: swelling; severity: Mild)</li><li>bee stings (rash) (reaction: swelling) [not yet reviewed by the person]</li><li>peanuts is fine for me (reaction: trouble breathing; severity: Moderate)</li><li>shellfish - hives (reaction: rash)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:01431cd1-a745-57d0-a428-d9fe1edca34a"
+       },
+       {
+        "reference": "urn:uuid:9efce5df-ffd3-58f2-95fe-42ca9fafe5dc"
+       },
+       {
+        "reference": "urn:uuid:d78dbc27-7ac0-5400-9f3d-2d19fc3dbd18"
+       },
+       {
+        "reference": "urn:uuid:aa4a4d2f-a94f-5c6e-a952-8541109272e7"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>free of osteoporosis</li><li>superpigmentation (onset date: 2021)</li><li>Sleep apnea</li><li>at risk for hypothyroidism (onset date: 1990-11)</li><li>heart burn (onset date: 1964; resolved date: 2001)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3d4256bb-b2d6-5056-be20-721ae81a28ab"
+       },
+       {
+        "reference": "urn:uuid:e9ad6343-2d8c-508d-90b2-071cf49123e9"
+       },
+       {
+        "reference": "urn:uuid:55b72465-fdc9-55dc-95a8-d49598c82e0b"
+       },
+       {
+        "reference": "urn:uuid:5a4427f6-6951-55b2-9c6c-6b768f8cb28d"
+       },
+       {
+        "reference": "urn:uuid:22364177-5d9d-5ebb-ab03-d19bf0d86cf4"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>decided against MMR (date: 2003)</li><li>Ebola vaccine (date: 1970-04-02) [inactive]</li><li>had bexsero vaccine (date: 1968-10) [inactive]</li><li>had ixchiq vaccine</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:c9773f6a-fe92-5f99-b8a9-c3f9fb22155b"
+       },
+       {
+        "reference": "urn:uuid:77610d8e-4613-5f21-a2a4-6133bdbdf28b"
+       },
+       {
+        "reference": "urn:uuid:c12f7923-7f8a-5d45-84b6-94c1542534e8"
+       },
+       {
+        "reference": "urn:uuid:e2371584-e623-5114-b495-161b424a1b07"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (result: normal)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a7e364fa-75c7-5e20-beab-e6f0fa4356f1"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hypersegmented Neutrophils (unit: %; value: 1)</li><li>Uric Acid (date: 2012-04-21; reference range: see report; value: 2.4) [inactive]</li><li>Calculated Bicarbonate, Whole Blood (date: 1993; value: 24)</li><li>CD7, Bone Marrow (date: 2007-04; reference range: see report; value: DONE) [not yet reviewed by the person]</li><li>Lactate Dehydrogenase, Pleural (date: 1963; value: 175.5)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7a4625a0-9e4b-53a5-a160-c30bb158fc96"
+       },
+       {
+        "reference": "urn:uuid:2f8e16fd-3409-593e-ac7d-70dac777a0aa"
+       },
+       {
+        "reference": "urn:uuid:1eb0ae77-45bc-5e7b-9b04-9220a9b7be91"
+       },
+       {
+        "reference": "urn:uuid:cbf3fdba-51f7-5b8a-894d-cdd13266fc05"
+       },
+       {
+        "reference": "urn:uuid:b975ee34-198c-5726-a671-7a1c7d4c6fc6"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer</li><li>Sister: type 1 diabetes</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Example, endocrinology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "f0bf3f7c-552e-578a-a3f4-8d0daeca3c19",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person158 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person158 Synthetic"
+     }
+    ],
+    "gender": "male",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4f5f3f7b-85f1-50a6-a541-63c773a31c25",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4f5f3f7b-85f1-50a6-a541-63c773a31c25",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Nexium (end date: 2002-12; start date: 1974) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "284799"
+      }
+     ],
+     "text": "Nexium"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "effectivePeriod": {
+     "start": "1974",
+     "end": "2002-12"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4a05b37a-3d23-55c3-abe1-13b53555fd74",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4a05b37a-3d23-55c3-abe1-13b53555fd74",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tevimbra</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Tevimbra"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a0b7a3b1-b4f8-5c6c-9903-8bae66811369",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a0b7a3b1-b4f8-5c6c-9903-8bae66811369",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>said no to levothyroxine (end date: 1972; reason: for cholesterol management; route: oral) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "said no to levothyroxine"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "effectivePeriod": {
+     "end": "1972"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1994e4d5-7c76-51e7-8f49-1dc95c377f70",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1994e4d5-7c76-51e7-8f49-1dc95c377f70",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sulfamethoxazole/trimethoprim (dose: 2 puffs; frequency: daily; start date: 1982)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10831"
+      }
+     ],
+     "text": "sulfamethoxazole/trimethoprim"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "effectivePeriod": {
+     "start": "1982"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:01431cd1-a745-57d0-a428-d9fe1edca34a",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "01431cd1-a745-57d0-a428-d9fe1edca34a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings, carry an EpiPen (reaction: swelling; severity: Mild)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings, carry an EpiPen"
+    },
+    "patient": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ],
+      "severity": "mild"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9efce5df-ffd3-58f2-95fe-42ca9fafe5dc",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "9efce5df-ffd3-58f2-95fe-42ca9fafe5dc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bee stings (rash) (reaction: swelling) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "bee stings (rash)"
+    },
+    "patient": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d78dbc27-7ac0-5400-9f3d-2d19fc3dbd18",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "d78dbc27-7ac0-5400-9f3d-2d19fc3dbd18",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts is fine for me (reaction: trouble breathing; severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts is fine for me"
+    },
+    "patient": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "trouble breathing"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:aa4a4d2f-a94f-5c6e-a952-8541109272e7",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "aa4a4d2f-a94f-5c6e-a952-8541109272e7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>shellfish - hives (reaction: rash)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "shellfish - hives"
+    },
+    "patient": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3d4256bb-b2d6-5056-be20-721ae81a28ab",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "3d4256bb-b2d6-5056-be20-721ae81a28ab",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>free of osteoporosis</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "free of osteoporosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e9ad6343-2d8c-508d-90b2-071cf49123e9",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e9ad6343-2d8c-508d-90b2-071cf49123e9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>superpigmentation (onset date: 2021)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "superpigmentation"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "onsetDateTime": "2021"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:55b72465-fdc9-55dc-95a8-d49598c82e0b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "55b72465-fdc9-55dc-95a8-d49598c82e0b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sleep apnea</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "73430006"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "G47.30"
+      }
+     ],
+     "text": "Sleep apnea"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5a4427f6-6951-55b2-9c6c-6b768f8cb28d",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "5a4427f6-6951-55b2-9c6c-6b768f8cb28d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>at risk for hypothyroidism (onset date: 1990-11)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "at risk for hypothyroidism"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "onsetDateTime": "1990-11"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:22364177-5d9d-5ebb-ab03-d19bf0d86cf4",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "22364177-5d9d-5ebb-ab03-d19bf0d86cf4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>heart burn (onset date: 1964; resolved date: 2001)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "heart burn"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "onsetDateTime": "1964"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c9773f6a-fe92-5f99-b8a9-c3f9fb22155b",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c9773f6a-fe92-5f99-b8a9-c3f9fb22155b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>decided against MMR (date: 2003)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "decided against MMR"
+    },
+    "patient": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "occurrenceDateTime": "2003",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:77610d8e-4613-5f21-a2a4-6133bdbdf28b",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "77610d8e-4613-5f21-a2a4-6133bdbdf28b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ebola vaccine (date: 1970-04-02) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "214"
+      }
+     ],
+     "text": "Ebola vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "occurrenceDateTime": "1970-04-02",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c12f7923-7f8a-5d45-84b6-94c1542534e8",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "c12f7923-7f8a-5d45-84b6-94c1542534e8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had bexsero vaccine (date: 1968-10) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "163"
+      }
+     ],
+     "text": "had bexsero vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "occurrenceDateTime": "1968-10",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e2371584-e623-5114-b495-161b424a1b07",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "e2371584-e623-5114-b495-161b424a1b07",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had ixchiq vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "317"
+      }
+     ],
+     "text": "had ixchiq vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a7e364fa-75c7-5e20-beab-e6f0fa4356f1",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a7e364fa-75c7-5e20-beab-e6f0fa4356f1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7a4625a0-9e4b-53a5-a160-c30bb158fc96",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7a4625a0-9e4b-53a5-a160-c30bb158fc96",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hypersegmented Neutrophils (unit: %; value: 1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Hypersegmented Neutrophils"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2f8e16fd-3409-593e-ac7d-70dac777a0aa",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2f8e16fd-3409-593e-ac7d-70dac777a0aa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Uric Acid (date: 2012-04-21; reference range: see report; value: 2.4) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Uric Acid"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "effectiveDateTime": "2012-04-21",
+    "performer": [
+     {
+      "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.4
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1eb0ae77-45bc-5e7b-9b04-9220a9b7be91",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1eb0ae77-45bc-5e7b-9b04-9220a9b7be91",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Calculated Bicarbonate, Whole Blood (date: 1993; value: 24)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1959-6"
+      }
+     ],
+     "text": "Calculated Bicarbonate, Whole Blood"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "effectiveDateTime": "1993",
+    "performer": [
+     {
+      "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+     }
+    ],
+    "valueQuantity": {
+     "value": 24
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cbf3fdba-51f7-5b8a-894d-cdd13266fc05",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "cbf3fdba-51f7-5b8a-894d-cdd13266fc05",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD7, Bone Marrow (date: 2007-04; reference range: see report; value: DONE) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD7, Bone Marrow"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "effectiveDateTime": "2007-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b975ee34-198c-5726-a671-7a1c7d4c6fc6",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b975ee34-198c-5726-a671-7a1c7d4c6fc6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lactate Dehydrogenase, Pleural (date: 1963; value: 175.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Lactate Dehydrogenase, Pleural"
+    },
+    "subject": {
+     "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+    },
+    "effectiveDateTime": "1963",
+    "performer": [
+     {
+      "reference": "urn:uuid:f0bf3f7c-552e-578a-a3f4-8d0daeca3c19"
+     }
+    ],
+    "valueQuantity": {
+     "value": 175.5
+    }
+   }
+  }
+ ]
+}

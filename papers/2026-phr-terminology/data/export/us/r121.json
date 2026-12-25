@@ -1,0 +1,1152 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:f7003024-b7a4-5a65-ad74-990dde48f46c"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:5ac64fd0-bb78-5d49-8623-0f0d231f01bd",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "5ac64fd0-bb78-5d49-8623-0f0d231f01bd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:72184f45-80fa-586c-ba56-2657f99a6315"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Arimidex (dose: 5 mg; end date: 1972-04-06; frequency: twice a day; reason: for blood sugar) [inactive]</li><li>Sprix (start date: 1965)</li><li>paroetine (dose: 10 mg; frequency: daily; start date: 1983)</li><li>Xarelto (start date: 1985) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0b86347c-7d9d-5b2f-a815-a42113b2b874"
+       },
+       {
+        "reference": "urn:uuid:4d79a31b-1bb9-5f97-96ba-2a9abc6ea4a4"
+       },
+       {
+        "reference": "urn:uuid:7dd8fe90-a746-5d88-8b46-ce736e382744"
+       },
+       {
+        "reference": "urn:uuid:09850a6b-289f-512e-ab2f-c4cf42f59d01"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Essential HTN Malignant</li><li>moderate persistent asthma</li><li>evaluate for asthma (onset date: 1985-10)</li><li>balding (onset date: 1984-01; resolved date: 1990-01) [resolved]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b55fb680-abf1-5ca0-a3fa-70493909ee0b"
+       },
+       {
+        "reference": "urn:uuid:efff1111-61b0-58e3-9be2-8bc517caff70"
+       },
+       {
+        "reference": "urn:uuid:f9d641bd-4976-5573-83d9-a7a033d59864"
+       },
+       {
+        "reference": "urn:uuid:a3646da7-f59c-5f00-8a77-477241aa97ad"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>meningococcal B vaccine</li><li>Ebola vaccine (date: 1997-06-18; lot: LOT5199)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:87ce380b-f8ae-507f-aa76-35fc0e610d9f"
+       },
+       {
+        "reference": "urn:uuid:1f2e9437-4bd6-55a5-9e12-bbc01aca724a"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Duodenal ulcer repair</li><li>Colonoscopy (date: 2016-07-08; result: normal) [not yet reviewed by the person]</li><li>Pap smear (date: 2015) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:5de519bc-9df2-5984-8bf2-38b60a137f47"
+       },
+       {
+        "reference": "urn:uuid:1208fbe9-5676-5c91-996c-bd5c10b460ee"
+       },
+       {
+        "reference": "urn:uuid:b24582be-d7c4-5cd9-9cdf-377ca50e6f48"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Rapamycin (date: 1995; unit: ng/mL; value: 2) [not yet reviewed by the person]</li><li>Testosterone (date: 1996-09; reference range: see report; unit: ng/dL; value: 217)</li><li>Benzodiazepine Screen (date: 1998-05; value: NEG) [inactive]</li><li>WBC Count (unit: K/uL; value: 3.1) [inactive]</li><li>CA-125 (date: 1960-07-24; unit: U/mL; value: 19) [inactive]</li><li>Thyroxine (T4) (date: 2024-01-22; unit: ug/dL; value: 5.4)</li><li>Polys, Body Fluid (reference range: see report; unit: %; value: 71.5)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a14529be-59b6-50a0-b473-724cc11f6c5a"
+       },
+       {
+        "reference": "urn:uuid:b60b5969-e5b0-5eba-b029-8a5118bfacc0"
+       },
+       {
+        "reference": "urn:uuid:de2010a0-dad6-5d7d-a81c-45697bd2b1ed"
+       },
+       {
+        "reference": "urn:uuid:e51e6a9d-ae41-5eaa-865f-8fd616de3795"
+       },
+       {
+        "reference": "urn:uuid:2e053787-b6ed-58cb-bfd6-5854b631b8eb"
+       },
+       {
+        "reference": "urn:uuid:1ad361d0-aea2-534b-8664-153ccfb0ac0d"
+       },
+       {
+        "reference": "urn:uuid:57ee08b5-5043-570e-ad4b-f00cd2439552"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "4a9549a2-763c-577a-acf7-1dd02cf7a29c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person121 Synthetic, born 1987-10-27. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person121"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1987-10-27",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0b86347c-7d9d-5b2f-a815-a42113b2b874",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0b86347c-7d9d-5b2f-a815-a42113b2b874",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Arimidex (dose: 5 mg; end date: 1972-04-06; frequency: twice a day; reason: for blood sugar) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "262485"
+      }
+     ],
+     "text": "Arimidex"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "effectivePeriod": {
+     "end": "1972-04-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "reasonCode": [
+     {
+      "text": "for blood sugar"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "5 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d79a31b-1bb9-5f97-96ba-2a9abc6ea4a4",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4d79a31b-1bb9-5f97-96ba-2a9abc6ea4a4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sprix (start date: 1965)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "992421"
+      }
+     ],
+     "text": "Sprix"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "effectivePeriod": {
+     "start": "1965"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7dd8fe90-a746-5d88-8b46-ce736e382744",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7dd8fe90-a746-5d88-8b46-ce736e382744",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>paroetine (dose: 10 mg; frequency: daily; start date: 1983)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "paroetine"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "effectivePeriod": {
+     "start": "1983"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:09850a6b-289f-512e-ab2f-c4cf42f59d01",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "09850a6b-289f-512e-ab2f-c4cf42f59d01",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Xarelto (start date: 1985) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1114199"
+      }
+     ],
+     "text": "Xarelto"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "effectivePeriod": {
+     "start": "1985",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b55fb680-abf1-5ca0-a3fa-70493909ee0b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b55fb680-abf1-5ca0-a3fa-70493909ee0b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Essential HTN Malignant</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Essential HTN Malignant"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:efff1111-61b0-58e3-9be2-8bc517caff70",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "efff1111-61b0-58e3-9be2-8bc517caff70",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>moderate persistent asthma</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "moderate persistent asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f9d641bd-4976-5573-83d9-a7a033d59864",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "f9d641bd-4976-5573-83d9-a7a033d59864",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>evaluate for asthma (onset date: 1985-10)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "195967001"
+      }
+     ],
+     "text": "evaluate for asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "onsetDateTime": "1985-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a3646da7-f59c-5f00-8a77-477241aa97ad",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "a3646da7-f59c-5f00-8a77-477241aa97ad",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>balding (onset date: 1984-01; resolved date: 1990-01) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "balding"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "onsetDateTime": "1984-01",
+    "abatementDateTime": "1990-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:87ce380b-f8ae-507f-aa76-35fc0e610d9f",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "87ce380b-f8ae-507f-aa76-35fc0e610d9f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>meningococcal B vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "164"
+      }
+     ],
+     "text": "meningococcal B vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1f2e9437-4bd6-55a5-9e12-bbc01aca724a",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "1f2e9437-4bd6-55a5-9e12-bbc01aca724a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ebola vaccine (date: 1997-06-18; lot: LOT5199)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "214"
+      }
+     ],
+     "text": "Ebola vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "occurrenceDateTime": "1997-06-18",
+    "lotNumber": "LOT5199",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5de519bc-9df2-5984-8bf2-38b60a137f47",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "5de519bc-9df2-5984-8bf2-38b60a137f47",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Duodenal ulcer repair</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "173887007"
+      }
+     ],
+     "text": "Duodenal ulcer repair"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1208fbe9-5676-5c91-996c-bd5c10b460ee",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "1208fbe9-5676-5c91-996c-bd5c10b460ee",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy (date: 2016-07-08; result: normal) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "performedDateTime": "2016-07-08",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b24582be-d7c4-5cd9-9cdf-377ca50e6f48",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "b24582be-d7c4-5cd9-9cdf-377ca50e6f48",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 2015) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "performedDateTime": "2015"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a14529be-59b6-50a0-b473-724cc11f6c5a",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a14529be-59b6-50a0-b473-724cc11f6c5a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Rapamycin (date: 1995; unit: ng/mL; value: 2) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "29247-4"
+      }
+     ],
+     "text": "Rapamycin"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "effectiveDateTime": "1995",
+    "performer": [
+     {
+      "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2,
+     "unit": "ng/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ng/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b60b5969-e5b0-5eba-b029-8a5118bfacc0",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b60b5969-e5b0-5eba-b029-8a5118bfacc0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Testosterone (date: 1996-09; reference range: see report; unit: ng/dL; value: 217)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2986-8"
+      }
+     ],
+     "text": "Testosterone"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "effectiveDateTime": "1996-09",
+    "performer": [
+     {
+      "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 217,
+     "unit": "ng/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ng/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:de2010a0-dad6-5d7d-a81c-45697bd2b1ed",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "de2010a0-dad6-5d7d-a81c-45697bd2b1ed",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Benzodiazepine Screen (date: 1998-05; value: NEG) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Benzodiazepine Screen"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "effectiveDateTime": "1998-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e51e6a9d-ae41-5eaa-865f-8fd616de3795",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e51e6a9d-ae41-5eaa-865f-8fd616de3795",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC Count (unit: K/uL; value: 3.1) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26464-8"
+      }
+     ],
+     "text": "WBC Count"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3.1,
+     "unit": "K/uL",
+     "system": "http://unitsofmeasure.org",
+     "code": "10*3/uL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2e053787-b6ed-58cb-bfd6-5854b631b8eb",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2e053787-b6ed-58cb-bfd6-5854b631b8eb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CA-125 (date: 1960-07-24; unit: U/mL; value: 19) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "10334-1"
+      }
+     ],
+     "text": "CA-125"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "effectiveDateTime": "1960-07-24",
+    "performer": [
+     {
+      "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 19,
+     "unit": "U/mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "U/mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1ad361d0-aea2-534b-8664-153ccfb0ac0d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "1ad361d0-aea2-534b-8664-153ccfb0ac0d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thyroxine (T4) (date: 2024-01-22; unit: ug/dL; value: 5.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3026-2"
+      }
+     ],
+     "text": "Thyroxine (T4)"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "effectiveDateTime": "2024-01-22",
+    "performer": [
+     {
+      "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 5.4,
+     "unit": "ug/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ug/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:57ee08b5-5043-570e-ad4b-f00cd2439552",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "57ee08b5-5043-570e-ad4b-f00cd2439552",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Polys, Body Fluid (reference range: see report; unit: %; value: 71.5)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "26513-2"
+      }
+     ],
+     "text": "Polys, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:4a9549a2-763c-577a-acf7-1dd02cf7a29c"
+     }
+    ],
+    "valueQuantity": {
+     "value": 71.5,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:72184f45-80fa-586c-ba56-2657f99a6315",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "72184f45-80fa-586c-ba56-2657f99a6315",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:ea1d7b1a-2e9e-59cb-b0e5-459e0df2e4b5"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:72135f9b-9422-5760-b9b6-8cb965b15040",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "72135f9b-9422-5760-b9b6-8cb965b15040",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:1ede8590-e894-52a9-b61e-e5bd4c3a8bc3"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:1ede8590-e894-52a9-b61e-e5bd4c3a8bc3"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:85db5c4d-e20d-5e8b-8d55-72fbf521e8e6"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cleared of migraine after testing (onset date: 1979)</li><li>colonic diverticulosis (onset date: 1980-03)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:acfbf9b9-7c2e-5833-abf8-46beb8c81a74"
+       },
+       {
+        "reference": "urn:uuid:72fdca2e-ce46-53c1-a9fc-1b9abe60088f"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Breast implant [inactive, not yet reviewed by the person]</li><li>PSA blood test [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3088452f-6872-532f-9a15-f5fd90e5505b"
+       },
+       {
+        "reference": "urn:uuid:8d94cb53-aada-53e1-a97a-26986943c67c"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:eae33155-21e8-5237-9fde-06f5359530f0"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1ede8590-e894-52a9-b61e-e5bd4c3a8bc3",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "1ede8590-e894-52a9-b61e-e5bd4c3a8bc3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person161 Synthetic, born 2000-11-21</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:1ede8590-e894-52a9-b61e-e5bd4c3a8bc3"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person161"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "birthDate": "2000-11-21"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:acfbf9b9-7c2e-5833-abf8-46beb8c81a74",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "acfbf9b9-7c2e-5833-abf8-46beb8c81a74",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cleared of migraine after testing (onset date: 1979)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "cleared of migraine after testing"
+    },
+    "subject": {
+     "reference": "urn:uuid:1ede8590-e894-52a9-b61e-e5bd4c3a8bc3"
+    },
+    "onsetDateTime": "1979"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:72fdca2e-ce46-53c1-a9fc-1b9abe60088f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "72fdca2e-ce46-53c1-a9fc-1b9abe60088f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>colonic diverticulosis (onset date: 1980-03)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "398050005"
+      }
+     ],
+     "text": "colonic diverticulosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:1ede8590-e894-52a9-b61e-e5bd4c3a8bc3"
+    },
+    "onsetDateTime": "1980-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3088452f-6872-532f-9a15-f5fd90e5505b",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "3088452f-6872-532f-9a15-f5fd90e5505b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Breast implant [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "866234000"
+      }
+     ],
+     "text": "Breast implant"
+    },
+    "subject": {
+     "reference": "urn:uuid:1ede8590-e894-52a9-b61e-e5bd4c3a8bc3"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8d94cb53-aada-53e1-a97a-26986943c67c",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "8d94cb53-aada-53e1-a97a-26986943c67c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:1ede8590-e894-52a9-b61e-e5bd4c3a8bc3"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:78ff8f2c-9588-55d9-a1e1-58041523a1bc",
+   "resource": {
+    "resourceType": "Device",
+    "id": "78ff8f2c-9588-55d9-a1e1-58041523a1bc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:1ede8590-e894-52a9-b61e-e5bd4c3a8bc3"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eae33155-21e8-5237-9fde-06f5359530f0",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "eae33155-21e8-5237-9fde-06f5359530f0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:1ede8590-e894-52a9-b61e-e5bd4c3a8bc3"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:78ff8f2c-9588-55d9-a1e1-58041523a1bc"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:85db5c4d-e20d-5e8b-8d55-72fbf521e8e6",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "85db5c4d-e20d-5e8b-8d55-72fbf521e8e6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

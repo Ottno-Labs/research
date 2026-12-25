@@ -1,0 +1,397 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:172d1f44-e374-5be7-852f-af01132b6635"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:59d29285-4541-598a-9278-0d78c612f376",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "59d29285-4541-598a-9278-0d78c612f376",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:19edb017-aa45-52c0-821f-0586629498df"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:19edb017-aa45-52c0-821f-0586629498df"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:d459c876-d85c-50e8-ac4a-09c48751f2c8"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>type 1 diabetes [resolved]</li><li>Cervical sprain (onset date: 1995-07-14)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e9db55ff-6808-510f-bcb3-c73aef62ad4e"
+       },
+       {
+        "reference": "urn:uuid:97779487-0da2-5321-85eb-3b604367c37e"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone High-Dose trivalent, preservative free</li><li>RabAvert (date: 2021-11)</li><li>maybe MMR? (date: 2020-02-10) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4ca68d05-2c64-5be8-a073-cd1709c16bc0"
+       },
+       {
+        "reference": "urn:uuid:7dffffc1-c96d-532d-be2b-21bca64e5e8f"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: O+</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:19edb017-aa45-52c0-821f-0586629498df",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "19edb017-aa45-52c0-821f-0586629498df",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person2 Synthetic, born 1984-11-13</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:19edb017-aa45-52c0-821f-0586629498df"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person2"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1984-11-13"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e9db55ff-6808-510f-bcb3-c73aef62ad4e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e9db55ff-6808-510f-bcb3-c73aef62ad4e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>type 1 diabetes [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "46635009"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "E10.9"
+      }
+     ],
+     "text": "type 1 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:19edb017-aa45-52c0-821f-0586629498df"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:97779487-0da2-5321-85eb-3b604367c37e",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "97779487-0da2-5321-85eb-3b604367c37e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cervical sprain (onset date: 1995-07-14)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "209557005"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S13.4XXA"
+      }
+     ],
+     "text": "Cervical sprain"
+    },
+    "subject": {
+     "reference": "urn:uuid:19edb017-aa45-52c0-821f-0586629498df"
+    },
+    "onsetDateTime": "1995-07-14"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4ca68d05-2c64-5be8-a073-cd1709c16bc0",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "4ca68d05-2c64-5be8-a073-cd1709c16bc0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fluzone High-Dose trivalent, preservative free</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "135"
+      }
+     ],
+     "text": "Fluzone High-Dose trivalent, preservative free"
+    },
+    "patient": {
+     "reference": "urn:uuid:19edb017-aa45-52c0-821f-0586629498df"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7dffffc1-c96d-532d-be2b-21bca64e5e8f",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "7dffffc1-c96d-532d-be2b-21bca64e5e8f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>RabAvert (date: 2021-11)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "176"
+      }
+     ],
+     "text": "RabAvert"
+    },
+    "patient": {
+     "reference": "urn:uuid:19edb017-aa45-52c0-821f-0586629498df"
+    },
+    "occurrenceDateTime": "2021-11",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d459c876-d85c-50e8-ac4a-09c48751f2c8",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "d459c876-d85c-50e8-ac4a-09c48751f2c8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

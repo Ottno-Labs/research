@@ -1,0 +1,730 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:c67fbee9-e4fa-5e0b-b43d-4da23a65d260"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:b72a7b52-3d80-595e-85d9-ed04d93e4d6b",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "b72a7b52-3d80-595e-85d9-ed04d93e4d6b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>topiarmate (reason: for nerve pain relief)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9418f7d9-3ae2-55ed-b9fd-e283cf6e08c7"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>aspirin, carry an EpiPen (reaction: rash)</li><li>possible shellfish allergy (severity: pretty bad)</li><li>codeine (rash) (reaction: rash)</li><li>no peanuts allergy (onset date: 1987-07; reaction: swelling; severity: Severe) [inactive]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:39504620-a7a4-55ca-8bb4-b01378393a29"
+       },
+       {
+        "reference": "urn:uuid:40d4ba3b-46f6-5eb2-979b-107110c454d5"
+       },
+       {
+        "reference": "urn:uuid:5ee50684-aaf1-5da4-9570-69a85d05c3d4"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Drug OD (onset date: 2005-03-06) [not yet reviewed by the person]</li><li>cocaine addiction (onset date: 2020-06; resolved date: 1985-01-01) [resolved]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:90756c14-0f23-5319-99f3-753515eda726"
+       },
+       {
+        "reference": "urn:uuid:e111c133-f41d-541d-be03-f478c41b4488"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gastrostomy tube placement (date: 1960-06)</li><li>Bowel revision</li><li>Thoracostomy (date: 2009-12-15) [inactive]</li><li>Pap smear (date: 1987-08)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:42942953-a5d3-5486-ac33-cf969eb003d1"
+       },
+       {
+        "reference": "urn:uuid:7bec639b-eb9b-5abc-bb34-45fd0d178651"
+       },
+       {
+        "reference": "urn:uuid:6fc17a14-da1b-5a2b-8243-59d7909f4c81"
+       },
+       {
+        "reference": "urn:uuid:5724244e-b7e1-5a21-a579-e7f78c985be5"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: O+</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0d335066-a576-56d7-b13a-89c0de65a316"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood pressure at home</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia</li><li>Broken hip</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Father: heart attack at 52</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology</li><li>Physical therapist [inactive]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "9e483f0b-fc79-52e9-bd45-62fa56d1e585",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person186 Synthetic. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person186"
+      ]
+     }
+    ],
+    "gender": "female",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9418f7d9-3ae2-55ed-b9fd-e283cf6e08c7",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "9418f7d9-3ae2-55ed-b9fd-e283cf6e08c7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>topiarmate (reason: for nerve pain relief)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "38404"
+      }
+     ],
+     "text": "topiarmate"
+    },
+    "subject": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "reasonCode": [
+     {
+      "text": "for nerve pain relief"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:39504620-a7a4-55ca-8bb4-b01378393a29",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "39504620-a7a4-55ca-8bb4-b01378393a29",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>aspirin, carry an EpiPen (reaction: rash)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "aspirin, carry an EpiPen"
+    },
+    "patient": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:40d4ba3b-46f6-5eb2-979b-107110c454d5",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "40d4ba3b-46f6-5eb2-979b-107110c454d5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>possible shellfish allergy (severity: pretty bad)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "possible shellfish allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5ee50684-aaf1-5da4-9570-69a85d05c3d4",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "5ee50684-aaf1-5da4-9570-69a85d05c3d4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>codeine (rash) (reaction: rash)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "codeine (rash)"
+    },
+    "patient": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "rash"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:90756c14-0f23-5319-99f3-753515eda726",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "90756c14-0f23-5319-99f3-753515eda726",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Drug OD (onset date: 2005-03-06) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Drug OD"
+    },
+    "subject": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "onsetDateTime": "2005-03-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e111c133-f41d-541d-be03-f478c41b4488",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e111c133-f41d-541d-be03-f478c41b4488",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cocaine addiction (onset date: 2020-06; resolved date: 1985-01-01) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "31956009"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "F14.20"
+      }
+     ],
+     "text": "cocaine addiction"
+    },
+    "subject": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "onsetDateTime": "2020-06",
+    "abatementDateTime": "1985-01-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:42942953-a5d3-5486-ac33-cf969eb003d1",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "42942953-a5d3-5486-ac33-cf969eb003d1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Gastrostomy tube placement (date: 1960-06)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "116015001"
+      }
+     ],
+     "text": "Gastrostomy tube placement"
+    },
+    "subject": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "performedDateTime": "1960-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7bec639b-eb9b-5abc-bb34-45fd0d178651",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "7bec639b-eb9b-5abc-bb34-45fd0d178651",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bowel revision</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Bowel revision"
+    },
+    "subject": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6fc17a14-da1b-5a2b-8243-59d7909f4c81",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "6fc17a14-da1b-5a2b-8243-59d7909f4c81",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thoracostomy (date: 2009-12-15) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Thoracostomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "performedDateTime": "2009-12-15"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5724244e-b7e1-5a21-a579-e7f78c985be5",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "5724244e-b7e1-5a21-a579-e7f78c985be5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 1987-08)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "performedDateTime": "1987-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b5ed4906-c2f4-5c34-b19f-15b92abf53e3",
+   "resource": {
+    "resourceType": "Device",
+    "id": "b5ed4906-c2f4-5c34-b19f-15b92abf53e3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0d335066-a576-56d7-b13a-89c0de65a316",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "0d335066-a576-56d7-b13a-89c0de65a316",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:9e483f0b-fc79-52e9-bd45-62fa56d1e585"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:b5ed4906-c2f4-5c34-b19f-15b92abf53e3"
+    }
+   }
+  }
+ ]
+}

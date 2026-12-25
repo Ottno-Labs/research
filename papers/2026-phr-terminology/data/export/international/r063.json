@@ -1,0 +1,921 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:897e5963-a07e-54e4-8efd-d25845e68bed"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:9ba83d9f-cb72-5c5b-b310-e5fa0998dc73",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "9ba83d9f-cb72-5c5b-b310-e5fa0998dc73",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>methotrexate (dose: 10 mg; frequency: twice a day) [inactive]</li><li>nitroglycerin</li><li>Over-the-Counter Medications: may need omeprazole (reason: for mood; start date: 2002) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:84a08d11-6e8d-5f2a-912c-4cefb9c17256"
+       },
+       {
+        "reference": "urn:uuid:1472abf5-355b-50b9-8e66-998918992a96"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>codeine allergy (mother) [inactive]</li><li>no latex allergy (reaction: rash)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>unremarkable for migraine</li><li>could be epilepsy (onset date: 1971-08)</li><li>cocaine addiction (onset date: 1973)</li><li>Thyroid nodule</li><li>both parents have asthma (onset date: 1998-03)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:0c260d3d-3fc1-5293-b264-7a70fd850176"
+       },
+       {
+        "reference": "urn:uuid:e22d6cb3-5dc2-5db9-a63e-a17d1cdca69c"
+       },
+       {
+        "reference": "urn:uuid:1976055a-6990-5ba5-96c8-3c9450f792ae"
+       },
+       {
+        "reference": "urn:uuid:383b379a-3bbb-5821-a134-8e69dd1c2cea"
+       },
+       {
+        "reference": "urn:uuid:eac6f789-b89e-5180-8e5a-a9951d8b081b"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had covaxin (bharat) covid-19 vaccine vaccine (date: 1967-03-19) [inactive]</li><li>measles mumps rubella vaccine (date: 2020-07-10)</li><li>had flublok trivalent, preservative free vaccine</li><li>maybe Shingrix? (lot: LOT8204)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:1e68d69c-8026-5bb0-bc21-80d3f1c0df31"
+       },
+       {
+        "reference": "urn:uuid:160564d9-cdeb-5bcb-b24b-3a32a9a2d0f1"
+       },
+       {
+        "reference": "urn:uuid:2eb74a87-6328-55e5-af34-c3b59d604181"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Laparotomy (date: 1979-07-17)</li><li>Hand/arm surgery (date: 2005-01-02) [not yet reviewed by the person]</li><li>Skin check by dermatology (result: normal)</li><li>Surgical History: maybe tonsillectomy? not sure what they did (date: 2017)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:de2d9f88-2d63-5a32-98c9-d2ce6eeddb42"
+       },
+       {
+        "reference": "urn:uuid:ead715f1-7b5e-5cdd-8cb5-d5224dc5e008"
+       },
+       {
+        "reference": "urn:uuid:2ac7d0ea-d8ce-57b5-82a2-5eb094952dff"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bite Cells (value: OCCASIONAL)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:716a13da-fae6-59df-a0cf-54ba30b6de0d"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses (implanted date: 2007) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:12f38648-f2fd-590e-81a9-b2d1482089ad"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>POLST form</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Broken hip [inactive, not yet reviewed by the person]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer</li><li>Grandfather: stroke</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "cc628999-77e5-50ae-9956-8872dfe4f3da",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person63 Synthetic, born 1941-06-05. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person63"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1941-06-05",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:84a08d11-6e8d-5f2a-912c-4cefb9c17256",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "84a08d11-6e8d-5f2a-912c-4cefb9c17256",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>methotrexate (dose: 10 mg; frequency: twice a day) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6851"
+      }
+     ],
+     "text": "methotrexate"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1472abf5-355b-50b9-8e66-998918992a96",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1472abf5-355b-50b9-8e66-998918992a96",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>nitroglycerin</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "4917"
+      }
+     ],
+     "text": "nitroglycerin"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0c260d3d-3fc1-5293-b264-7a70fd850176",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "0c260d3d-3fc1-5293-b264-7a70fd850176",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>unremarkable for migraine</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "unremarkable for migraine"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e22d6cb3-5dc2-5db9-a63e-a17d1cdca69c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e22d6cb3-5dc2-5db9-a63e-a17d1cdca69c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>could be epilepsy (onset date: 1971-08)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "could be epilepsy"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "onsetDateTime": "1971-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1976055a-6990-5ba5-96c8-3c9450f792ae",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "1976055a-6990-5ba5-96c8-3c9450f792ae",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cocaine addiction (onset date: 1973)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "31956009"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "F14.20"
+      }
+     ],
+     "text": "cocaine addiction"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "onsetDateTime": "1973"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:383b379a-3bbb-5821-a134-8e69dd1c2cea",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "383b379a-3bbb-5821-a134-8e69dd1c2cea",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Thyroid nodule</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "237495005"
+      }
+     ],
+     "text": "Thyroid nodule"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:eac6f789-b89e-5180-8e5a-a9951d8b081b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "eac6f789-b89e-5180-8e5a-a9951d8b081b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>both parents have asthma (onset date: 1998-03)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "both parents have asthma"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "onsetDateTime": "1998-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1e68d69c-8026-5bb0-bc21-80d3f1c0df31",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "1e68d69c-8026-5bb0-bc21-80d3f1c0df31",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had covaxin (bharat) covid-19 vaccine vaccine (date: 1967-03-19) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "502"
+      }
+     ],
+     "text": "had covaxin (bharat) covid-19 vaccine vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "occurrenceDateTime": "1967-03-19",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:160564d9-cdeb-5bcb-b24b-3a32a9a2d0f1",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "160564d9-cdeb-5bcb-b24b-3a32a9a2d0f1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>measles mumps rubella vaccine (date: 2020-07-10)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "03"
+      }
+     ],
+     "text": "measles mumps rubella vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "occurrenceDateTime": "2020-07-10",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2eb74a87-6328-55e5-af34-c3b59d604181",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "2eb74a87-6328-55e5-af34-c3b59d604181",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had flublok trivalent, preservative free vaccine</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "155"
+      }
+     ],
+     "text": "had flublok trivalent, preservative free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:de2d9f88-2d63-5a32-98c9-d2ce6eeddb42",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "de2d9f88-2d63-5a32-98c9-d2ce6eeddb42",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Laparotomy (date: 1979-07-17)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "86481000"
+      }
+     ],
+     "text": "Laparotomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "performedDateTime": "1979-07-17"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ead715f1-7b5e-5cdd-8cb5-d5224dc5e008",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "ead715f1-7b5e-5cdd-8cb5-d5224dc5e008",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hand/arm surgery (date: 2005-01-02) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "52051006"
+      }
+     ],
+     "text": "Hand/arm surgery"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "performedDateTime": "2005-01-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2ac7d0ea-d8ce-57b5-82a2-5eb094952dff",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "2ac7d0ea-d8ce-57b5-82a2-5eb094952dff",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:716a13da-fae6-59df-a0cf-54ba30b6de0d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "716a13da-fae6-59df-a0cf-54ba30b6de0d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bite Cells (value: OCCASIONAL)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bite Cells"
+    },
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+     }
+    ],
+    "valueString": "OCCASIONAL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d1b5cd69-1daa-5879-9d69-a3859c78b080",
+   "resource": {
+    "resourceType": "Device",
+    "id": "d1b5cd69-1daa-5879-9d69-a3859c78b080",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:12f38648-f2fd-590e-81a9-b2d1482089ad",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "12f38648-f2fd-590e-81a9-b2d1482089ad",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses (implanted date: 2007) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:cc628999-77e5-50ae-9956-8872dfe4f3da"
+    },
+    "timingDateTime": "2007",
+    "device": {
+     "reference": "urn:uuid:d1b5cd69-1daa-5879-9d69-a3859c78b080"
+    }
+   }
+  }
+ ]
+}

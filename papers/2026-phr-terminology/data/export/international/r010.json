@@ -1,0 +1,1112 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:5e6da313-178c-5079-868c-3a117e6d903e"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:b350fdad-2bdc-5c5f-a2fb-5fdab205731e",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "b350fdad-2bdc-5c5f-a2fb-5fdab205731e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cardura (dose: 1 tablet; end date: 1968; frequency: twice a day) [inactive]</li><li>sitagliptin (dose: 10 mg; frequency: twice a day; reason: for mood)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:09390da9-4dc7-5c3c-b627-8a28f6b68184"
+       },
+       {
+        "reference": "urn:uuid:70726406-232b-5f9d-b846-f8dd2b33f7e2"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts allergy was a misdiagnosis (severity: Severe) [resolved]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3a139bc4-bf64-5b5a-a898-88c478bd7f84"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>skin ulcer foot (onset date: 1991-06) [resolved]</li><li>atrial fibrillation (mild)</li><li>acute bronchiolitis (onset date: 1977-04-16)</li><li>might have type 2 diabetes (resolved date: 1964-01) [resolved]</li><li>Herpes gingivostomatitis (onset date: 2006) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8b6fd50e-920b-564b-b27e-533a4c4fee4c"
+       },
+       {
+        "reference": "urn:uuid:e93b2d63-f6a3-59a9-8dfb-554b93d641a0"
+       },
+       {
+        "reference": "urn:uuid:fc2bf42e-419d-5fa2-a874-0e934e87c416"
+       },
+       {
+        "reference": "urn:uuid:0557fdfd-2041-5160-806c-d76d10bcff47"
+       },
+       {
+        "reference": "urn:uuid:212eef63-928f-5c53-bc86-47b2920efbb1"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test (date: 1979-07)</li><li>Colonoscopy [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a4119b82-dfb7-5c38-92e2-7a346c6d806d"
+       },
+       {
+        "reference": "urn:uuid:841ddcb5-45da-5ba8-bcf9-b2931e1f7e59"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Prot. Electrophoresis, Urine (date: 2012; unit: +/-; value: MULTIPLE PROTEIN BANDS SEEN, WITH ALBUMIN PREDOMINATING)</li><li>Lactate Dehydrogenase, CSF (unit: IU/L; value: 738) [inactive]</li><li>CD15 (date: 2012-06-04; reference range: see report; value: DONE)</li><li>Bilirubin, Total, Body Fluid (date: 1985-12-12; unit: mg/dL; value: 0.3)</li><li>Creatinine, Body Fluid (value: 1.4)</li><li>Bilirubin, Urine (date: 1986-08; unit: EU/dL; value: NEG) [inactive]</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8908e708-51af-51d3-9a3d-a6840e20c83b"
+       },
+       {
+        "reference": "urn:uuid:9770fa44-2c70-5f55-8447-60f022666bd0"
+       },
+       {
+        "reference": "urn:uuid:878e8461-1fc0-58ee-bd44-6058aa64b0d3"
+       },
+       {
+        "reference": "urn:uuid:3f05783f-9d38-5d81-89a8-91eaa9986a0b"
+       },
+       {
+        "reference": "urn:uuid:ea32198a-23ae-5094-ab08-311833691428"
+       },
+       {
+        "reference": "urn:uuid:b9471921-632d-5327-8718-8c901426ee25"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li><li>Left knee implant (implanted date: 2018-12-15) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4d768987-ab45-5f4e-b848-0b6ce124fbbf"
+       },
+       {
+        "reference": "urn:uuid:44ea65f7-de93-5207-bd54-79593f194ca2"
+       }
+      ]
+     },
+     {
+      "title": "Advance Directives",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "42348-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>POLST form</li></ul></div>"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Mother: breast cancer</li><li>Father: heart attack at 52</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology [inactive]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "679b4ffd-5768-559c-a1e2-cb31fc829cb0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person10 Synthetic, born 1970-12-05. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person10"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1970-12-05",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:09390da9-4dc7-5c3c-b627-8a28f6b68184",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "09390da9-4dc7-5c3c-b627-8a28f6b68184",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cardura (dose: 1 tablet; end date: 1968; frequency: twice a day) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "196468"
+      }
+     ],
+     "text": "Cardura"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "effectivePeriod": {
+     "end": "1968"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:70726406-232b-5f9d-b846-f8dd2b33f7e2",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "70726406-232b-5f9d-b846-f8dd2b33f7e2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sitagliptin (dose: 10 mg; frequency: twice a day; reason: for mood)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "593411"
+      }
+     ],
+     "text": "sitagliptin"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3a139bc4-bf64-5b5a-a898-88c478bd7f84",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "3a139bc4-bf64-5b5a-a898-88c478bd7f84",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>peanuts allergy was a misdiagnosis (severity: Severe) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "text": "peanuts allergy was a misdiagnosis"
+    },
+    "patient": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8b6fd50e-920b-564b-b27e-533a4c4fee4c",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "8b6fd50e-920b-564b-b27e-533a4c4fee4c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>skin ulcer foot (onset date: 1991-06) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "95345008"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "L97.509"
+      }
+     ],
+     "text": "skin ulcer foot"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "onsetDateTime": "1991-06"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e93b2d63-f6a3-59a9-8dfb-554b93d641a0",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "e93b2d63-f6a3-59a9-8dfb-554b93d641a0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>atrial fibrillation (mild)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "atrial fibrillation (mild)"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fc2bf42e-419d-5fa2-a874-0e934e87c416",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "fc2bf42e-419d-5fa2-a874-0e934e87c416",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>acute bronchiolitis (onset date: 1977-04-16)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "5505005"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "J21.9"
+      }
+     ],
+     "text": "acute bronchiolitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "onsetDateTime": "1977-04-16"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0557fdfd-2041-5160-806c-d76d10bcff47",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "0557fdfd-2041-5160-806c-d76d10bcff47",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>might have type 2 diabetes (resolved date: 1964-01) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "might have type 2 diabetes"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "abatementDateTime": "1964-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:212eef63-928f-5c53-bc86-47b2920efbb1",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "212eef63-928f-5c53-bc86-47b2920efbb1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Herpes gingivostomatitis (onset date: 2006) [inactive]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "57920007"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "B00.2"
+      }
+     ],
+     "text": "Herpes gingivostomatitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "onsetDateTime": "2006"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a4119b82-dfb7-5c38-92e2-7a346c6d806d",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "a4119b82-dfb7-5c38-92e2-7a346c6d806d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PSA blood test (date: 1979-07)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "PSA blood test"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "performedDateTime": "1979-07"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:841ddcb5-45da-5ba8-bcf9-b2931e1f7e59",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "841ddcb5-45da-5ba8-bcf9-b2931e1f7e59",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Colonoscopy [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Colonoscopy"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8908e708-51af-51d3-9a3d-a6840e20c83b",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "8908e708-51af-51d3-9a3d-a6840e20c83b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Prot. Electrophoresis, Urine (date: 2012; unit: +/-; value: MULTIPLE PROTEIN BANDS SEEN, WITH ALBUMIN PREDOMINATING)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Prot. Electrophoresis, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "effectiveDateTime": "2012",
+    "performer": [
+     {
+      "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+     }
+    ],
+    "valueString": "MULTIPLE PROTEIN BANDS SEEN, WITH ALBUMIN PREDOMINATING +/-"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9770fa44-2c70-5f55-8447-60f022666bd0",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "9770fa44-2c70-5f55-8447-60f022666bd0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lactate Dehydrogenase, CSF (unit: IU/L; value: 738) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Lactate Dehydrogenase, CSF"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+     }
+    ],
+    "valueQuantity": {
+     "value": 738,
+     "unit": "IU/L",
+     "system": "http://unitsofmeasure.org",
+     "code": "[IU]/L"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:878e8461-1fc0-58ee-bd44-6058aa64b0d3",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "878e8461-1fc0-58ee-bd44-6058aa64b0d3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD15 (date: 2012-06-04; reference range: see report; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD15"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "effectiveDateTime": "2012-06-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+     }
+    ],
+    "valueString": "DONE",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3f05783f-9d38-5d81-89a8-91eaa9986a0b",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "3f05783f-9d38-5d81-89a8-91eaa9986a0b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Total, Body Fluid (date: 1985-12-12; unit: mg/dL; value: 0.3)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "1974-5"
+      }
+     ],
+     "text": "Bilirubin, Total, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "effectiveDateTime": "1985-12-12",
+    "performer": [
+     {
+      "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+     }
+    ],
+    "valueQuantity": {
+     "value": 0.3,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ea32198a-23ae-5094-ab08-311833691428",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ea32198a-23ae-5094-ab08-311833691428",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Creatinine, Body Fluid (value: 1.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "12190-5"
+      }
+     ],
+     "text": "Creatinine, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.4
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b9471921-632d-5327-8718-8c901426ee25",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b9471921-632d-5327-8718-8c901426ee25",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Urine (date: 1986-08; unit: EU/dL; value: NEG) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bilirubin, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "effectiveDateTime": "1986-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+     }
+    ],
+    "valueString": "NEG EU/dL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ccf72773-7c34-5d9e-ad12-d0903ccfdb06",
+   "resource": {
+    "resourceType": "Device",
+    "id": "ccf72773-7c34-5d9e-ad12-d0903ccfdb06",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d768987-ab45-5f4e-b848-0b6ce124fbbf",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "4d768987-ab45-5f4e-b848-0b6ce124fbbf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:ccf72773-7c34-5d9e-ad12-d0903ccfdb06"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2c00bfd7-0fbb-5824-9dae-0b50c3fed8d4",
+   "resource": {
+    "resourceType": "Device",
+    "id": "2c00bfd7-0fbb-5824-9dae-0b50c3fed8d4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:44ea65f7-de93-5207-bd54-79593f194ca2",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "44ea65f7-de93-5207-bd54-79593f194ca2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 2018-12-15) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:679b4ffd-5768-559c-a1e2-cb31fc829cb0"
+    },
+    "timingDateTime": "2018-12-15",
+    "device": {
+     "reference": "urn:uuid:2c00bfd7-0fbb-5824-9dae-0b50c3fed8d4"
+    }
+   }
+  }
+ ]
+}

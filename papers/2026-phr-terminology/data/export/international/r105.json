@@ -1,0 +1,1384 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:cfff3617-f27b-522d-878a-58206168f106"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:31505e6b-c5e8-52aa-8c62-2b224b2745e8",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "31505e6b-c5e8-52aa-8c62-2b224b2745e8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I take levothyroxine every morning (dose: 5 mg; frequency: daily; start date: 1961-08)</li><li>cemdisiran (end date: 2002; reason: for cholesterol management) [inactive]</li><li>icosapent ethyl (end date: 2009-11-25) [inactive]</li><li>mirabegron (start date: 1982)</li><li>methootrexate (dose: 10 mg; frequency: twice a day; route: oral) [not yet reviewed by the person]</li><li>taking crestor every day [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:40323cd5-2845-5dfd-8013-ee9bcf98ed65"
+       },
+       {
+        "reference": "urn:uuid:70e60fc8-4ce1-5688-9a33-bb22479f7a08"
+       },
+       {
+        "reference": "urn:uuid:1832f61f-95bc-5945-bca2-2f8a21a9c22f"
+       },
+       {
+        "reference": "urn:uuid:616a5e4d-bb1f-5c7e-b947-9d556529f451"
+       },
+       {
+        "reference": "urn:uuid:d0c5306c-4750-54bf-9dfa-f9ce5c8870c3"
+       },
+       {
+        "reference": "urn:uuid:f4a16949-2b11-5c17-b9bf-630d6dc2ad7e"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take codeine without problems (reaction: hives) [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:da17ead2-4f48-53f0-8b0f-738259ac8f9e"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tuberculosis skin test (onset date: 2025)</li><li>Otitis externa</li><li>Orbital blowout fracture (onset date: 1994-10)</li><li>long-standing atrial fibrillation (onset date: 1972-02-21; resolved date: 2005-03-02) [resolved, not yet reviewed by the person]</li><li>vitamin D \ud83d\udc8a 2000 IU</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:ff11cfa9-f8ec-5c91-a9c2-0a14853bd697"
+       },
+       {
+        "reference": "urn:uuid:46c55b1d-034b-5e1a-bbb0-a6d58f929902"
+       },
+       {
+        "reference": "urn:uuid:ca91d605-8592-5966-a0c6-4318192f8fa8"
+       },
+       {
+        "reference": "urn:uuid:56a358a6-7603-5e65-8fe5-aab961f0b489"
+       },
+       {
+        "reference": "urn:uuid:c60a532e-bf26-5a31-b7c5-44ad48d2f428"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fat injection (date: 2011-02) [inactive]</li><li>digit amputation [not yet reviewed by the person]</li><li>Pyloroplasty-vagotomy (date: 1962-04)</li><li>Wisdom teeth removed as a teenager [not yet reviewed by the person]</li><li>Pap smear (date: 1987-07-21)</li><li>Skin check by dermatology (date: 1990-08-19) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:38adfe86-52ea-599d-8273-1b02c55ef6e9"
+       },
+       {
+        "reference": "urn:uuid:7fa16964-8ce7-5bd2-a97c-429d6382b80b"
+       },
+       {
+        "reference": "urn:uuid:1133d964-21d8-5e65-bb4c-9db9f63becab"
+       },
+       {
+        "reference": "urn:uuid:cb2d0adc-862f-5446-a83f-a65ebb98be67"
+       },
+       {
+        "reference": "urn:uuid:66883153-901f-56a5-8a78-bcfb7028eb44"
+       },
+       {
+        "reference": "urn:uuid:1e276a18-da20-5626-b42e-cae325cece00"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD10, Body Fluid (date: 1987-11-01; value: D) [inactive]</li><li>Total Protein, Ascites (date: 1970-05-05; unit: g/dL; value: 1.4)</li><li>Cortisol (unit: ug/dL; value: 25.15) [inactive]</li><li>CD34 (date: 2007-10-06; value: DONE)</li><li>D-Dimer (date: 1968; value: 3242) [inactive]</li><li>Hematocrit, Other Fluid (date: 2020-04-18; unit: %; value: 2.5) [inactive]</li><li>Hemoglobin (reference range: see report; unit: g/dL; value: 10)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:2610ed32-ff90-5280-9f9a-e191f49ebfad"
+       },
+       {
+        "reference": "urn:uuid:4282544b-10b8-52c3-b50e-55cb5c2a05da"
+       },
+       {
+        "reference": "urn:uuid:8645a566-1429-58f2-a845-151ca26ee2ac"
+       },
+       {
+        "reference": "urn:uuid:b5056a57-a6a5-5c4e-b751-420a608a297b"
+       },
+       {
+        "reference": "urn:uuid:6497352c-ef6a-5986-a9de-cb3c5b29f8ee"
+       },
+       {
+        "reference": "urn:uuid:7d5a211e-64a4-59a6-9187-1c83d38ea62d"
+       },
+       {
+        "reference": "urn:uuid:c0547580-0edd-54a8-8966-e9d01b8dfaa0"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1978)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3d484760-e997-5daa-9f05-3ffdfe30ae4e"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pneumonia</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Synthetic, cardiology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "9b8eee4e-3e9e-595c-b95d-1a7b855172b5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person105 Synthetic, born 1931-01-01. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person105"
+      ]
+     }
+    ],
+    "birthDate": "1931-01-01",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:40323cd5-2845-5dfd-8013-ee9bcf98ed65",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "40323cd5-2845-5dfd-8013-ee9bcf98ed65",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I take levothyroxine every morning (dose: 5 mg; frequency: daily; start date: 1961-08)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10582"
+      }
+     ],
+     "text": "I take levothyroxine every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "effectivePeriod": {
+     "start": "1961-08"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:70e60fc8-4ce1-5688-9a33-bb22479f7a08",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "70e60fc8-4ce1-5688-9a33-bb22479f7a08",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>cemdisiran (end date: 2002; reason: for cholesterol management) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "cemdisiran"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "effectivePeriod": {
+     "end": "2002"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "reasonCode": [
+     {
+      "text": "for cholesterol management"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1832f61f-95bc-5945-bca2-2f8a21a9c22f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "1832f61f-95bc-5945-bca2-2f8a21a9c22f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>icosapent ethyl (end date: 2009-11-25) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1304974"
+      }
+     ],
+     "text": "icosapent ethyl"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "effectivePeriod": {
+     "end": "2009-11-25"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:616a5e4d-bb1f-5c7e-b947-9d556529f451",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "616a5e4d-bb1f-5c7e-b947-9d556529f451",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mirabegron (start date: 1982)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1300786"
+      }
+     ],
+     "text": "mirabegron"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "effectivePeriod": {
+     "start": "1982"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d0c5306c-4750-54bf-9dfa-f9ce5c8870c3",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d0c5306c-4750-54bf-9dfa-f9ce5c8870c3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>methootrexate (dose: 10 mg; frequency: twice a day; route: oral) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6851"
+      }
+     ],
+     "text": "methootrexate"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "dosage": [
+     {
+      "text": "10 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f4a16949-2b11-5c17-b9bf-630d6dc2ad7e",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f4a16949-2b11-5c17-b9bf-630d6dc2ad7e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking crestor every day [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "320864"
+      }
+     ],
+     "text": "taking crestor every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:da17ead2-4f48-53f0-8b0f-738259ac8f9e",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "da17ead2-4f48-53f0-8b0f-738259ac8f9e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>I can take codeine without problems (reaction: hives) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "I can take codeine without problems"
+    },
+    "patient": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "hives"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ff11cfa9-f8ec-5c91-a9c2-0a14853bd697",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ff11cfa9-f8ec-5c91-a9c2-0a14853bd697",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tuberculosis skin test (onset date: 2025)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Tuberculosis skin test"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "onsetDateTime": "2025"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:46c55b1d-034b-5e1a-bbb0-a6d58f929902",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "46c55b1d-034b-5e1a-bbb0-a6d58f929902",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Otitis externa</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "3135009"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "H60.8X2"
+      }
+     ],
+     "text": "Otitis externa"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ca91d605-8592-5966-a0c6-4318192f8fa8",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ca91d605-8592-5966-a0c6-4318192f8fa8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Orbital blowout fracture (onset date: 1994-10)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "263167007"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S02.849A"
+      }
+     ],
+     "text": "Orbital blowout fracture"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "onsetDateTime": "1994-10"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:56a358a6-7603-5e65-8fe5-aab961f0b489",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "56a358a6-7603-5e65-8fe5-aab961f0b489",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>long-standing atrial fibrillation (onset date: 1972-02-21; resolved date: 2005-03-02) [resolved, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "long-standing atrial fibrillation"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "onsetDateTime": "1972-02-21",
+    "abatementDateTime": "2005-03-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c60a532e-bf26-5a31-b7c5-44ad48d2f428",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "c60a532e-bf26-5a31-b7c5-44ad48d2f428",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>vitamin D \ud83d\udc8a 2000 IU</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "vitamin D \ud83d\udc8a 2000 IU"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:38adfe86-52ea-599d-8273-1b02c55ef6e9",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "38adfe86-52ea-599d-8273-1b02c55ef6e9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fat injection (date: 2011-02) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Fat injection"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "performedDateTime": "2011-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7fa16964-8ce7-5bd2-a97c-429d6382b80b",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "7fa16964-8ce7-5bd2-a97c-429d6382b80b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>digit amputation [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "76956004"
+      }
+     ],
+     "text": "digit amputation"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1133d964-21d8-5e65-bb4c-9db9f63becab",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "1133d964-21d8-5e65-bb4c-9db9f63becab",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pyloroplasty-vagotomy (date: 1962-04)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "81569000"
+      }
+     ],
+     "text": "Pyloroplasty-vagotomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "performedDateTime": "1962-04"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:cb2d0adc-862f-5446-a83f-a65ebb98be67",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "cb2d0adc-862f-5446-a83f-a65ebb98be67",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Wisdom teeth removed as a teenager [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Wisdom teeth removed as a teenager"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:66883153-901f-56a5-8a78-bcfb7028eb44",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "66883153-901f-56a5-8a78-bcfb7028eb44",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 1987-07-21)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "performedDateTime": "1987-07-21"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1e276a18-da20-5626-b42e-cae325cece00",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "1e276a18-da20-5626-b42e-cae325cece00",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Skin check by dermatology (date: 1990-08-19) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Skin check by dermatology"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "performedDateTime": "1990-08-19"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2610ed32-ff90-5280-9f9a-e191f49ebfad",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2610ed32-ff90-5280-9f9a-e191f49ebfad",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD10, Body Fluid (date: 1987-11-01; value: D) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD10, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "effectiveDateTime": "1987-11-01",
+    "performer": [
+     {
+      "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+     }
+    ],
+    "valueString": "D"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4282544b-10b8-52c3-b50e-55cb5c2a05da",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "4282544b-10b8-52c3-b50e-55cb5c2a05da",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Total Protein, Ascites (date: 1970-05-05; unit: g/dL; value: 1.4)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Total Protein, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "effectiveDateTime": "1970-05-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.4,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8645a566-1429-58f2-a845-151ca26ee2ac",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "8645a566-1429-58f2-a845-151ca26ee2ac",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cortisol (unit: ug/dL; value: 25.15) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2143-6"
+      }
+     ],
+     "text": "Cortisol"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+     }
+    ],
+    "valueQuantity": {
+     "value": 25.15,
+     "unit": "ug/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "ug/dL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b5056a57-a6a5-5c4e-b751-420a608a297b",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "b5056a57-a6a5-5c4e-b751-420a608a297b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD34 (date: 2007-10-06; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD34"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "effectiveDateTime": "2007-10-06",
+    "performer": [
+     {
+      "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6497352c-ef6a-5986-a9de-cb3c5b29f8ee",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "6497352c-ef6a-5986-a9de-cb3c5b29f8ee",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>D-Dimer (date: 1968; value: 3242) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "D-Dimer"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "effectiveDateTime": "1968",
+    "performer": [
+     {
+      "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3242
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7d5a211e-64a4-59a6-9187-1c83d38ea62d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7d5a211e-64a4-59a6-9187-1c83d38ea62d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hematocrit, Other Fluid (date: 2020-04-18; unit: %; value: 2.5) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "11153-4"
+      }
+     ],
+     "text": "Hematocrit, Other Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "effectiveDateTime": "2020-04-18",
+    "performer": [
+     {
+      "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2.5,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c0547580-0edd-54a8-8966-e9d01b8dfaa0",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c0547580-0edd-54a8-8966-e9d01b8dfaa0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hemoglobin (reference range: see report; unit: g/dL; value: 10)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "718-7"
+      }
+     ],
+     "text": "Hemoglobin"
+    },
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+     }
+    ],
+    "valueQuantity": {
+     "value": 10,
+     "unit": "g/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "g/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fa12f416-0799-5038-90b1-b641c28c600b",
+   "resource": {
+    "resourceType": "Device",
+    "id": "fa12f416-0799-5038-90b1-b641c28c600b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant</li></ul></div>"
+    },
+    "type": {
+     "text": "Left knee implant"
+    },
+    "patient": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3d484760-e997-5daa-9f05-3ffdfe30ae4e",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "3d484760-e997-5daa-9f05-3ffdfe30ae4e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Left knee implant (implanted date: 1978)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:9b8eee4e-3e9e-595c-b95d-1a7b855172b5"
+    },
+    "timingDateTime": "1978",
+    "device": {
+     "reference": "urn:uuid:fa12f416-0799-5038-90b1-b641c28c600b"
+    }
+   }
+  }
+ ]
+}

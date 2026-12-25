@@ -1,0 +1,1119 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:8e8063e3-d1af-5c37-a77b-1d4bf21de9ba"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:45ae66b0-2a83-5b8d-be69-b78d858419b3",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "45ae66b0-2a83-5b8d-be69-b78d858419b3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:82e92a6b-fe16-585a-9c58-8056b11972a8"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sacubitril/valsartan every morning</li><li>midodrine every morning (start date: 1991-11-12)</li><li>valacyclovir 1000 mg twice a day (dose: 2 puffs; frequency: twice a day; reason: for mood; start date: 1998)</li><li>oxycodone every morning</li><li>taking zanaflex every day (start date: 2010)</li><li>doxycycline</li><li>formerly on omeprazole (end date: 1984; reason: for thyroid replacement) [inactive]</li><li>Over-the-Counter Medications: warfarin allergy</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:08b593c6-790f-5eb5-8813-c26a354e9d7a"
+       },
+       {
+        "reference": "urn:uuid:f0f4a79e-7db9-5224-8c7f-48806b9088b2"
+       },
+       {
+        "reference": "urn:uuid:87a1731e-988b-59b2-ba9b-19c5cf9c2c48"
+       },
+       {
+        "reference": "urn:uuid:31b81b28-0abf-5cbd-84c8-6f7fa9552646"
+       },
+       {
+        "reference": "urn:uuid:7ff910c2-8952-58b0-ad64-932e8dcad29c"
+       },
+       {
+        "reference": "urn:uuid:a5e30ddc-d3be-54b7-bc63-9b9ee06d2a9f"
+       },
+       {
+        "reference": "urn:uuid:6eb0f736-ba30-5ee2-9955-214982b4655b"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bruise</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4a4ab2a0-a1a8-5c70-9982-f060da802716"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vasectomy</li><li>Pressure equalizing (PE) tubes (date: 1963; facility: Synthetic General Hospital)</li><li>Upper extremity amputation (date: 1982-05-19)</li><li>Pap smear (date: 2009) [not yet reviewed by the person]</li><li>Low-dose chest CT (date: 1982-09-05)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8f318a2d-4f36-501d-ac86-39cdcd10a4e6"
+       },
+       {
+        "reference": "urn:uuid:b9c74ae2-bb85-519b-a548-981399092ae9"
+       },
+       {
+        "reference": "urn:uuid:1dbca837-6b2f-5565-8b4b-784ccc5b5b29"
+       },
+       {
+        "reference": "urn:uuid:61359df5-c982-59f6-910e-4d792e875416"
+       },
+       {
+        "reference": "urn:uuid:c2235330-6d64-51a0-bfb0-c034d59c5f48"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Macrophage, Ascites (date: 1971-06; unit: %; value: 34)</li><li>Macrophages, Pleural Fluid (date: 2002-07-20; value: 9) [inactive]</li><li>pH, Body Fluid (date: 2022; unit: units; value: 7.48)</li><li>Chloride, Whole Blood (date: 1980-06-04; value: 104)</li><li>Urine Volume (date: 1986-07; unit: mL; value: 1325)</li><li>Bilirubin, Total (date: 1963; value: 1.1)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:28e27657-1e6f-514a-bdc2-9bdacf8d34ad"
+       },
+       {
+        "reference": "urn:uuid:f791894b-e7f2-5594-aff1-f9876afdd0bb"
+       },
+       {
+        "reference": "urn:uuid:06e76ae5-4cba-590e-aa52-c9c26a7f01f1"
+       },
+       {
+        "reference": "urn:uuid:022c06e1-b1f5-55bd-ae29-1f92743e21e7"
+       },
+       {
+        "reference": "urn:uuid:6afb7d27-777d-5125-97b9-154e5c5db27e"
+       },
+       {
+        "reference": "urn:uuid:ddc130a2-b2cb-5ac5-9780-47bfcc95b1bc"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1970)</li><li>Contact lenses</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a820ef0a-e817-51d8-9afd-4eb31844fb08"
+       },
+       {
+        "reference": "urn:uuid:6dc1b2b1-9bd1-59a0-846c-c1ed4512a247"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "c64185ce-4f04-5b4a-84bf-d9a83e1d6e39",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person94 Synthetic, born 1973-02-02. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+     }
+    ],
+    "name": [
+     {
+      "text": "Person94 Synthetic",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1973-02-02",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:08b593c6-790f-5eb5-8813-c26a354e9d7a",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "08b593c6-790f-5eb5-8813-c26a354e9d7a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>sacubitril/valsartan every morning</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "sacubitril/valsartan every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f0f4a79e-7db9-5224-8c7f-48806b9088b2",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f0f4a79e-7db9-5224-8c7f-48806b9088b2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>midodrine every morning (start date: 1991-11-12)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "6963"
+      }
+     ],
+     "text": "midodrine every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "effectivePeriod": {
+     "start": "1991-11-12"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:87a1731e-988b-59b2-ba9b-19c5cf9c2c48",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "87a1731e-988b-59b2-ba9b-19c5cf9c2c48",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>valacyclovir 1000 mg twice a day (dose: 2 puffs; frequency: twice a day; reason: for mood; start date: 1998)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "73645"
+      }
+     ],
+     "text": "valacyclovir 1000 mg twice a day"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "effectivePeriod": {
+     "start": "1998"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "reasonCode": [
+     {
+      "text": "for mood"
+     }
+    ],
+    "dosage": [
+     {
+      "text": "2 puffs twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:31b81b28-0abf-5cbd-84c8-6f7fa9552646",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "31b81b28-0abf-5cbd-84c8-6f7fa9552646",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>oxycodone every morning</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7804"
+      }
+     ],
+     "text": "oxycodone every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7ff910c2-8952-58b0-ad64-932e8dcad29c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7ff910c2-8952-58b0-ad64-932e8dcad29c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking zanaflex every day (start date: 2010)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "153736"
+      }
+     ],
+     "text": "taking zanaflex every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "effectivePeriod": {
+     "start": "2010"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a5e30ddc-d3be-54b7-bc63-9b9ee06d2a9f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "a5e30ddc-d3be-54b7-bc63-9b9ee06d2a9f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>doxycycline</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "3640"
+      }
+     ],
+     "text": "doxycycline"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6eb0f736-ba30-5ee2-9955-214982b4655b",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "6eb0f736-ba30-5ee2-9955-214982b4655b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>formerly on omeprazole (end date: 1984; reason: for thyroid replacement) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "7646"
+      }
+     ],
+     "text": "formerly on omeprazole"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "effectivePeriod": {
+     "end": "1984"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4a4ab2a0-a1a8-5c70-9982-f060da802716",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "4a4ab2a0-a1a8-5c70-9982-f060da802716",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>bruise</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "bruise"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8f318a2d-4f36-501d-ac86-39cdcd10a4e6",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "8f318a2d-4f36-501d-ac86-39cdcd10a4e6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Vasectomy</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "22523008"
+      }
+     ],
+     "text": "Vasectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b9c74ae2-bb85-519b-a548-981399092ae9",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "b9c74ae2-bb85-519b-a548-981399092ae9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pressure equalizing (PE) tubes (date: 1963; facility: Synthetic General Hospital)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pressure equalizing (PE) tubes"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "performedDateTime": "1963",
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1dbca837-6b2f-5565-8b4b-784ccc5b5b29",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "1dbca837-6b2f-5565-8b4b-784ccc5b5b29",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Upper extremity amputation (date: 1982-05-19)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "400136002"
+      }
+     ],
+     "text": "Upper extremity  amputation"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "performedDateTime": "1982-05-19"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:61359df5-c982-59f6-910e-4d792e875416",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "61359df5-c982-59f6-910e-4d792e875416",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pap smear (date: 2009) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Pap smear"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "performedDateTime": "2009"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c2235330-6d64-51a0-bfb0-c034d59c5f48",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "c2235330-6d64-51a0-bfb0-c034d59c5f48",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT (date: 1982-09-05)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "performedDateTime": "1982-09-05"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:28e27657-1e6f-514a-bdc2-9bdacf8d34ad",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "28e27657-1e6f-514a-bdc2-9bdacf8d34ad",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Macrophage, Ascites (date: 1971-06; unit: %; value: 34)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Macrophage, Ascites"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "effectiveDateTime": "1971-06",
+    "performer": [
+     {
+      "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+     }
+    ],
+    "valueQuantity": {
+     "value": 34,
+     "unit": "%",
+     "system": "http://unitsofmeasure.org",
+     "code": "%"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f791894b-e7f2-5594-aff1-f9876afdd0bb",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "f791894b-e7f2-5594-aff1-f9876afdd0bb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Macrophages, Pleural Fluid (date: 2002-07-20; value: 9) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Macrophages, Pleural Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "effectiveDateTime": "2002-07-20",
+    "performer": [
+     {
+      "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+     }
+    ],
+    "valueQuantity": {
+     "value": 9
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:06e76ae5-4cba-590e-aa52-c9c26a7f01f1",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "06e76ae5-4cba-590e-aa52-c9c26a7f01f1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pH, Body Fluid (date: 2022; unit: units; value: 7.48)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "pH, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "effectiveDateTime": "2022",
+    "performer": [
+     {
+      "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+     }
+    ],
+    "valueQuantity": {
+     "value": 7.48,
+     "unit": "units"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:022c06e1-b1f5-55bd-ae29-1f92743e21e7",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "022c06e1-b1f5-55bd-ae29-1f92743e21e7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Chloride, Whole Blood (date: 1980-06-04; value: 104)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2069-3"
+      }
+     ],
+     "text": "Chloride, Whole Blood"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "effectiveDateTime": "1980-06-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+     }
+    ],
+    "valueQuantity": {
+     "value": 104
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6afb7d27-777d-5125-97b9-154e5c5db27e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "6afb7d27-777d-5125-97b9-154e5c5db27e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urine Volume (date: 1986-07; unit: mL; value: 1325)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Urine Volume"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "effectiveDateTime": "1986-07",
+    "performer": [
+     {
+      "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1325,
+     "unit": "mL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mL"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ddc130a2-b2cb-5ac5-9780-47bfcc95b1bc",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "ddc130a2-b2cb-5ac5-9780-47bfcc95b1bc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Bilirubin, Total (date: 1963; value: 1.1)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Bilirubin, Total"
+    },
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "effectiveDateTime": "1963",
+    "performer": [
+     {
+      "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+     }
+    ],
+    "valueQuantity": {
+     "value": 1.1
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:31045e3c-5089-5e24-8790-636580576a78",
+   "resource": {
+    "resourceType": "Device",
+    "id": "31045e3c-5089-5e24-8790-636580576a78",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a820ef0a-e817-51d8-9afd-4eb31844fb08",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "a820ef0a-e817-51d8-9afd-4eb31844fb08",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine (implanted date: 1970)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "timingDateTime": "1970",
+    "device": {
+     "reference": "urn:uuid:31045e3c-5089-5e24-8790-636580576a78"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0bd520cd-be3e-579b-860c-3936e7168ca6",
+   "resource": {
+    "resourceType": "Device",
+    "id": "0bd520cd-be3e-579b-860c-3936e7168ca6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6dc1b2b1-9bd1-59a0-846c-c1ed4512a247",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "6dc1b2b1-9bd1-59a0-846c-c1ed4512a247",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:c64185ce-4f04-5b4a-84bf-d9a83e1d6e39"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:0bd520cd-be3e-579b-860c-3936e7168ca6"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:82e92a6b-fe16-585a-9c58-8056b11972a8",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "82e92a6b-fe16-585a-9c58-8056b11972a8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

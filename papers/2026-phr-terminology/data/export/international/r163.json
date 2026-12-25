@@ -1,0 +1,390 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:851d3dc9-ac94-5088-bcc2-727f6e309774"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:4012e419-84ea-59a3-b3a2-b2ea44d32d71",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "4012e419-84ea-59a3-b3a2-b2ea44d32d71",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:76934244-1b3c-5ffe-a485-049aaffa600d"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:76934244-1b3c-5ffe-a485-049aaffa600d"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>valsartan 160 mg as needed (dose: 10 mg; frequency: daily; start date: 1998) [not yet reviewed by the person]</li><li>Cardura</li><li>taking enulose every day (dose: 1 tablet; frequency: daily)</li><li>taking lyrica every day (dose: 2 puffs; frequency: daily; route: oral; start date: 1977-07) [not yet reviewed by the person]</li><li>Current Prescription Medications: considering levothyroxine (dose: 1 tablet; frequency: twice a day; route: oral)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e0985b6c-f8f4-5cbc-86ed-b34484453699"
+       },
+       {
+        "reference": "urn:uuid:be4e9bbb-8c13-5278-8554-26829008da12"
+       },
+       {
+        "reference": "urn:uuid:0b3559b9-1da8-50d5-8fb6-b9c96efd83be"
+       },
+       {
+        "reference": "urn:uuid:7b8e67e4-e937-5fdf-92a2-f0987fb96663"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: O+</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Morning pulse</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Dr. Example, endocrinology</li><li>Dr. Synthetic, cardiology [inactive]</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:76934244-1b3c-5ffe-a485-049aaffa600d",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "76934244-1b3c-5ffe-a485-049aaffa600d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person163 Synthetic, born 2010-10-15. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person163 Synthetic"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "2010-10-15",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e0985b6c-f8f4-5cbc-86ed-b34484453699",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "e0985b6c-f8f4-5cbc-86ed-b34484453699",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>valsartan 160 mg as needed (dose: 10 mg; frequency: daily; start date: 1998) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "69749"
+      }
+     ],
+     "text": "valsartan 160 mg as needed"
+    },
+    "subject": {
+     "reference": "urn:uuid:76934244-1b3c-5ffe-a485-049aaffa600d"
+    },
+    "effectivePeriod": {
+     "start": "1998"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:76934244-1b3c-5ffe-a485-049aaffa600d"
+    },
+    "dosage": [
+     {
+      "text": "10 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:be4e9bbb-8c13-5278-8554-26829008da12",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "be4e9bbb-8c13-5278-8554-26829008da12",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Cardura</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "196468"
+      }
+     ],
+     "text": "Cardura"
+    },
+    "subject": {
+     "reference": "urn:uuid:76934244-1b3c-5ffe-a485-049aaffa600d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:76934244-1b3c-5ffe-a485-049aaffa600d"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0b3559b9-1da8-50d5-8fb6-b9c96efd83be",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "0b3559b9-1da8-50d5-8fb6-b9c96efd83be",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking enulose every day (dose: 1 tablet; frequency: daily)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216928"
+      }
+     ],
+     "text": "taking enulose every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:76934244-1b3c-5ffe-a485-049aaffa600d"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:76934244-1b3c-5ffe-a485-049aaffa600d"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7b8e67e4-e937-5fdf-92a2-f0987fb96663",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7b8e67e4-e937-5fdf-92a2-f0987fb96663",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking lyrica every day (dose: 2 puffs; frequency: daily; route: oral; start date: 1977-07) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "593441"
+      }
+     ],
+     "text": "taking lyrica every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:76934244-1b3c-5ffe-a485-049aaffa600d"
+    },
+    "effectivePeriod": {
+     "start": "1977-07"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:76934244-1b3c-5ffe-a485-049aaffa600d"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral daily"
+     }
+    ]
+   }
+  }
+ ]
+}

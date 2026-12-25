@@ -1,0 +1,1328 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:b344a7de-2500-5023-ba93-7f71600b36ff"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:8fabb799-b259-5f48-b095-84dcef25ae73",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "8fabb799-b259-5f48-b095-84dcef25ae73",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:127e2c2a-72b2-5589-8259-5e64cf7b6b5d"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pregabalin 100 mg as needed (route: oral)</li><li>chlorthalidoone (dose: 5 mg; frequency: daily; route: oral; start date: 1961) [not yet reviewed by the person]</li><li>taking depakote every day (dose: 5 mg; frequency: daily; start date: 2016-03)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:67284087-95ce-523a-9a2d-21a63c49ae5f"
+       },
+       {
+        "reference": "urn:uuid:7b1ae2c6-5f20-50e7-97f5-c8fbbc2e24e3"
+       },
+       {
+        "reference": "urn:uuid:b5033004-80ee-5658-83c5-d46174d3216c"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>can't have sulfa drugs (reaction: swelling; severity: Moderate)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8e663621-bde4-5139-99f0-3030c27e1202"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hepatitis (resolved date: 2020-04-13)</li><li>free of osteoporosis (onset date: 1982-04)</li><li>benign melanoma</li><li>Tinea cruris</li><li>multinodular goiter</li><li>lung mass (onset date: 2001)</li><li>insulin dependent diabetes mellitus</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:16d03966-4b7e-540f-ac67-d6e74a403970"
+       },
+       {
+        "reference": "urn:uuid:78f68e71-a711-5605-a810-b5f3c0964a67"
+       },
+       {
+        "reference": "urn:uuid:28af7ab8-8799-56c6-99cf-86a50ae9c6ca"
+       },
+       {
+        "reference": "urn:uuid:bc61d7c1-21a6-595d-a2b5-03433868ee87"
+       },
+       {
+        "reference": "urn:uuid:b7459d5d-1707-5b68-8fc2-07f1a7853c48"
+       },
+       {
+        "reference": "urn:uuid:b231e4b2-52f7-52b5-a418-8ce097208e4f"
+       },
+       {
+        "reference": "urn:uuid:74487d5f-8203-5fe8-a5b0-f23f9fadd5ff"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>GARDASIL (lot: LOT1292)</li><li>had sinopharm (bibp) covid-19 vaccine vaccine [inactive]</li><li>tick-borne encephalitis vaccine [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:3c37442d-30ae-5e45-a508-228ea0988e54"
+       },
+       {
+        "reference": "urn:uuid:bf1aece7-1984-5d37-b5d8-fd34f5f27f31"
+       },
+       {
+        "reference": "urn:uuid:a7f27f16-8df8-565f-b5f3-3138b53998a0"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Billroth II gastrectomy (date: 1975-08-03)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:849b5a77-bcc8-579a-a21d-412f437cd447"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sodium, Body Fluid (date: 2012-08-23; value: 109)</li><li>Rapamycin (date: 2001; value: 2)</li><li>Urine Appearance (date: 1990; value: Clear)</li><li>PTT (date: 1976-03; reference range: see report; unit: sec; value: 36.9)</li><li>Total Protein, CSF (reference range: see report; unit: mg/dL; value: 55)</li><li>Immunoglobulin G (date: 1991; reference range: see report; value: 3344)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:d71091cb-a0af-5daa-8567-f0a2f98a3c2a"
+       },
+       {
+        "reference": "urn:uuid:7bb31df1-bba5-591e-bdcd-d133187c96e1"
+       },
+       {
+        "reference": "urn:uuid:a08cff85-7b75-5081-9388-8e53a3dfaa1f"
+       },
+       {
+        "reference": "urn:uuid:75caf31a-3c0f-5108-b102-2f3c7deb11ee"
+       },
+       {
+        "reference": "urn:uuid:2916d047-8691-5da1-94e0-43703d88dc2b"
+       },
+       {
+        "reference": "urn:uuid:c948e6fd-3d9a-5db9-9d4b-cbfe80b0bcd2"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids [inactive, not yet reviewed by the person]</li><li>Pacemaker (implanted date: 2013-09)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:65b7f255-823f-5950-932c-89d8093c3125"
+       },
+       {
+        "reference": "urn:uuid:3b966d86-1401-5dcb-9cc9-190bb4c17319"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "36899b41-a0a1-550c-97ac-03b3dc31942f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person17 Synthetic, born 1986-10-22. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person17"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1986-10-22",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:67284087-95ce-523a-9a2d-21a63c49ae5f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "67284087-95ce-523a-9a2d-21a63c49ae5f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pregabalin 100 mg as needed (route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "187832"
+      }
+     ],
+     "text": "pregabalin 100 mg as needed"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7b1ae2c6-5f20-50e7-97f5-c8fbbc2e24e3",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "7b1ae2c6-5f20-50e7-97f5-c8fbbc2e24e3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>chlorthalidoone (dose: 5 mg; frequency: daily; route: oral; start date: 1961) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2409"
+      }
+     ],
+     "text": "chlorthalidoone"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "effectivePeriod": {
+     "start": "1961"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b5033004-80ee-5658-83c5-d46174d3216c",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b5033004-80ee-5658-83c5-d46174d3216c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking depakote every day (dose: 5 mg; frequency: daily; start date: 2016-03)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "216459"
+      }
+     ],
+     "text": "taking depakote every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "effectivePeriod": {
+     "start": "2016-03"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "dosage": [
+     {
+      "text": "5 mg daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8e663621-bde4-5139-99f0-3030c27e1202",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "8e663621-bde4-5139-99f0-3030c27e1202",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>can't have sulfa drugs (reaction: swelling; severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "code": {
+     "text": "can't have sulfa drugs"
+    },
+    "patient": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:16d03966-4b7e-540f-ac67-d6e74a403970",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "16d03966-4b7e-540f-ac67-d6e74a403970",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hepatitis (resolved date: 2020-04-13)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Hepatitis"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:78f68e71-a711-5605-a810-b5f3c0964a67",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "78f68e71-a711-5605-a810-b5f3c0964a67",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>free of osteoporosis (onset date: 1982-04)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "free of osteoporosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "onsetDateTime": "1982-04"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:28af7ab8-8799-56c6-99cf-86a50ae9c6ca",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "28af7ab8-8799-56c6-99cf-86a50ae9c6ca",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>benign melanoma</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "benign melanoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bc61d7c1-21a6-595d-a2b5-03433868ee87",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "bc61d7c1-21a6-595d-a2b5-03433868ee87",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Tinea cruris</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "399029005"
+      }
+     ],
+     "text": "Tinea cruris"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b7459d5d-1707-5b68-8fc2-07f1a7853c48",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b7459d5d-1707-5b68-8fc2-07f1a7853c48",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>multinodular goiter</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "237570007"
+      }
+     ],
+     "text": "multinodular goiter"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b231e4b2-52f7-52b5-a418-8ce097208e4f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b231e4b2-52f7-52b5-a418-8ce097208e4f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lung mass (onset date: 2001)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "309529002"
+      }
+     ],
+     "text": "lung mass"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "onsetDateTime": "2001"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:74487d5f-8203-5fe8-a5b0-f23f9fadd5ff",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "74487d5f-8203-5fe8-a5b0-f23f9fadd5ff",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>insulin dependent diabetes mellitus</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "insulin dependent diabetes mellitus"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3c37442d-30ae-5e45-a508-228ea0988e54",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "3c37442d-30ae-5e45-a508-228ea0988e54",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>GARDASIL (lot: LOT1292)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "62"
+      }
+     ],
+     "text": "GARDASIL"
+    },
+    "patient": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT1292",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:bf1aece7-1984-5d37-b5d8-fd34f5f27f31",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "bf1aece7-1984-5d37-b5d8-fd34f5f27f31",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had sinopharm (bibp) covid-19 vaccine vaccine [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "510"
+      }
+     ],
+     "text": "had sinopharm (bibp) covid-19 vaccine vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a7f27f16-8df8-565f-b5f3-3138b53998a0",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "a7f27f16-8df8-565f-b5f3-3138b53998a0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tick-borne encephalitis vaccine [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "222"
+      }
+     ],
+     "text": "tick-borne encephalitis vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:849b5a77-bcc8-579a-a21d-412f437cd447",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "849b5a77-bcc8-579a-a21d-412f437cd447",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Billroth II gastrectomy (date: 1975-08-03)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Billroth II gastrectomy"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "performedDateTime": "1975-08-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d71091cb-a0af-5daa-8567-f0a2f98a3c2a",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "d71091cb-a0af-5daa-8567-f0a2f98a3c2a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sodium, Body Fluid (date: 2012-08-23; value: 109)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Sodium, Body Fluid"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "effectiveDateTime": "2012-08-23",
+    "performer": [
+     {
+      "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+     }
+    ],
+    "valueQuantity": {
+     "value": 109
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7bb31df1-bba5-591e-bdcd-d133187c96e1",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "7bb31df1-bba5-591e-bdcd-d133187c96e1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Rapamycin (date: 2001; value: 2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "29247-4"
+      }
+     ],
+     "text": "Rapamycin"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "effectiveDateTime": "2001",
+    "performer": [
+     {
+      "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+     }
+    ],
+    "valueQuantity": {
+     "value": 2
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a08cff85-7b75-5081-9388-8e53a3dfaa1f",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a08cff85-7b75-5081-9388-8e53a3dfaa1f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urine Appearance (date: 1990; value: Clear)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "5767-9"
+      }
+     ],
+     "text": "Urine Appearance"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "effectiveDateTime": "1990",
+    "performer": [
+     {
+      "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+     }
+    ],
+    "valueString": "Clear"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:75caf31a-3c0f-5108-b102-2f3c7deb11ee",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "75caf31a-3c0f-5108-b102-2f3c7deb11ee",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PTT (date: 1976-03; reference range: see report; unit: sec; value: 36.9)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "14979-9"
+      }
+     ],
+     "text": "PTT"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "effectiveDateTime": "1976-03",
+    "performer": [
+     {
+      "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+     }
+    ],
+    "valueQuantity": {
+     "value": 36.9,
+     "unit": "sec",
+     "system": "http://unitsofmeasure.org",
+     "code": "s"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2916d047-8691-5da1-94e0-43703d88dc2b",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2916d047-8691-5da1-94e0-43703d88dc2b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Total Protein, CSF (reference range: see report; unit: mg/dL; value: 55)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "2880-3"
+      }
+     ],
+     "text": "Total Protein, CSF"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+     }
+    ],
+    "valueQuantity": {
+     "value": 55,
+     "unit": "mg/dL",
+     "system": "http://unitsofmeasure.org",
+     "code": "mg/dL"
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c948e6fd-3d9a-5db9-9d4b-cbfe80b0bcd2",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "c948e6fd-3d9a-5db9-9d4b-cbfe80b0bcd2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Immunoglobulin G (date: 1991; reference range: see report; value: 3344)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Immunoglobulin G"
+    },
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "effectiveDateTime": "1991",
+    "performer": [
+     {
+      "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+     }
+    ],
+    "valueQuantity": {
+     "value": 3344
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ba5087c4-e952-511f-bb44-3c33df36d6ea",
+   "resource": {
+    "resourceType": "Device",
+    "id": "ba5087c4-e952-511f-bb44-3c33df36d6ea",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids</li></ul></div>"
+    },
+    "type": {
+     "text": "Hearing aids"
+    },
+    "patient": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:65b7f255-823f-5950-932c-89d8093c3125",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "65b7f255-823f-5950-932c-89d8093c3125",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hearing aids [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:ba5087c4-e952-511f-bb44-3c33df36d6ea"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:631125e9-85b4-5876-8d36-b16ee652a9bf",
+   "resource": {
+    "resourceType": "Device",
+    "id": "631125e9-85b4-5876-8d36-b16ee652a9bf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3b966d86-1401-5dcb-9cc9-190bb4c17319",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "3b966d86-1401-5dcb-9cc9-190bb4c17319",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 2013-09)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:36899b41-a0a1-550c-97ac-03b3dc31942f"
+    },
+    "timingDateTime": "2013-09",
+    "device": {
+     "reference": "urn:uuid:631125e9-85b4-5876-8d36-b16ee652a9bf"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:127e2c2a-72b2-5589-8259-5e64cf7b6b5d",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "127e2c2a-72b2-5589-8259-5e64cf7b6b5d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

@@ -1,0 +1,848 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:e62e616f-7fc1-5261-a346-3bc5ee09d4f6"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:76e1efe3-50c8-5099-a31b-7f4d6c7399e9",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "76e1efe3-50c8-5099-a31b-7f4d6c7399e9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about medicines.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mass neck (onset date: 1993-05-27)</li><li>Intervertebral disc degeneration (onset date: 2010-08)</li><li>Urethritis [not yet reviewed by the person]</li><li>suspicious for glaucoma (onset date: 1999-09-09; resolved date: 2019-03-19) [resolved]</li><li>Fibula fracture (resolved date: 1984) [resolved]</li><li>PE (onset date: 1993-03)</li><li>Blood in urine (onset date: 2009-09; resolved date: 2000-02-21) [resolved]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:b560c925-a54e-5774-8412-ac4f49fc8503"
+       },
+       {
+        "reference": "urn:uuid:ea3fe9c6-b555-5547-aa09-ac0c7a73d6eb"
+       },
+       {
+        "reference": "urn:uuid:738d2cb5-a456-5fb5-a51a-7db7edc4b94b"
+       },
+       {
+        "reference": "urn:uuid:769de7e2-b626-581d-93cf-95d0f569ccc8"
+       },
+       {
+        "reference": "urn:uuid:dc027339-a6d8-5891-b33e-2fc1c047008f"
+       },
+       {
+        "reference": "urn:uuid:f5aae3a7-7fae-5da3-b9d9-63437f558e50"
+       },
+       {
+        "reference": "urn:uuid:551da826-716e-52e6-96c7-9b4678c661f8"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD10 (date: 1999-04; value: DONE)</li><li>Basophilic Stippling (value: OCCASIONAL)</li><li>pO2 (date: 2016-08-06; reference range: see report; value: 100) [inactive]</li><li>Glucose, CSF (date: 1972-08; value: 71)</li><li>Eosinophils, Urine (date: 1984; reference range: see report; value: NEGATIVE NO EOS SEEN)</li><li>WBC, Urine (value: 0-2) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:a4a925b6-b8dd-5266-a68f-6dd333aecc65"
+       },
+       {
+        "reference": "urn:uuid:2372419f-7b1b-5bc6-846c-89b4cadc05f8"
+       },
+       {
+        "reference": "urn:uuid:67fd741b-27f8-5c4a-bb2c-988603f94f12"
+       },
+       {
+        "reference": "urn:uuid:27de870f-cea5-56b1-8226-78ed96e18615"
+       },
+       {
+        "reference": "urn:uuid:08c6f0a5-43ba-525f-ba11-f493e360693e"
+       },
+       {
+        "reference": "urn:uuid:6e0e9bdf-f9c0-5a9a-8f8a-956422c387d1"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Morning pulse [not yet reviewed by the person]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Grandfather: stroke</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "d9661fae-afbf-51ca-9649-db23b4a93844",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person182 Synthetic, born 1968-05-20</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person182"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1968-05-20"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b560c925-a54e-5774-8412-ac4f49fc8503",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b560c925-a54e-5774-8412-ac4f49fc8503",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>mass neck (onset date: 1993-05-27)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "299703001"
+      }
+     ],
+     "text": "mass neck"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "onsetDateTime": "1993-05-27"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ea3fe9c6-b555-5547-aa09-ac0c7a73d6eb",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "ea3fe9c6-b555-5547-aa09-ac0c7a73d6eb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Intervertebral disc degeneration (onset date: 2010-08)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "77547008"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "M51.36"
+      }
+     ],
+     "text": "Intervertebral disc degeneration"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "onsetDateTime": "2010-08"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:738d2cb5-a456-5fb5-a51a-7db7edc4b94b",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "738d2cb5-a456-5fb5-a51a-7db7edc4b94b",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urethritis [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "31822004"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "N34.2"
+      }
+     ],
+     "text": "Urethritis"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:769de7e2-b626-581d-93cf-95d0f569ccc8",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "769de7e2-b626-581d-93cf-95d0f569ccc8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>suspicious for glaucoma (onset date: 1999-09-09; resolved date: 2019-03-19) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "suspicious for glaucoma"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "onsetDateTime": "1999-09-09",
+    "abatementDateTime": "2019-03-19"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:dc027339-a6d8-5891-b33e-2fc1c047008f",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "dc027339-a6d8-5891-b33e-2fc1c047008f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Fibula fracture (resolved date: 1984) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "75591007"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S82.409A"
+      }
+     ],
+     "text": "Fibula fracture"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "abatementDateTime": "1984"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f5aae3a7-7fae-5da3-b9d9-63437f558e50",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "f5aae3a7-7fae-5da3-b9d9-63437f558e50",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>PE (onset date: 1993-03)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "PE"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "onsetDateTime": "1993-03"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:551da826-716e-52e6-96c7-9b4678c661f8",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "551da826-716e-52e6-96c7-9b4678c661f8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood in urine (onset date: 2009-09; resolved date: 2000-02-21) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "34436003"
+      }
+     ],
+     "text": "Blood in urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "onsetDateTime": "2009-09",
+    "abatementDateTime": "2000-02-21"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a4a925b6-b8dd-5266-a68f-6dd333aecc65",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "a4a925b6-b8dd-5266-a68f-6dd333aecc65",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CD10 (date: 1999-04; value: DONE)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "CD10"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "effectiveDateTime": "1999-04",
+    "performer": [
+     {
+      "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+     }
+    ],
+    "valueString": "DONE"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:2372419f-7b1b-5bc6-846c-89b4cadc05f8",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "2372419f-7b1b-5bc6-846c-89b4cadc05f8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Basophilic Stippling (value: OCCASIONAL)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "104798-4"
+      }
+     ],
+     "text": "Basophilic Stippling"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+     }
+    ],
+    "valueString": "OCCASIONAL"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:67fd741b-27f8-5c4a-bb2c-988603f94f12",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "67fd741b-27f8-5c4a-bb2c-988603f94f12",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>pO2 (date: 2016-08-06; reference range: see report; value: 100) [inactive]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "11556-8"
+      }
+     ],
+     "text": "pO2"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "effectiveDateTime": "2016-08-06",
+    "performer": [
+     {
+      "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+     }
+    ],
+    "valueQuantity": {
+     "value": 100
+    },
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:27de870f-cea5-56b1-8226-78ed96e18615",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "27de870f-cea5-56b1-8226-78ed96e18615",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, CSF (date: 1972-08; value: 71)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glucose, CSF"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "effectiveDateTime": "1972-08",
+    "performer": [
+     {
+      "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+     }
+    ],
+    "valueQuantity": {
+     "value": 71
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:08c6f0a5-43ba-525f-ba11-f493e360693e",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "08c6f0a5-43ba-525f-ba11-f493e360693e",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Eosinophils, Urine (date: 1984; reference range: see report; value: NEGATIVE NO EOS SEEN)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Eosinophils, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "effectiveDateTime": "1984",
+    "performer": [
+     {
+      "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+     }
+    ],
+    "valueString": "NEGATIVE NO EOS SEEN",
+    "referenceRange": [
+     {
+      "text": "see report"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:6e0e9bdf-f9c0-5a9a-8f8a-956422c387d1",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "6e0e9bdf-f9c0-5a9a-8f8a-956422c387d1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>WBC, Urine (value: 0-2) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "WBC, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "performer": [
+     {
+      "reference": "urn:uuid:d9661fae-afbf-51ca-9649-db23b4a93844"
+     }
+    ],
+    "valueString": "0-2"
+   }
+  }
+ ]
+}

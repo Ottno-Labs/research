@@ -1,0 +1,661 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:ab80c291-edaa-52ac-83d3-b60db0b22da1"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:660d887a-79a0-5ceb-a707-4e2d62df5f0d",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "660d887a-79a0-5ceb-a707-4e2d62df5f0d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rozanolixizumab (start date: 2004-06-13)</li><li>taking plaquenil every day (end date: 1985; reason: for stomach acid) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4d058b89-9e28-5a43-b351-0665b75cf296"
+       },
+       {
+        "reference": "urn:uuid:724ba4d9-b568-59fe-bd39-7072b0acdaff"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>severe codeine allergy (reaction: swelling; severity: Moderate)</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:101605c7-c498-538e-9b6c-1f14e9ea11fd"
+       }
+      ]
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sacroiliac sprain (onset date: 1997-11; resolved date: 1985-01) [resolved]</li><li>Recent Diagnoses: I don't have epilepsy (onset date: 1996) [inactive, not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:10d7019c-91ac-55c0-a36f-d6291aa0016a"
+       }
+      ]
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>reminder: HPV vaccine (date: 2000-10-18; lot: LOT6476)</li><li>ATTENUVAX (date: 2010)</li><li>Flublok quadrivalent (date: 2022-05-09; lot: LOT5893) [not yet reviewed by the person]</li><li>had fluzone vaccine (lot: LOT7233)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:edf80bd5-d019-5901-b00e-b37bc8331cba"
+       },
+       {
+        "reference": "urn:uuid:b3163ecf-0ac6-5c6c-967d-b55ac41adebc"
+       },
+       {
+        "reference": "urn:uuid:04671b3d-7371-52fc-ae4b-bb1a276c0a62"
+       },
+       {
+        "reference": "urn:uuid:fb41cd5c-918c-58c5-85ac-393644ee266c"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Urine (date: 1975-10-14; value: NEG)</li><li>Blood Type: A-</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:e5cf5b2c-d58c-5b4c-8072-1ffc5567ecee"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1977-04-28)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:43829bae-a95e-51c8-b471-4d5f77a95e99"
+       }
+      ]
+     },
+     {
+      "title": "Vital Signs",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "8716-3"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Temperature when sick</li><li>Morning pulse [inactive]</li><li>Height: 170 cm</li></ul></div>"
+      }
+     },
+     {
+      "title": "History of Hospitalizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46240-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Appendicitis [inactive]</li><li>Pneumonia [inactive]</li></ul></div>"
+      }
+     },
+     {
+      "title": "Family History",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10157-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sister: type 1 diabetes</li><li>Grandfather: stroke</li></ul></div>"
+      }
+     },
+     {
+      "title": "Care Team",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "85847-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Physical therapist</li><li>Dr. Synthetic, cardiology</li></ul></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "3781ffb2-a918-53d4-8ef2-29b2162fedf0",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person97 Synthetic, born 1970-04-10. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "text": "Person97 Synthetic"
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1970-04-10",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d058b89-9e28-5a43-b351-0665b75cf296",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "4d058b89-9e28-5a43-b351-0665b75cf296",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>rozanolixizumab (start date: 2004-06-13)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "rozanolixizumab"
+    },
+    "subject": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "effectivePeriod": {
+     "start": "2004-06-13"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:724ba4d9-b568-59fe-bd39-7072b0acdaff",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "724ba4d9-b568-59fe-bd39-7072b0acdaff",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking plaquenil every day (end date: 1985; reason: for stomach acid) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "202462"
+      }
+     ],
+     "text": "taking plaquenil every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "effectivePeriod": {
+     "end": "1985"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "reasonCode": [
+     {
+      "text": "for stomach acid"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:101605c7-c498-538e-9b6c-1f14e9ea11fd",
+   "resource": {
+    "resourceType": "AllergyIntolerance",
+    "id": "101605c7-c498-538e-9b6c-1f14e9ea11fd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/AllergyIntolerance-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>severe codeine allergy (reaction: swelling; severity: Moderate)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "text": "severe codeine allergy"
+    },
+    "patient": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "text": "swelling"
+       }
+      ],
+      "severity": "moderate"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:10d7019c-91ac-55c0-a36f-d6291aa0016a",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "10d7019c-91ac-55c0-a36f-d6291aa0016a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Sacroiliac sprain (onset date: 1997-11; resolved date: 1985-01) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "111653006"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "S33.6XXA"
+      }
+     ],
+     "text": "Sacroiliac sprain"
+    },
+    "subject": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "onsetDateTime": "1997-11",
+    "abatementDateTime": "1985-01"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:edf80bd5-d019-5901-b00e-b37bc8331cba",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "edf80bd5-d019-5901-b00e-b37bc8331cba",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>reminder: HPV vaccine (date: 2000-10-18; lot: LOT6476)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "text": "reminder: HPV vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "occurrenceDateTime": "2000-10-18",
+    "lotNumber": "LOT6476",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b3163ecf-0ac6-5c6c-967d-b55ac41adebc",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "b3163ecf-0ac6-5c6c-967d-b55ac41adebc",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>ATTENUVAX (date: 2010)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "05"
+      }
+     ],
+     "text": "ATTENUVAX"
+    },
+    "patient": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "occurrenceDateTime": "2010",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:04671b3d-7371-52fc-ae4b-bb1a276c0a62",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "04671b3d-7371-52fc-ae4b-bb1a276c0a62",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Flublok quadrivalent (date: 2022-05-09; lot: LOT5893) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "185"
+      }
+     ],
+     "text": "Flublok quadrivalent"
+    },
+    "patient": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "occurrenceDateTime": "2022-05-09",
+    "lotNumber": "LOT5893",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:fb41cd5c-918c-58c5-85ac-393644ee266c",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "fb41cd5c-918c-58c5-85ac-393644ee266c",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had fluzone vaccine (lot: LOT7233)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "88"
+      }
+     ],
+     "text": "had fluzone vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "_occurrenceDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "lotNumber": "LOT7233",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:e5cf5b2c-d58c-5b4c-8072-1ffc5567ecee",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "e5cf5b2c-d58c-5b4c-8072-1ffc5567ecee",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Glucose, Urine (date: 1975-10-14; value: NEG)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Glucose, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "effectiveDateTime": "1975-10-14",
+    "performer": [
+     {
+      "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+     }
+    ],
+    "valueString": "NEG"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:092c5e82-4478-5ab8-bea2-d06fb8bff4bd",
+   "resource": {
+    "resourceType": "Device",
+    "id": "092c5e82-4478-5ab8-bea2-d06fb8bff4bd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker</li></ul></div>"
+    },
+    "type": {
+     "text": "Pacemaker"
+    },
+    "patient": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:43829bae-a95e-51c8-b471-4d5f77a95e99",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "43829bae-a95e-51c8-b471-4d5f77a95e99",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Pacemaker (implanted date: 1977-04-28)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:3781ffb2-a918-53d4-8ef2-29b2162fedf0"
+    },
+    "timingDateTime": "1977-04-28",
+    "device": {
+     "reference": "urn:uuid:092c5e82-4478-5ab8-bea2-d06fb8bff4bd"
+    }
+   }
+  }
+ ]
+}

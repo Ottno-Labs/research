@@ -1,0 +1,465 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:b77efa3e-1069-5b13-8f68-164680348bf3"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:d90ba612-2777-5784-91e2-aab9ae802378",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "d90ba612-2777-5784-91e2-aab9ae802378",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:93abf700-8aa6-5f12-a88d-5243dd3d3cbd"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tramaddol</li><li>metformin daily without problems (end date: 1965-03-25; route: oral) [inactive]</li><li>levofloxacin</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:35325fa9-5b5c-5ad9-a0c2-e2484ebee3a6"
+       },
+       {
+        "reference": "urn:uuid:d11ad811-a195-54c4-b80d-16f8dfa97339"
+       },
+       {
+        "reference": "urn:uuid:b645d3f7-e627-5379-b1f5-561ae72f08bd"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Menorrhagia (onset date: 2007-12; resolved date: 1983) [resolved]</li><li>Flank pain [not yet reviewed by the person]</li><li>Perirectal abscess</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f44c7d26-26c6-5d1d-81c6-70addad3e290"
+       },
+       {
+        "reference": "urn:uuid:b09e4a5c-2f76-582c-a9a7-3ea6aeed22c9"
+       },
+       {
+        "reference": "urn:uuid:0533e4bd-acd5-59cc-9ed4-1ac99b39a232"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "65c036b8-5529-5ac0-bf5f-6e55ab11361a",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person130 Synthetic, born 2002-07-10. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person130"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "2002-07-10",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:35325fa9-5b5c-5ad9-a0c2-e2484ebee3a6",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "35325fa9-5b5c-5ad9-a0c2-e2484ebee3a6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>tramaddol</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "10689"
+      }
+     ],
+     "text": "tramaddol"
+    },
+    "subject": {
+     "reference": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d11ad811-a195-54c4-b80d-16f8dfa97339",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "d11ad811-a195-54c4-b80d-16f8dfa97339",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>metformin daily without problems (end date: 1965-03-25; route: oral) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "text": "metformin daily without problems"
+    },
+    "subject": {
+     "reference": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+    },
+    "effectivePeriod": {
+     "end": "1965-03-25"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+    },
+    "dosage": [
+     {
+      "text": "oral"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b645d3f7-e627-5379-b1f5-561ae72f08bd",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "b645d3f7-e627-5379-b1f5-561ae72f08bd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>levofloxacin</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "82122"
+      }
+     ],
+     "text": "levofloxacin"
+    },
+    "subject": {
+     "reference": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f44c7d26-26c6-5d1d-81c6-70addad3e290",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "f44c7d26-26c6-5d1d-81c6-70addad3e290",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Menorrhagia (onset date: 2007-12; resolved date: 1983) [resolved]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "resolved"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "386692008"
+      }
+     ],
+     "text": "Menorrhagia"
+    },
+    "subject": {
+     "reference": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+    },
+    "onsetDateTime": "2007-12",
+    "abatementDateTime": "1983"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b09e4a5c-2f76-582c-a9a7-3ea6aeed22c9",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "b09e4a5c-2f76-582c-a9a7-3ea6aeed22c9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Flank pain [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "247355005"
+      }
+     ],
+     "text": "Flank pain"
+    },
+    "subject": {
+     "reference": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:0533e4bd-acd5-59cc-9ed4-1ac99b39a232",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "0533e4bd-acd5-59cc-9ed4-1ac99b39a232",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Perirectal abscess</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "91669008"
+      }
+     ],
+     "text": "Perirectal abscess"
+    },
+    "subject": {
+     "reference": "urn:uuid:65c036b8-5529-5ac0-bf5f-6e55ab11361a"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:93abf700-8aa6-5f12-a88d-5243dd3d3cbd",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "93abf700-8aa6-5f12-a88d-5243dd3d3cbd",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

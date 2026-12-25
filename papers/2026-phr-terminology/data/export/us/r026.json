@@ -1,0 +1,558 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:79af2e92-3702-5c87-895f-a5619a325578"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:5e4f0b5f-6c2d-520b-a82e-afa9759c7894",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "5e4f0b5f-6c2d-520b-a82e-afa9759c7894",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:5ff53cfb-fe80-5a83-a145-dbc5827310f9"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amlodipine/benazepril every morning (dose: 10 mg; frequency: twice a day; start date: 2026-12)</li><li>finasteride 1 mg once daily (dose: 2 puffs; frequency: twice a day; route: oral)</li><li>clonidine (dose: 1 tablet; frequency: daily)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:8d30f0bb-8e14-5d20-8bec-cceec5243cd4"
+       },
+       {
+        "reference": "urn:uuid:79711c9a-f5e9-56e4-b1a7-06213aa94bec"
+       },
+       {
+        "reference": "urn:uuid:5f5787ee-3adf-556a-8339-522237b425cf"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had fluad trivalent, preservative free vaccine (date: 1998-08-16)</li><li>no Tdap</li><li>HPV vaccine not done (date: 1987-04) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:59fd363a-7351-5917-9880-e4131fd681d5"
+       }
+      ]
+     },
+     {
+      "title": "History of Procedures",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "47519-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>C-section (facility: Synthetic General Hospital) [inactive, not yet reviewed by the person]</li><li>Abdominoplasty (date: 1979-02)</li><li>Low-dose chest CT (date: 1979; result: normal)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:4d8a5596-0752-5f15-9908-188eef0e3b63"
+       },
+       {
+        "reference": "urn:uuid:96a31848-4b09-5e57-94c3-d8d8c5185c98"
+       },
+       {
+        "reference": "urn:uuid:ac5a13ea-57bc-512d-87a0-40de91e55811"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hyaline Casts, Urine (date: 2012-01-05; unit: #/lpf; value: 0-2)</li><li>Blood Type: O+</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:9c4cbc5a-6304-504d-955e-74ee8e1c2e4d"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "7c5f29e8-182b-5fe2-8483-9233f9919248",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person26 Synthetic</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person26"
+      ]
+     }
+    ],
+    "gender": "unknown",
+    "_birthDate": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:8d30f0bb-8e14-5d20-8bec-cceec5243cd4",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "8d30f0bb-8e14-5d20-8bec-cceec5243cd4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>amlodipine/benazepril every morning (dose: 10 mg; frequency: twice a day; start date: 2026-12)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "214223"
+      }
+     ],
+     "text": "amlodipine/benazepril every morning"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "effectivePeriod": {
+     "start": "2026-12"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:79711c9a-f5e9-56e4-b1a7-06213aa94bec",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "79711c9a-f5e9-56e4-b1a7-06213aa94bec",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>finasteride 1 mg once daily (dose: 2 puffs; frequency: twice a day; route: oral)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "25025"
+      }
+     ],
+     "text": "finasteride 1 mg once daily"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5f5787ee-3adf-556a-8339-522237b425cf",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "5f5787ee-3adf-556a-8339-522237b425cf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>clonidine (dose: 1 tablet; frequency: daily)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2599"
+      }
+     ],
+     "text": "clonidine"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:59fd363a-7351-5917-9880-e4131fd681d5",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "59fd363a-7351-5917-9880-e4131fd681d5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>had fluad trivalent, preservative free vaccine (date: 1998-08-16)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "168"
+      }
+     ],
+     "text": "had fluad trivalent, preservative free vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "occurrenceDateTime": "1998-08-16",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4d8a5596-0752-5f15-9908-188eef0e3b63",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "4d8a5596-0752-5f15-9908-188eef0e3b63",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>C-section (facility: Synthetic General Hospital) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "11466000"
+      }
+     ],
+     "text": "C-section"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "_performedDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "note": [
+     {
+      "text": "facility: Synthetic General Hospital"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:96a31848-4b09-5e57-94c3-d8d8c5185c98",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "96a31848-4b09-5e57-94c3-d8d8c5185c98",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Abdominoplasty (date: 1979-02)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "177250006"
+      }
+     ],
+     "text": "Abdominoplasty"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "performedDateTime": "1979-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ac5a13ea-57bc-512d-87a0-40de91e55811",
+   "resource": {
+    "resourceType": "Procedure",
+    "id": "ac5a13ea-57bc-512d-87a0-40de91e55811",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Procedure-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Low-dose chest CT (date: 1979; result: normal)</li></ul></div>"
+    },
+    "status": "completed",
+    "code": {
+     "text": "Low-dose chest CT"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "performedDateTime": "1979",
+    "note": [
+     {
+      "text": "result: normal"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9c4cbc5a-6304-504d-955e-74ee8e1c2e4d",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "9c4cbc5a-6304-504d-955e-74ee8e1c2e4d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Hyaline Casts, Urine (date: 2012-01-05; unit: #/lpf; value: 0-2)</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "Hyaline Casts, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+    },
+    "effectiveDateTime": "2012-01-05",
+    "performer": [
+     {
+      "reference": "urn:uuid:7c5f29e8-182b-5fe2-8483-9233f9919248"
+     }
+    ],
+    "valueString": "0-2 #/lpf"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:5ff53cfb-fe80-5a83-a145-dbc5827310f9",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "5ff53cfb-fe80-5a83-a145-dbc5827310f9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

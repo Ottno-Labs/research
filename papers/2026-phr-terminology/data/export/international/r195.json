@@ -1,0 +1,815 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:dee7451b-9088-543c-a88c-b0ef7e5e2d93"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:67c7531c-b7a6-595b-b0c2-90f3329d9811",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "67c7531c-b7a6-595b-b0c2-90f3329d9811",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>famotidine</li><li>allopurimol (start date: 2018)</li><li>Lamictal (dose: 1 tablet; frequency: twice a day; route: oral; start date: 2015)</li><li>Oxycontin (start date: 1988) [inactive]</li><li>taking zestoretic every day (reason: for thyroid replacement; start date: 2017-06)</li><li>Lyvispah (dose: 10 mg; frequency: twice a day; start date: 2011-06-19)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f84e6bd0-614f-5fc2-90c1-e72995f2b6cf"
+       },
+       {
+        "reference": "urn:uuid:259250d0-91bc-5183-b25b-a00f768896bf"
+       },
+       {
+        "reference": "urn:uuid:489a7e3c-f73c-5729-b684-08b9a6b3b4c1"
+       },
+       {
+        "reference": "urn:uuid:f9e91b43-b867-5f21-8b91-89d37d0d9047"
+       },
+       {
+        "reference": "urn:uuid:c167858b-e8fa-537f-9111-300b81021e6f"
+       },
+       {
+        "reference": "urn:uuid:098f657e-cd27-5b51-98f7-0adbfb9fe9a8"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about allergies or intolerances.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hypoesthesia (onset date: 2017) [inactive, not yet reviewed by the person]</li><li>my twin has osteoporosis</li><li>Foot or leg swelling (onset date: 1996-02)</li><li>Ankle fracture (onset date: 2025) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:be1b9cf4-9ac1-5764-bcaa-8c13274f69e8"
+       },
+       {
+        "reference": "urn:uuid:19b4f8ef-7e8e-52d5-b718-576d429629e2"
+       },
+       {
+        "reference": "urn:uuid:07597e97-4590-5d66-9452-693e3cbddec6"
+       },
+       {
+        "reference": "urn:uuid:046c6460-ac26-5115-a511-71135da4f734"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urea Nitrogen, Urine (date: 2006; value: 503) [not yet reviewed by the person]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:da6d0a18-2e5b-5e11-a9dc-d61dd3576548"
+       }
+      ]
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses [inactive]</li><li>CPAP machine [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:7962d75b-1df9-5d18-b572-c42f8519967d"
+       },
+       {
+        "reference": "urn:uuid:049e94ad-ef89-5a7f-ab32-afad3c2a09ad"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "3fcb6160-70d0-59ec-86f2-10062ec2ab9f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person195 Synthetic, born 1996-08-09. Emergency contact: Jamie Synthetic (sibling), 555-0100</li></ul></div>"
+    },
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person195"
+      ]
+     }
+    ],
+    "gender": "male",
+    "birthDate": "1996-08-09",
+    "contact": [
+     {
+      "relationship": [
+       {
+        "coding": [
+         {
+          "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+          "code": "C",
+          "display": "Emergency Contact"
+         }
+        ]
+       }
+      ],
+      "name": {
+       "text": "Jamie Synthetic (sibling), 555-0100"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f84e6bd0-614f-5fc2-90c1-e72995f2b6cf",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f84e6bd0-614f-5fc2-90c1-e72995f2b6cf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>famotidine</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "4278"
+      }
+     ],
+     "text": "famotidine"
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:259250d0-91bc-5183-b25b-a00f768896bf",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "259250d0-91bc-5183-b25b-a00f768896bf",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>allopurimol (start date: 2018)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "519"
+      }
+     ],
+     "text": "allopurimol"
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "effectivePeriod": {
+     "start": "2018"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:489a7e3c-f73c-5729-b684-08b9a6b3b4c1",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "489a7e3c-f73c-5729-b684-08b9a6b3b4c1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lamictal (dose: 1 tablet; frequency: twice a day; route: oral; start date: 2015)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "196502"
+      }
+     ],
+     "text": "Lamictal"
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "effectivePeriod": {
+     "start": "2015"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "dosage": [
+     {
+      "text": "1 tablet oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f9e91b43-b867-5f21-8b91-89d37d0d9047",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "f9e91b43-b867-5f21-8b91-89d37d0d9047",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Oxycontin (start date: 1988) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "218986"
+      }
+     ],
+     "text": "Oxycontin"
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "effectivePeriod": {
+     "start": "1988",
+     "_end": {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+        "valueCode": "unknown"
+       }
+      ]
+     }
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c167858b-e8fa-537f-9111-300b81021e6f",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c167858b-e8fa-537f-9111-300b81021e6f",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking zestoretic every day (reason: for thyroid replacement; start date: 2017-06)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "85783"
+      }
+     ],
+     "text": "taking zestoretic every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "effectivePeriod": {
+     "start": "2017-06"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "reasonCode": [
+     {
+      "text": "for thyroid replacement"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:098f657e-cd27-5b51-98f7-0adbfb9fe9a8",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "098f657e-cd27-5b51-98f7-0adbfb9fe9a8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Lyvispah (dose: 10 mg; frequency: twice a day; start date: 2011-06-19)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "2586590"
+      }
+     ],
+     "text": "Lyvispah"
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "effectivePeriod": {
+     "start": "2011-06-19"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "dosage": [
+     {
+      "text": "10 mg twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:be1b9cf4-9ac1-5764-bcaa-8c13274f69e8",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "be1b9cf4-9ac1-5764-bcaa-8c13274f69e8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hypoesthesia (onset date: 2017) [inactive, not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "inactive"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "hypoesthesia"
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "onsetDateTime": "2017"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:19b4f8ef-7e8e-52d5-b718-576d429629e2",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "19b4f8ef-7e8e-52d5-b718-576d429629e2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>my twin has osteoporosis</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "text": "my twin has osteoporosis"
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:07597e97-4590-5d66-9452-693e3cbddec6",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "07597e97-4590-5d66-9452-693e3cbddec6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Foot or leg swelling (onset date: 1996-02)</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "449615005"
+      }
+     ],
+     "text": "Foot or leg swelling"
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "onsetDateTime": "1996-02"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:046c6460-ac26-5115-a511-71135da4f734",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "046c6460-ac26-5115-a511-71135da4f734",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Condition-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Ankle fracture (onset date: 2025) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "clinicalStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+       "code": "active"
+      }
+     ]
+    },
+    "verificationStatus": {
+     "coding": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+       "code": "unconfirmed"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "problem-list-item"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "16114001"
+      },
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10-cm",
+       "code": "M84.473A"
+      }
+     ],
+     "text": "Ankle fracture"
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "onsetDateTime": "2025"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:da6d0a18-2e5b-5e11-a9dc-d61dd3576548",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "da6d0a18-2e5b-5e11-a9dc-d61dd3576548",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-laboratory-pathology-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Urea Nitrogen, Urine (date: 2006; value: 503) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "final",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+        "code": "laboratory"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "3095-7"
+      }
+     ],
+     "text": "Urea Nitrogen, Urine"
+    },
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "effectiveDateTime": "2006",
+    "performer": [
+     {
+      "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+     }
+    ],
+    "valueQuantity": {
+     "value": 503
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:ba143d60-fb5c-5c63-96d5-e531c6a378c6",
+   "resource": {
+    "resourceType": "Device",
+    "id": "ba143d60-fb5c-5c63-96d5-e531c6a378c6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses</li></ul></div>"
+    },
+    "type": {
+     "text": "Contact lenses"
+    },
+    "patient": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:7962d75b-1df9-5d18-b572-c42f8519967d",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "7962d75b-1df9-5d18-b572-c42f8519967d",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Contact lenses [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:ba143d60-fb5c-5c63-96d5-e531c6a378c6"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d57ac6fb-6d75-5efc-ac91-9ee6840928bb",
+   "resource": {
+    "resourceType": "Device",
+    "id": "d57ac6fb-6d75-5efc-ac91-9ee6840928bb",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine</li></ul></div>"
+    },
+    "type": {
+     "text": "CPAP machine"
+    },
+    "patient": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:049e94ad-ef89-5a7f-ab32-afad3c2a09ad",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "049e94ad-ef89-5a7f-ab32-afad3c2a09ad",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>CPAP machine [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:3fcb6160-70d0-59ec-86f2-10062ec2ab9f"
+    },
+    "_timingDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "device": {
+     "reference": "urn:uuid:d57ac6fb-6d75-5efc-ac91-9ee6840928bb"
+    }
+   }
+  }
+ ]
+}

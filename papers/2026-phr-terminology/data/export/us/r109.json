@@ -1,0 +1,589 @@
+{
+ "resourceType": "Bundle",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/us/pcs/StructureDefinition/Bundle-us-pcs"
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:36f8bfb8-9580-559c-adca-3afbec26962e"
+ },
+ "type": "document",
+ "timestamp": "2026-12-25T12:00:00+00:00",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:77998918-b3c1-5293-a9d0-1c3067bc4a34",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "77998918-b3c1-5293-a9d0-1c3067bc4a34",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/us/pcs/StructureDefinition/Composition-us-pcs"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Patient Summary as of 2026-12-25. Recorded by the person themselves in their Ottno Health Record.</li></ul></div>"
+    },
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://loinc.org",
+       "code": "60591-5"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "date": "2026-12-25T12:00:00+00:00",
+    "author": [
+     {
+      "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+     }
+    ],
+    "title": "Patient Summary as of 2026-12-25",
+    "confidentiality": "N",
+    "custodian": {
+     "reference": "urn:uuid:b908c8f4-f067-5635-81bf-1417746c4f82"
+    },
+    "section": [
+     {
+      "title": "Medication Summary",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "10160-0"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking symbicort every day</li><li>lisinopril made me very sick (dose: 5 mg; frequency: twice a day; route: oral; start date: 1969-08) [not yet reviewed by the person]</li><li>linaclotide</li><li>Attruby (dose: 2 puffs; frequency: daily)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:64b52401-b24c-54b9-ae4e-33b798df5b68"
+       },
+       {
+        "reference": "urn:uuid:343c58a9-e320-5284-bab0-2118236a0ace"
+       },
+       {
+        "reference": "urn:uuid:10b8acf9-bbd8-5384-a48f-4935c3a5f992"
+       },
+       {
+        "reference": "urn:uuid:c158c1fc-3b36-5bba-a2c7-41bbfaef1803"
+       }
+      ]
+     },
+     {
+      "title": "Allergies and Intolerances",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "48765-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>daughter: penicillin (reaction: trouble breathing; severity: Mild)</li><li>dad - peanuts [not yet reviewed by the person]</li><li>Anesthesia Reactions: Nausea after general anesthesia</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Problem List",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11450-4"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>No information is available about health problems.</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "No information available"
+      }
+     },
+     {
+      "title": "Immunizations",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "11369-6"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FLUZONE High-Dose Trivalent Southern Hemisphere (date: 1975-06-11) [not yet reviewed by the person]</li><li>HPV vaccine booster done (date: 2019-07) [not yet reviewed by the person]</li><li>JYNNEOS (date: 2002)</li><li>hepatitis A vaccine (date: 2023-02-22; lot: LOT4666) [inactive]</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:42332887-be4a-5b5c-b3e0-a3b0bdf716e7"
+       },
+       {
+        "reference": "urn:uuid:83af2f34-fbe6-5322-bcab-732430aa90df"
+       },
+       {
+        "reference": "urn:uuid:783fcb76-27ec-51bd-9506-b6159f86a958"
+       },
+       {
+        "reference": "urn:uuid:09890c51-ca49-5853-9198-929a462febd9"
+       }
+      ]
+     },
+     {
+      "title": "Results",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "30954-2"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Blood Type: O+</li></ul></div>"
+      },
+      "emptyReason": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/list-empty-reason",
+         "code": "unavailable"
+        }
+       ],
+       "text": "Recorded as text only; see the section text"
+      }
+     },
+     {
+      "title": "Medical Devices",
+      "code": {
+       "coding": [
+        {
+         "system": "http://loinc.org",
+         "code": "46264-8"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump (implanted date: 1982)</li></ul></div>"
+      },
+      "entry": [
+       {
+        "reference": "urn:uuid:f81ae7a9-54a4-5488-8ed5-5c4101ad48a5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "242e6967-f2df-5eba-80fc-fe7ae746feb2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Patient-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Person109 Synthetic, born 1959-09-16</li></ul></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+     }
+    ],
+    "name": [
+     {
+      "family": "Synthetic",
+      "given": [
+       "Person109"
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1959-09-16"
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:64b52401-b24c-54b9-ae4e-33b798df5b68",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "64b52401-b24c-54b9-ae4e-33b798df5b68",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>taking symbicort every day</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "327148"
+      }
+     ],
+     "text": "taking symbicort every day"
+    },
+    "subject": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:343c58a9-e320-5284-bab0-2118236a0ace",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "343c58a9-e320-5284-bab0-2118236a0ace",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>lisinopril made me very sick (dose: 5 mg; frequency: twice a day; route: oral; start date: 1969-08) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "29046"
+      }
+     ],
+     "text": "lisinopril made me very sick"
+    },
+    "subject": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "effectivePeriod": {
+     "start": "1969-08"
+    },
+    "informationSource": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "dosage": [
+     {
+      "text": "5 mg oral twice a day"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:10b8acf9-bbd8-5384-a48f-4935c3a5f992",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "10b8acf9-bbd8-5384-a48f-4935c3a5f992",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>linaclotide</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+       "code": "1307404"
+      }
+     ],
+     "text": "linaclotide"
+    },
+    "subject": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:c158c1fc-3b36-5bba-a2c7-41bbfaef1803",
+   "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "c158c1fc-3b36-5bba-a2c7-41bbfaef1803",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/MedicationStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Attruby (dose: 2 puffs; frequency: daily)</li></ul></div>"
+    },
+    "status": "active",
+    "medicationCodeableConcept": {
+     "text": "Attruby"
+    },
+    "subject": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "_effectiveDateTime": {
+     "extension": [
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+       "valueCode": "unknown"
+      }
+     ]
+    },
+    "informationSource": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "dosage": [
+     {
+      "text": "2 puffs daily"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:42332887-be4a-5b5c-b3e0-a3b0bdf716e7",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "42332887-be4a-5b5c-b3e0-a3b0bdf716e7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>FLUZONE High-Dose Trivalent Southern Hemisphere (date: 1975-06-11) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "337"
+      }
+     ],
+     "text": "FLUZONE High-Dose Trivalent Southern Hemisphere"
+    },
+    "patient": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "occurrenceDateTime": "1975-06-11",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:83af2f34-fbe6-5322-bcab-732430aa90df",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "83af2f34-fbe6-5322-bcab-732430aa90df",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>HPV vaccine booster done (date: 2019-07) [not yet reviewed by the person]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "137"
+      }
+     ],
+     "text": "HPV vaccine booster done"
+    },
+    "patient": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "occurrenceDateTime": "2019-07",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:783fcb76-27ec-51bd-9506-b6159f86a958",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "783fcb76-27ec-51bd-9506-b6159f86a958",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>JYNNEOS (date: 2002)</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "206"
+      }
+     ],
+     "text": "JYNNEOS"
+    },
+    "patient": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "occurrenceDateTime": "2002",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:09890c51-ca49-5853-9198-929a462febd9",
+   "resource": {
+    "resourceType": "Immunization",
+    "id": "09890c51-ca49-5853-9198-929a462febd9",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Immunization-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>hepatitis A vaccine (date: 2023-02-22; lot: LOT4666) [inactive]</li></ul></div>"
+    },
+    "status": "completed",
+    "vaccineCode": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/cvx",
+       "code": "85"
+      }
+     ],
+     "text": "hepatitis A vaccine"
+    },
+    "patient": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "occurrenceDateTime": "2023-02-22",
+    "lotNumber": "LOT4666",
+    "primarySource": false
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:a355c035-9055-55a3-851c-741188472c84",
+   "resource": {
+    "resourceType": "Device",
+    "id": "a355c035-9055-55a3-851c-741188472c84",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Device-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump</li></ul></div>"
+    },
+    "type": {
+     "text": "Insulin pump"
+    },
+    "patient": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:f81ae7a9-54a4-5488-8ed5-5c4101ad48a5",
+   "resource": {
+    "resourceType": "DeviceUseStatement",
+    "id": "f81ae7a9-54a4-5488-8ed5-5c4101ad48a5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/DeviceUseStatement-uv-ips"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>Insulin pump (implanted date: 1982)</li></ul></div>"
+    },
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:242e6967-f2df-5eba-80fc-fe7ae746feb2"
+    },
+    "timingDateTime": "1982",
+    "device": {
+     "reference": "urn:uuid:a355c035-9055-55a3-851c-741188472c84"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:b908c8f4-f067-5635-81bf-1417746c4f82",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "b908c8f4-f067-5635-81bf-1417746c4f82",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/ips/StructureDefinition/Organization-uv-ips",
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization"
+     ]
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><ul><li>OttnoAI</li></ul></div>"
+    },
+    "active": true,
+    "name": "OttnoAI"
+   }
+  }
+ ]
+}

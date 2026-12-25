@@ -1,0 +1,13 @@
+Ottno Research
+Copyright 2026 OttnoAI Inc.
+
+The scripts in this repository are licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The papers, their supplements, protocols and results, the website text, and the studies' own data
+are licensed under the Creative Commons Attribution 4.0 International License (see
+LICENSE-CC-BY-4.0), except for data files derived from a database that requires its own licence
+to be kept. Those files are listed in each paper's data/README.md and are made available under
+the Open Database License v1.0 (see ThirdPartyLicenses/ODbL-1.0.txt).
+
+The data include content from third parties under their own terms; see THIRD_PARTY_NOTICES.md.
+Trademarks are covered in TRADEMARKS.md.

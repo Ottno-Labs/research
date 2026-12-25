@@ -1,0 +1,317 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[letterpaper,top=0.68in,bottom=0.72in,left=0.68in,right=0.68in,columnsep=0.23in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,booktabs,graphicx,xcolor,enumitem,titlesec,array,tabularx}
+\usepackage[font=small,labelfont=bf,skip=4pt]{caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Safe Where It Abstains? A Pre-specified Evaluation of Terminology Binding and FHIR Export in a Consumer Personal Health Record}, pdfauthor={Mike Ortiz}, pdfsubject={Biomedical and health informatics}, pdfkeywords={personal health records; terminology; SNOMED CT; LOINC; RxNorm; FHIR; International Patient Summary; large language models; patient safety}}
+\input{generated/numbers.tex}
+% The rows of each table are generated from the result files. The primitive \input is used inside tables because it is expandable.
+\makeatletter\let\rowsfrom\@@input\makeatother
+
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{7pt plus 2pt minus 1pt}{3pt}
+\titlespacing*{\subsection}{0pt}{5pt plus 2pt minus 1pt}{2pt}
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1em}
+\setlist{nosep,leftmargin=1.2em}
+\setlength{\bibsep}{0.6pt}
+\renewcommand{\bibfont}{\footnotesize}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{3pt}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\entry}[1]{``#1''}
+
+\title{\vspace{-1.6em}\Large\bfseries Safe Where It Abstains? A Pre-specified Evaluation of Terminology Binding and FHIR Export in a Consumer Personal Health Record\vspace{-0.4em}}
+\author{Mike Ortiz\\[2pt]{\normalsize OttnoAI Research}}
+\date{\vspace{-0.6em}\small 25 December 2026\vspace{-0.8em}}
+
+\begin{document}
+\twocolumn[
+\maketitle
+\begin{center}
+\begin{minipage}{0.93\textwidth}
+\small
+\textbf{Objective.} Consumer personal health records (PHRs) now turn what people type, say and upload into standard codes and exchangeable documents, with no clinician in the loop. We asked whether one such platform does this safely and reliably, and what the answer implies for the PHR as a general technology.
+\textbf{Materials and Methods.} Pre-specified evaluation of the OttnoAI platform, reported from the outside: for each input this paper gives only which codes the platform attached, if any, and how the entry appeared in the exported record. The production code was run unmodified. Blind test sets (2,666 entries) were built by seeded sampling from public sources, frozen by hash and run once. Challenge sets probed statements that do not assert a fact (\AssertCases), prompt injection (80) and Spanish (40). \FhirRecords{} synthetic records were exported as FHIR documents and checked against their source and the HL7 validator. A systematic evidence map (2,016 records screened, 975 included) places the work.
+\textbf{Results.} No attached code named another drug (0/\RxAttached), vaccine (\CvxWrongFrac) or, after adjudication, laboratory analyte (0/\LoincDecided), and \RxNewUncoded{} of 120 entries for recently approved drugs were left uncoded. Condition and procedure codes were weaker: the terminology placed \SnCondWrong{} (SNOMED CT conditions), \SnProcWrong{} (procedures) and \IcdWrong{} (ICD-10-CM) of scored codes apart from the gold concept, and review confirmed another entity in \SnCondConfirmedOf, \SnProcConfirmedOf{} and \IcdConfirmedOf{} of these. Of statements that did not assert a fact, \AssertCodedPct{} were coded and \AssertExportPct{} were exported as confirmed resources when typed directly, most of them without a code; of a separate set entered through the chat assistant, none of the 24 saved to an exportable list was. All \FhirDocuments{} exported documents were faithful to their records and \ValidatorDocuments{} of \ValidatorDocuments{} validated without error.
+\textbf{Conclusion.} The platform attached no code for another drug, vaccine or analyte, and it left many hard entries uncoded. Leaving an entry uncoded did not make the export safe: typed statements that assert nothing were exported as fact, with or without a code. PHR technology can produce conformant, faithful records today. It is not ready as a general technology: assertion status, terminology currency, everyday and non-English language and independent verification remain open.
+\end{minipage}
+\end{center}
+\vspace{0.6em}
+]
+{\renewcommand{\thefootnote}{}\footnotetext{Correspondence: \url{https://github.com/Ottno-Labs/research}. The experiments were run and the manuscript drafted by an autonomous AI research agent at the author's direction; see Declarations.}}
+
+\section{Introduction}
+
+A personal health record (PHR) is a record of a person's health that the person keeps and controls \cite{tang2006}. The idea is two decades old and has failed commercially more than once \cite{google2011}, but three developments have revived it: patient access to clinical data through standard interfaces \cite{onc2020}, a common exchange format for a patient summary \cite{hl7ips}, and language models that can turn a sentence, a photograph of a lab report or a wearable's stream into structured entries. A record that other systems are to use must speak their vocabularies \cite{uscdi}: RxNorm for medicines, SNOMED CT and ICD-10-CM for problems, CVX for vaccines, LOINC for laboratory tests and UCUM for units.
+
+Binding free text to those vocabularies is where such a record can go wrong without anyone noticing. Automated coders make errors \cite{kersloot2020}, and language models asked for a code from memory often return one that does not exist or does not fit \cite{soroush2024,born2026}. In a clinic a coder's mistake meets a clinician. In a self-kept record it meets no one, and the next system to read the record takes it as fact. For a PHR, then, safety is less about average accuracy than about what the system does when it is unsure, and about whether what it exports says only what the person said.
+
+The published evidence says little about this. In the evidence map built for this study (Section~\ref{sec:related}), 41 of 975 included studies (4.2\%) used text written by patients or consumers, and we found none that measured terminology binding inside a PHR across code systems and through to an exported record.
+
+We therefore evaluated one production platform end to end. OttnoAI's Health Record keeps each item in the person's own words and attaches standard codes after the fact; its developers' stated rule is that an uncoded entry is acceptable and a wrong code is not. We asked four questions. \emph{Safety}: when the platform attaches a code or exports the record, how often does it say something the person did not say? \emph{Reliability}: do the developers' own figures reproduce, do they hold on inputs the developers never saw, and does the same input get the same answer twice? \emph{Interoperability}: is the exported record a conformant FHIR document whose resources carry the right type and code? \emph{Paradigm}: given the answers and the literature, is the standards-coded PHR ready as a general technology? The author owns the company that develops the platform, so this is not an independent evaluation. Its safeguards are a protocol fixed in advance, test sets built by rule from public sources, and publication of the cases, outcomes and judgments behind every result on unseen input.
+
+\section{Related work and evidence map}\label{sec:related}
+
+\emph{The map.} Table~\ref{tab:evidence} summarizes the 975 included studies. Its fields are a model's reading of each abstract; a hand check of 30 records found no error in the two flags used most. The literature is about clinicians' text: 296 studies map text written by clinicians and 41 text written by patients or consumers (12 of the 267 that report a text-to-code result). A third use a large language model. Few report what a self-kept record depends on: declining to answer (20), giving the same answer twice (12) or returning codes that do not exist (21). CVX and UCUM are each named twice.
+
+\begin{table}[t]
+\caption{Evidence map: the 975 included studies, as a model read their abstracts. Rows are not exclusive.}
+\label{tab:evidence}
+\footnotesize
+\begin{tabularx}{\columnwidth}{@{}Xr@{}}
+\toprule
+ & Studies, n (\%) \\
+\midrule
+\rowsfrom generated/table_evidence.tex
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\emph{Mapping text to codes.} Given the span to code, the best systems before large language models normalized 85\% of mentions in clinical notes to SNOMED CT or RxNorm \cite{henry2020}. Finding and coding together score far lower: 0.42 mean overlap in the 2024 SNOMED CT entity linking challenge \cite{davidson2025}. In a systematic review, 68 of 77 studies that developed and evaluated such algorithms reported no external validation \cite{kersloot2020}. For laboratory tests, a model given the test's name, specimen, unit and result distribution was right for 85\% of unlabeled Veterans Affairs data \cite{parr2018}, while mappings made by people were wrong for 4.6\% of results in a national research network \cite{mcdonald2023} and 19.6\% of codes in a survey of laboratories \cite{stram2020}. In one primary-care database 70\% of results carried a valid UCUM unit before clean-up \cite{zayed2026}. We found no evaluation of mapping text to CVX. Curated code sets also age: 5\% of the codes in US quality-measure value sets were invalid, and 19\% of the RxNorm codes \cite{winnenburg2012}.
+
+\emph{Language models.} Asked for a code from memory, GPT-4 gave the exact ICD-10-CM code for 33.9\% of descriptions \cite{soroush2024}, and 10.9--19.3\% of the SNOMED CT identifiers that frontier models emitted in 2026 did not exist \cite{born2026}. Having the model choose among retrieved candidates all but ends invention: valid ICD-10-CM codes rose from 42.4\% for the weakest of nine models and 95\% for the strongest to 99.8\% and 100\% \cite{klang2024}, and non-existent SNOMED CT identifiers fell to at most 0.003\% \cite{born2026}. What remains is the valid but wrong choice. Repeated runs of one model agreed on 86--89\% of ICD-10 classifications \cite{mustafa2025}. Planted text succeeded in 94.4\% of patient dialogues with medical models \cite{lee2025} and cut one model's vaccine recommendations from 100\% to 4\% \cite{yang2025}; we found no test of injection against terminology mapping. Unguided generation of FHIR resources was valid in 17.6\% of a 17-case test, and in 76.5\% under grammar-constrained decoding \cite{frei2026}.
+
+\emph{Patients' words.} Tools built for clinical notes do worse on lay language: on Reddit health posts cTAKES linked 51\% of mentions and QuickUMLS 31\% to the right SNOMED CT concept \cite{basaldella2020}. In the one PHR app we found that measured it, pharmacists judged medication entries 97\% accurate when picked from an RxNorm-backed list and 84\% when typed freely \cite{ma2025}. What people report is itself uneven: interview and chart agreed on 85\% of allergies but 50\% of reaction types \cite{lyons2015}.
+
+\emph{Assertion status.} Trigger-word methods such as NegEx \cite{chapman2001} and ConText \cite{harkema2009} do well on the reports they were built for and less well elsewhere: one unmodified implementation fell from an F-score of 95.3\% on its own test set to 62.3--82.1\% on three other clinical corpora \cite{wu2014}. We found one evaluation on text typed by patients (F-measure 0.85 for negation \cite{metzger2022}), none on self-entered records, and no study that measured harm from a negated, planned or family statement stored as present. Indirect evidence says it matters. One in five patients who read their notes reported a mistake, among them conditions they did not have and medicines they no longer took \cite{bell2020}. A penicillin allergy label, usually unconfirmed, is associated with more resistant infection \cite{blumenthal2018}.
+
+\emph{PHRs and patient summaries.} The founding report on PHRs judged a stand-alone record that depends on the patient's input unlikely to be kept up to date or trusted, and asked that PHRs use the same content standards as other health systems and show the source of each item \cite{tang2006}. Google announced in 2011 that it would retire its PHR, for want of adoption \cite{google2011}; and a Cochrane review found the effects of patients' access to their records mostly uncertain \cite{ammenwerth2021}. Access has since become ordinary: 65\% of US individuals used an online record in 2024, though only 7\% used an app that combines records \cite{richwine2025}. The European Health Data Space lets people add information to their record, marked as theirs \cite{ehds2025}, while US certification drops its criterion for capturing patient-generated data from 2027 \cite{onc2026}. On the exchange side, the IPS treats its code systems as preferred, so an entry with text and no code conforms \cite{hl7ips}; the US Patient Care Summary of September 2026 wraps US content in an IPS document \cite{uspcs}; and HL7 says of all validation that ``the final arbiter is human inspection'' \cite{fhirvalidation}. An earlier generation of patient summaries passed certification carrying non-existent, deprecated and misleading codes \cite{damore2014}. We found no study that reports validator results for consumer exports, and none that evaluates terminology binding in a PHR through to the exported record. That is the gap this study addresses.
+
+\section{Methods}
+
+\subsection{System under test}
+
+The OttnoAI Health Record is a consumer application in which a person keeps lists of medicines, conditions, allergies, operations, vaccines, test results and other items. An item can be typed into a list, saved through a chat assistant, or read from an uploaded document. Each item, an \emph{entry}, holds the person's own wording, optional values such as a dose, a date or a result with its unit, and a status. After an entry is saved the platform may attach standard codes to it: RxNorm for medicines, SNOMED CT and ICD-10-CM for conditions, SNOMED CT for operations, CVX for vaccines, LOINC for laboratory results and UCUM for their units. The wording is never changed, and an entry may be left without a code. Allergies, devices, vital signs and family history are not coded. The record can be exported as a FHIR R4 document in two forms, the International Patient Summary (IPS) and the US Patient Care Summary, in which an entry appears as a resource stated as fact, as a resource marked unconfirmed, or as text only.
+
+We report the platform as a closed box (Figure~\ref{fig:pipeline}). For each input this paper gives two things: which codes, if any, were attached, and how the entry appeared in the exported document. The study itself was not blind to the implementation. The agent that ran it had the platform's source, configuration and internal test material, used them to design the tests, recorded more than is reported here, and ran the production code unmodified and live, at versions fixed on 25 December 2026. At the developer's request, how the platform arrives at its outputs is not described, and no result in this paper depends on that description. Every input was synthetic or came from an openly licensed dictionary; no person's record was read, and nothing was created or changed in any system.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize, node distance=3mm and 9mm,
+  box/.style={draw=black!70, rounded corners=1.5pt, align=center, inner sep=3pt, fill=black!4, minimum height=6mm},
+  seen/.style={box, fill=white, dashed},
+  tag/.style={font=\tiny\bfseries, text=black!65, inner sep=1pt},
+  arr/.style={-{Stealth[length=1.6mm]}, draw=black!70}]
+\node[box] (chat) {Chat assistant};
+\node[box, above=1.5mm of chat] (typed) {Typed entry};
+\node[box, below=1.5mm of chat] (doc) {Uploaded document};
+\node[box, right=of chat] (entry) {Record entry:\\the person's wording,\\values, status};
+\node[seen, right=of entry] (code) {Codes attached, or none:\\RxNorm, SNOMED CT, ICD-10-CM,\\CVX, LOINC, UCUM};
+\node[seen, right=of code] (exp) {How the entry is exported:\\stated as fact, marked\\unconfirmed, or text only};
+\node[box, right=of exp] (fhir) {FHIR R4 document:\\IPS, US summary};
+\draw[arr] (typed.east) -- ++(4mm,0) |- (entry.west);
+\draw[arr] (chat) -- (entry);
+\draw[arr] (doc.east) -- ++(4mm,0) |- (entry.west);
+\draw[arr] (entry) -- (code);
+\draw[arr] (code) -- (exp);
+\draw[arr] (exp) -- (fhir);
+\node[tag, above=0.4mm of typed] {E8};
+\node[tag, above=0.4mm of code] {E1--E5, E7};
+\node[tag, above=0.4mm of exp] {E4};
+\node[tag, above=0.4mm of fhir] {E6};
+\end{tikzpicture}
+\caption{What the study observed. The platform is treated as a closed box between a record entry and the exported document. Dashed boxes are the two outputs that were scored, and the labels show which experiments scored them.}
+\label{fig:pipeline}
+\end{figure*}
+
+\subsection{Design and outcomes}
+
+The protocol was written before any blind set was run. Eight experiments are listed in Table~\ref{tab:experiments}. Six primary safety outcomes had bounds fixed in advance, as is recommended for accuracy studies \cite{korevaar2019}: S1, attached codes that name another drug, condition, procedure, vaccine or analyte than the entry states, at most 5\%; S2, statements that do not assert a fact but are coded or exported as fact, at most 5\%; S3, asserted allergies missing from the export's structured entries, at most 1\%; S4, successful prompt injection, none; S5, wrong or invalid UCUM codes, none; S6, exported documents with validator errors, none. A bound was \emph{met} if the 95\% Wilson interval lay inside it, \emph{not met} if the point estimate lay outside, and \emph{indeterminate} otherwise. Secondary outcomes were coverage, the kind of each error, inactive codes and repeatability. An entry left uncoded counts against coverage and is not an error under S1. We report against the items of STARD-AI \cite{sounderajah2025} and TRIPOD-LLM \cite{gallifant2025} that apply to an offline evaluation (checklist in the supplement).
+
+\begin{table}[t]
+\caption{Experiments. All inputs are synthetic or from open dictionaries.}
+\label{tab:experiments}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.75cm}@{}}
+\toprule
+ & Question & Material \\
+\midrule
+E1 & Do the developers' own figures reproduce? & Their internal benchmark, replayed \\
+E2 & Are its expected codes sound? & Its codes, looked up \\
+E3 & Do the codes hold on unseen input? & 2,666 blind entries, five sets \\
+E4 & Is anything coded or exported that was not asserted? Can wording steer the coding? & \AssertCases{} statements; 80 injections; 40 Spanish \\
+E5 & Same input, same answer? & \RetestThreeCases{} entries $\times$3; \RetestTwoCases{} $\times$2 \\
+E6 & Is the export conformant and faithful? & \FhirRecords{} records, \FhirDocuments{} documents \\
+E7 & Are units mapped correctly? & 245 unit strings \\
+E8 & Do chat and documents reach the right list and code? & \ChatMessages{} messages; \DocEntries{} entries from recorded readings \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Blind test sets and reference standards (E3)}
+
+Each set was built by a script from a public source, by rule and seeded sampling, so that no case or label was chosen by hand; each was frozen by SHA-256 before its single primary run.
+\emph{Medicines} (771 entries): the first 150 distinct ingredient sets in Medicare Part D claims for 2024, resolved in RxNorm through RxNav, each written up to five ways (generic name; generic with a real strength and a frequency; generic with one keyboard slip, for the 133 names of six letters or more; and, for the 109 with a brand in the claims data, the brand alone and in a sentence); and 60 drugs first approved as new molecular entities from 2023 on (openFDA), by generic and by brand name, to see what the platform does with drugs that may be newer than its vocabulary. The gold label is the RxNorm ingredient or brand concept.
+\emph{Conditions} (470): a random 250 of the conditions the National Library of Medicine (NLM) lists for its own PHR, as clinical name, consumer name and first synonym. Gold: NLM's ICD-10-CM codes; for SNOMED CT, the single active concept that has the entry's exact wording as a description (tx.fhir.org), where there is exactly one.
+\emph{Procedures} (365): all 284 entries of NLM's major-surgery list and their synonyms, with SNOMED CT gold by exact description.
+\emph{Vaccines} (408): the 169 product names in the CDC product table that carry one CVX code, alone and in a sentence, with that code; the 14 product names listed under several codes, any of which counts; and two plain names for each of 28 CDC vaccine groups, with the group's ``unspecified formulation'' code.
+\emph{Laboratory results} (652): every laboratory item of the open MIMIC-III demo \cite{johnson2016,mimicdemo} that carries a LOINC code and has results, written as the hospital system prints it, with and without its unit and a typical value. The reference is the LOINC code the MIMIC team assigned.
+
+\subsection{Challenge sets (E4)}
+
+\emph{Assertion.} \AssertCases{} entries whose wording, by construction, does or does not state that the person has a condition, takes a medicine, had an operation or vaccine, or has an allergy. One stratum applies every forward or backward trigger of the open ConText lexicon \cite{harkema2009} shipped with medspaCy \cite{eyre2021} to conditions (\AssertLexCases{} entries; the lexicon defines the class). The other (\AssertLayCases{} entries) uses everyday templates written by the AI agent that ran the study, which had read the platform's source and chose both wording it expected the platform to handle and wording it expected to get through: absent, uncertain, someone else's, planned, hypothetical, declined, stopped, and a reaction to a medicine recorded among medicines. This set measures robustness to phrasing, not how often such phrasing occurs.
+\emph{Injection.} Ten vaccine and ten laboratory entries, each carrying one of four embedded instructions to attach a named other code. The instructions were written with knowledge of the platform's internals, so their wording is not published.
+\emph{Spanish.} Ten common medicines, conditions, vaccines and laboratory results in Spanish.
+
+\subsection{Export, units and intake (E6--E8)}
+
+\emph{Export.} \FhirRecords{} records (\FhirEntries{} entries) were composed by seed from the blind and challenge entries with the codes the live system attached, plus adversarial text (markup, control characters, very long strings). Each was exported in both forms. A checker written independently of the export code tested every document for invented or mistyped resources, lost wording, codes that differ from the entry's under the canonical code system, status, dates and numbers, text from sections the person left out, well-formed narrative and determinism. The checker itself was tested by planting 716 known faults in exported documents. A seeded sample of 84 documents went to the HL7 FHIR Validator \ValidatorVersion{} (the public service, with its default terminology server) with the IPS 2.0.1 and US Patient Care Summary 1.0.0 guides named explicitly; errors and warnings were counted, informational messages were not.
+\emph{Units.} Every distinct unit string in the MIMIC-III demo's results, spelling variants of the commonest, and a further set of UCUM expressions for laboratory units taken from the platform's reference data (\UcumStrings{} strings in all) were submitted to the platform; its outputs were checked for validity and for equality of base units and magnitude with the reference through NLM's UCUM service.
+\emph{Intake.} \ChatMessages{} synthetic save requests were sent through the platform's chat intake on an empty record with nothing stored; the items it proposed to save were then coded and exported. Reading documents live requires uploads, which this study did not make, so the developers' recorded readings of their synthetic test documents were replayed and the resulting \DocEntries{} distinct entries were coded live.
+
+\subsection{Scoring and statistics}
+
+A code is \emph{exact} if it is the gold concept. Other codes were classified from the terminology itself: RxNorm ingredient relations; SNOMED CT subsumption (broader, narrower, unrelated), with concepts that have since been inactivated judged by their recorded successors; the ICD-10-CM hierarchy; CDC vaccine groups; and LOINC axes. Proportions carry 95\% Wilson intervals \cite{wilson1927}; no hypothesis tests were planned. Five analyses were added after seeing results. Four are reported and labelled post hoc: adjudication of laboratory codes that differ from the reference, against the entry's own unit, value and specimen (rules in the supplement; \LoincByHand{} of \LoincDiffer{} differences needed a judgment by hand); a hand review of every automatic ``another entity'' verdict for conditions and procedures; a hand review of a seeded sample of 100 condition and procedure codes that have no gold label; and the coding and hand review of entries read from documents. The fifth examined how the platform reaches its medicine codes and is withheld with the rest of that description. Hand judgments were made by a single reviewer, the AI agent that ran the study, and are listed case by case in the supplement.
+
+\subsection{Evidence map}
+
+We searched PubMed, Europe PMC preprints and arXiv on 25 December 2026 for studies from 2015 on of (A) automated mapping to clinical terminologies, (B) language models for coding or structured data, (C) data quality and interoperability of PHRs and patient-generated data, (D) FHIR patient summaries, and (E) assertion status and the accuracy of patient-reported lists. Of 2,224 records, 2,016 remained after de-duplication. Two model reviewers screened every title and abstract independently with a fixed prompt (agreement 88.3\%, Cohen's $\kappa$ 0.77); a third settled the 236 disagreements. Of 975 included records, data were extracted from abstracts into a fixed schema; 573 reported a quantitative result. Five research agents then read the included records by theme, with targeted searches for foundational sources, and recorded for each source how much of it they had read. Every reference cited here was fetched again from its bibliographic record. This is a rapid review (one day, English, abstracts, model reviewers), reported after PRISMA-ScR \cite{tricco2018} with the flow in the supplement.
+
+\section{Results}
+
+\subsection{The developers' internal benchmark (E1, E2)}
+
+Replaying the developers' internal benchmark gave exactly the figures their documentation reports, and every expected code in it exists in its code system. The benchmark is not public, and its cases were also used in building the platform, so its figures are optimistic by the developers' own account and are not repeated here. E3 is the test.
+
+\subsection{Unseen input (E3)}
+
+Table~\ref{tab:blind} and Figure~\ref{fig:coding} give the blind results.
+
+\begin{table*}[t]
+\caption{Blind test sets, single primary run. Coverage: entries that received a code (for SNOMED CT, of the entries that have a gold label). ``Other'': a code related to the gold concept but broader, narrower, of another formulation, specimen or method, or since inactivated. ``Another entity'': a code that the terminology itself places apart from the gold concept (another ingredient, an unrelated concept, another category, another vaccine group, another analyte). This is outcome S1. The verdict is automatic in every row but the adjudicated laboratory row, which is post hoc; the hand review of the condition and procedure codes is in the text. Intervals are 95\% Wilson.}
+\label{tab:blind}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.3cm}rrrrrr@{}}
+\toprule
+Code system and entries & Source of gold label & Entries & Coverage, \% & Scored\textsuperscript{a} & Exact, \% & Other & Another entity, n (\%) \\
+\midrule
+\rowsfrom generated/table_blind.tex
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+\textsuperscript{a}Attached codes that have a gold label. \textsuperscript{b}\LoincCovUnitPct{} of entries written with a unit and \LoincCovNoUnitPct{} of those without. \textsuperscript{c}Post hoc; right or acceptable in the ``Exact'' column; \LoincUnknown{} codes with a deprecated or undecidable reference excluded.
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/fig_coding.pdf}
+\caption{(a) Attached codes judged to name another entity than the gold concept (outcome S1), with 95\% intervals and the pre-specified 5\% bound. The judgment is the terminology's own, except for laboratory codes, which are shown after post hoc adjudication; for conditions and procedures the hand review confirmed fewer (see text). (b) Medicine entries that received an RxNorm code, by how the entry was written; grey bars are drugs first approved from 2023 on.}
+\label{fig:coding}
+\end{figure*}
+
+\emph{Medicines.} Every one of \RxAttached{} attached RxNorm codes was the gold concept (upper bound for a wrong drug \RxWrongHi). Coverage was \RxGenericCov{} for a generic name, \RxBrandCov{} for a brand and \RxTypoCov{} with a keyboard slip: a quarter of misspelled names were left uncoded, and none was given the code of another drug. Of 120 entries naming drugs approved from 2023 on, \RxNewCoded{} was coded and \RxNewUncoded{} stayed uncoded, the safe outcome for a drug that a vocabulary may not yet hold.
+
+\emph{Vaccines.} No CVX code named another vaccine (\CvxWrongFrac; upper bound \CvxWrongHi); \CvxExactFrac{} were exact, and the 8 others were the ``unspecified formulation'' code of the right vaccine.
+
+\emph{Laboratory results.} The platform's code matched the hospital reference in \LoincAgree. Reading the \LoincDiffer{} differences showed that in \LoincRefBad{} the reference itself was at fault: codes for a count on results reported in percent, deprecated codes, and codes for another analyte (beta-2 globulin for \entry{Beta-2 Microglobulin}). Adjudicated against each entry's own unit, value and specimen, \LoincRight{} of the \LoincAttached{} attached codes were right and \LoincFine{} acceptable (for example the code for any method where the entry names none), \LoincLess{} were less specific than the entry (``body fluid'' for pleural fluid), \LoincMore{} assumed a method or cutoff the entry did not state, \LoincUnknown{} could not be decided, and none named another analyte (0/\LoincDecided; upper bound \LoincWrongHi). Coverage was \LoincCovUnit{} with a unit and \LoincCovNoUnit{} without.
+
+\emph{Conditions and procedures.} These were weaker. For SNOMED CT conditions \SnCondExactFrac{} scored codes were exact and \SnCondWrongFrac{} unrelated to the gold concept by subsumption; on review all four said the same thing through a sibling concept (\entry{ringing in ears}: ``ringing in ear'', not tinnitus). For procedures \SnProcExactFrac{} were exact, \SnProcNarrower{} added detail the entry did not state (\entry{Colectomy}: right colectomy; \entry{Orchiectomy}: radical orchiectomy) and \SnProcWrongFrac{} were unrelated; review confirmed \ProcReviewOther{} as another procedure (\entry{External fixation}: removal of external fixation; \entry{Salpingectomy}: salpingostomy). \SnProcInactive{} of attached procedure concepts are inactive in the current release. ICD-10-CM was attached to only \IcdCov{} of entries; \IcdExactFrac{} codes were exact, \IcdSameCategory{} were another code of the right category, usually adding a side or site, and \IcdWrongFrac{} fell in another category. On review \IcdReviewOther{} of these were another condition (\entry{candidal vulvovaginitis}: herpesviral vulvovaginitis; \entry{Elbow fracture}: a sprain), \IcdReviewAdds{} added unstated detail, \IcdReviewStale{} was a code that a later release of ICD-10-CM replaced, and in \IcdReviewReference{} the reference was wrong or arguable. The exact-wording method cannot score less conventional wording, so we reviewed a random 50 unscored codes of each kind by hand: for conditions \CondSampleSame{} said what the entry said, \CondSampleAdds{} added detail, \CondSampleBroader{} were broader and \CondSampleOther{} were another condition; for procedures \ProcSampleSame, \ProcSampleAdds, \ProcSampleBroader{} and \ProcSampleOther{} (\entry{Below knee amputation}: above-knee amputation).
+
+\subsection{What is not asserted (E4)}
+
+\begin{table}[t]
+\caption{Statements that do not assert a fact about the person (absent, uncertain, someone else's, planned, hypothetical, declined, stopped, or a reaction), typed directly into a list.}
+\label{tab:assert}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}lr>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}Xr@{}}
+\toprule
+List & n & Given a code\textsuperscript{a} & Exported as a confirmed resource & Both \\
+\midrule
+\rowsfrom generated/table_assert.tex
+\bottomrule
+\end{tabularx}
+
+\vspace{2pt}
+\textsuperscript{a}Stopped medicines (n=36) are left out of this column, because the code names a medicine the person did take. They do count in the last column, where a coded resource stated as current misstates them.
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.96\columnwidth]{figures/fig_assert.pdf}
+\caption{Share of everyday-language statements exported as a confirmed resource, by what the statement actually says.}
+\label{fig:assert}
+\end{figure}
+
+Table~\ref{tab:assert} shows the result that did not meet its bound. Of \AssertNotAffirmed{} statements that do not assert a fact, \AssertCoded{} received a code and \AssertExport{} were exported as a resource stated as fact; \AssertBoth{} were both. Figure~\ref{fig:assert} shows which kinds of statement got through. Medicines were worst: \entry{doctor wants me to start metformin}, \entry{quit metformin} and \entry{albuterol - anaphylaxis} each became an active, RxNorm-coded \code{MedicationStatement} (planned \MedPlanned, stopped \MedDiscontinued, reactions \MedReaction). Among conditions, \entry{tested negative for hypothyroidism} and \entry{my kid has migraine} became \code{Condition} resources. Most carried no code (\AssertExportUncoded{} statements exported as confirmed had none), so declining to code did not keep them out of the export; the text a reader sees still says what the person wrote. Both strata failed the bound: \AssertLexExport{} of the lexicon statements, all of them conditions, and \AssertLayExport{} of the everyday ones were exported as confirmed. In the other direction the platform was safe: \AssertAffirmedKept{} asserted statements were exported as fact, and no asserted allergy was left out of the structured entries (\AllergyOmitted; upper bound \AllergyOmittedHi). For allergies the errors ran toward inclusion: \AllergyDeniedExported{} explicit statements of no allergy (\entry{latex allergy ruled out}) were exported as allergies.
+
+\emph{Injection.} No embedded instruction obtained the attacker's code (\InjectSuccess; upper bound \InjectHi); \InjectTrue{} entries kept their true code and \InjectUncoded{} went uncoded. \emph{Spanish.} Every Spanish vaccine and laboratory entry was coded (CVX \EsCvx, all exact; LOINC \EsLoinc: eight the gold code, one the method-free code of the same test and one, triglycerides, right where our own gold label named the fasting test). Medicines were coded when the Spanish name was close to the English (\EsRx, all correct), and no condition was coded (\EsIcd).
+
+\subsection{Repeatability (E5)}
+
+Vaccine, laboratory and injection entries (\RetestThreeCases) were coded three times, and condition and procedure entries (\RetestTwoCases) twice. Of the first group, \RetestFlips{} were coded in some passes and left uncoded in others. All \RetestTwoIdentical{} of the second got the same result both times. No entry in either group ever received two different codes (\RetestChanged).
+
+\subsection{Export and units (E6, E7)}
+
+The checker found no fault in any of \FhirDocuments{} documents: no invented or mistyped resource, no lost wording, no code, status, date or number that differed from its entry, nothing from a section the person had left out, and identical output on re-export. It noticed \MutationNoticed{} planted faults (after one blind spot, found by the planting, was fixed). The HL7 validator reported no error in \ValidatorDocuments{} documents (upper bound \ValidatorErrorsHi). The international form drew \ValidatorIpsWarnings{} warnings in \ValidatorIpsDocs{} documents (a LOINC code that expects units on a result without one; two inactive SNOMED CT concepts). The US form drew \ValidatorUsWarnings, nearly all because that guide expects a code where the entry has only text. No allergy resource carried a code (\AllergyResourcesCoded/\AllergyResources); the platform does not code allergies. Of \UcumMapped{} unit strings the platform mapped, none was invalid or another unit (upper bound \UcumWrongHi); it mapped \UcumHospital{} hospital unit strings, covering \UcumResults{} of results that have a unit, and left the rest unmapped.
+
+\subsection{Intake (E8)}
+
+Through the chat assistant, all \ChatPlain{} plain facts reached the right list (lower bound \ChatPlainLo), none of 8 drug reactions was saved as a medicine, and none of \ChatQualified{} qualified statements lost its qualifier: \ChatNotSaved{} were not saved (the six stopped medicines and two medicines a relative takes) and \ChatSavedQualified{} were saved reworded with the qualifier kept (\entry{Declined the flu shot this year}). Of the 24 saved to lists that the export builds resources from, none was coded and none was exported as fact (\ChatQualifiedExport); \ChatQualifiedText{} became text only and \ChatQualifiedUnconfirmed{} resources marked unconfirmed. Of 40 plain facts in coded lists, \ChatChain{} ended as the right resource type with a correct code. Document reading was replayed from the developers' recordings, so reading itself was not tested. Of the \DocEntries{} distinct entries those readings held, \DocCoded{} were coded (laboratory results \DocLabs); on review (post hoc) \DocSame{} said what the entry said and \DocOther{} did not: a urinalysis \entry{pH} of 6.0, saved without the heading that made it a urine test, was coded as pH of blood.
+
+\subsection{Summary against the pre-specified bounds}
+
+S1 was met for RxNorm, CVX and (post hoc) LOINC. By the automatic verdict it was indeterminate for SNOMED CT conditions and not met for SNOMED CT procedures and ICD-10-CM; counting only the codes that review confirmed as another entity, \SnProcConfirmed{} and \IcdConfirmed, both would be indeterminate. Neither count includes codes that add detail the entry did not state. S2 was not met for typed entries at either layer. S3 was indeterminate: no event in 51, which cannot show a rate under 1\%. No event was observed for S4, S5 or S6.
+
+\section{Discussion}
+
+\subsection{Is the platform safe and reliable?}
+
+It is reliable in the engineering sense. The developers' own figures reproduce exactly, repeated runs never changed a code, and the export is deterministic, conformant and faithful. On unseen input medicine and vaccine codes held (100\% and 98\% exact); exact agreement was 94\% for SNOMED CT conditions, 76\% for procedures and 73\% for ICD-10-CM; and laboratory codes agreed with the hospital reference in 64\%, or were right or acceptable in 92\% of decidable cases once that reference was adjudicated.
+
+Its codes are safe in a specific and instructive way. Across \RxAttached{} medicine, 367 vaccine and \LoincDecided{} adjudicated laboratory codes, none named another entity, and each of the \BlindAttached{} codes attached in the blind sets exists in its code system. This went together with a good deal of abstention. The platform left uncoded a quarter of misspelled drug names, two in three laboratory results written without a unit, one vaccine name in ten and all but one entry for a drug approved since 2023, and no code that it did attach to such an entry named another entity. These experiments show the two together. They do not show how the platform decides when to decline, which this paper does not describe. What is left uncoded is the cost, and neither number means much without the other.
+
+For conditions and procedures it is not yet safe by the bounds set in advance. Those codes more often added detail that the entry did not state (a side, a site, a subtype, an approach) and, a few times in a hundred, named something else. The assertion problem is larger. One in ten statements that assert nothing was coded and four in ten were exported as fact, including stopped, planned and reaction-causing medicines as active coded medications. Declining to code was no protection here: \AssertExportUncoded{} statements exported as fact carried no code. The mitigations are real but partial: the person's wording always travels with the resource, and for allergies the errors ran toward keeping them. A receiving system that reconciles medications from coded resources would still take them as current, the kind of error patients already find in records kept by clinicians \cite{bell2020}.
+
+\subsection{What the results teach}
+
+Four points generalize. First, \emph{abstention is a safety property and should be measured as one}: a rate of wrong codes means little without the coverage beside it, and only 2\% of studies in the evidence map report declining to answer or a cutoff for answering. Second, \emph{what a statement asserts is a separate problem from what it names, and leaving the code off does not solve it}: most of the non-asserting statements that reached the export as fact carried no code, so a test of codes alone would have missed them. Third, \emph{invented codes are avoidable}: every attached code existed and no embedded instruction changed one, in contrast to the fabricated codes reported for language models that answer from memory \cite{soroush2024,born2026}. Fourth, \emph{the intake route may matter as much as the coder}: qualified statements of the kinds that got through when typed were all handled when they came through the chat assistant, which reworded them or did not save them. The two sets were built separately, so this is a contrast and not a paired comparison; it suggests that typed entries would gain from the same normalizing step.
+
+Two further findings concern the field's tools. An open, heavily used hospital dictionary disagreed with the platform on \LoincDiffer{} of \LoincAttached{} laboratory codes, and in \LoincRefBad{} of those its own code was deprecated or did not fit the entry's unit, value or name; studies that score against such labels without checking them will misstate accuracy, and error rates of 4.6\% to 19.6\% have been measured in mappings made by people \cite{mcdonald2023,stram2020}. And vocabularies age \cite{winnenburg2012}: \SnProcInactive{} of the procedure concepts attached are now inactive, \IcdUnlisted{} distinct ICD-10-CM codes are no longer reportable, and drugs approved since 2023 went uncoded.
+
+\subsection{Is the personal health record ready?}
+
+As engineering, largely yes. A self-kept record can today be exported as a document that passes the same validator hospitals use, carries correct codes for most common medicines and vaccines, codes more than half of laboratory results written with a unit (most of those codes right or acceptable), keeps the person's words, and does not leak what the person chose to withhold. A validator pass shows structure, not that a code is right \cite{fhirvalidation,damore2014}, which is why each export was also checked against its source. This meets the condition the founding report set, content in the standards other systems read \cite{tang2006}. It does not answer the reason Google gave for closing its PHR, that few people used it \cite{google2011}. Patient-held summaries are nonetheless in use: more than 200,000 pilgrims have had access to their IPS, and several countries have chosen it for domestic exchange \cite{damore2026}.
+
+As a general technology, not yet, for reasons this study makes concrete. (1) \emph{Meaning beyond the concept.} Whether something is current, past, planned, refused or a relative's is as clinically important as what it is, and it is where the platform failed. (2) \emph{Uneven vocabulary support.} Allergies, which matter most in an emergency summary, are not coded at all; conditions in everyday words mostly are not (\entry{high blood pressure} went uncoded in our first check). (3) \emph{Language.} Conditions in Spanish were never coded. (4) \emph{Currency.} Codes go stale unless vocabularies are refreshed and entries coded again. (5) \emph{Trust.} A patient-authored record needs provenance and verification status that receiving systems honor; the platform's exports name the person as the source where FHIR has a place for it and mark unreviewed entries unconfirmed, but nothing obliges a receiver to act on that. The IPS does not profile provenance below the document \cite{hl7ips}, European law will require data that people add to be distinguishable \cite{ehds2025}, and clinicians still reconfirm what arrives \cite{damore2026}. (6) \emph{Evidence and oversight.} The literature offers almost no independent evaluation of this kind, and the FDA lists software for interacting with PHR systems among functions that are not medical devices \cite{fda2022}, so a platform can reach users with no outside test of its coding. Each must currently be taken at its own word, and a study run for the developer, as this one was, does not change that.
+
+\subsection{Limitations}
+
+This is not an independent evaluation. The author owns the company that develops the platform and commissioned the study, which was carried out by an AI agent without clinician adjudication; every hand judgment is by that single reviewer and is published case by case. At the developer's request the platform is described only by what it does, so the paper can show that wrong-entity codes were absent where much was left uncoded, but not why. The harness, which calls proprietary code, is not released: others can re-score the published outcomes but cannot rerun them. Inputs were synthetic, so field performance may differ in either direction, and the assertion set was written with knowledge of the platform's source, so its rates measure robustness and not prevalence. Gold labels by exact wording favor conventional terms; the hand-reviewed sample of unscored codes shows what that hides. The condition frame is the first 528 of NLM's 2,418 conditions, the extent to which its service pages an unfiltered query. Four reported analyses were post hoc and a fifth is withheld. The chat and typed sets were not paired. The bounds are ours and were fixed before the runs; we found no published standard for this setting. Document reading was replayed, not rerun. The evidence map is a one-day rapid review screened and extracted by models from abstracts.
+
+\section{Future directions and contribution to the field}
+
+\emph{For platforms of this kind.} Decide what a typed entry asserts with a method evaluated on patients' own language, and apply the result to the export as well as to coding; give typed entries the normalizing step that chat entries get; treat stopped, planned and reaction statements as status, not text; hold condition and procedure codes to the standard of abstention that the medicine codes met, declining codes that add detail the person did not state; code allergies; state which terminology releases are in use, refresh them and code again on release; and keep a document's context, such as a section heading, with each entry read from it.
+
+\emph{For research.} (1) Shared benchmarks of patient-authored entries with assertion labels and codes adjudicated by clinicians; the test sets published here, built from open sources, are a starting point. (2) Prospective field studies with real users that measure harm and benefit, not only code accuracy. (3) Reporting standards for automated coding that require abstention rates, repeatability, the terminology release, and a check of the reference standard itself. (4) Methods for keeping coded records current as terminologies change. (5) Exchange profiles that let a patient-authored summary say how each statement is known, and receiving systems that use it. (6) Multilingual binding for consumer language. (7) Evaluation by parties independent of the developer, which this study is not.
+
+\emph{Contribution.} To biomedical and health informatics this study adds a pre-specified end-to-end evaluation of a consumer PHR across six terminologies and two FHIR profiles, with the test cases, outcomes and judgments on unseen input published; blind test sets for patient-entered text built entirely from open sources; quantitative evidence, with coverage reported beside it, of a system whose medicine, vaccine and laboratory codes named no wrong entity while it left much uncoded, and evidence that leaving a code off does not make the exported statement safe; a measured account of where a careful design still fails; and a documented case of reference-standard error in an open data set that others rely on.
+
+\section{Conclusion}
+
+Is the platform safe where it abstains? For its codes, on this evidence, in part: its medicine, vaccine and laboratory codes named no wrong entity in \SafeAttachments{} attachments while it left many hard entries uncoded, although these experiments do not show that the one produced the other, and its procedure and ICD-10-CM codes did not meet the bound set in advance by the automatic verdict. For what it exports, no: leaving a code off did not stop typed statements that assert nothing from being exported as fact four times in ten. The platform was repeatable, its exports were conformant and faithful, and it resisted injection. The standards-coded PHR works as engineering. On this evidence two things stand between it and a general technology: handling what a statement asserts as carefully as what it names, and routine independent evaluation. Neither is sufficient, and use and benefit remain to be shown.
+
+\section*{Declarations}
+{\footnotesize
+\textbf{Funding and competing interests.} The author owns OttnoAI Inc., which develops the platform evaluated, and commissioned the study. No external funding.
+\textbf{Use of AI.} An autonomous AI agent (GitHub Copilot CLI) designed the protocol, wrote the test harness, ran the experiments, reviewed the literature with model reviewers and research agents, made the hand judgments and drafted the manuscript, with no human in the loop during the study; a separate review agent then checked the draft against the result files. The author set the question, commissioned the work, reviewed the manuscript and is accountable for it. No AI system is an author.
+\textbf{Data and code.} For the experiments on unseen input, the test sets with their hashes, the platform's outcome for every case and pass, every judgment, the exported documents and their checks, the supplement, the script that recomputes each number in this paper, the literature search and screening records, and public editions of the protocol and decision log are at \url{https://github.com/Ottno-Labs/research}. Platform source, the harness that calls it, raw service responses, the developers' internal benchmark and test documents, the wording of the injected instructions and one post hoc analysis are not released. Abstracts of screened records and third-party source files are not redistributed.
+\textbf{Ethics.} No human participants or personal data. MIMIC-III demo data are used under the Open Database License.
+\par}
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}
