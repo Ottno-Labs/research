@@ -3,7 +3,7 @@
 Research from OttnoAI on personal health records and the standards they depend on. Each paper is
 published here with its data and with the code that recomputes every number in it.
 
-Website: <https://research.ottnoai.com>
+Website: <https://research.ottnoai.com> (GitHub Pages address: <https://ottno-labs.github.io/research/>)
 
 ## Publications
 
