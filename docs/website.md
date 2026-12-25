@@ -30,9 +30,10 @@ Serve `site/` with a local static server to preview it, for example
 `python3 -m http.server --directory site`. Check narrow and wide screens, light and dark
 appearance, keyboard focus, and 200% text size.
 
-Links inside the site are relative, so it works both at `https://research.ottnoai.com/` and at
-`https://ottno-labs.github.io/research/`. The not-found page is the one exception: it is served
-at any depth, so it links from the site root.
+Links inside the site are relative, so it does not depend on being served from the root of its
+address. The not-found page is the one exception: it is served at any depth, so it links from
+the site root. GitHub's own address for the site, `https://ottno-labs.github.io/research/`,
+redirects to `research.ottnoai.com`.
 
 ## Adding a paper
 
